@@ -1,10 +1,13 @@
 name: Klas DJI-Sony-Canon Excel
 on:
   schedule:
-    - cron: "7 3 * * *"   # her gün 06:07 (Türkiye saati); arkadaşın XML'leri 04:30'a kadar yenileniyor
+    - cron: "47 */3 * * *"   # 3 saatte bir: 03:47, 06:47, 09:47 ... (Türkiye saati)
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: depo-yazma
+  cancel-in-progress: false
 jobs:
   excel:
     runs-on: ubuntu-latest
