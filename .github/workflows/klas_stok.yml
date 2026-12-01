@@ -1,0 +1,28 @@
+name: Klas DJI-Sony-Canon Excel
+on:
+  schedule:
+    - cron: "7 3 * * *"   # her gün 06:07 (Türkiye saati); arkadaşın XML'leri 04:30'a kadar yenileniyor
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  excel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Excel'i uret
+        run: |
+          pip install xlwt==1.3.0
+          python klas_stok.py
+      - name: Kaydet
+        run: |
+          git config user.name "fotoekspres-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add feed/klas_stok.xls data/klas_onceki.csv rapor/klas_stok.txt
+          git diff --cached --quiet || git commit -m "Klas stok Excel: $(date -u +%F)"
+          git pull --rebase -q
+          git push
