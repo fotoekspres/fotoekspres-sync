@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products source_id="1" source_name="fotoekspres-sync">
+ <product>
+  <id><![CDATA[912972]]></id>
+  <name><![CDATA[DJI Osmo 360 II Motosiklet Set 256GB Hafıza Kartı Dahil]]></name>
+  <brand><![CDATA[DJI]]></brand>
+  <sku><![CDATA[FE-DJI-12972]]></sku>
+  <barcode/>
+  <price><![CDATA[46979]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS DJI]]></category>
+  <description/>
+  <status><![CDATA[in_stock]]></status>
+ </product>
+ <product>
+  <id><![CDATA[913072]]></id>
+  <name><![CDATA[Canon EOS R50 V Content Creator Kit (128 GB Kart Dahil)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-13072]]></sku>
+  <barcode/>
+  <price><![CDATA[52249]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS CANON]]></category>
+  <description/>
+  <status><![CDATA[in_stock]]></status>
+ </product>
+ <product>
+  <id><![CDATA[913311]]></id>
+  <name><![CDATA[Sony Alpha A1 Fotoğraf Makinesi (Body)]]></name>
+  <brand><![CDATA[Sony]]></brand>
+  <sku><![CDATA[FE-SNY-13311]]></sku>
+  <barcode/>
+  <price><![CDATA[267519]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[0]]></stock>
+  <availability><![CDATA[https://schema.org/OutOfStock]]></availability>
+  <category><![CDATA[KLAS SONY]]></category>
+  <description/>
+  <status><![CDATA[in_stock]]></status>
+ </product>
+</products>
