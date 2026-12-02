@@ -1,11 +1,4 @@
-2026-12-02 03:00 UTC
+2026-12-02 05:49 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (363 stokta, 20 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 5 ürün
-
-Değişenler:
-FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): fiyat 11182 -> 13272, stok 0 -> 0
-FE-CNN-13430 Canon RF 50mm f/1.8 STM Lens: fiyat 13584 -> 12539, stok 5 -> 5
-FE-CNN-13464 Canon PowerShot G7X Mark III - Silver: fiyat 79419 -> 75218, stok 0 -> 5
-FE-CNN-13467 Canon PowerShot G7X Mark III - Black: fiyat 80464 -> 75239, stok 5 -> 5
-FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: fiyat 48069 -> 50159, stok 5 -> 5
+Dünden bu yana değişen: 0 ürün
