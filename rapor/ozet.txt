@@ -1,4 +1,4 @@
-2026-12-02 02:26 UTC
+2026-12-02 05:21 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 135, eşleşen 132, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
@@ -9,7 +9,7 @@ FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğ
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13908, FE-RDE-13934
 FOTOGRAFIUM SARAMONİC: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (35 ürün)
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK SES: kaynakta 561 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
+FOTOKOLİK SES: kaynakta 565 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK BOYA: kaynakta 256 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14161
 FOTOGRAFIUM SES: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (69 ürün)
