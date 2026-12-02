@@ -1,9 +1,9 @@
-2026-12-02 05:21 UTC
+2026-12-02 08:42 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 135, eşleşen 132, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483
-FOTOKOLİK TELESİN: kaynakta 296 ürün, bizde 225, eşleşen 225, değişen 0, stoğu sıfırlanan 0
+FOTOKOLİK TELESİN: kaynakta 296 ürün, bizde 225, eşleşen 225, değişen 2, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TLS-13626, FE-TLS-13639, FE-TLS-13643, FE-TLS-13685, FE-TLS-13689, FE-TLS-13696, FE-TLS-13704, FE-TLS-13707, FE-TLS-13715, FE-TLS-13729, FE-TLS-13733, FE-TLS-13799, FE-TLS-13818, FE-TLS-13843, FE-TLS-13845
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13908, FE-RDE-13934
