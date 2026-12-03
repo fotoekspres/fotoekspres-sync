@@ -1,0 +1,1 @@
+Hobifoto Instax urunleri onaylandi (2026-12-03). Bu dosya varken hobi_uret.py data/yeni/hobi.xml uretir.
