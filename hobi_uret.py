@@ -36,6 +36,8 @@ ONEK = "INX"
 GRUP = "HOBİFOTO INSTAX"
 MARJ = 18.0
 MARKA = "Fujifilm"
+# Son kullanma tarihi geçmiş filmler (Skt 2021/2022/2025) alınmaz
+HARIC_ID = {5185, 5179, 3353, 3319}
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 FIRMA = re.compile(r"hobi ?foto|hobifoto|www\.|https?://|\.com\b|whatsapp|telefon|\b0\s?\(?[2-5]\d{2}|"
                    r"resmi ürünü|adınıza faturalı|faturalı|sultanahmet|kargo|mağazamız|stoklarımız", re.I)
@@ -90,7 +92,8 @@ def temiz_ad(ad):
         a = re.sub(rf"(?i)\b{k}\b", v, a)
     a = re.sub(r"(?<=[a-zçğıöşü])(?=\d+\s*'?\s*(?:lu|li|lı|lü)\b)", " ", a, flags=re.I)   # "Yeşil10'lu"
     a = re.sub(r"(?i)(\d+)\s*'?\s*(lu|li|lı|lü)\b", lambda m: f"{m.group(1)}'{m.group(2).lower()}", a)
-    a = re.sub(r"\s*,\s*(?=\d+'l)", " + ", a)          # "pil,10'lu" -> "pil + 10'lu"
+    a = re.sub(r"(?i)(?<=pil)\s*,\s*(?=\d+'l)", " + ", a)          # "pil,10'lu" -> "pil + 10'lu"
+    a = re.sub(r"\s*,\s*(?=\d+'l)", " ", a)
     a = re.sub(r"(?i)(?<=pil)'(?=\d)", " + ", a)
     a = re.sub(r"(?i)\bbundle box\b|\bbundle\b", "Bundle Box", a)
     a = re.sub(r"(?<=\S)\(", " (", a)
@@ -116,19 +119,23 @@ def tur(ad):
     a0 = _ilk(a)
     if re.search(r"\b(çanta|kılıf|case)\b", a0) or (re.search(r"\bçanta\b", a) and not re.search(r"makine|yazıcı", a)):
         return "canta"
-    if re.search(r"albüm|çerçeve|mandal|askı|şerit|sticker|kıskaç", a0) and "makine" not in a0:
+    if re.search(r"albüm|çerçeve|mandal|askı|şerit|sticker|kıskaç", a0) and not re.search(r"makine|\bfilm", a0):
         return "aksesuar"
+    if re.search(r"\bfilm|\bpoz", a) and not re.search(r"makine|yazıcı|kamera", a):
+        return "film"
     if re.search(r"link|yazıcı|printer", a0):
         return "yazici"
     if re.search(r"makine|kamera|\bevo\b|liplay|\bsq ?1\b|\bsq ?40\b|wide 400", a0):
         return "makine"
-    if re.search(r"film|\bpoz\b", a):
+    if re.search(r"\bfilm|\bpoz\b", a):
         return "film"
     return "aksesuar"
 
 
 def format_(ad):
     a = tr_kucuk(ad)
+    if re.search(r"35 ?mm|analog", a):
+        return "35 mm"
     if re.search(r"wide", a):
         return "Instax Wide"
     if re.search(r"square|\bkare\b|\bsq ?\d|\bsq\b", a):
@@ -293,7 +300,7 @@ SSS = {
     "yazici": [("Hangi filmi kullanır?", "Bu yazıcı {fmt} film ile baskı yapar. Uyumlu orijinal Fujifilm filmleri Foto Ekspres'te bulabilirsiniz."),
                ("Telefonuma nasıl bağlanır?", "Yazıcı, ücretsiz Instax uygulaması üzerinden Bluetooth ile iOS ve Android telefonlara bağlanır."),
                ("Ürün garantili mi?", "Evet, Foto Ekspres'te satılan tüm ürünler Resmi Türkiye Garantili olarak gönderilir.")],
-    "film": [("Hangi makinelerle uyumlu?", "{fmt} formatındaki makine ve yazıcılarla uyumludur; satın almadan önce makinenizin film formatını kontrol etmenizi öneririz."),
+    "film": [("Hangi makinelerle uyumlu?", "{fmt} formatını kullanan makinelerle uyumludur; satın almadan önce makinenizin film formatını kontrol etmenizi öneririz."),
              ("Film nasıl saklanmalı?", "Filmi serin ve kuru bir yerde, doğrudan güneş ışığından uzak saklayın; uzun süreli saklamada buzdolabı uygundur, kullanmadan önce oda sıcaklığına gelmesini bekleyin."),
              ("Ürün orijinal mi?", "Evet, Foto Ekspres'te satılan tüm Instax filmler orijinal Fujifilm ürünüdür.")],
     "canta": [("Hangi ürünle uyumlu?", "Çanta, ürün adında belirtilen Instax modeline göre tasarlanmıştır; farklı modellerde ölçü uyumunu kontrol etmenizi öneririz."),
@@ -305,12 +312,15 @@ SSS = {
 }
 FILM_NOT = {"Instax Mini": "Kartvizit boyutundaki (yaklaşık 54 x 86 mm) Instax Mini film kullanılır.",
             "Instax Square": "Kare formatlı (yaklaşık 72 x 86 mm) Instax Square film kullanılır.",
-            "Instax Wide": "Geniş formatlı (yaklaşık 108 x 86 mm) Instax Wide film kullanılır."}
+            "Instax Wide": "Geniş formatlı (yaklaşık 108 x 86 mm) Instax Wide film kullanılır.",
+            "35 mm": "35 mm (135 tipi) kartuşlu film kullanan analog fotoğraf makineleriyle uyumludur."}
 
 
 def aciklama(ad, sku, desc, kopyala=True):
     t, fmt = tur(ad), format_(ad)
-    g = [E.secim(sku, GIRIS[t]).format(ad=ad),
+    giris = (f"{ad}, 35 mm analog fotoğraf makineleri için üretilmiş orijinal Fujifilm renkli negatif filmdir. Doğal renkleri ve karakteristik analog görünümüyle film fotoğrafçılığının keyfini yaşatır."
+             if fmt == "35 mm" else E.secim(sku, GIRIS[t]).format(ad=ad))
+    g = [giris,
          E.secim(sku + "g", ["Ürün Foto Ekspres güvencesiyle, Resmi Türkiye Garantili olarak gönderilir.",
                              "Foto Ekspres olarak Fujifilm Instax ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.",
                              "Resmi Türkiye Garantili bu ürünü Foto Ekspres farkıyla, hızlı gönderim ve uzman destekle sunuyoruz."])]
@@ -367,7 +377,7 @@ def uret(hedef_xml, hedef_csv, kopyala=True):
     if not urunler:
         print("hobi_uret: Hobifoto verisi alınamadı")
         return None
-    urunler = [p for p in urunler if fiyat(p) > 0]
+    urunler = [p for p in urunler if fiyat(p) > 0 and p.get("id") not in HARIC_ID]
     urunler.sort(key=lambda p: p["id"])
     satirlar, kaynak, adlar = [], [], {}
     for n, p in enumerate(urunler):
