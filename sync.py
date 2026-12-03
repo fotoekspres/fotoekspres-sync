@@ -385,6 +385,11 @@ def main():
         kamer_uret.calistir()
     except Exception as e:  # noqa: BLE001
         print(f"kamer_uret hata: {e}")
+    try:
+        import hobi_uret  # Hobifoto Instax: onay yoksa önizleme (data/taslak), onay varsa bir kez data/yeni/hobi.xml
+        hobi_uret.calistir()
+    except Exception as e:  # noqa: BLE001
+        print(f"hobi_uret hata: {e}")
     if os.path.exists(ANA):
         urunler = oku(open(ANA, encoding="utf-8").read())
     else:
@@ -441,7 +446,7 @@ def main():
         ad, url, tip, alt = g["grup"], g["url"], g["tip"], float(g.get("min_fiyat") or 0)
         marj = float(g.get("marj") or 2)
         print(f"== {ad}: {url}")
-        kartlar = ideasoft_liste(url) if tip == "ideasoft" else tsoft_liste(url) if tip == "tsoft" else fotocarsi_liste(url) if tip == "fotocarsi" else shopify_liste(url) if tip == "shopify" else xml_liste(url) if tip == "xml" else ticimax_liste(url)
+        kartlar = ideasoft_liste(url) if tip == "ideasoft" else tsoft_liste(url) if tip == "tsoft" else fotocarsi_liste(url) if tip == "fotocarsi" else shopify_liste(url) if tip == "shopify" else xml_liste(url) if tip == "xml" else __import__("hobi_uret").woo_liste(url) if tip == "woo" else ticimax_liste(url)
         filtre = (g.get("filtre") or "").strip()
         if kartlar and filtre:
             kartlar = [c for c in kartlar if re.search(filtre, c["ad"], re.I)]
