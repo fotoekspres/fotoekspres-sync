@@ -1,4 +1,4 @@
-2026-12-03 12:55 UTC
+2026-12-03 13:11 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 135, eşleşen 132, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
@@ -22,4 +22,5 @@ EKİNCİ: kaynakta 1169 ürün, bizde 734, eşleşen 734, değişen 0, stoğu s�
   stokta olmayan/bulunamayan: FE-KNK-14768, FE-KNK-14889, FE-VNG-14947, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15427
 KAMER: kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BNR-15644, FE-HLP-15861, FE-KSR-15908, FE-KTA-15993, FE-KTA-16006
-HOBİFOTO INSTAX: kaynakta 152 ürün, bizde 0, eşleşen 0, değişen 0, stoğu sıfırlanan 0
+HOBİFOTO INSTAX: kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
+  stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
