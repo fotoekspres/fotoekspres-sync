@@ -20,12 +20,17 @@ import time
 import urllib.request
 from urllib.parse import urljoin
 
+import er_aciklama
+
 KOK = os.path.dirname(os.path.abspath(__file__))
 KAYNAK = "https://www.erdijital.com/output/9876542933"
 MEVCUT = os.path.join(KOK, "data", "er_mevcut.txt")
 YENI_KOD = os.path.join(KOK, "data", "er_yeni_kodlar.txt")
 DUZELT_KOD = os.path.join(KOK, "data", "er_duzelt_kodlar.txt")  # açıklaması yeniden yazılacak ürünler
 DUZELT = os.path.join(KOK, "feed", "er_duzelt.xml")
+BEKLEYEN = os.path.join(KOK, "rapor", "er_bekleyen.txt")  # sitede olmayan ama Erdijital'de stoğu kapalı ürünler
+YENI_KATEGORI = "ERDİJİTAL YENİ"
+MARKA_MARJ = {"GODOX": 1.12}  # sitedeki mevcut Godox fiyatları Erdijital +%12
 HAFIF = os.path.join(KOK, "feed", "er_hafif.xml")
 YENI = os.path.join(KOK, "feed", "er_yeni.xml")
 IMG = os.path.join(KOK, "feed", "er_img")
@@ -134,7 +139,18 @@ def degistir(item, ad, deger):
     return re.sub(rf"<{ad}>.*?</{ad}>", lambda _: f"<{ad}>{cdata(deger)}</{ad}>", item, count=1, flags=re.S)
 
 
-def yeni_urun(item):
+def sayi(s):
+    try:
+        return float(str(s).replace(",", "."))
+    except ValueError:
+        return 0.0
+
+
+def stokta(item):
+    return sayi(alan(item, "stockAmount")) > 0 and sayi(alan(item, "price1")) > 0
+
+
+def yeni_urun(item, yeni=False):
     kod = alan(item, "stockCode")
     isim = alan(item, "label")
     ad = dosya_adi(isim or kod)
@@ -142,7 +158,24 @@ def yeni_urun(item):
         v = alan(item, t)
         if v and ER.search(v):
             item = degistir(item, t, re.sub(r"\s{2,}", " ", ER.sub("Foto Ekspres" if t != "label" else "", v)).strip(" -|,"))
-    item = degistir(item, "details", temizle(alan(item, "details"), ad))
+    if yeni:
+        # Foto Ekspres'e özgü uzun açıklama, temiz ad, tek geçici kategori, marka marjı
+        marka = alan(item, "brand")
+        marka_ad = {"SMALLRİG": "SmallRig", "PATONA": "Patona", "GODOX": "Godox", "VRRIIS": "Vrriis"}.get(marka.upper(), marka)
+        temiz_ad, _, aciklama = er_aciklama.yaz(isim, marka_ad, alan(item, "details"))
+        item = degistir(item, "label", temiz_ad)
+        item = degistir(item, "title", temiz_ad)
+        item = degistir(item, "details", aciklama)
+        item = degistir(item, "mainCategory", YENI_KATEGORI)
+        item = re.sub(r"<category>.*?</category>", "<category></category>", item, count=1, flags=re.S)
+        carpan = MARKA_MARJ.get(marka.upper())
+        if carpan:
+            for t in ("price1", "priceWithTax", "priceTaxWithCur"):
+                v = sayi(alan(item, t))
+                if v:
+                    item = re.sub(rf"<{t}>.*?</{t}>", f"<{t}>{round(v * carpan, 2)}</{t}>", item, count=1, flags=re.S)
+    else:
+        item = degistir(item, "details", temizle(alan(item, "details"), ad))
     for n in range(1, 9):
         t = f"picture{n}Path"
         u = alan(item, t)
@@ -163,13 +196,21 @@ def calistir():
     items = re.findall(r"<item>.*?</item>", xml, re.S)
     mevcut = kod_oku(MEVCUT)
     hafif = [re.sub(r"\s*<details>.*?</details>", "", i, flags=re.S) for i in items]
-    yeniler, kodlar = [], []
+    yeniler, kodlar, bekleyen = [], [], []
     if mevcut:  # liste yoksa yeni dosya üretilmez (tümü yeni sanılmasın)
         for i in items:
             k = alan(i, "stockCode")
             if k and k not in mevcut:
-                yeniler.append(yeni_urun(i))
-                kodlar.append(k)
+                if stokta(i):  # sadece stoktaki ve fiyatı olan ürünler eklenir
+                    yeniler.append(yeni_urun(i, yeni=True))
+                    kodlar.append(k)
+                else:
+                    bekleyen.append(f"{k}\t{alan(i, 'brand')}\t{alan(i, 'label')}")
+    os.makedirs(os.path.dirname(BEKLEYEN), exist_ok=True)
+    with open(BEKLEYEN, "w", encoding="utf-8") as f:
+        f.write(f"Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: {len(bekleyen)}\n"
+                "Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.\n\n"
+                + "\n".join(bekleyen) + "\n")
     os.makedirs(os.path.dirname(HAFIF), exist_ok=True)
     with open(HAFIF, "w", encoding="utf-8") as f:
         f.write(bas + "\n".join(hafif) + son)
@@ -181,7 +222,7 @@ def calistir():
     with open(YENI_KOD, "w", encoding="utf-8") as f:
         f.write("\n".join(kodlar) + ("\n" if kodlar else ""))
     print(f"er_uret: {len(items)} ürün, hafif {os.path.getsize(HAFIF) / 1e6:.1f} MB, "
-          f"yeni {len(yeniler)} ürün {os.path.getsize(YENI) / 1e6:.1f} MB")
+          f"yeni {len(yeniler)} ürün {os.path.getsize(YENI) / 1e6:.1f} MB, stoksuz bekleyen {len(bekleyen)}")
 
 
 def eklendi():
