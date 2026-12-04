@@ -147,6 +147,20 @@ def tsoft_liste(url):
             return None
         parcalar = re.split(r'<div class="fl col-12 kmpContent', h)[1:]
         yeni = 0
+        if not parcalar and 'data-toggle="product"' in h:
+            # Fotografium'un yeni tasarımı (Aralık 2026): kart data-toggle="product", stok yazısı "Stokta Var"
+            for p in re.split(r'data-toggle="product"(?=[\s>])', h)[1:]:
+                m = re.search(r'<a href="([^"]+)"[^>]*data-toggle="product-url"[^>]*title="([^"]*)"', p)
+                if not m:
+                    continue
+                u = html.unescape(m.group(1))
+                if u in gorulen:
+                    continue
+                gorulen.add(u)
+                yeni += 1
+                f = re.search(r'data-toggle="price-sell-vat"[^>]*>(.*?)<', p, re.S)
+                kartlar.append(dict(anahtar=set(), ilk="", ad=temiz(m.group(2)), url=u if u.startswith("http") else kok + u,
+                                    fiyat=para(temiz(f.group(1))) if f else 0.0, stok="Stokta Var" in p))
         for p in parcalar:
             m = re.search(r'<a href="([^"]+)" title="([^"]*)" class="[^"]*listProductName', p)
             if not m:
@@ -440,7 +454,7 @@ def main():
     haric = set()
     if os.path.exists(HARIC):
         haric = {slug(r["url"]) for r in csv.DictReader(open(HARIC, encoding="utf-8")) if r.get("url")}
-    yeni_kaynak = {}
+    yeni_kaynak, kaynak_kart = {}, {}
     ozet, yeniler = [], []
     for g in gruplar:
         ad, url, tip, alt = g["grup"], g["url"], g["tip"], float(g.get("min_fiyat") or 0)
@@ -471,6 +485,7 @@ def main():
                 kart = next((c for c in kartlar if slug(c["url"]) == hedef), None) or (None if u["sku"] in elle else kart)
             if kart:
                 yeni_kaynak[u["sku"]] = kart["url"]
+                kaynak_kart[u["sku"]] = kart
             if kart:
                 eslesen.add(id(kart))
             if kart and kart["stok"] and kart["fiyat"] > 0:
@@ -503,6 +518,13 @@ def main():
         ozet.append(f"{ad}: kaynakta {len(kartlar)} ürün, bizde {len(bizim)}, eşleşen {len(eslesen)}, "
                     f"değişen {degisen}, stoğu sıfırlanan {sifirlanan}"
                     + (f"\n  stokta olmayan/bulunamayan: {', '.join(bulunamayan)}" if bulunamayan else ""))
+    try:
+        import rakip_fiyat  # rakip_fiyat.csv'deki ürünlerde fiyatı rakiplere göre belirler
+        klas_marj = next((float(g.get("marj") or 2) for g in gruplar if g["grup"] == "KLAS KART"), 5.0)
+        rakip_fiyat.uygula(sys.modules[__name__], urunler, kaynak_kart, klas_marj, ozet)
+    except Exception as e:  # noqa: BLE001
+        print(f"rakip_fiyat hata: {e}")
+        ozet.append(f"RAKİBE GÖRE FİYAT: HATA ({e}), bu turda uygulanmadı")
     eski = {}
     if os.path.exists(KAYNAK):
         eski = {r["sku"]: r["url"] for r in csv.DictReader(open(KAYNAK, encoding="utf-8"))}
