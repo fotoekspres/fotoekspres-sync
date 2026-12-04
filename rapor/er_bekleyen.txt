@@ -1,0 +1,88 @@
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 85
+Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
+
+FDCA69322	SMALLRİG	SmallRig 6520 RM 03 Makro Fotoğrafçılık LED Video Işık Kiti (3'lü Paket)
+FDCA69316	SMALLRİG	SmallRig 6408 FL-90 Fener Softbox Hızlı Kurulumlu Katlanabilir
+FDCA69315	SMALLRİG	SmallRig 6407 FL-65  Fener Softbox  Hızlı Kurulumlu Katlanabilir
+FDCA69258	SMALLRİG	SmallRig 5446C Aksiyon Kameraları İçin Dolgu Işığı
+FDCA69355	SMALLRİG	SmallRig 7116 Insta360 Luna Pro / Luna Ultra  için Ekran Koruyucu
+FDCA69354	SMALLRİG	SmallRig 7111 Insta360 Luna Pro  için  CPL VND ve Siyah Sis Filtre Kiti
+FDCA69353	SMALLRİG	SmallRig 6965 Insta360 X6  için  Kafesi
+FDCA69351	SMALLRİG	SmallRig MD6918 DJI Osmo Pocket 3 / 4 için  Katlanabilir Ekranlı Güneşlik Başlığı
+FDCA69350	SMALLRİG	SmallRig 6872 DJI Osmo Pocket 4 / 3 için Filtreli Kafes Kiti
+FDCA69349	SMALLRİG	SmallRig 6864B DJI Osmo Pocket 4P / 4 / 3 Xtra Muse  için Hafif Vlog Kafes Kiti
+FDCA69347	SMALLRİG	SmallRig 6781 Sony XLR-H2  için  Uzatma Montaj Plakası Kiti
+FDCA69341	SMALLRİG	SmallRig 6761 Arca Tipi Montaj Plakası 15 mm Çift Çubuk Kelepçesi ile
+FDCA69340	SMALLRİG	SmallRig 6716 DJI Osmo 360 II için Kafes (Temel Sürüm)
+FDCA69339	SMALLRİG	SmallRig 6715 DJI Osmo 360 II için Kafes (Gelişmiş Sürüm)
+FDCA69337	SMALLRİG	SmallRig 6694 SGM1 Çok Fonksiyonlu Telefon Kabzesi
+FDCA69336	SMALLRİG	SmallRig 6688 Insta360 Luna Ultra  için Filtre Kiti
+FDCA69335	SMALLRİG	SmallRig 6687 Insta360 Luna Ultra  Filtre Kiti
+FDCA69334	SMALLRİG	SmallRig 6661 PC-T1 Metal Evrensel Telefon Tutucu
+FDCA69333	SMALLRİG	SmallRig 6658 DJI Osmo Pocket 4P  için Bölünmüş Filtre Kiti
+FDCA69332	SMALLRİG	SmallRig 6649 DJI Osmo Pocket 4P  için  Filtre Kiti
+FDCA69331	SMALLRİG	SmallRig 6648  DJI Osmo Pocket 4P  için  Filtre Kiti
+FDCA69330	SMALLRİG	SmallRig 6642B DJI Osmo Pocket 4P için Saklama Çantası
+FDCA69326	SMALLRİG	SmallRig 6597 DJI RC Pro 2  için AR HD Ekran Koruyucu
+FDCA69325	SMALLRİG	SmallRig 6596 DJI RC / RC 2  için AR HD Ekran Koruyucu
+FDCA69324	SMALLRİG	SmallRig 6583 DJI Osmo Pocket 4P  için Gimbal Konumlandırma Kelepçesi
+FDCA69323	SMALLRİG	SmallRig 6582B DJI Osmo Pocket 4P için Koruyucu Kılıf
+FDCA69321	SMALLRİG	SmallRig 6515 FS-A1 Katlanabilir Telefon Standı Manyetik
+FDCA69319	SMALLRİG	SmallRig 6479 VT-17 3'ü 1 Arada Çok Fonksiyonlu Seyahat Tripodu
+FDCA69318	SMALLRİG	SmallRig 6477 DJI Osmo Pocket 4P  için Bölünmüş Filtre Kiti
+FDCA69317	SMALLRİG	SmallRig 6476 DJI Osmo Pocket 4P  için  Bölünmüş Filtre Kiti
+FDCA69232	SMALLRİG	SmallRig 6440 DJI Osmo Action 6 / Nano için  Metal Yuva Adaptörü
+FDCA69314	SMALLRİG	SmallRig 6371 DJI Osmo Action 5 Pro / 4 / 3 için Özel Sokak Fotoğrafçılığı Kafesi
+FDCA69313	SMALLRİG	SmallRig 6370 DJI Osmo Pocket 3 / 4 / 4P ve Xtra Muse için Çift Renkli LED Video Işığı
+FDCA69312	SMALLRİG	SmallRig 6367 DJI Osmo Action 6 (Megatron Edition)  için Modüler Sokak Fotoğrafçılığı Kiti
+FDCA69311	SMALLRİG	SmallRig 6361B DJI Osmo Pocket 4P / 4 / 3 için USB-C bağlantılı Mini Tripod
+FDCA69310	SMALLRİG	SmallRig 6324 12 İnc Rosette Sihirli Kol Desteği
+FDCA69308	SMALLRİG	SmallRig 6316 Dikey Çekim Destek Kiti
+FDCA69217	SMALLRİG	SmallRig 6307 DJI Osmo Action 6 / Nano  için Sırt Çantası Klipsi
+FDCA69216	SMALLRİG	SmallRig 6306 DJI Osmo Action 6 / Nano  için Cırtlı Sırt Çantası Askısı Montaj Aparatı
+FDCA69307	SMALLRİG	SmallRig 6285 X Potato Jet TRIBEX PRO Monopod
+FDCA69304	SMALLRİG	SmallRig 6213 DJI Lito X1 / Flip  için ND8 ND16 ND32 ND64 Filtre Kiti
+FDCA69303	SMALLRİG	SmallRig 6149 DJI Osmo Action 6 / Nano  için Selfie Çubuğu Desteği
+FDCA69302	SMALLRİG	SmallRig 6113 Nikon ZR  için  HawkLock Hızlı Çıkarma Kafes Kiti
+FDCA69297	SMALLRİG	SmallRig 6083 Manyetikli Aksiyon Kameraları için Mini Tripod
+FDCA69296	SMALLRİG	SmallRig 6061 Telefon İçin Çok Fonksiyonlu Vantuzlu Tutacak
+FDCA69294	SMALLRİG	SmallRig 6052 DJI Osmo Pocket 4 / 3 için Sırt Çantası Klipsi
+FDCA69293	SMALLRİG	SmallRig 6049 DJI Osmo Pocket 4P / 4 / 3 ve Xtra Muse İçin Mini Tripod
+FDCA69292	SMALLRİG	SmallRig 6037 DJI Osmo Action 6  için Kafes Kiti
+FDCA69291	SMALLRİG	SmallRig 6021 Hızlı Çıkarma V-Mount Akü Montaj Plakası
+FDCA69290	SMALLRİG	SmallRig 6005 DJI Osmo Pocket 4  için Koruyucu Kılıf Seti
+FDCA69289	SMALLRİG	SmallRig 6003 DJI Osmo Pocket 4P / 4 / 3 ve Xtra Muse  için Montaj Desteği
+FDCA69288	SMALLRİG	SmallRig 5967 DJI Osmo Action 6  için  Filtre Kiti
+FDCA69287	SMALLRİG	SmallRig 5958 Canon EOS R6 Mark III HawkLock Hızlı Çıkarma Kafes Kiti
+FDCA69286	SMALLRİG	SmallRig 5957 Canon EOS R6 Mark III  için HawkLock Hızlı Çıkarma Kafes Kiti
+FDCA69285	SMALLRİG	SmallRig 5956 Canon EOS R6 Mark III (Gelişmiş Sürüm) için Temel Kafes Kiti
+FDCA69284	SMALLRİG	SmallRig Canon 5962 EOS R6 Mark III / R6 Mark II için AirTag Yuvalı  L Şekilli Montaj Plakası
+FDCA69283	SMALLRİG	SmallRig 5927 HawkLock H21 Hızlı Çıkarma Mini Ahşap Yan Sap
+FDCA69282	SMALLRİG	SmallRig 5926 Mini Ahşap Yan Sap 1/4 Konumlandırma Vidası ile
+FDCA69277	SMALLRİG	SmallRig 5731 USB-C Bağlantı Kablosu 460 cm
+FDCA69276	SMALLRİG	SmallRig 5763 POV Aksiyon Kameraları için Bilek Kayışı
+FDCA69275	SMALLRİG	SmallRig 5721 Cırtlı Sırt Çantası Askısı Montaj Aparatı (Aksiyon Kameraları için)
+FDCA69271	SMALLRİG	SmallRig 5648 DJI Osmo Pocket 4 / 3 için Saklama Çantası
+FDCA69270	SMALLRİG	SmallRig MD5637 DJI Osmo Pocket 3 için  Güneşlik Başlığı Kiti
+FDCA69269	SMALLRİG	SmallRig 5607 DJI Osmo Pocket 4P / 4 / 3 ve Xtra Muse  için Kafes Adaptörü
+FDCA69266	SMALLRİG	SmallRig  5560  Sony Alpha 7C II / 7CR için Kılıfı (Tantal Gri)
+FDCA69257	SMALLRİG	SmallRig 5357 RM 25C Mini LED 25W RGB Video Işığı
+FDCA69256	SMALLRİG	SmallRig 5329 Aynasız Kameralar ile Uyumlu Soğutma Fanı Belirli Modeller ile Uyumludur
+FDCA69242	SMALLRİG	SmallRig SmallRig DJI Osmo Action 3 / 4 / 5 Pro / Osmo 360 Uyumlu Manyetik Adaptör
+FDCA69344	SMALLRİG	SmallRig 6776 Sony FX5 HawkLock Kafes
+FDCA69342	SMALLRİG	SmallRig 6774 Sony FX5 HawkLock  Kafes
+FDCA69345	SMALLRİG	SmallRig 6777 Sony FX5 HawkLock XLR Kollu Kafes Kiti
+FDCA69346	SMALLRİG	SmallRig 6778 Sony FX5 HawkLock Kafes Kiti
+FDCA69343	SMALLRİG	SmallRig 6775 Sony FX5 Uyumlu Gelişmiş HawkLock Kafes Kiti
+EDK-9429	PATONA	PATONA 9429 Panasonic DMW-BLK22 için Güç Adaptörü Kiti Kukla Pil İle
+EDK-9432	PATONA	PATONA 9132 Sony NP-FZ100 için Güç Adaptörü Seti Kukla Pil İle
+EDK-9431	PATONA	PATONA 9431 Sony NP-FW50 için Güç Adaptörü Kiti Kukla Pil İle
+EDK-9430	PATONA	PATONA 9430 Sony NP-F550 için Güç Adaptörü Seti Kukla Pil İle
+EDK-9428	PATONA	PATONA 9428 Nikon EN-EL15 için Güç Adaptörü Seti Kukla Pil İle
+EDK-9427	PATONA	PATONA 9427 Fuji NP-W235 için Güç Adaptörü Seti Kukla Pil İle
+EDK-9426	PATONA	PATONA 9426 Fuji NP-W126S için Güç Adaptörü Seti Kukla Pil İle
+EDK-9425	PATONA	PATONA 9425 Canon LP-E6P için  Güç Adaptörü Seti Kukla Pil İle
+EDK-9424	PATONA	PATONA 9424 Canon LP-E17 için  Güç Adaptör Seti
+FDCA69352	SMALLRİG	SmallRig 6924 Sony FX5 HawkLock Full Kafes Kiti
+KF0103.0101.0010	K&F Concept	KF Concept Insta360 Luna Ultra Uyumlu Polarize CPL Filtre
+FDCA69212	SMALLRİG	SmallRig 6292 Çok Fonksiyonlu Taşınabilir SSD (1TB)

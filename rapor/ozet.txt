@@ -1,4 +1,4 @@
-2026-12-04 18:04 UTC
+2026-12-04 19:41 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 139, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
@@ -10,12 +10,13 @@ FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğ
 FOTOGRAFIUM SARAMONİC: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (35 ürün)
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK SES: kaynakta 564 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 1, stoğu sıfırlanan 1
+FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14161, FE-BOY-14190
 FOTOGRAFIUM SES: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (69 ürün)
 KLAS SES: kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
-NOVA SES: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (22 ürün)
-GDX: kaynakta 406 ürün, bizde 401, eşleşen 398, değişen 2, stoğu sıfırlanan 0
+NOVA SES: kaynakta 341 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0
+  stokta olmayan/bulunamayan: FE-HLL-14272
+GDX: kaynakta 406 ürün, bizde 401, eşleşen 398, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-GDX-14321, FE-GDX-14322, FE-GDX-14333, FE-GDX-14340, FE-GDX-14346, FE-GDX-14348, FE-GDX-14349, FE-GDX-14350, FE-GDX-14364, FE-GDX-14365, FE-GDX-14371, FE-GDX-14372, FE-GDX-14373, FE-GDX-14378, FE-GDX-14396, FE-GDX-14412, FE-GDX-14413, FE-GDX-14414, FE-GDX-14415, FE-GDX-14426, FE-GDX-14428, FE-GDX-14432, FE-GDX-14433, FE-GDX-14439, FE-GDX-14441, FE-GDX-14456, FE-GDX-14465, FE-GDX-14466, FE-GDX-14467, FE-GDX-14468, FE-GDX-14469, FE-GDX-14473, FE-GDX-14478, FE-GDX-14482, FE-GDX-14488, FE-GDX-14491, FE-GDX-14495, FE-GDX-14496, FE-GDX-14508, FE-GDX-14511, FE-GDX-14523, FE-GDX-14531, FE-GDX-14542, FE-GDX-14547, FE-GDX-14593, FE-GDX-14620, FE-GDX-14623, FE-GDX-14624, FE-GDX-14669, FE-GDX-14671, FE-GDX-14673, FE-GDX-14677, FE-GDX-14680, FE-GDX-14681, FE-GDX-14683, FE-GDX-14695
 EKİNCİ: kaynakta 1169 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-KNK-14768, FE-KNK-14889, FE-VNG-14947, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15427
@@ -23,4 +24,4 @@ KAMER: kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıf�
   stokta olmayan/bulunamayan: FE-BNR-15644, FE-HLP-15861, FE-KSR-15908, FE-KTA-15993, FE-KTA-16006
 HOBİFOTO INSTAX: kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
-KLAS KART: kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 2, stoğu sıfırlanan 0
+KLAS KART: kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 0, stoğu sıfırlanan 0
