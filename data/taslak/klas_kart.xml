@@ -173,6 +173,9 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/760/1732009573-1862601.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/760/1732009645-img-2372834.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/760/1732009645-img-2372835.jpg]]></image3>
  </product>
  <product>
   <id/>
@@ -303,6 +306,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/340/1706711431-1721686.jpg]]></image1>
  </product>
  <product>
   <id/>
@@ -365,6 +369,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/343/exascend-expc3ea240gb-240gb-exascend-essential-cfexpress-1706711431-1721687.jpg]]></image1>
  </product>
  <product>
   <id/>
@@ -427,10 +432,11 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/344/exascend-expc3ea360gb-360gb-essential-cfexpress-type-1707148529-1751844.jpg]]></image1>
  </product>
  <product>
   <id/>
-  <name><![CDATA[Exascend Essential PRO 256GB CFexpress 4.0 Type A YENİ - VPG400-certified - up to 1,800 MB/s read and 1,650 MB/s write]]></name>
+  <name><![CDATA[Exascend Essential PRO 256GB CFexpress 4.0 Type A]]></name>
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16309]]></sku>
   <barcode/>
@@ -440,15 +446,15 @@
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS KART]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
-<div><strong>Exascend Essential PRO 256GB CFexpress 4.0 Type A YENİ - VPG400-certified - up to 1,800 MB/s read and 1,650 MB/s write</strong></div>
+<div><strong>Exascend Essential PRO 256GB CFexpress 4.0 Type A</strong></div>
 <div>&nbsp;</div>
-<div>Yüksek hızlı seri çekim ve yüksek bit oranlı video kaydı için tasarlanan Exascend Essential PRO 256GB CFexpress 4.0 Type A YENİ - VPG400-certified - up to 1,800 MB/s read and 1,650 MB/s write, CFexpress Type A destekli gövdelerden en iyi verimi almanızı sağlar. Öne çıkan özellikleri: 256 GB kapasite, 800 MB/sn'ye kadar okuma hızı.</div>
+<div>Yüksek hızlı seri çekim ve yüksek bit oranlı video kaydı için tasarlanan Exascend Essential PRO 256GB CFexpress 4.0 Type A, CFexpress Type A destekli gövdelerden en iyi verimi almanızı sağlar. Öne çıkan özellikleri: 256 GB kapasite, 1800 MB/sn'ye kadar okuma hızı.</div>
 <div>Foto Ekspres olarak Exascend ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>256 GB depolama kapasitesi</div>
-<div>800 MB/sn'ye kadar okuma hızı</div>
-<div>650 MB/sn'ye kadar yazma hızı</div>
+<div>1800 MB/sn'ye kadar okuma hızı</div>
+<div>1650 MB/sn'ye kadar yazma hızı</div>
 <div>CFexpress 4.0 standardı</div>
 <div>&nbsp;</div>
 <div><strong>CFexpress Type A Nedir?</strong></div>
@@ -463,7 +469,7 @@
 <div>Spor, doğa ve etkinlik fotoğrafçılığında uzun seri çekimler</div>
 <div>&nbsp;</div>
 <div><strong>Kutu İçeriği</strong></div>
-<div>1 adet Exascend Essential PRO 256GB CFexpress 4.0 Type A YENİ - certified - up to 1,800 MB/s read and 1,650 MB/s write</div>
+<div>1 adet Exascend Essential PRO 256GB CFexpress 4.0 Type A</div>
 <div>&nbsp;</div>
 <div><strong>Kullanım İpuçları</strong></div>
 <div>Kartı makineden çıkarmadan önce cihazı kapatın; kayıt sürerken kartı çıkarmak veri kaybına yol açabilir.</div>
@@ -475,10 +481,9 @@
 <div>Marka: Exascend</div>
 <div>Ürün tipi: CFexpress Type A hafıza kartı</div>
 <div>Kapasite: 256 GB</div>
-<div>Okuma hızı: 800 MB/sn'ye kadar</div>
-<div>Yazma hızı: 650 MB/sn'ye kadar</div>
+<div>Okuma hızı: 1800 MB/sn'ye kadar</div>
+<div>Yazma hızı: 1650 MB/sn'ye kadar</div>
 <div>Standart: CFexpress 4.0</div>
-<div>Üretici kodu: VPG400-</div>
 <div>&nbsp;</div>
 <div><strong>Sık Sorulan Sorular</strong></div>
 <div><strong>Kartı ilk kullanımdan önce formatlamalı mıyım?</strong></div>
@@ -496,10 +501,11 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/347/1718895026-1834931.jpg]]></image1>
  </product>
  <product>
   <id/>
-  <name><![CDATA[Exascend Essential PRO 512GB CFexpress 4.0 Type A YENİ - VPG400-certified - up to 1,800 MB/s read and 1,650 MB/s write]]></name>
+  <name><![CDATA[Exascend Essential PRO 512GB CFexpress 4.0 Type A]]></name>
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16310]]></sku>
   <barcode/>
@@ -509,15 +515,15 @@
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS KART]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
-<div><strong>Exascend Essential PRO 512GB CFexpress 4.0 Type A YENİ - VPG400-certified - up to 1,800 MB/s read and 1,650 MB/s write</strong></div>
+<div><strong>Exascend Essential PRO 512GB CFexpress 4.0 Type A</strong></div>
 <div>&nbsp;</div>
-<div>Yüksek hızlı seri çekim ve yüksek bit oranlı video kaydı için tasarlanan Exascend Essential PRO 512GB CFexpress 4.0 Type A YENİ - VPG400-certified - up to 1,800 MB/s read and 1,650 MB/s write, CFexpress Type A destekli gövdelerden en iyi verimi almanızı sağlar. Öne çıkan özellikleri: 512 GB kapasite, 800 MB/sn'ye kadar okuma hızı.</div>
+<div>Yüksek hızlı seri çekim ve yüksek bit oranlı video kaydı için tasarlanan Exascend Essential PRO 512GB CFexpress 4.0 Type A, CFexpress Type A destekli gövdelerden en iyi verimi almanızı sağlar. Öne çıkan özellikleri: 512 GB kapasite, 1800 MB/sn'ye kadar okuma hızı.</div>
 <div>Foto Ekspres olarak Exascend ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>512 GB depolama kapasitesi</div>
-<div>800 MB/sn'ye kadar okuma hızı</div>
-<div>650 MB/sn'ye kadar yazma hızı</div>
+<div>1800 MB/sn'ye kadar okuma hızı</div>
+<div>1650 MB/sn'ye kadar yazma hızı</div>
 <div>CFexpress 4.0 standardı</div>
 <div>&nbsp;</div>
 <div><strong>CFexpress Type A Nedir?</strong></div>
@@ -532,7 +538,7 @@
 <div>Spor, doğa ve etkinlik fotoğrafçılığında uzun seri çekimler</div>
 <div>&nbsp;</div>
 <div><strong>Kutu İçeriği</strong></div>
-<div>1 adet Exascend Essential PRO 512GB CFexpress 4.0 Type A YENİ - certified - up to 1,800 MB/s read and 1,650 MB/s write</div>
+<div>1 adet Exascend Essential PRO 512GB CFexpress 4.0 Type A</div>
 <div>&nbsp;</div>
 <div><strong>Kullanım İpuçları</strong></div>
 <div>Kartı makineden çıkarmadan önce cihazı kapatın; kayıt sürerken kartı çıkarmak veri kaybına yol açabilir.</div>
@@ -544,10 +550,9 @@
 <div>Marka: Exascend</div>
 <div>Ürün tipi: CFexpress Type A hafıza kartı</div>
 <div>Kapasite: 512 GB</div>
-<div>Okuma hızı: 800 MB/sn'ye kadar</div>
-<div>Yazma hızı: 650 MB/sn'ye kadar</div>
+<div>Okuma hızı: 1800 MB/sn'ye kadar</div>
+<div>Yazma hızı: 1650 MB/sn'ye kadar</div>
 <div>Standart: CFexpress 4.0</div>
-<div>Üretici kodu: VPG400-</div>
 <div>&nbsp;</div>
 <div><strong>Sık Sorulan Sorular</strong></div>
 <div><strong>Kartı ilk kullanımdan önce formatlamalı mıyım?</strong></div>
@@ -565,6 +570,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/350/1718895026-1834932.jpg]]></image1>
  </product>
  <product>
   <id/>
@@ -625,6 +631,9 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/348/cfe-b-reader.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/348/typeb-sd.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/348/cfe-a-sd-reader-v3-trimmed-768x603-1.webp]]></image3>
  </product>
  <product>
   <id/>
@@ -758,6 +767,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/150/1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/150/3.png]]></image2>
  </product>
  <product>
   <id/>
@@ -826,6 +837,9 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/142/1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/142/3.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/142/4.png]]></image3>
  </product>
  <product>
   <id/>
@@ -895,6 +909,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/881/1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/881/3.png]]></image2>
  </product>
  <product>
   <id/>
@@ -964,6 +980,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/307/1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/307/3.png]]></image2>
  </product>
  <product>
   <id/>
@@ -1032,6 +1050,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/457/1.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/457/3.png]]></image2>
  </product>
  <product>
   <id/>
@@ -1100,6 +1120,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/458/1-1.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/458/3-1.webp]]></image2>
  </product>
  <product>
   <id/>
@@ -1171,6 +1193,9 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/999/1-2.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/999/3-2.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/999/4-2.png]]></image3>
  </product>
  <product>
   <id/>
@@ -1230,6 +1255,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/885/1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/885/3.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/885/5.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/885/6.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -1289,6 +1318,9 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/886/1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/886/3.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/886/4.jpg]]></image3>
  </product>
  <product>
   <id/>
@@ -1349,6 +1381,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/311/4-1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/311/5-1.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/311/1-2.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/311/3-2.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -1410,6 +1446,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/303/1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/303/3.jpg]]></image2>
  </product>
  <product>
   <id/>
@@ -1471,6 +1509,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/304/1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/304/3.jpg]]></image2>
  </product>
  <product>
   <id/>
@@ -1537,6 +1577,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/509/1-1.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/509/3-1.webp]]></image2>
  </product>
  <product>
   <id/>
@@ -1603,6 +1645,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/108/1.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/108/3.webp]]></image2>
  </product>
  <product>
   <id/>
@@ -1668,6 +1712,9 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/879/1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/879/3.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/879/4.png]]></image3>
  </product>
  <product>
   <id/>
@@ -1736,6 +1783,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/966/1.png]]></image1>
  </product>
  <product>
   <id/>
@@ -1924,6 +1972,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/436/12.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/436/1667229327-img-1861722.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/436/1667229327-img-1861723.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/436/1686658527-img-2017925.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -2126,6 +2178,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/321/adsiz1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/321/2-1.jpg]]></image2>
  </product>
  <product>
   <id/>
@@ -2465,6 +2519,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/953/adsiz.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/953/12233.jpg]]></image2>
  </product>
  <product>
   <id/>
@@ -2530,6 +2586,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/036/1718807446-1830849.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/036/1718807752-img-2267499.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/036/1718807752-img-2267501.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/036/1718807752-img-2267503.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -2595,6 +2655,12 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/982/lexar-128gb-professional-uhs-i-microsdxc-hafiza-karti.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/982/lexar-128gb-professional-uhs-i-microsdxc-hafiza-karti-1.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/982/lexar-128gb-professional-uhs-i-microsdxc-hafiza-karti-2.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/982/lexar-128gb-professional-uhs-i-microsdxc-hafiza-karti-3.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/982/lexar-128gb-professional-uhs-i-microsdxc-hafiza-karti-4.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/982/lexar-128gb-professional-uhs-i-microsdxc-hafiza-karti-5.jpg]]></image6>
  </product>
  <product>
   <id/>
@@ -2729,6 +2795,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/034/1718807446-1830851.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/034/1718807752-img-2267520.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/034/1718807752-img-2267521.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/034/1718807752-img-2267524.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -3267,6 +3337,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/648/51f4ojst38l-ac-sl1500.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/648/61wujz37npl-ac-sl1500.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/648/71fubxhr53l-ac-sl1500.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/648/71k0nsyeypl-ac-sl1500.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -3459,6 +3533,13 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-2.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-3.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-4.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-5.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-usb-3-2-gen-2-6.jpg]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/216/lexar-professional-cfexpress-type-a-sd-uhs-ii-usb-3-2-gen-2-kart-okuyucu-9.jpg]]></image7>
  </product>
  <product>
   <id/>
@@ -3661,6 +3742,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/033/1718807446-1830853.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/033/1718807752-img-2267540.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/033/1718807752-img-2267541.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/033/1718807752-img-2267544.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -3725,6 +3810,11 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/032/1718807446-1830854.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/032/1718807752-img-2267550.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/032/1718807752-img-2267551.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/032/1718807752-img-2267552.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/032/1718807752-img-2267554.jpg]]></image5>
  </product>
  <product>
   <id/>
@@ -4504,6 +4594,10 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/922/1705945534-1679668-1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/922/1705945548-img-2172535-1.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/922/1705945548-img-2172536-1.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/922/1705945548-img-2172539-1.jpg]]></image4>
  </product>
  <product>
   <id/>
@@ -4994,7 +5088,7 @@
  </product>
  <product>
   <id/>
-  <name><![CDATA[Lexar 512GB Professional CFexpress Type B Hafıza Kartı + Kart Okuyucu - 1750MB/s Okuma, 1000MB/s Yazma]]></name>
+  <name><![CDATA[Lexar 512GB Professional CFexpress Type B Hafıza Kartı + Kart Okuyucu]]></name>
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16377]]></sku>
   <barcode/>
@@ -5004,9 +5098,9 @@
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS KART]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
-<div><strong>Lexar 512GB Professional CFexpress Type B Hafıza Kartı + Kart Okuyucu - 1750MB/s Okuma, 1000MB/s Yazma</strong></div>
+<div><strong>Lexar 512GB Professional CFexpress Type B Hafıza Kartı + Kart Okuyucu</strong></div>
 <div>&nbsp;</div>
-<div>Lexar 512GB Professional CFexpress Type B Hafıza Kartı + Kart Okuyucu - 1750MB/s Okuma, 1000MB/s Yazma, yüksek hızlı hafıza kartını uyumlu kart okuyucusuyla birlikte sunan, kutudan çıktığı gibi profesyonel iş akışına hazır bir settir. Öne çıkan özellikleri: 512 GB kapasite, 1750 MB/sn'ye kadar okuma hızı.</div>
+<div>Lexar 512GB Professional CFexpress Type B Hafıza Kartı + Kart Okuyucu, yüksek hızlı hafıza kartını uyumlu kart okuyucusuyla birlikte sunan, kutudan çıktığı gibi profesyonel iş akışına hazır bir settir. Öne çıkan özellikleri: 512 GB kapasite, 1750 MB/sn'ye kadar okuma hızı.</div>
 <div>Lexar kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -5026,7 +5120,7 @@
 <div>&nbsp;</div>
 <div><strong>Kutu İçeriği</strong></div>
 <div>1 adet Lexar 512GB Professional CFexpress Type B Hafıza Kartı</div>
-<div>1 adet Kart Okuyucu - 1750MB/s Okuma, 1000MB/s Yazma</div>
+<div>1 adet Kart Okuyucu</div>
 <div>&nbsp;</div>
 <div><strong>Kullanım İpuçları</strong></div>
 <div>Kartı makineden çıkarmadan önce cihazı kapatın; kayıt sürerken kartı çıkarmak veri kaybına yol açabilir.</div>
@@ -5455,6 +5549,14 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-1.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-2.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-3.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-4.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-5.jpg]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-6.jpg]]></image7>
+  <image8><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/424/lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd-hub-7.jpg]]></image8>
  </product>
  <product>
   <id/>
@@ -5512,6 +5614,14 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/njoaj143228-lexar-2tb-lsl600x002t-rnbng-ext-ssd-2t.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/1.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/2.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/adsiz.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/frpdl143229-lexar-2tb-lsl600x002t-rnbng-ext-ssd-2t.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/tbfjf143229-lexar-2tb-lsl600x002t-rnbng-ext-ssd-2t.jpg]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/3-1.jpg]]></image7>
+  <image8><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/157/4-1.jpg]]></image8>
  </product>
  <product>
   <id/>
@@ -5636,6 +5746,12 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/709/lexar-2tb-sl500-usb-3-2-gen-2x2-portable-ssd-1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/709/lexar-2tb-sl500-usb-3-2-gen-2x2-portable-ssd-2.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/709/lexar-2tb-sl500-usb-3-2-gen-2x2-portable-ssd-3.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/709/lexar-2tb-sl500-usb-3-2-gen-2x2-portable-ssd-4.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/709/lexar-2tb-sl500-usb-3-2-gen-2x2-portable-ssd-5.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/709/lexar-2tb-sl500-usb-3-2-gen-2x2-portable-ssd-6.jpg]]></image6>
  </product>
  <product>
   <id/>
@@ -5760,6 +5876,12 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/1709077530-1808583.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/1709077625-img-2190886.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/1709077625-img-2190887.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/1709077625-img-2190888.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/1709077625-img-2190891.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/1709077625-img-2190892.jpg]]></image6>
  </product>
  <product>
   <id/>
@@ -5822,6 +5944,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/807/1614189956-1506555.jpg]]></image1>
  </product>
  <product>
   <id/>
@@ -5885,6 +6008,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/812/1520934363-img-956310.jpg]]></image1>
  </product>
  <product>
   <id/>
@@ -5948,6 +6072,7 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/808/1520934363-img-956310.jpg]]></image1>
  </product>
  <product>
   <id/>
@@ -6011,6 +6136,8 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/809/1520934363-img-956310.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/809/1520934383-1395929.jpg]]></image2>
  </product>
  <product>
   <id/>
@@ -6476,75 +6603,9 @@
  </product>
  <product>
   <id/>
-  <name><![CDATA[SanDisk 640GB PRO-CINEMA CFexpress Type B Hafıza Kartı]]></name>
-  <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16400]]></sku>
-  <barcode/>
-  <price><![CDATA[29399]]></price>
-  <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
-  <availability><![CDATA[https://schema.org/InStock]]></availability>
-  <category><![CDATA[KLAS KART]]></category>
-  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
-<div><strong>SanDisk 640GB PRO-CINEMA CFexpress Type B Hafıza Kartı</strong></div>
-<div>&nbsp;</div>
-<div>RAW seri çekim, 4K/8K ve RAW video gibi en yüksek veri akışı gerektiren işler için geliştirilen SanDisk 640GB PRO-CINEMA CFexpress Type B Hafıza Kartı, profesyonel iş akışının güvenilir parçasıdır. Öne çıkan özellikleri: 640 GB kapasite.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
-<div>&nbsp;</div>
-<div><strong>Öne Çıkan Özellikler</strong></div>
-<div>640 GB depolama kapasitesi</div>
-<div>&nbsp;</div>
-<div><strong>CFexpress Type B Nedir?</strong></div>
-<div>CFexpress Type B, XQD ile aynı fiziksel boyuta sahip, PCIe/NVMe tabanlı yüksek hızlı bir kart standardıdır. Nikon, Canon, Panasonic ve bazı sinema kameralarının profesyonel gövdelerinde kullanılır. CFexpress 4.0 kartlar 2.0 yuvalarda da çalışır; bu durumda hız yuvanın desteklediği seviyede olur. Satın almadan önce makinenizin kart tipini kontrol etmenizi öneririz.</div>
-<div>&nbsp;</div>
-<div><strong>Kapasite Hakkında</strong></div>
-<div>640 GB: Uzun 4K/8K video kayıtları, RAW video ve yoğun seri çekimler için geniş bir kapasite sunar; kart değiştirme ihtiyacını azaltır.</div>
-<div>&nbsp;</div>
-<div><strong>Kullanım Alanları</strong></div>
-<div>CFexpress Type B destekli profesyonel aynasız ve sinema kameraları</div>
-<div>8K, 4K 120p ve RAW video kayıtları</div>
-<div>Spor ve vahşi yaşam fotoğrafçılığında uzun RAW seri çekimler</div>
-<div>&nbsp;</div>
-<div><strong>Kutu İçeriği</strong></div>
-<div>1 adet SanDisk 640GB PRO-CINEMA CFexpress Type B Hafıza Kartı</div>
-<div>&nbsp;</div>
-<div><strong>Kullanım İpuçları</strong></div>
-<div>Kartı makineden çıkarmadan önce cihazı kapatın; kayıt sürerken kartı çıkarmak veri kaybına yol açabilir.</div>
-<div>Kartı formatlamadan önce çekimlerinizi en az iki farklı yere yedekleyin.</div>
-<div>Önemli çekimlerde çift kart yuvalı makinelerde yedekli (eş zamanlı) kayıt özelliğini kullanabilirsiniz.</div>
-<div>Kartları kutusunda ya da kart kılıfında; nemden, tozdan ve aşırı sıcaktan uzak saklayın.</div>
-<div>&nbsp;</div>
-<div><strong>Teknik Özellikler</strong></div>
-<div>Marka: SanDisk</div>
-<div>Ürün tipi: CFexpress Type B hafıza kartı</div>
-<div>Kapasite: 640 GB</div>
-<div>&nbsp;</div>
-<div><strong>Sık Sorulan Sorular</strong></div>
-<div><strong>Kartı ilk kullanımdan önce formatlamalı mıyım?</strong></div>
-<div>Evet, en iyi performans ve güvenilirlik için kartı kullanacağınız cihazın kendi menüsünden formatlamanızı öneririz.</div>
-<div><strong>Makineme uyumlu olup olmadığını nasıl anlarım?</strong></div>
-<div>Makinenizin kart yuvası tipini ve desteklediği hız sınıfını kılavuzdan kontrol edebilir ya da bize WhatsApp hattımızdan sorabilirsiniz.</div>
-<div><strong>Ürün garantili mi?</strong></div>
-<div>Evet, Foto Ekspres'te satılan tüm ürünler Resmi Türkiye Garantili olarak gönderilir.</div>
-<div>&nbsp;</div>
-<div><strong>Neden Foto Ekspres?</strong></div>
-<div>Resmi Türkiye Garantili ürün</div>
-<div>14 gün içinde ücretsiz iade ve değişim</div>
-<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
-<div>Sirkeci mağazamızda uzman destek</div>
-<div>Havale/EFT ile ödeme seçeneği</div>
-</div>]]></description>
-  <status><![CDATA[passive]]></status>
-  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/625/sandisk-640gb-pro-cinema-cfexpress-type-b-hafiza-karti-1.jpg]]></image1>
-  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/625/sandisk-640gb-pro-cinema-cfexpress-type-b-hafiza-karti-2.jpg]]></image2>
-  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/625/sandisk-640gb-pro-cinema-cfexpress-type-b-hafiza-karti-3.jpg]]></image3>
-  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/625/sandisk-640gb-pro-cinema-cfexpress-type-b-hafiza-karti-4.jpg]]></image4>
- </product>
- <product>
-  <id/>
   <name><![CDATA[SanDisk Extreme Pro 64GB MicroSDXC 200MB/s Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16401]]></sku>
+  <sku><![CDATA[FE-SDK-16400]]></sku>
   <barcode/>
   <price><![CDATA[1606]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -6555,7 +6616,7 @@
 <div><strong>SanDisk Extreme Pro 64GB MicroSDXC 200MB/s Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
 <div>SanDisk Extreme Pro 64GB MicroSDXC 200MB/s Hafıza Kartı, kompakt cihazlarda yüksek çözünürlüklü fotoğraf ve video kaydı için geliştirilmiş bir microSD karttır. Öne çıkan özellikleri: 64 GB kapasite, 200 MB/sn'ye kadar okuma hızı.</div>
-<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
+<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>64 GB depolama kapasitesi</div>
@@ -6611,7 +6672,7 @@
   <id/>
   <name><![CDATA[SanDisk Extreme Pro 128GB MicroSDXC 200MB/s Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16402]]></sku>
+  <sku><![CDATA[FE-SDK-16401]]></sku>
   <barcode/>
   <price><![CDATA[2729]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -6621,7 +6682,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk Extreme Pro 128GB MicroSDXC 200MB/s Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
-<div>Küçük boyutunda büyük kapasite sunan SanDisk Extreme Pro 128GB MicroSDXC 200MB/s Hafıza Kartı; drone, aksiyon kamera, 360 kamera ve telefon kullanıcıları için idealdir. Öne çıkan özellikleri: 128 GB kapasite, 200 MB/sn'ye kadar okuma hızı.</div>
+<div>SanDisk Extreme Pro 128GB MicroSDXC 200MB/s Hafıza Kartı, kompakt cihazlarda yüksek çözünürlüklü fotoğraf ve video kaydı için geliştirilmiş bir microSD karttır. Öne çıkan özellikleri: 128 GB kapasite, 200 MB/sn'ye kadar okuma hızı.</div>
 <div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -6670,12 +6731,16 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/128/sandisk-128gb-extreme-pro-uhs-i-microsdxc-170mb-s-90-1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/128/sandisk-128gb-extreme-pro-uhs-i-microsdxc-170mb-s-90-2.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/128/sandisk-128gb-extreme-pro-uhs-i-microsdxc-170mb-s-90-3.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/128/sandisk-128gb-extreme-pro-uhs-i-microsdxc-170mb-s-90-4.jpg]]></image4>
  </product>
  <product>
   <id/>
   <name><![CDATA[SanDisk Extreme Pro 256GB MicroSDXC 200MB/s Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16403]]></sku>
+  <sku><![CDATA[FE-SDK-16402]]></sku>
   <barcode/>
   <price><![CDATA[5144]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -6686,7 +6751,7 @@
 <div><strong>SanDisk Extreme Pro 256GB MicroSDXC 200MB/s Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
 <div>Küçük boyutunda büyük kapasite sunan SanDisk Extreme Pro 256GB MicroSDXC 200MB/s Hafıza Kartı; drone, aksiyon kamera, 360 kamera ve telefon kullanıcıları için idealdir. Öne çıkan özellikleri: 256 GB kapasite, 200 MB/sn'ye kadar okuma hızı.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>256 GB depolama kapasitesi</div>
@@ -6742,7 +6807,7 @@
   <id/>
   <name><![CDATA[SanDisk Express 256GB 880/650MB/s UHS-I microSDXC Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16404]]></sku>
+  <sku><![CDATA[FE-SDK-16403]]></sku>
   <barcode/>
   <price><![CDATA[6614]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -6752,8 +6817,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk Express 256GB 880/650MB/s UHS-I microSDXC Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk Express 256GB 880/650MB/s UHS-I microSDXC Hafıza Kartı, aksiyon kameralar, dronlar, akıllı telefonlar ve tabletler için tasarlanmış bir microSD hafıza kartıdır. Öne çıkan özellikleri: 256 GB kapasite, 650 MB/sn'ye kadar okuma hızı.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Küçük boyutunda büyük kapasite sunan SanDisk Express 256GB 880/650MB/s UHS-I microSDXC Hafıza Kartı; drone, aksiyon kamera, 360 kamera ve telefon kullanıcıları için idealdir. Öne çıkan özellikleri: 256 GB kapasite, 650 MB/sn'ye kadar okuma hızı.</div>
+<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>256 GB depolama kapasitesi</div>
@@ -6803,12 +6868,19 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti-kopya.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti-2-kopya.png]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti-1-kopya.png]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti-5.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti-6.jpg]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/632/sandisk-express-256gb-880-650mb-s-uhs-i-microsdxc-hafiza-karti-7.jpg]]></image7>
  </product>
  <product>
   <id/>
   <name><![CDATA[SanDisk Extreme Pro 512GB MicroSDXC 200MB/s Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16405]]></sku>
+  <sku><![CDATA[FE-SDK-16404]]></sku>
   <barcode/>
   <price><![CDATA[9449]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -6818,7 +6890,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk Extreme Pro 512GB MicroSDXC 200MB/s Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
-<div>Küçük boyutunda büyük kapasite sunan SanDisk Extreme Pro 512GB MicroSDXC 200MB/s Hafıza Kartı; drone, aksiyon kamera, 360 kamera ve telefon kullanıcıları için idealdir. Öne çıkan özellikleri: 512 GB kapasite, 200 MB/sn'ye kadar okuma hızı.</div>
+<div>SanDisk Extreme Pro 512GB MicroSDXC 200MB/s Hafıza Kartı, aksiyon kameralar, dronlar, akıllı telefonlar ve tabletler için tasarlanmış bir microSD hafıza kartıdır. Öne çıkan özellikleri: 512 GB kapasite, 200 MB/sn'ye kadar okuma hızı.</div>
 <div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -6876,7 +6948,7 @@
   <id/>
   <name><![CDATA[SanDisk Extreme Pro 64GB MicroSDXC Hafıza Kartı (10 Adet)]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16406]]></sku>
+  <sku><![CDATA[FE-SDK-16405]]></sku>
   <barcode/>
   <price><![CDATA[14991]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -6886,7 +6958,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk Extreme Pro 64GB MicroSDXC Hafıza Kartı (10 Adet)</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk Extreme Pro 64GB MicroSDXC Hafıza Kartı (10 Adet), kompakt cihazlarda yüksek çözünürlüklü fotoğraf ve video kaydı için geliştirilmiş bir microSD karttır. Öne çıkan özellikleri: 64 GB kapasite.</div>
+<div>Küçük boyutunda büyük kapasite sunan SanDisk Extreme Pro 64GB MicroSDXC Hafıza Kartı (10 Adet); drone, aksiyon kamera, 360 kamera ve telefon kullanıcıları için idealdir. Öne çıkan özellikleri: 64 GB kapasite.</div>
 <div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -6942,7 +7014,7 @@
   <id/>
   <name><![CDATA[SanDisk Extreme Pro 1TB MicroSDXC 200MB/s Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16407]]></sku>
+  <sku><![CDATA[FE-SDK-16406]]></sku>
   <barcode/>
   <price><![CDATA[20077]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7010,7 +7082,7 @@
   <id/>
   <name><![CDATA[SanDisk ImageMate PRO USB Type-C Kart Okuyucu SDDR-A631-GNGNN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16408]]></sku>
+  <sku><![CDATA[FE-SDK-16407]]></sku>
   <barcode/>
   <price><![CDATA[3105]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7021,7 +7093,7 @@
 <div><strong>SanDisk ImageMate PRO USB Type-C Kart Okuyucu SDDR-A631-GNGNN</strong></div>
 <div>&nbsp;</div>
 <div>SanDisk ImageMate PRO USB Type-C Kart Okuyucu SDDR-A631-GNGNN, hafıza kartlarınızdaki fotoğraf ve videoları bilgisayarınıza hızlı ve güvenli şekilde aktarmanızı sağlayan bir kart okuyucudur.</div>
-<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
+<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>USB Type-C bağlantı</div>
@@ -7070,7 +7142,7 @@
   <id/>
   <name><![CDATA[SanDisk Extreme PRO CFexpress B Tipi Kart Okuyucu SDDR-F451-GNGEN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16409]]></sku>
+  <sku><![CDATA[FE-SDK-16408]]></sku>
   <barcode/>
   <price><![CDATA[3453]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7129,7 +7201,7 @@
   <id/>
   <name><![CDATA[SanDisk Pro-Cinema CFexpress Type B Kart Kaydedici - Magsafe Uyumlu]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16410]]></sku>
+  <sku><![CDATA[FE-SDK-16409]]></sku>
   <barcode/>
   <price><![CDATA[7496]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7139,8 +7211,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk Pro-Cinema CFexpress Type B Kart Kaydedici - Magsafe Uyumlu</strong></div>
 <div>&nbsp;</div>
-<div>Çekim sonrası iş akışınızı hızlandırmak için tasarlanan SanDisk Pro-Cinema CFexpress Type B Kart Kaydedici - Magsafe Uyumlu, kartınızın hızından en iyi şekilde yararlanmanızı sağlar.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>SanDisk Pro-Cinema CFexpress Type B Kart Kaydedici - Magsafe Uyumlu, hafıza kartlarınızdaki fotoğraf ve videoları bilgisayarınıza hızlı ve güvenli şekilde aktarmanızı sağlayan bir kart okuyucudur.</div>
+<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>Desteklenen kartlar: CFexpress Type B</div>
@@ -7195,7 +7267,7 @@
   <id/>
   <name><![CDATA[SanDisk 64GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXU-064G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16411]]></sku>
+  <sku><![CDATA[FE-SDK-16410]]></sku>
   <barcode/>
   <price><![CDATA[2623]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7205,8 +7277,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 64GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXU-064G-GN4IN</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk 64GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXU-064G-GN4IN, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 64 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
-<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
+<div>SanDisk 64GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXU-064G-GN4IN, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 64 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
+<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>64 GB depolama kapasitesi</div>
@@ -7268,7 +7340,7 @@
   <id/>
   <name><![CDATA[SanDisk 128GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNB-128G-GN6IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16412]]></sku>
+  <sku><![CDATA[FE-SDK-16411]]></sku>
   <barcode/>
   <price><![CDATA[2784]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7336,7 +7408,7 @@
   <id/>
   <name><![CDATA[SanDisk 128GB Ultra SDXC UHS-I Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16413]]></sku>
+  <sku><![CDATA[FE-SDK-16412]]></sku>
   <barcode/>
   <price><![CDATA[2939]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7346,8 +7418,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 128GB Ultra SDXC UHS-I Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 128GB Ultra SDXC UHS-I Hafıza Kartı, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 128 GB kapasite.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>SanDisk 128GB Ultra SDXC UHS-I Hafıza Kartı, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 128 GB kapasite.</div>
+<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>128 GB depolama kapasitesi</div>
@@ -7402,7 +7474,7 @@
   <id/>
   <name><![CDATA[SanDisk 128GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-128G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16414]]></sku>
+  <sku><![CDATA[FE-SDK-16413]]></sku>
   <barcode/>
   <price><![CDATA[3779]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7412,8 +7484,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 128GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-128G-GN4IN</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk 128GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-128G-GN4IN, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 128 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 128GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-128G-GN4IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 128 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
+<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>128 GB depolama kapasitesi</div>
@@ -7474,7 +7546,7 @@
   <id/>
   <name><![CDATA[SanDisk 256GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-256G-GN6IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16415]]></sku>
+  <sku><![CDATA[FE-SDK-16414]]></sku>
   <barcode/>
   <price><![CDATA[4551]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7484,7 +7556,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 256GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-256G-GN6IN</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 256GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-256G-GN6IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite.</div>
+<div>SanDisk 256GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-256G-GN6IN, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite.</div>
 <div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -7543,7 +7615,7 @@
   <id/>
   <name><![CDATA[SanDisk 256GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-256G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16416]]></sku>
+  <sku><![CDATA[FE-SDK-16415]]></sku>
   <barcode/>
   <price><![CDATA[5984]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7553,7 +7625,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 256GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-256G-GN4IN</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk 256GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-256G-GN4IN, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 256 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
+<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 256GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-256G-GN4IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
 <div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -7616,7 +7688,7 @@
   <id/>
   <name><![CDATA[SanDisk 128GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-128G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16417]]></sku>
+  <sku><![CDATA[FE-SDK-16416]]></sku>
   <barcode/>
   <price><![CDATA[7559]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7627,7 +7699,7 @@
 <div><strong>SanDisk 128GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-128G-GN4IN</strong></div>
 <div>&nbsp;</div>
 <div>SanDisk 128GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-128G-GN4IN, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 128 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>128 GB depolama kapasitesi</div>
@@ -7688,7 +7760,7 @@
   <id/>
   <name><![CDATA[SanDisk 512GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-512G-GN6IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16418]]></sku>
+  <sku><![CDATA[FE-SDK-16417]]></sku>
   <barcode/>
   <price><![CDATA[8031]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7698,8 +7770,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 512GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-512G-GN6IN</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 512GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-512G-GN6IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite.</div>
-<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
+<div>SanDisk 512GB Ultra UHS-I SDXC Hafıza Kartı SDSDUNC-512G-GN6IN, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 512 GB kapasite.</div>
+<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>512 GB depolama kapasitesi</div>
@@ -7758,7 +7830,7 @@
   <id/>
   <name><![CDATA[SanDisk 512GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-512G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16419]]></sku>
+  <sku><![CDATA[FE-SDK-16418]]></sku>
   <barcode/>
   <price><![CDATA[10440]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7769,7 +7841,7 @@
 <div><strong>SanDisk 512GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-512G-GN4IN</strong></div>
 <div>&nbsp;</div>
 <div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 512GB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-512G-GN4IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>512 GB depolama kapasitesi</div>
@@ -7831,7 +7903,7 @@
   <id/>
   <name><![CDATA[SanDisk 256GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-256G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16420]]></sku>
+  <sku><![CDATA[FE-SDK-16419]]></sku>
   <barcode/>
   <price><![CDATA[11549]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7841,8 +7913,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 256GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-256G-GN4IN</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk 256GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-256G-GN4IN, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 256GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-256G-GN4IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
+<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>256 GB depolama kapasitesi</div>
@@ -7904,7 +7976,7 @@
   <id/>
   <name><![CDATA[SanDisk 256GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-256G-GNCIS]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16421]]></sku>
+  <sku><![CDATA[FE-SDK-16420]]></sku>
   <barcode/>
   <price><![CDATA[13385]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7914,8 +7986,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 256GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-256G-GNCIS</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 256GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-256G-GNCIS, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>SanDisk 256GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-256G-GNCIS, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 256 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
+<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>256 GB depolama kapasitesi</div>
@@ -7979,7 +8051,7 @@
   <id/>
   <name><![CDATA[SanDisk Extreme PRO SD UHS-II V90 Kart - 128GB]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16422]]></sku>
+  <sku><![CDATA[FE-SDK-16421]]></sku>
   <barcode/>
   <price><![CDATA[16589]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -7989,8 +8061,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk Extreme PRO SD UHS-II V90 Kart - 128GB</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk Extreme PRO SD UHS-II V90 Kart - 128GB, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 128 GB kapasite, V90 video hız sınıfı.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk Extreme PRO SD UHS-II V90 Kart - 128GB, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 128 GB kapasite, V90 video hız sınıfı.</div>
+<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>128 GB depolama kapasitesi</div>
@@ -8039,12 +8111,14 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/159/extreme-pro-sd-uhs-ii-v90-310-128gb-front-png-wdthumb-1280-1280.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/159/extreme-pro-sd-uhs-ii-v90-310-128gb-angled-png-wdthumb-1280-1280.webp]]></image2>
  </product>
  <product>
   <id/>
   <name><![CDATA[SanDisk 1TB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-1T00-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16423]]></sku>
+  <sku><![CDATA[FE-SDK-16422]]></sku>
   <barcode/>
   <price><![CDATA[17400]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8054,8 +8128,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 1TB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-1T00-GN4IN</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 1TB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-1T00-GN4IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 1 TB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>SanDisk 1TB Extreme PRO UHS-I SDXC 200MB/s V30 Hafıza Kartı SDSDXXD-1T00-GN4IN, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 1 TB kapasite, 200 MB/sn'ye kadar okuma hızı, V30 video hız sınıfı.</div>
+<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>1 TB depolama kapasitesi</div>
@@ -8114,7 +8188,7 @@
   <id/>
   <name><![CDATA[SanDisk 512GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-512G-GNCIS]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16424]]></sku>
+  <sku><![CDATA[FE-SDK-16423]]></sku>
   <barcode/>
   <price><![CDATA[26770]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8124,8 +8198,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 512GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-512G-GNCIS</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk 512GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-512G-GNCIS, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
-<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
+<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 512GB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-512G-GNCIS, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
+<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>512 GB depolama kapasitesi</div>
@@ -8188,7 +8262,7 @@
   <id/>
   <name><![CDATA[SanDisk 512GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-512G-GN4IN]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16425]]></sku>
+  <sku><![CDATA[FE-SDK-16424]]></sku>
   <barcode/>
   <price><![CDATA[26770]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8198,7 +8272,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 512GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-512G-GN4IN</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 512GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-512G-GN4IN, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
+<div>SanDisk 512GB Extreme PRO UHS-II SDXC 280MB/s V60 Hafıza Kartı SDSDXEP-512G-GN4IN, fotoğraf makinesi ve video kamera kullanıcılarının günlük çekimden profesyonel işe kadar güvenebileceği bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
 <div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -8261,7 +8335,7 @@
   <id/>
   <name><![CDATA[SanDisk 1TB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-1T00-GNCIS]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16426]]></sku>
+  <sku><![CDATA[FE-SDK-16425]]></sku>
   <barcode/>
   <price><![CDATA[44973]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8271,7 +8345,7 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 1TB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-1T00-GNCIS</strong></div>
 <div>&nbsp;</div>
-<div>SanDisk 1TB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-1T00-GNCIS, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 1 TB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
+<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 1TB Creator Series 280MB/s V60 UHS-II SDXC Hafıza Kartı SDSDXEP-1T00-GNCIS, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 1 TB kapasite, 280 MB/sn'ye kadar okuma hızı, V60 video hız sınıfı.</div>
 <div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
@@ -8334,7 +8408,7 @@
   <id/>
   <name><![CDATA[SanDisk 512GB Extreme PRO UHS-II SDXC V90 - 300MB/s Profesyonel Hafıza Kartı]]></name>
   <brand><![CDATA[SanDisk]]></brand>
-  <sku><![CDATA[FE-SDK-16427]]></sku>
+  <sku><![CDATA[FE-SDK-16426]]></sku>
   <barcode/>
   <price><![CDATA[50327]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8344,8 +8418,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>SanDisk 512GB Extreme PRO UHS-II SDXC V90 - 300MB/s Profesyonel Hafıza Kartı</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi güvenle saklamak için tasarlanan SanDisk 512GB Extreme PRO UHS-II SDXC V90 - 300MB/s Profesyonel Hafıza Kartı, makinenizin hızına ayak uyduran bir SD karttır. Öne çıkan özellikleri: 512 GB kapasite, 300 MB/sn'ye kadar okuma hızı, V90 video hız sınıfı.</div>
-<div>SanDisk kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>SanDisk 512GB Extreme PRO UHS-II SDXC V90 - 300MB/s Profesyonel Hafıza Kartı, fotoğraf ve video makineleri için tasarlanmış güvenilir bir SD hafıza kartıdır. Öne çıkan özellikleri: 512 GB kapasite, 300 MB/sn'ye kadar okuma hızı, V90 video hız sınıfı.</div>
+<div>Foto Ekspres olarak SanDisk ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>512 GB depolama kapasitesi</div>
@@ -8403,7 +8477,7 @@
   <id/>
   <name><![CDATA[Suneast 128GB Ultimate Pro Microsdxc Uhs-i V30 Ddr225 Series]]></name>
   <brand><![CDATA[Suneast]]></brand>
-  <sku><![CDATA[FE-SNE-16428]]></sku>
+  <sku><![CDATA[FE-SNE-16427]]></sku>
   <barcode/>
   <price><![CDATA[1784]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8414,7 +8488,7 @@
 <div><strong>Suneast 128GB Ultimate Pro Microsdxc Uhs-i V30 Ddr225 Series</strong></div>
 <div>&nbsp;</div>
 <div>Küçük boyutunda büyük kapasite sunan Suneast 128GB Ultimate Pro Microsdxc Uhs-i V30 Ddr225 Series; drone, aksiyon kamera, 360 kamera ve telefon kullanıcıları için idealdir. Öne çıkan özellikleri: 128 GB kapasite, V30 video hız sınıfı.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Suneast kalitesini Foto Ekspres güvencesiyle sunuyoruz; ürün Resmi Türkiye Garantili olarak gönderilir.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>128 GB depolama kapasitesi</div>
@@ -8463,12 +8537,13 @@
 <div>Havale/EFT ile ödeme seçeneği</div>
 </div>]]></description>
   <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/972/1.jpg]]></image1>
  </product>
  <product>
   <id/>
   <name><![CDATA[Verbatim 1TB SureFire Pyrodrive Slim Gaming SSD]]></name>
   <brand><![CDATA[Verbatim]]></brand>
-  <sku><![CDATA[FE-VRB-16429]]></sku>
+  <sku><![CDATA[FE-VRB-16428]]></sku>
   <barcode/>
   <price><![CDATA[9585]]></price>
   <currency><![CDATA[TRY]]></currency>
@@ -8478,8 +8553,8 @@
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
 <div><strong>Verbatim 1TB SureFire Pyrodrive Slim Gaming SSD</strong></div>
 <div>&nbsp;</div>
-<div>Çekimlerinizi sahada yedeklemek ve projelerinizi yanınızda taşımak için Verbatim 1TB SureFire Pyrodrive Slim Gaming SSD kompakt ve hızlı bir depolama çözümüdür. Öne çıkan özellikleri: 1 TB kapasite.</div>
-<div>Ürün, Foto Ekspres güvencesiyle Resmi Türkiye Garantili olarak gönderilir.</div>
+<div>Verbatim 1TB SureFire Pyrodrive Slim Gaming SSD, büyük fotoğraf ve video arşivlerini hızlı şekilde taşımak, yedeklemek ve doğrudan üzerinden düzenlemek için tasarlanmış bir taşınabilir SSD'dir. Öne çıkan özellikleri: 1 TB kapasite.</div>
+<div>Foto Ekspres olarak Verbatim ürünlerini garantili ve güvenli alışveriş imkânıyla sunuyoruz.</div>
 <div>&nbsp;</div>
 <div><strong>Öne Çıkan Özellikler</strong></div>
 <div>1 TB depolama kapasitesi</div>
