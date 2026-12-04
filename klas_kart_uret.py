@@ -119,7 +119,7 @@ def liste_oku():
 def urun_oku(url):
     """Görseller (kendi klasörü, en çok 8) ve teknik tablo çiftleri."""
     h = getir(url) or ""
-    og = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', h)
+    og = re.search(r"""<meta[^>]+property=['"]og:image['"][^>]+content=['"]([^'"]+)['"]""", h)
     hepsi = re.findall(r"(/shop/\w+/\d+/myassets/products/(\d+)/([^\"'\s?)]+\.(?:jpe?g|png|webp)))", h, re.I)
     slug = url.rstrip("/").rsplit("/", 1)[-1]
     klasor = None
@@ -158,9 +158,17 @@ def urun_oku(url):
 
 
 # ---------------------------------------------------------------- ürün bilgisi çıkarımı
+def kisalt(ad):
+    """Pazarlama eklerini atar (bilgi çıkarımı tam ad üzerinden yapılır)."""
+    a = re.sub(r"\s+YENİ\b.*$", "", ad)
+    a = re.sub(r"(?i)\s+-\s+(up to|vpg|\d[\d.,]*\s*MB/s\s*okuma).*$", "", a)
+    return a.strip(" -")
+
+
 def temiz_ad(ad):
     a = html.unescape(ad).replace("–", "-").replace("’", "'")
     a = re.split(r"\s+\|\s+", a)[0]
+    a = re.sub(r"(\d),(\d{3})\b", r"\1\2", a)
     a = re.sub(r"(?i)\bsandisk\b", "SanDisk", a)
     a = re.sub(r"(?i)\bkodak\b", "Kodak", a)
     a = re.sub(r"(?i)\bcf ?express\b", "CFexpress", a)
@@ -505,13 +513,15 @@ def uret(hedef_xml, hedef_csv, onizleme):
     kartlar.sort(key=lambda k: (marka(temiz_ad(k["ad"]))[0], tur(temiz_ad(k["ad"])), k["fiyat"]))
     urunler = []
     for n, k in enumerate(kartlar):
-        ad = temiz_ad(k["ad"])
+        tam = temiz_ad(k["ad"])
+        ad = kisalt(tam)
         m_adi, m_kod = marka(ad)
         sku = f"FE-{m_kod}-{ILK_NO + n}"
         imgs, tablo = urun_oku(k["url"])
         time.sleep(0.7)
         t = tur(ad)
-        b = bilgiler(ad, tablo)
+        b = bilgiler(tam, tablo)
+        b["kod"] = bilgiler(ad, [])["kod"]
         fiyat = int(k["fiyat"] * (1 + MARJ / 100) + 0.5)
         urunler.append(dict(id="", name=ad, brand=m_adi, sku=sku, barcode="", price=str(fiyat), currency="TRY",
                             stock=str(STOK_VAR), availability="https://schema.org/InStock", category=GRUP,
