@@ -274,8 +274,9 @@ KLAS SES,Rode VMP DeadCat,2498.51,/urun/rode-vmp-deadcat
 KLAS SES,Rode M1-S Mikrofon,9249.00,/urun/rode-m1-s-mikrofon
 KLAS SES,Rode NT2000 Mikrofon,37732.60,/urun/rode-nt2000-mikrofon
 KLAS SES,Rodo NT4 X/Y Mikrofon,30594.00,/urun/rodo-nt4-x-y-mikrofon
-KLAS SES,Rode NT5-S Mikrofon,15551.95,/urun/rode-nt5-s-mikrofon
-KLAS SES,Rode NT55 Mikrofon,23360.66,/urun/rode-nt55-mikrofon
+KLAS SES,Rode NT5-S Mikrofon,18458.38,/urun/rode-nt5-s-mikrofon
+KLAS SES,Rode NT55 Mikrofon,27060.39,/urun/rode-nt55-mikrofon
+KLAS SES,RODE NT55-MP Mikrofon,53794.45,/urun/rode-nt55-mp-mikrofon
 KLAS SES,Rode NTG-1 Mikrofon,18866.30,/urun/rode-ntg-1-mikrofon
 KLAS SES,Rode NTG-4 Mikrofon,20905.90,/urun/rode-ntg-4-mikrofon-1
 KLAS SES,Rode NTG-4+ Mikrofon,25495.00,/urun/rode-ntg-4-mikrofon
@@ -630,3 +631,8 @@ HOBİFOTO INSTAX,Fujifilm Analog Film Fujifilm C400 36Pozluk 35mm Renkli 400Asa 
 HOBİFOTO INSTAX,Fujifilm C200 36pozluk 35mm Renkli Analog Film 200asa Fujicolor,799.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor/
 HOBİFOTO INSTAX,Fujifilm Instax Square White Marble Film 10’lu Film Skt:2022,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-white-marble-film-10lu-film-skt2022/
 HOBİFOTO INSTAX,Fujifilm Instax Square Star Illumination instax film Black skt:2021,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-star-illumination-instax-film-black-skt2021/
+KLAS KART,DJI Zenmuse X5R SSD (512GB),4400.00,/urun/dji-zenmuse-x5r-ssd-512gb
+KLAS KART,Sony SL-MG5 500GB 1000MB/S Tough SSD Type-C Taşınabilir Disk,6999.00,/urun/sony-sl-mg5-500gb-1000mb-s-tough-ssd-type-c-tasinabilir-disk
+KLAS KART,Sony 480GB CFexpress 4.0 Type A TOUGH Hafıza Kartı,24899.00,/urun/sony-480gb-cfexpress-4-0-type-a-tough-hafiza-karti
+KLAS KART,Sony 640GB CFexpress Type A TOUGH Hafıza Kartı,49599.00,/urun/sony-640gb-cfexpress-type-a-tough-hafiza-karti
+KLAS KART,Sony 160GB CFexpress Tough Hafıza Kartı,23999.00,/urun/sony-160gb-cfexpress-tough-hafiza-karti
