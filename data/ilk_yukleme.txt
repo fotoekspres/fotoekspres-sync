@@ -1,1 +1,1 @@
-nikon2.xml
+klas_kart.xml
