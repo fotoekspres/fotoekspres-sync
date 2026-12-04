@@ -1,4 +1,20 @@
-2026-12-03 15:02 UTC
+2026-12-04 08:51 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (363 stokta, 20 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
+Dünden bu yana değişen: 14 ürün
+
+Değişenler:
+FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: fiyat 8207 -> 8207, stok 5 -> 0
+FE-CNN-13051 Canon RF 100mm f/2.8L Macro IS USM Lens: fiyat 70014 -> 73149, stok 5 -> 5
+FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): fiyat 13272 -> 11389, stok 0 -> 5
+FE-CNN-13300 Canon LP-EL Lithium-Ion Battery: fiyat 7627 -> 7305, stok 5 -> 5
+FE-CNN-13399 Canon RF 100-400mm f/5.6-8 IS USM Lens: fiyat 40231 -> 42321, stok 5 -> 5
+FE-CNN-13430 Canon RF 50mm f/1.8 STM Lens: fiyat 12539 -> 13584, stok 5 -> 5
+FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: fiyat 115994 -> 119129, stok 5 -> 5
+FE-CNN-13461 Canon RF 15-35mm f/2.8L IS USM Lens: fiyat 119129 -> 122264, stok 5 -> 5
+FE-CNN-13467 Canon PowerShot G7X Mark III - Black: fiyat 75239 -> 75214, stok 5 -> 5
+FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: fiyat 93526 -> 80464, stok 5 -> 5
+FE-SNY-13135 Sony FE 16mm f/1.8 G Lens (Sony E): fiyat 52249 -> 51204, stok 5 -> 5
+FE-SNY-13287 Sony A7 IV 28-70mm Lensli Fotoğraf Makinesi: fiyat 104917 -> 104394, stok 5 -> 5
+FE-SNY-13314 Sony FE 35mm f/1.4 GM Lens: fiyat 68969 -> 66879, stok 5 -> 5
+FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: fiyat 97184 -> 84121, stok 5 -> 5
