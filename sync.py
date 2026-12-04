@@ -380,6 +380,31 @@ def yaz(urunler, yol, sadece=None, tumu=False):
         f.write(metin)
 
 
+def durum_yaz(ozet, yeni_aday):
+    """rapor/DURUM.md: GitHub'da açınca bir bakışta sorunlu grupları gösteren sayfa."""
+    sorunlu, normal = [], []
+    for satir in ozet:
+        ilk = satir.split("\n")[0]
+        ad = ilk.split(":")[0]
+        if "OKUNAMADI" in ilk or "UYARI" in ilk or "HATA" in ilk or "okunamayan rakip" in ilk:
+            sorunlu.append((ad, ilk.split(":", 1)[1].strip()))
+        else:
+            normal.append((ad, ilk.split(":", 1)[1].strip()))
+    tr = time.strftime("%d.%m.%Y %H:%M", time.gmtime(time.time() + 3 * 3600))
+    m = [f"# Sistem durumu", "", f"Son çalışma: **{tr}** (Türkiye saati)", ""]
+    if sorunlu:
+        m += [f"## 🔴 Dikkat: {len(sorunlu)} grup sorunlu", "",
+              "Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.", "", "| Grup | Durum |", "|---|---|"]
+        m += [f"| {a} | {d} |" for a, d in sorunlu] + [""]
+    else:
+        m += ["## 🟢 Her şey yolunda", "", "Bütün kaynaklar okundu.", ""]
+    m += ["## Gruplar", "", "| Grup | Durum |", "|---|---|"] + [f"| {a} | {d} |" for a, d in normal]
+    m += ["", f"Yeni ürün adayı (kaynakta olup sitede olmayan): {yeni_aday} — liste: `rapor/yeni-urunler.csv`",
+          "Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`", ""]
+    with open(os.path.join(RAPOR, "DURUM.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(m))
+
+
 # ---------------------------------------------------------------- çalıştır
 def main():
     shopify_ham()
@@ -564,6 +589,7 @@ def main():
         w = csv.writer(f)
         w.writerow(["grup", "urun", "kaynak_fiyat", "url"])
         w.writerows(yeniler)
+    durum_yaz(ozet, len(yeniler))
     print("\n".join(ozet))
     print(f"Yeni ürün adayı: {len(yeniler)}")
     return 0
