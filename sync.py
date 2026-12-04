@@ -68,6 +68,8 @@ def getir(url, deneme=3):
                 return _ONBELLEK[url]
         except Exception as e:  # noqa: BLE001
             print(f"  ! {url} -> {e}")
+            if getattr(e, "code", None) == 404:
+                return None  # sayfa yok (ör. son sayfadan sonrası): tekrar denemeye gerek yok
             time.sleep(3 * (i + 1))
     return None
 
@@ -144,6 +146,8 @@ def tsoft_liste(url):
     for sayfa in range(1, 60):
         h = getir(url + ("&" if "?" in url else "?") + f"pg={sayfa}")
         if h is None:
+            if sayfa > 1 and kartlar:
+                break  # Fotografium son sayfadan sonrası için 404 veriyor
             return None
         parcalar = re.split(r'<div class="fl col-12 kmpContent', h)[1:]
         yeni = 0

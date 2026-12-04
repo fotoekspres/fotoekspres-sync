@@ -73,6 +73,8 @@ def _tsoft(sync, url):
     for sayfa in range(1, 60):
         h = sync.getir(url + ("&" if "?" in url else "?") + f"pg={sayfa}")
         if h is None:
+            if sayfa > 1 and kartlar:
+                break  # son sayfadan sonrası 404
             return None
         yeni = 0
         for p in re.split(r'data-toggle="product"(?=[\s>])', h)[1:]:
