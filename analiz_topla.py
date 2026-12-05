@@ -23,7 +23,7 @@ KAYNAKLAR = {
         "makine": ["https://www.novafotograf.com/kategori/fotograf-makineleri"],
         "lens": ["https://www.novafotograf.com/kategori/lensler"],
     }),
-    "ak": ("ideasoft", {
+    "ak": ("ideasoft2", {
         "makine": ["https://www.akelektronik.com/kategori/fotograf-makineleri",
                    "https://www.akelektronik.com/kategori/fotograf-makinesi",
                    "https://www.akelektronik.com/kategori/dijital-fotograf-makineleri"],
@@ -37,6 +37,31 @@ KAYNAKLAR = {
         "lens_dslr": ["https://fotografium.com/dslr-makine-lensleri"],
     }),
 }
+
+
+def ideasoft_basit(url):
+    """Görsel yolu şartı olmayan İdeaSoft liste okuyucu (Ak Elektronik şablonu için)."""
+    import re
+    kartlar, gorulen = [], set()
+    for sayfa in range(1, 60):
+        h = sync.getir(url + ("&" if "?" in url else "?") + f"tp={sayfa}")
+        if h is None:
+            return kartlar or None
+        yeni = 0
+        for p in re.split(r'<div[^>]+class="[^"]*\bshowcase\b(?![-_])[^"]*"', h)[1:]:
+            m = re.search(r'showcase-title.*?<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', p, re.S)
+            if not m or m.group(1) in gorulen:
+                continue
+            gorulen.add(m.group(1))
+            yeni += 1
+            f = re.search(r'showcase-price-new[^>]*>(.*?)</div>', p, re.S)
+            stok_yok = bool(re.search(r"stokta yok|tükendi|gelince haber|no-stock", sync.temiz(p) + p, re.I))
+            kartlar.append(dict(ad=sync.temiz(m.group(2)), url=m.group(1),
+                                fiyat=sync.para(sync.temiz(f.group(1))) if f else 0.0, stok=not stok_yok))
+        if yeni == 0:
+            break
+        time.sleep(1)
+    return kartlar
 
 
 def ak_kategoriler():
@@ -59,7 +84,7 @@ def main():
     KAYNAKLAR["ak"][1]["makine"] = m[:4] + KAYNAKLAR["ak"][1]["makine"]
     KAYNAKLAR["ak"][1]["lens"] = l[:4] + KAYNAKLAR["ak"][1]["lens"]
     for site, (tip, turler) in KAYNAKLAR.items():
-        oku = sync.ideasoft_liste if tip == "ideasoft" else sync.tsoft_liste
+        oku = {"ideasoft": sync.ideasoft_liste, "ideasoft2": ideasoft_basit}.get(tip, sync.tsoft_liste)
         for tur, adaylar in turler.items():
             if os.path.exists(os.path.join(CIKTI, f"{site}_{tur}.csv")) and os.environ.get("HEPSI") != "1":
                 ozet.append(f"{site} {tur}: önceki liste kullanıldı")
