@@ -1,0 +1,33 @@
+name: Yeni fiyat kurali (Sony-Canon-Nikon)
+on:
+  schedule:
+    - cron: "23 2 * * *"   # her gün 05:23 (Türkiye saati); sonraki sync / Excel bu fiyatları kullanır
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: depo-yazma
+  cancel-in-progress: false
+jobs:
+  kural:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rakip listelerini topla
+        env:
+          HEPSI: "1"
+        run: python analiz_topla.py
+      - name: Fiyatlari hesapla
+        run: python fiyat_kurali.py
+      - name: Kaydet
+        run: |
+          git config user.name "fotoekspres-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/analiz data/fiyat_kurali.csv rapor/fiyat_kurali.txt
+          git diff --cached --quiet || git commit -m "Yeni fiyat kurali: $(date -u +%F)"
+          git pull --rebase -q
+          git push
