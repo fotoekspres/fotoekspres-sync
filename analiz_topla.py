@@ -6,6 +6,7 @@ Eşleştirme ve karşılaştırma ayrı yapılır (analiz_karsilastir.py).
 """
 import csv
 import os
+import re
 import time
 
 import sync
@@ -83,6 +84,8 @@ def main():
     m, l = ak_kategoriler()
     KAYNAKLAR["ak"][1]["makine"] = m[:4] + KAYNAKLAR["ak"][1]["makine"]
     KAYNAKLAR["ak"][1]["lens"] = l[:4] + KAYNAKLAR["ak"][1]["lens"]
+    # Ak Elektronik'te makineler alt kategorilere dağınık: hepsi birleştirilir
+    KAYNAKLAR["ak"][1]["makine_tum"] = ["BIRLESTIR"] + [u for u in m if not re.search(r"sipsak|instax", u)]
     for site, (tip, turler) in KAYNAKLAR.items():
         oku = {"ideasoft": sync.ideasoft_liste, "ideasoft2": ideasoft_basit}.get(tip, sync.tsoft_liste)
         for tur, adaylar in turler.items():
@@ -90,6 +93,14 @@ def main():
                 ozet.append(f"{site} {tur}: önceki liste kullanıldı")
                 continue
             kartlar, kullanilan = None, ""
+            if adaylar and adaylar[0] == "BIRLESTIR":
+                hepsi, gorulen = [], set()
+                for url in adaylar[1:]:
+                    for c in oku(url) or []:
+                        if c["url"] not in gorulen:
+                            gorulen.add(c["url"])
+                            hepsi.append(c)
+                kartlar, kullanilan, adaylar = hepsi, "birleşik: " + ", ".join(adaylar[1:]), []
             for url in adaylar:
                 k = oku(url)
                 if k:
