@@ -1,12 +1,10 @@
-2026-12-05 12:53 UTC
-fotoekspres makine: OKUNAMADI (https://www.fotoekspres.com/kategori/fotograf-makineleri)
-fotoekspres lens: OKUNAMADI (https://www.fotoekspres.com/kategori/lensler)
-klas makine: 330 ürün (227 stokta) <- https://www.klasfoto.com.tr/kategori/fotograf-makineleri
-klas lens: 807 ürün (495 stokta) <- https://www.klasfoto.com.tr/kategori/lensler-2
-nova makine: 386 ürün (166 stokta) <- https://www.novafotograf.com/kategori/fotograf-makineleri
-nova lens: 1593 ürün (1033 stokta) <- https://www.novafotograf.com/kategori/lensler
-ak makine: OKUNAMADI (https://www.akelektronik.com/kategori/fotograf-makineleri, https://www.akelektronik.com/kategori/fotograf-makinesi, https://www.akelektronik.com/kategori/dijital-fotograf-makineleri)
-ak lens: OKUNAMADI (https://www.akelektronik.com/kategori/lensler, https://www.akelektronik.com/kategori/lens, https://www.akelektronik.com/kategori/objektifler)
-fotografium makine: 473 ürün (185 stokta) <- https://fotografium.com/fotograf-makineleri
-fotografium lens_aynasiz: 1132 ürün (618 stokta) <- https://fotografium.com/aynasiz-makine-lensleri
-fotografium lens_dslr: 318 ürün (34 stokta) <- https://fotografium.com/dslr-makine-lensleri
+2026-12-05 12:55 UTC
+klas makine: önceki liste kullanıldı
+klas lens: önceki liste kullanıldı
+nova makine: önceki liste kullanıldı
+nova lens: önceki liste kullanıldı
+ak makine: OKUNAMADI (https://www.akelektronik.com/kategori/dslr-fotograf-makineler, https://www.akelektronik.com/kategori/sipsak-fotograf-makineleri, https://www.akelektronik.com/kategori/kompakt-fotograf-makineleri, https://www.akelektronik.com/kategori/aynasiz-fotograf-makineleri, https://www.akelektronik.com/kategori/fotograf-makineleri, https://www.akelektronik.com/kategori/fotograf-makinesi, https://www.akelektronik.com/kategori/dijital-fotograf-makineleri)
+ak lens: OKUNAMADI (https://www.akelektronik.com/kategori/lensler, https://www.akelektronik.com/kategori/cine-video-lensler, https://www.akelektronik.com/kategori/dslr-makine-lensleri, https://www.akelektronik.com/kategori/aynasiz-makine-lensleri, https://www.akelektronik.com/kategori/lensler, https://www.akelektronik.com/kategori/lens, https://www.akelektronik.com/kategori/objektifler)
+fotografium makine: önceki liste kullanıldı
+fotografium lens_aynasiz: önceki liste kullanıldı
+fotografium lens_dslr: önceki liste kullanıldı
