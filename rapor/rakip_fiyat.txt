@@ -1,4 +1,4 @@
-2026-12-05 10:48 UTC
+2026-12-05 11:33 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 10012 -> 8691 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 8199, Ak Elektronik 8619, Klas 9535, Nova 9593
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12582 -> 11960 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 10200, Fotografium 11961, Klas 11982, Nova 12055
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17775 -> 16898 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 13872, Fotografium 16899, Klas 16929, Nova 17032
@@ -109,9 +109,6 @@ FE-EXS-16452 Exascend Nitro CFexpress 4.0 B Okuyucu: 7190 -> 7190 (stok 5) | tab
 FE-FRW-16453 Freewell Pro Card Reader Plus: 6745 -> 6745 (stok 5) | tek satıcı (Fotografium) | Fotografium 6363
 FE-IST-16454 Insta360 Quick Reader X3: 3550 -> 3550 (stok 5) | tek satıcı (Fotografium) | Fotografium 3349
 FE-IST-16455 Insta360 Quick Reader X4: 5009 -> 5009 (stok 5) | tek satıcı (Fotografium) | Fotografium 4725
-FE-KNF-16456 K&F Concept KF31.079 Saklama Kutusu: 794 -> 794 (stok 5) | tek satıcı (Nova) | Nova 749
-FE-KNF-16457 K&F Concept KF31080 Kart Kutusu: 1059 -> 1059 (stok 5) | tek satıcı (Nova) | Nova 999
-FE-KNF-16458 K&F Concept KF31.211 Kart Kutusu: 635 -> 635 (stok 5) | tek satıcı (Nova) | Nova 599
 FE-KSB-16459 Kaisebeg Gorilla Kart Kutusu: 476 -> 476 (stok 5) | tek satıcı (Fotografium) | Fotografium 449
 FE-KNG-16460 Kingston Canvas Go! Plus SD 128GB: 3427 -> 3427 (stok 5) | tek satıcı (Fotografium) | Fotografium 3233
 FE-KNG-16461 Kingston Canvas Go! Plus microSD 128GB: 3264 -> 3264 (stok 5) | tek satıcı (Fotografium) | Fotografium 3079
@@ -140,7 +137,6 @@ FE-KDK-16483 Kodak SD V30 32GB: 920 -> 920 (stok 5) | tek satıcı (Ak Elektroni
 FE-KDK-16484 Kodak microSD V30 A1 64GB: 1190 -> 1190 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 1122
 FE-KDK-16485 Kodak microSD Ultra V30 64GB: 971 -> 971 (stok 5) | tek satıcı (Fotografium) | Fotografium 916
 FE-KDK-16486 Kodak Extra CFexpress A 240GB: 15108 -> 15108 (stok 5) | tek satıcı (Fotografium) | Fotografium 14252
-FE-KDK-16487 Kodak Extra CFexpress B 2.0 256GB: 11977 -> 11977 (stok 5) | tek satıcı (Fotografium) | Fotografium 11299
 FE-KDK-16488 Kodak Extra CFexpress B 2.0 512GB: 17489 -> 17489 (stok 5) | tek satıcı (Fotografium) | Fotografium 16499
 FE-LXR-16489 Lexar CFexpress B Diamond 128GB: 12720 -> 12720 (stok 5) | tek satıcı (Fotografium) | Fotografium 12000
 FE-LXR-16490 Lexar CFexpress 4.0 B Diamond 1TB: 42732 -> 42732 (stok 5) | tek satıcı (Fotografium) | Fotografium 40313
@@ -197,15 +193,9 @@ FE-SDK-16540 SanDisk SSD Transfer Kiti: 3507 -> 3507 (stok 5) | tek satıcı (Fo
 FE-SDK-16541 SanDisk Security Cam microSD 128GB: 2665 -> 2665 (stok 5) | tek satıcı (Nova) | Nova 2514
 FE-SDK-16542 SanDisk Security Cam microSD 256GB: 5330 -> 5330 (stok 5) | tek satıcı (Nova) | Nova 5027
 FE-SDK-16543 SanDisk Ultra microSD 32GB: 1080 -> 1080 (stok 5) | tek satıcı (Fotografium) | Fotografium 1018
-FE-SMR-16544 SmallRig 2832 Kart Kutusu: 1059 -> 1059 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 999, Ak Elektronik 999, Fotografium 1029
-FE-SMR-16545 SmallRig 3479 SSD Muhafazası: 1801 -> 1801 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 1699, Ak Elektronik 1699
-FE-SMR-16546 SmallRig 4107 CFexpress A Kılıfı: 1038 -> 1038 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 979, Ak Elektronik 979, Fotografium 1008
-FE-SMR-16547 SmallRig 4779 SSD Tutucu: 2620 -> 2620 (stok 5) | tek satıcı (Fotografium) | Fotografium 2471
 FE-SNY-16548 Sony CFexpress A TOUGH 320GB: 46957 -> 46957 (stok 5) | tek satıcı (Fotografium) | Fotografium 44299
 FE-SNY-16549 Sony SD 64GB Backup Kartı: 1695 -> 1695 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 1599
 FE-SNY-16550 Sony MRW-G3 CFexpress A Okuyucu: 11129 -> 11129 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 10499
-FE-TNB-16551 Tenba Reload CF 6 Kart Cüzdanı: 775 -> 775 (stok 5) | tek satıcı (Nova) | Nova 731
-FE-TNB-16552 Tenba Reload SD 9 Kart Cüzdanı: 775 -> 775 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 731, Fotografium 748
 FE-VRB-16553 Verbatim Store 'n' Go Mini SSD 1TB: 7299 -> 7299 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 6885
 FE-WSE-16554 Wise Advanced microSD UHS-II V60 128GB: 7284 -> 7284 (stok 5) | tek satıcı (Fotografium) | Fotografium 6871
 FE-WSE-16555 Wise Advanced CFexpress 4.0 A 1TB: 62048 -> 62048 (stok 5) | tek satıcı (Fotografium) | Fotografium 58535
