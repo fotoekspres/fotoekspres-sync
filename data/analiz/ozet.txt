@@ -1,10 +1,10 @@
-2026-12-05 12:55 UTC
+2026-12-05 13:01 UTC
 klas makine: önceki liste kullanıldı
 klas lens: önceki liste kullanıldı
 nova makine: önceki liste kullanıldı
 nova lens: önceki liste kullanıldı
-ak makine: OKUNAMADI (https://www.akelektronik.com/kategori/dslr-fotograf-makineler, https://www.akelektronik.com/kategori/sipsak-fotograf-makineleri, https://www.akelektronik.com/kategori/kompakt-fotograf-makineleri, https://www.akelektronik.com/kategori/aynasiz-fotograf-makineleri, https://www.akelektronik.com/kategori/fotograf-makineleri, https://www.akelektronik.com/kategori/fotograf-makinesi, https://www.akelektronik.com/kategori/dijital-fotograf-makineleri)
-ak lens: OKUNAMADI (https://www.akelektronik.com/kategori/lensler, https://www.akelektronik.com/kategori/cine-video-lensler, https://www.akelektronik.com/kategori/dslr-makine-lensleri, https://www.akelektronik.com/kategori/aynasiz-makine-lensleri, https://www.akelektronik.com/kategori/lensler, https://www.akelektronik.com/kategori/lens, https://www.akelektronik.com/kategori/objektifler)
+ak makine: 23 ürün (12 stokta) <- https://www.akelektronik.com/kategori/dslr-fotograf-makineler
+ak lens: 652 ürün (380 stokta) <- https://www.akelektronik.com/kategori/lensler
 fotografium makine: önceki liste kullanıldı
 fotografium lens_aynasiz: önceki liste kullanıldı
 fotografium lens_dslr: önceki liste kullanıldı
