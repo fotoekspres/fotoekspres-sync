@@ -1,0 +1,33 @@
+2026-12-05 15:35 UTC
+Okunan rakip listeleri: ak_lens, ak_makine, ak_makine_tum, fotografium_lens_aynasiz, fotografium_lens_dslr, fotografium_makine, klas_lens, klas_makine, nova_lens, nova_makine
+Kural uygulanacak: 289 ürün (maliyet kaynağı: Klas 171, Fotografium 60, Ak Elektronik 31, Nova 27)
+Claude kontrolü (fiyat değişmez): 14 ürün
+Rakipte stok yok (normal fiyat): 10 ürün
+
+Claude kontrolü:
+FE-CNN-13064 Canon PowerShot V1 Premium Vlogger Kit: kontrol: en ucuz 2.den %12 düşük (Ak Elektronik 59999 | Klas 67999)
+FE-CNN-13151 Canon EOS R50 V Body: kontrol: en ucuz 2.den %15 düşük (Fotografium 31999 | Ak Elektronik 37829 | Klas 42899)
+FE-CNN-13153 Canon EOS R50 V 14-30mm f/4-6.3 Lensli Fotoğraf Makinesi: kontrol: en ucuz 2.den %14 düşük (Fotografium 39499 | Klas 45999)
+FE-NKN-13496 Nikon Zf Body Aynasız Fotoğraf Makinesi: kontrol: en ucuz 2.den %19 düşük (Klas 116999 | Fotografium 143769)
+FE-NKN-13497 Nikon Zf Body (Taş Grisi): kontrol: en ucuz 2.den %19 düşük (Klas 116999 | Fotografium 143769)
+FE-NKN-13498 Nikon Zf Body (Gün Batımı Turuncusu): kontrol: en ucuz 2.den %19 düşük (Klas 116999 | Fotografium 143769)
+FE-NKN-13530 Nikon NIKKOR Z 20mm f/1.8 S Lens: kontrol: en ucuz 2.den %11 düşük (Klas 58499 | Fotografium 65989)
+FE-NKN-13544 Nikon NIKKOR Z MC 105mm f/2.8 VR S Lens: kontrol: en ucuz 2.den %12 düşük (Klas 55399 | Fotografium 62999)
+FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: kontrol: en ucuz 2.den %13 düşük (Klas 76999 | Ak Elektronik 87999 | Fotografium 88999)
+FE-SNY-13126 Sony FE 50-150mm f/2 GM Lens: kontrol: en ucuz 2.den %15 düşük (Klas 197899 | Ak Elektronik 232399 | Nova 232499 | Fotografium 241999)
+FE-SNY-13237 Sony FE 50mm f/1.4 GM Lens: kontrol: en ucuz 2.den %13 düşük (Ak Elektronik 68999 | Klas 78999 | Fotografium 80299 | Nova 84999)
+FE-SNY-13263 Sony A7R V Body: kontrol: en ucuz 2.den %12 düşük (Klas 129499 | Fotografium 147499 | Nova 147499 | Ak Elektronik 147999)
+FE-SNY-13347 Sony ZV-1A Vlog Fotoğraf Makinesi: kontrol: en ucuz 2.den %10 düşük (Ak Elektronik 35459 | Klas 39599)
+FE-SNY-13389 Sony FE 400mm f/2.8 GM OSS Lens: kontrol: en ucuz 2.den %13 düşük (Nova 649999 | Klas 749520 | Fotografium 787922)
+
+Rakipte stok yok:
+FE-CNN-13196 Canon EOS C80 6K Full-Frame Cinema Camera (Canon RF)
+FE-CNN-13286 Canon EOS R50 RF 18-45mm + 55-210mm Lens Kit
+FE-SNY-13110 Sony FX30 Body + Sigma 24-70mm f/2.8 DG DN II Art Lens
+FE-SNY-13119 Sony FX30 16-50mm Lensli Dijital Sinema Kamerası
+FE-SNY-13139 Sony FX30 Body + Sony E 10-20mm f/4 PZ G Lens
+FE-SNY-13143 Sony FX3A Body + Sigma 24-70mm f/2.8 DG DN II Art Lens
+FE-SNY-13145 Sony FX3A Body + Sony FE 24-70mm 2.8 GM II Lens
+FE-SNY-13147 Sony FX3A Body + Sony FE 16-35mm 2.8 GM II Lens
+FE-SNY-13149 Sony FX3A Body + Sony FE 35mm 1.4 GM Lens
+FE-SNY-13327 Sony FX6 Full-Frame Cinema Camera (Body)

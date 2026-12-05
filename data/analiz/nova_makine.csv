@@ -1,6 +1,7 @@
 ad,fiyat,stok,url
 Nikon Z6 III Z 24-70mm F/4 Lens Kit (16.500 ₺ Geri Ödeme),149999.00,1,/urun/nikon-z6-iii-z-24-70mm-f-4-lens-kit
 Canon EOS R1 Body Aynasız Fotoğraf Makinesi,374999.00,1,/urun/canon-eos-r1-body
+Canon EOS R6 V RF 20-50mm f/4 Lens Kit,199999.00,1,/urun/canon-eos-r6-v-rf-20-50mm-f-4-lens-kit-50706
 Nikon Z5 IIC 24-105mm f/4-7.1 Lensli Kit (Silver),103999.00,1,/urun/nikon-z5-iic-24-105mm-f-4-7-1-lensli-kit-silver-50375
 Sony ZV-E10 Vlogger Kit,34799.00,1,/urun/sony-zv-e10-vlogger-kit
 Nikon Z5 IIC 24-50mm Lensli Kit (Black),101999.00,1,/urun/nikon-z5-iic-24-50mm-lensli-kit-black-50206
@@ -43,7 +44,7 @@ Sony A9 III Body,315499.00,1,/urun/sony-a9-iii-aynasiz-fotograf-makinesi
 Nikon Zf Body Aynasız Fotoğraf Makinesi (11.000 ₺ Geri Ödeme),159733.00,1,/urun/nikon-zf-aynasiz-fotograf-makinesi
 Sony A7C II Body (Siyah),100999.00,1,/urun/sony-a7c-ii-aynasiz-fotograf-makinesi-siyah
 Sony a6700 16-50mm Lensli Kit,77999.00,1,/urun/sony-a6700-16-50mm-lensli-aynasiz-fotograf-makinesi
-Canon EOS R8 + RF 24-50mm f/4.5-6.3 IS STM Lens Kit,94999.00,1,/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit
+Canon EOS R8 + RF 24-50mm f/4.5-6.3 IS STM Lens Kit,80899.00,1,/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens-kit
 Nikon Z8 24-120mm F/4 Lensli Kit (33.000 ₺ Geri Ödeme),259999.00,1,/urun/nikon-z8-24-120mm-f-4-lensli-kit
 Nikon Z8 Body (16.500 ₺ Geri Ödeme),211599.00,1,/urun/nikon-z8-body
 Sony ZV-E1 Body,124999.00,1,/urun/sony-zv-e1-body
@@ -58,7 +59,7 @@ Nikon Z30 Vlogger Kit (6.600 ₺ Geri Ödeme),46499.00,1,/urun/nikon-z30-vlogger
 Nikon Z30 16-50mm + 50-250mm Lens Kit (6.600 ₺ Geri Ödeme),59599.00,1,/urun/nikon-z30-16-50mm-50-250mm-lens-kit
 Nikon Z30 16-50mm Lens Kit (6.600 ₺ Geri Ödeme),39999.00,1,/urun/nikon-z30-16-50mm-lens-kit
 Nikon Z fc 16-50mm VR Lensli Vlogger Kit (8.250 ₺ Geri Ödeme),68889.00,1,/urun/nikon-z-fc-16-50mm-vr-lensli-vlogger-kit
-Canon EOS R10 18-45mm IS STM Lensli Kit,54799.00,1,/urun/canon-eos-r10-18-45mm-lensli-kit
+Canon EOS R10 18-45mm IS STM Lensli Kit,50199.00,1,/urun/canon-eos-r10-18-45mm-lensli-kit
 Canon EOS R7 18-150mm Lensli Kit,98999.00,1,/urun/canon-eos-r7-18-150mm-lensli-kit
 Nikon Z fc 28mm F/2.8 Lens Kit (11.000 ₺ Geri Ödeme),62999.00,1,/urun/nikon-z-fc-28mm-f-2-8-lens-kit
 Sony A7 IV 28-70mm Lensli Kit,101780.00,1,/urun/sony-a7-iv-28-70mm-lensli-kit
@@ -101,6 +102,7 @@ Ricoh Pentax WG-90 (Mavi),31920.00,1,/urun/ricoh-pentax-wg-90-mavi
 Sony ZV-1 Vlog Fotoğraf Makinesi,38499.00,1,/urun/sony-zv-1-vlog-dijital-fotograf-makinesi
 Sony DSC-RX100 VII Fotoğraf Makinesi,62999.00,1,/urun/sony-dsc-rx100-vii-fotograf-makinesi
 Canon PowerShot G7X Mark III Kompakt Fotoğraf Makinesi,71899.00,1,/urun/canon-powershot-g7-x-mark-iii
+Canon ZINK Önceden Kesilmiş Kalp Şeklinde Çıkartma Paketi,999.00,1,/urun/canon-zink-onceden-kesilmis-kalp-seklinde-cikartma-paketi-50708
 Canon RP-54 Fotoğraf Kağıdı ve Kartuş Seti,1525.00,1,/urun/canon-rp-54-fotograf-kagidi-ve-kartus-seti-50212
 Canon VP-101 10x15 Fotoğraf Kağıdı,499.00,1,/urun/canon-vp-101-10x15-fotograf-kagidi-50189
 Canon XS-20L Kare Renkli Mürekkep/Kağıt Seti (20 Adet),1599.00,1,/urun/canon-xs-20l-kare-renkli-murekkep-kagit-seti-20-adet-42818
@@ -161,10 +163,14 @@ Polaroid Color 600 Film (8 Poz),2249.00,1,/urun/polaroid-color-600-film
 Polaroid Color Film for i-Type (8 Poz),1799.00,1,/urun/polaroid-color-film-for-i-type
 "Polaroid Color i-Type Instant Film (5 li Paket, 40 Poz)",6999.00,1,/urun/polaroid-color-i-type-instant-film-5-li-paket-40-poz
 Canon PIXMA PRO-200S Kablosuz Mürekkep Püskürtmeli Fotoğraf Yazıcısı,25379.00,1,/urun/canon-pixma-pro-200s-kablosuz-murekkep-puskurtmeli-fotograf-yazicisi-48969
+Canon Zoemini 2 Mini Fotoğraf Yazıcısı (Navy),7100.00,1,/urun/canon-zoemini-2-mini-fotograf-yazicisi-navy-48961
 Canon imagePROGRAF PRO-310 Fotoğraf Yazıcısı,36599.00,1,/urun/canon-imageprograf-pro-310-fotograf-yazicisi-46659
+Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı ( Beyaz ),9199.00,1,/urun/canon-selphy-cp1500-kompakt-fotograf-yazicisi-beyaz-43697
 Polaroid Hi-Print 4x6 Fotoğraf Yazıcısı,6999.00,1,/urun/polaroid-hi-print-4x6-fotograf-yazicisi-43085-1
 Canon imagePROGRAF PRO-1100 Fotoğraf Yazıcısı,61999.00,1,/urun/canon-imageprograf-pro-1100-fotograf-yazicisi-42806
+Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı ( Siyah ),9199.00,1,/urun/canon-selphy-cp1500-kompakt-fotograf-yazicisi-siyah-42800
 Polaroid Hi·Print Generation 2 Everything Kutusu (Beyaz),7499.00,1,/urun/polaroid-hi-print-generation-2-everything-kutusu-beyaz
+Canon Zoemini 2 Taşınabilir Yazıcı,6999.00,1,/urun/canon-zoemini-2-tasinabilir-yazici
 Canon PowerShot SX70 HS Dijital Fotoğraf Makinesi,38799.00,0,/urun/canon-powershot-sx70-hs-dijital-fotograf-makinesi
 Canon EOS R8 Mark II RF 24-105mm f/4-7.1 IS STM Lens Kit,131000.00,0,/urun/canon-eos-r8-mark-ii-rf-24-105mm-f-4-7-1-is-stm-lens-kit-50253
 Nikon Z5 IIC 24-50mm Lensli Kit (Silver),0.00,0,/urun/nikon-z5-iic-24-50mm-lensli-kit-silver-50207
@@ -239,7 +245,6 @@ Sony A7 III Body Aynasız Fotoğraf Makinesi,74999.00,0,/urun/sony-a7-iii-body-a
 Canon PowerShot G7X Mark III Kompakt Fotoğraf Makinesi (30. Yıl Dönümü Grafit Sınırlı Üretim),99999.00,0,/urun/canon-powershot-g7x-mark-iii-kompakt-fotograf-makinesi-30-yil-donumu-grafit-sinirli-uretim-48970
 Sony RX1R III Dijital Fotoğraf Makinesi,0.00,0,/urun/sony-rx1r-iii-dijital-fotograf-makinesi-47963
 Canon PowerShot SX740 HS Dijital Kamera (Siyah),38999.00,0,/urun/canon-powershot-sx740-hs-dijital-kamera-siyah-46373
-Ricoh WG-8 Sualtı Fotoğraf Makinesi (Yeşil),29999.00,0,/urun/ricoh-wg-8-sualti-fotograf-makinesi-yesil-46332
 Nikon CoolPix P1100 Fotoğraf Makinesi,59999.00,0,/urun/nikon-coolpix-p1100-fotograf-makinesi-44535
 Ricoh GR IIIx Urban Edition Kompakt Dijital Fotoğraf Makinesi,95200.00,0,/urun/ricoh-gr-iiix-urban-edition-kompakt-dijital-fotograf-makinesi
 Ricoh GR IIIx HDF Dijital Fotoğraf Makinesi,79999.00,0,/urun/ricoh-gr-iiix-hdf-dijital-fotograf-makinesi
@@ -261,13 +266,14 @@ Canon Zoemini S2 Şipşak Fotoğraf Makinesi (Pearl White),6399.00,0,/urun/canon
 Canon Zoemini S2 Şipşak Fotoğraf Makinesi (Dark Teal),6399.00,0,/urun/canon-zoemini-s2-sipsak-fotograf-makinesi-dark-teal
 Ricoh GR IIIx Fotoğraf Makinesi,69599.00,0,/urun/ricoh-gr-iiix-fotograf-makinesi
 Sony ZV-1 Vlogger Kit,35349.00,0,/urun/sony-zv-1-vlogger-kit
+Ricoh WG-8 Sualtı Fotoğraf Makinesi (Yeşil),29999.00,0,/urun/ricoh-wg-8-sualti-fotograf-makinesi-yesil-46332
+Pentax WG-1000 ( YEŞİL ),17999.00,0,/urun/ricoh-pentax-wg-100
+Pentax WG-1000 (GRİ ),17999.00,0,/urun/ricoh-pentax-wg-100-gri
 Canon PowerShot ZOOM,19799.00,0,/urun/canon-powershot-zoom
 Sony ZV-1 + GP-VPT2BT Vlogger Kit,42999.00,0,/urun/sony-zv-1-vlog-kamera-gp-vpt2bt-cekim-kolu
 Ricoh GR III Dijital Fotoğraf Makinesi,77999.00,0,/urun/ricoh-gr-iii-dijital-kompakt-fotograf-makinesi
 Sony DSC-RX10 IV Fotoğraf Makinesi,68799.00,0,/urun/sony-dsc-rx10-iv-fotograf-makinesi
 Canon PowerShot G7 X Mark II,67499.00,0,/urun/canon-g7x-mark-ii-fotograf-makinesi
-Pentax WG-1000 ( YEŞİL ),17999.00,0,/urun/ricoh-pentax-wg-100
-Pentax WG-1000 (GRİ ),17999.00,0,/urun/ricoh-pentax-wg-100-gri
 Ricoh WG-80 Digital Camera (Orange),21999.00,0,/urun/ricoh-wg-80-digital-camera-orange
 Ricoh WG-6 Sualtı Fotoğraf Makinesi (Turuncu),24399.00,0,/urun/ricoh-wg-6-sualti-fotograf-makinesi-turuncu
 Ricoh WG-6 Sualtı Fotoğraf Makinesi,24399.00,0,/urun/ricoh-wg-6-sualti-fotograf-makinesi
@@ -368,20 +374,16 @@ Polaroid Color Film For I-Type Black Frame Edition,1099.00,0,/urun/polaroid-colo
 Polaroid Color SX-70 Film,2599.00,0,/urun/polaroid-color-sx-70-film
 Canon Pixma G640 Fotoğraf Yazıcısı,17999.00,0,/urun/canon-pixma-g640-fotograf-yazicisi-48968
 Canon Zoemini 2 Mini Fotoğraf Yazıcısı (Pearl White),6390.00,0,/urun/canon-zoemini-2-mini-fotograf-yazicisi-pearl-white-48962
-Canon Zoemini 2 Mini Fotoğraf Yazıcısı (Navy),6290.00,0,/urun/canon-zoemini-2-mini-fotograf-yazicisi-navy-48961
 Canon PIXMA IX6850 A3 Wi-Fi Fotoğraf Yazıcısı,9999.00,0,/urun/canon-pixma-ix6850-a3-wi-fi-fotograf-yazicisi-44644
 Canon Selphy CP1500 Yazıcı (Pembe),9199.00,0,/urun/canon-selphy-cp1500-yazici-pembe-43698
-Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı ( Beyaz ),9199.00,0,/urun/canon-selphy-cp1500-kompakt-fotograf-yazicisi-beyaz-43697
 Canon SELPHY QX20 Kompakt Fotoğraf Yazıcısı (Kırmızı),7349.00,0,/urun/canon-selphy-qx20-kompakt-fotograf-yazicisi-kirmizi-42817
 Canon SELPHY QX20 Kompakt Fotoğraf Yazıcısı (Koyu Gri),7600.00,0,/urun/canon-selphy-qx20-kompakt-fotograf-yazicisi-koyu-gri-42816
 Canon SELPHY QX20 Kompakt Fotoğraf Yazıcısı ( Beyaz ),7600.00,0,/urun/canon-selphy-qx20-kompakt-fotograf-yazicisi-beyaz-42815-1
 Canon imagePROGRAF PRO-1000 Fotoğraf Yazıcısı,58699.00,0,/urun/canon-imageprograf-pro-1000-fotograf-yazicisi-42807
-Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı ( Siyah ),9199.00,0,/urun/canon-selphy-cp1500-kompakt-fotograf-yazicisi-siyah-42800
 Polaroid Hi·Print Generation 2 Yazıcısı,5399.00,0,/urun/polaroid-hi-print-generation-2-yazicisi-1
 Polaroid Hi·Print Generation 2 Yazıcısı,4999.00,0,/urun/polaroid-hi-print-generation-2-yazicisi
 Verbatim External Slimline Mobil Blu-Ray Yazıcı,7906.87,0,/urun/verbatim-external-slimline-mobil-blu-ray-yazici
 Verbatim USB-C Ultra HD 4K Blu-Ray Yazıcı,11593.80,0,/urun/verbatim-usb-c-ultra-hd-4k-blu-ray-yazici
 Polaroid Hi·Print Generation 2 Everything Kutusu (Siyah),6499.00,0,/urun/polaroid-hi-print-generation-2-everything-kutusu-siyah
 Canon imagePROGRAF PRO-300 Fotoğraf Yazıcısı,34599.00,0,/urun/canon-imageprograf-pro-300-fotograf-yazicisi
-Canon Zoemini 2 Taşınabilir Yazıcı,7389.00,0,/urun/canon-zoemini-2-tasinabilir-yazici
 Polaroid Hi-print 2×3 Beyaz Taşınabilir Bluetooth Foto Yazıcısı,4199.00,0,/urun/polaroid-hi-print-2-3-beyaz-tasinabilir-bluetooth-foto-yazicisi
