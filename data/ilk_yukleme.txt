@@ -1,1 +1,1 @@
-klas_kart.xml
+rakip_kart.xml
