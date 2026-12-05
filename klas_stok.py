@@ -14,9 +14,14 @@ Kurallar:
   fiyat (KDV dahil) = XML fiyatı x (1 + marj/100), tam TL'ye yuvarlanır;
   Excel'e KDV hariç (/1.2) yazılır. Stok: XML'de >0 ise 5, değilse 0.
   Bir XML alınamaz / bozuk gelirse hiçbir dosya değiştirilmez.
+  Güvenlik (Aralık 2026): XML'deki fiyat, ürünün Klas sitesindeki güncel fiyatından düşükse
+  (XML eski kalmışsa) Klas sitesinin fiyatı esas alınır; böylece zararına satış olmaz.
+  Klas sitesi okunamazsa sadece XML kullanılır (eski davranış).
 """
 import csv
+import html
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -37,6 +42,8 @@ KAYNAK = {
 }
 KDV = 20
 STOK_VAR = 5
+KLAS_MARKALAR = ("canon", "sony", "dji")  # Klas marka sayfaları: https://www.klasfoto.com.tr/marka/<ad>
+KLAS_UST_SINIR = 1.5  # Klas fiyatı XML'in 1,5 katından fazlaysa şüpheli sayılır, kullanılmaz
 UYARI_ORAN = 0.30  # bir günde %30'dan fazla fiyat değişimi raporda işaretlenir
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
@@ -59,8 +66,58 @@ def getir(url, deneme=4):
     return None
 
 
+def yol(u):
+    u = html.unescape(u or "").strip()
+    u = re.sub(r"^(https?:)?//[^/]+", "", u)
+    u = re.sub(r"^(www\.)?klasfoto\.com\.tr", "", u, flags=re.I)
+    return re.sub(r"[?#].*$", "", u).rstrip("/").lower()
+
+
+def para(t):
+    t = re.sub(r"[^\d,\.]", "", html.unescape(t or ""))
+    if not t:
+        return 0.0
+    if "," in t:
+        t = t.replace(".", "").replace(",", ".")
+    elif t.count(".") > 1 or re.search(r"\.\d{3}$", t):
+        t = t.replace(".", "")
+    try:
+        return float(t)
+    except ValueError:
+        return 0.0
+
+
+def klas_fiyatlari():
+    """Klas marka sayfalarından {ürün yolu: (fiyat KDV dahil, stokta_mi)}. Okunamazsa boş sözlük."""
+    sonuc = {}
+    for marka in KLAS_MARKALAR:
+        for sayfa in range(1, 80):
+            ham = getir(f"https://www.klasfoto.com.tr/marka/{marka}?tp={sayfa}", deneme=2)
+            if not ham:
+                break
+            h = ham.decode("utf-8", "replace")
+            yeni = 0
+            for p in re.split(r'<div[^>]+class="[^"]*\bshowcase\b(?![-_])[^"]*"', h)[1:]:
+                m = re.search(r'showcase-title.*?<a[^>]+href="([^"]+)"', p, re.S)
+                if not m:
+                    continue
+                k = yol(m.group(1))
+                if k in sonuc:
+                    continue
+                yeni += 1
+                f = re.search(r'showcase-price-new[^>]*>(.*?)</div>', p, re.S)
+                fiyat = para(re.sub(r"<[^>]+>", " ", f.group(1))) if f else 0.0
+                stok_yok = bool(re.search(r"stokta yok|tükendi|no-stock|gelince haber", p, re.I))
+                sonuc[k] = (fiyat, not stok_yok)
+            if yeni == 0:
+                break
+            time.sleep(1)
+    print(f"klas_stok: Klas sitesinden {len(sonuc)} ürün fiyatı okundu")
+    return sonuc
+
+
 def xml_oku(veri):
-    """{id: (fiyat, stok_var_mi)}"""
+    """{id: (fiyat, stok_var_mi, klas_yolu)}"""
     kok = ET.fromstring(veri)
     sonuc = {}
     for p in kok.iter("product"):
@@ -75,7 +132,7 @@ def xml_oku(veri):
             stok = float((p.findtext("stock") or "0").strip() or 0)
         except ValueError:
             stok = 0.0
-        sonuc[pid] = (fiyat, stok > 0)
+        sonuc[pid] = (fiyat, stok > 0, yol(p.findtext("source_url") or ""))
     return sonuc
 
 
@@ -122,7 +179,13 @@ def calistir():
     if os.path.exists(ONCEKI):
         onceki = {r["sku"]: (int(r["fiyat"]), int(r["stok"])) for r in csv.DictReader(open(ONCEKI, encoding="utf-8"))}
 
-    satirlar, yeni, degisen, uyari, kayip = [], [], [], [], []
+    try:
+        klas = klas_fiyatlari()
+    except Exception as e:  # noqa: BLE001
+        print(f"klas_stok: Klas sitesi okunamadı ({e}), sadece XML kullanılıyor")
+        klas = {}
+
+    satirlar, yeni, degisen, uyari, kayip, klasa_gore = [], [], [], [], [], []
     for u in urunler:
         sku = u["sku"]
         onek, no = sku.split("-")[1], sku.split("-")[-1]
@@ -133,7 +196,15 @@ def calistir():
             stok = 0
             kayip.append(f"{sku} {u['ad']}")
         else:
-            fiyat = tl(x[0] * (1 + marj / 100))
+            taban = x[0]
+            k = klas.get(x[2]) if x[2] else None
+            if k and k[1] and k[0] > taban + 0.5 and taban > 0:
+                if k[0] <= taban * KLAS_UST_SINIR:
+                    klasa_gore.append(f"{sku} {u['ad'][:50]}: XML {tl(taban)} < Klas {tl(k[0])} -> Klas fiyatı esas alındı")
+                    taban = k[0]
+                else:
+                    uyari.append(f"{sku} {u['ad']}: Klas fiyatı {tl(k[0])} XML'in ({tl(taban)}) çok üstünde, kullanılmadı")
+            fiyat = tl(taban * (1 + marj / 100))
             stok = STOK_VAR if x[1] else 0
             if fiyat <= 0:
                 fiyat = onceki.get(sku, (0, 0))[0]
@@ -164,9 +235,12 @@ def calistir():
     rapor = [time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
              f"Excel hazır: feed/klas_stok.xls — {len(satirlar)} ürün ({stokta} stokta, {len(satirlar) - stokta} stok 0)",
              "Marjlar: " + ", ".join(f"{k} %{v[1]:g}" for k, v in KAYNAK.items()),
-             f"Dünden bu yana değişen: {len(degisen)} ürün"]
+             f"Dünden bu yana değişen: {len(degisen)} ürün",
+             f"Klas sitesi: {len(klas)} ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: {len(klasa_gore)} ürün"]
     if uyari:
         rapor += ["", "DİKKAT:"] + uyari
+    if klasa_gore:
+        rapor += ["", "Klas fiyatı esas alınanlar (XML eski kalmış):"] + klasa_gore
     if kayip:
         rapor += ["", "XML'de bulunamayan (stok 0 yazıldı):"] + kayip
     if degisen:
