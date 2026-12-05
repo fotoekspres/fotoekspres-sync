@@ -484,7 +484,8 @@ def main():
         for ad_ in sorted(os.listdir(YENI)):
             if ad_.endswith(".csv"):
                 for r in csv.DictReader(open(os.path.join(YENI, ad_), encoding="utf-8")):
-                    ogrenilen.setdefault(r["sku"].strip(), slug(r["url"]))
+                    if (r.get("sku") or "").strip() and (r.get("url") or "").strip():
+                        ogrenilen.setdefault(r["sku"].strip(), slug(r["url"]))
     haric = set()
     if os.path.exists(HARIC):
         haric = {slug(r["url"]) for r in csv.DictReader(open(HARIC, encoding="utf-8")) if r.get("url")}
