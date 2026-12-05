@@ -560,6 +560,26 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"rakip_fiyat hata: {e}")
         ozet.append(f"RAKİBE GÖRE FİYAT: HATA ({e}), bu turda uygulanmadı")
+    try:
+        import fiyat_kurali  # Nikon makine/lens: en ucuz resmi satıcı x 1,047 (data/fiyat_kurali.csv)
+        kurallar = fiyat_kurali.yukle()
+        uygulanan, notlar = 0, []
+        for u in urunler:
+            if u["sku"] not in kurallar or u["sku"].startswith(("FE-CNN-", "FE-SNY-")):
+                continue  # Sony/Canon fiyatları klas_stok.py (Excel) ile gider
+            normal = int(float(u["price"] or 0))
+            kf, notu = fiyat_kurali.fiyat(kurallar, u["sku"], normal)
+            if notu:
+                notlar.append(notu)
+            elif kf != normal:
+                u["price"] = str(kf)
+                uygulanan += 1
+        ozet.append(f"YENİ FİYAT KURALI (Nikon): {len([k for k in kurallar if k.startswith('FE-NKN-')])} üründe geçerli, "
+                    f"normal fiyattan farklı uygulanan {uygulanan}" + ("" if kurallar else " (kural dosyası yok/eski, normal fiyat)")
+                    + (("\n  " + "\n  ".join(notlar)) if notlar else ""))
+    except Exception as e:  # noqa: BLE001
+        print(f"fiyat_kurali hata: {e}")
+        ozet.append(f"YENİ FİYAT KURALI: HATA ({e}), bu turda uygulanmadı")
     eski = {}
     if os.path.exists(KAYNAK):
         eski = {r["sku"]: r["url"] for r in csv.DictReader(open(KAYNAK, encoding="utf-8"))}
