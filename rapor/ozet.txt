@@ -1,4 +1,4 @@
-2026-12-04 21:49 UTC
+2026-12-05 01:04 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 139, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
@@ -7,13 +7,13 @@ FOTOKOLİK TELESİN: kaynakta 296 ürün, bizde 225, eşleşen 225, değişen 0,
   stokta olmayan/bulunamayan: FE-TLS-13626, FE-TLS-13639, FE-TLS-13643, FE-TLS-13678, FE-TLS-13685, FE-TLS-13689, FE-TLS-13696, FE-TLS-13704, FE-TLS-13707, FE-TLS-13715, FE-TLS-13725, FE-TLS-13729, FE-TLS-13733, FE-TLS-13799, FE-TLS-13818, FE-TLS-13842, FE-TLS-13843, FE-TLS-13845
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13908, FE-RDE-13934
-FOTOGRAFIUM SARAMONİC: kaynakta 42 ürün, bizde 35, eşleşen 34, değişen 3, stoğu sıfırlanan 0
+FOTOGRAFIUM SARAMONİC: kaynakta 42 ürün, bizde 35, eşleşen 34, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-SRM-13957
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK SES: kaynakta 564 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14161, FE-BOY-14190
-FOTOGRAFIUM SES: kaynakta 445 ürün, bizde 69, eşleşen 63, değişen 46, stoğu sıfırlanan 3
+FOTOGRAFIUM SES: kaynakta 445 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-LUC-14097, FE-LUC-14098, FE-MAO-14120, FE-MAO-14121, FE-MAO-14123, FE-SNY-14293
 KLAS SES: kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
 NOVA SES: kaynakta 340 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0
@@ -26,5 +26,5 @@ KAMER: kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıf�
   stokta olmayan/bulunamayan: FE-BNR-15644, FE-HLP-15861, FE-KSR-15908, FE-KTA-15993, FE-KTA-16006
 HOBİFOTO INSTAX: kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
-KLAS KART: kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 61, stoğu sıfırlanan 0
+KLAS KART: kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0
 RAKİBE GÖRE FİYAT: 83 ürün, değişen 83
