@@ -1,29 +1,31 @@
-2026-12-05 12:37 UTC
+2026-12-05 14:19 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 23 ürün
+Dünden bu yana değişen: 11 ürün
+Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 11 ürün
+
+Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-CNN-13102 Canon EOS R6 Mark III + Canon RF 70-200mm f/4L IS : XML 219999 < Klas 265999 -> Klas fiyatı esas alındı
+FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: XML 13499 < Klas 14949 -> Klas fiyatı esas alındı
+FE-CNN-13255 Canon EOS R100 Aynasız Fotoğraf Makinesi (Body): XML 29999 < Klas 31999 -> Klas fiyatı esas alındı
+FE-CNN-13258 Canon EOS R100 RF-S 18-45mm Lensli Aynasız Fotoğra: XML 31999 < Klas 34999 -> Klas fiyatı esas alındı
+FE-CNN-13336 Canon EOS R7 + RF 50mm f/1.8 STM Lens: XML 86899 < Klas 89899 -> Klas fiyatı esas alındı
+FE-CNN-13339 Canon EOS R10 Body + RF 16mm f/2.8 STM Lens: XML 61999 < Klas 65999 -> Klas fiyatı esas alındı
+FE-CNN-13355 Canon EOS R7 RF 16mm f/2.8 STM Lens: XML 91899 < Klas 93899 -> Klas fiyatı esas alındı
+FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: XML 16999 < Klas 17799 -> Klas fiyatı esas alındı
+FE-CNN-13427 Canon RF 70-200mm f/4L IS USM Lens: XML 87499 < Klas 89499 -> Klas fiyatı esas alındı
+FE-CNN-13441 Canon RF 70-200mm f/2.8L IS USM Lens: XML 132999 < Klas 135999 -> Klas fiyatı esas alındı
+FE-SNY-13400 Sony BC-QZ1 Şarj Cihazı (FZ100 Batarya için): XML 6799 < Klas 6899 -> Klas fiyatı esas alındı
 
 Değişenler:
-FE-CNN-13053 Canon EOS R3 Body: fiyat 298869 -> 309319, stok 5 -> 5
-FE-CNN-13076 Canon EOS R6 V Aynasız Fotoğraf Makinesi: fiyat 138879 -> 136894, stok 5 -> 5
-FE-CNN-13084 Canon EOS R5 Mark II RF 24-70 2.8 L Lensli Fotoğra: fiyat 303049 -> 313499, stok 5 -> 5
-FE-CNN-13096 Canon EOS R6 Mark III + Canon RF 50mm f/1.8 STM Le: fiyat 147344 -> 152569, stok 5 -> 5
-FE-CNN-13098 Canon EOS R6 Mark III + Canon RF 100mm f/2.8L IS U: fiyat 198549 -> 206909, stok 5 -> 5
-FE-CNN-13100 Canon EOS R6 Mark III + Canon RF 45mm f/1.2 STM Le: fiyat 161974 -> 175559, stok 5 -> 5
-FE-CNN-13102 Canon EOS R6 Mark III + Canon RF 70-200mm f/4L IS : fiyat 221539 -> 229899, stok 5 -> 5
-FE-CNN-13105 Canon EOS R6 Mark III + Canon RF 70-200mm 2.8L IS : fiyat 271699 -> 282149, stok 5 -> 5
-FE-CNN-13107 Canon EOS R6 Mark III + Canon RF 15-35mm 2.8L IS U: fiyat 249754 -> 260204, stok 5 -> 5
-FE-CNN-13109 Canon EOS R6 Mark III + Canon RF 24-70mm 2.8L IS U: fiyat 245574 -> 256024, stok 5 -> 5
-FE-CNN-13114 Canon EOS R6 Mark III + Canon RF 24-240mm f/4-6.3 : fiyat 182874 -> 186009, stok 5 -> 5
-FE-CNN-13120 Canon EOS R6 Mark III 24-105mm f/4-7.1 IS STM Lens: fiyat 159884 -> 169289, stok 5 -> 5
-FE-CNN-13123 Canon EOS R6 Mark III 24-105mm f/4 L IS USM Lens: fiyat 198549 -> 208999, stok 5 -> 5
-FE-CNN-13213 Canon EOS R5 Mark II 24-105mm f/4L IS USM Lens: fiyat 250799 -> 267519, stok 5 -> 5
-FE-CNN-13249 Canon EOS R6 Mark II Body + EF EOS R Mount Adaptör: fiyat 109201 -> 111291, stok 5 -> 5
-FE-CNN-13286 Canon EOS R50 RF 18-45mm + 55-210mm Lens Kit: fiyat 72104 -> 72104, stok 5 -> 0
-FE-CNN-13303 Canon EOS R5 C + RF 24-70mm f/2.8 Lens: fiyat 261249 -> 219449, stok 5 -> 5
-FE-CNN-13307 Canon EOS R6 Mark II Body + RF 50mm 1.8 STM Lens: fiyat 114949 -> 118084, stok 5 -> 5
-FE-CNN-13309 Canon EOS R5 RF 24-70mm F/2.8L IS USM Lens: fiyat 261249 -> 271699, stok 5 -> 5
-FE-CNN-13312 Canon EOS R3 Body + RF 24-70mm F/2.8L IS USM Lens: fiyat 407549 -> 417999, stok 5 -> 5
-FE-CNN-13318 Canon EOS R6 Mark II RF 24-105mm f/4 L IS USM Lens: fiyat 167199 -> 175559, stok 5 -> 5
-FE-SNY-13172 Sony FE 24-50mm f/2,8 G Lens: fiyat 68969 -> 61654, stok 5 -> 5
-FE-SNY-13197 Sony A7C II Body (Black): fiyat 107634 -> 117666, stok 5 -> 5
+FE-CNN-13102 Canon EOS R6 Mark III + Canon RF 70-200mm f/4L IS : fiyat 229899 -> 277969, stok 5 -> 5
+FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: fiyat 14106 -> 15622, stok 5 -> 5
+FE-CNN-13255 Canon EOS R100 Aynasız Fotoğraf Makinesi (Body): fiyat 31349 -> 33439, stok 5 -> 5
+FE-CNN-13258 Canon EOS R100 RF-S 18-45mm Lensli Aynasız Fotoğra: fiyat 33439 -> 36574, stok 5 -> 5
+FE-CNN-13336 Canon EOS R7 + RF 50mm f/1.8 STM Lens: fiyat 90809 -> 93944, stok 5 -> 5
+FE-CNN-13339 Canon EOS R10 Body + RF 16mm f/2.8 STM Lens: fiyat 64789 -> 68969, stok 5 -> 5
+FE-CNN-13355 Canon EOS R7 RF 16mm f/2.8 STM Lens: fiyat 96034 -> 98124, stok 5 -> 5
+FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: fiyat 17764 -> 18600, stok 5 -> 5
+FE-CNN-13427 Canon RF 70-200mm f/4L IS USM Lens: fiyat 91436 -> 93526, stok 5 -> 5
+FE-CNN-13441 Canon RF 70-200mm f/2.8L IS USM Lens: fiyat 138984 -> 142119, stok 5 -> 5
+FE-SNY-13400 Sony BC-QZ1 Şarj Cihazı (FZ100 Batarya için): fiyat 7105 -> 7209, stok 5 -> 5
