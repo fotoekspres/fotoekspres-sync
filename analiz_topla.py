@@ -15,10 +15,6 @@ CIKTI = os.path.join(KOK, "data", "analiz")
 
 # site: (tip, {tur: [aday url'ler]}) — aday listede ilk ürün döndüren adres kullanılır
 KAYNAKLAR = {
-    "fotoekspres": ("ideasoft", {
-        "makine": ["https://www.fotoekspres.com/kategori/fotograf-makineleri"],
-        "lens": ["https://www.fotoekspres.com/kategori/lensler"],
-    }),
     "klas": ("ideasoft", {
         "makine": ["https://www.klasfoto.com.tr/kategori/fotograf-makineleri"],
         "lens": ["https://www.klasfoto.com.tr/kategori/lensler-2"],
@@ -43,12 +39,31 @@ KAYNAKLAR = {
 }
 
 
+def ak_kategoriler():
+    """Ak Elektronik ana sayfasındaki kategori linklerinden makine/lens adaylarını bulur."""
+    import re
+    h = sync.getir("https://www.akelektronik.com/") or ""
+    linkler = sorted(set(re.findall(r'href="((?:https://www\.akelektronik\.com)?/kategori/[^"?#]+)"', h)), key=len)
+    tam = lambda u: u if u.startswith("http") else "https://www.akelektronik.com" + u
+    makine = [tam(u) for u in linkler if re.search(r"makine", u) and not re.search(r"aksesuar|canta|kilif|aski|tripod|lens", u)]
+    lens = [tam(u) for u in linkler if re.search(r"lens|objektif", u) and not re.search(r"aksesuar|canta|kilif|kapak|filtre|parasoley|telefon|drone|adaptor", u)]
+    print("ak makine adaylari:", makine[:8])
+    print("ak lens adaylari:", lens[:8])
+    return makine, lens
+
+
 def main():
     os.makedirs(CIKTI, exist_ok=True)
     ozet = []
+    m, l = ak_kategoriler()
+    KAYNAKLAR["ak"][1]["makine"] = m[:4] + KAYNAKLAR["ak"][1]["makine"]
+    KAYNAKLAR["ak"][1]["lens"] = l[:4] + KAYNAKLAR["ak"][1]["lens"]
     for site, (tip, turler) in KAYNAKLAR.items():
         oku = sync.ideasoft_liste if tip == "ideasoft" else sync.tsoft_liste
         for tur, adaylar in turler.items():
+            if os.path.exists(os.path.join(CIKTI, f"{site}_{tur}.csv")) and os.environ.get("HEPSI") != "1":
+                ozet.append(f"{site} {tur}: önceki liste kullanıldı")
+                continue
             kartlar, kullanilan = None, ""
             for url in adaylar:
                 k = oku(url)
