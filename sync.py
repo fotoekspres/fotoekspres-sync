@@ -433,6 +433,11 @@ def main():
         hobi_uret.calistir()
     except Exception as e:  # noqa: BLE001
         print(f"hobi_uret hata: {e}")
+    try:
+        import rakip_kart_uret  # rakiplerde olup sitede olmayan kart/okuyucu/SSD: onay yoksa önizleme, varsa data/yeni/rakip_kart.xml
+        rakip_kart_uret.calistir(sys.modules[__name__])
+    except Exception as e:  # noqa: BLE001
+        print(f"rakip_kart_uret hata: {e}")
     if os.path.exists(ANA):
         urunler = oku(open(ANA, encoding="utf-8").read())
     else:

@@ -26,6 +26,7 @@ import time
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 LISTE = os.path.join(KOK, "rakip_fiyat.csv")
+EK_LISTE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "yeni", "rakip_kart_rakip.csv")
 RAPOR = os.path.join(KOK, "rapor", "rakip_fiyat.txt")
 TABAN = 1.06          # en ucuz satıcı + %6
 ALT_SINIR = 0.5       # Klas fiyatının bu oranından ucuz rakip fiyatı şüpheli sayılır
@@ -95,9 +96,10 @@ def _tsoft(sync, url):
 
 def uygula(sync, urunler, kaynak_kart, klas_marj, ozet):
     """urunler: ana liste (yerinde değiştirilir). kaynak_kart: sku -> sync.py'nin eşlediği Klas kartı."""
-    if not os.path.exists(LISTE):
-        return
-    satirlar = [r for r in csv.DictReader(open(LISTE, encoding="utf-8")) if (r.get("sku") or "").strip()]
+    satirlar = []
+    for liste in (LISTE, EK_LISTE):  # EK_LISTE: rakip_kart_uret.py'nin onaydan sonra ürettiği yeni ürünler
+        if os.path.exists(liste):
+            satirlar += [r for r in csv.DictReader(open(liste, encoding="utf-8")) if (r.get("sku") or "").strip()]
     if not satirlar:
         return
     okunan = {}
@@ -118,7 +120,7 @@ def uygula(sync, urunler, kaynak_kart, klas_marj, ozet):
             rapor.append(f"{sku}: sitede/listede yok, atlandı")
             continue
         saticilar, notlar = [], []
-        kk = kaynak_kart.get(sku)
+        kk = kaynak_kart.get(sku) if u.get("category") == "KLAS KART" else None
         klas_fiyat = kk["fiyat"] if kk and kk.get("stok") and kk.get("fiyat", 0) > 0 else 0.0
         if klas_fiyat:
             saticilar.append(("Klas", klas_fiyat))
@@ -136,7 +138,11 @@ def uygula(sync, urunler, kaynak_kart, klas_marj, ozet):
             saticilar.append((ad, fiyat))
         saticilar.sort(key=lambda x: x[1])
         eski = (u["price"], u["stock"])
-        if not saticilar:
+        okundu = bool(kk) or any((r.get(k) or "").strip() and okunan.get(k) is not None for k in KAYNAKLAR)
+        if not saticilar and not okundu:
+            yeni = eski
+            kural = "kaynaklar okunamadı, değiştirilmedi"
+        elif not saticilar:
             yeni = (u["price"], "0")
             kural = "hiçbir satıcıda stok yok"
         elif len(saticilar) == 1:
