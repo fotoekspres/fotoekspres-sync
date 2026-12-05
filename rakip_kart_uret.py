@@ -209,7 +209,7 @@ def uret(sync, hedef_xml, hedef_csv, onizleme):
         urunler.append(dict(id="", name=ad, brand=r["marka"], sku=r["sku"], barcode=bark,
                             price=str(fiyat or 0), currency="TRY", stock=stok,
                             availability="https://schema.org/InStock" if stok != "0" else "https://schema.org/OutOfStock",
-                            category=r["kategori"], description=aciklama, status="passive", imgs=imgs,
+                            category=r["kategori"], description=aciklama, status="in_stock", imgs=imgs,
                             _r=r, _tek=teklifler, _gk=kaynak_gorsel, _tur=t, _uyari="; ".join(uyari)))
         print(f"rakip_kart: {r['sku']} {ad} -> {fiyat} ({len(imgs)} görsel)")
     os.makedirs(os.path.dirname(hedef_xml), exist_ok=True)
