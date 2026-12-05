@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **05.12.2026 14:33** (Türkiye saati)
+Son çalışma: **05.12.2026 15:02** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -21,11 +21,11 @@ Bütün kaynaklar okundu.
 | FOTOGRAFIUM SES | kaynakta 445 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 340 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
-| GDX | kaynakta 406 ürün, bizde 401, eşleşen 398, değişen 0, stoğu sıfırlanan 0 |
+| GDX | kaynakta 406 ürün, bizde 401, eşleşen 398, değişen 1, stoğu sıfırlanan 1 |
 | EKİNCİ | kaynakta 1169 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
-| KLAS KART | kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 84, stoğu sıfırlanan 0 |
+| KLAS KART | kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 83 |
 
 Yeni ürün adayı (kaynakta olup sitede olmayan): 939 — liste: `rapor/yeni-urunler.csv`
