@@ -1,8 +1,8 @@
-2026-12-06 12:42 UTC
+2026-12-06 16:43 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
 Dünden bu yana değişen: 0 ürün
-Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Klas sitesi: 598 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 Yeni fiyat kuralı: 303 üründe geçerli, normal fiyattan farklı uygulanan: 218 ürün
 
 Yeni fiyat kuralıyla belirlenenler:

@@ -14585,7 +14585,7 @@
   <barcode/>
   <price><![CDATA[2335]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -155912,7 +155912,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16310]]></sku>
   <barcode/>
-  <price><![CDATA[25748]]></price>
+  <price><![CDATA[25905]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -156250,7 +156250,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16315]]></sku>
   <barcode/>
-  <price><![CDATA[712]]></price>
+  <price><![CDATA[756]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -156669,7 +156669,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16321]]></sku>
   <barcode/>
-  <price><![CDATA[1248]]></price>
+  <price><![CDATA[905]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -156795,7 +156795,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16323]]></sku>
   <barcode/>
-  <price><![CDATA[2755]]></price>
+  <price><![CDATA[2998]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -156858,7 +156858,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16324]]></sku>
   <barcode/>
-  <price><![CDATA[2898]]></price>
+  <price><![CDATA[3073]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157057,7 +157057,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16327]]></sku>
   <barcode/>
-  <price><![CDATA[5089]]></price>
+  <price><![CDATA[5396]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157194,7 +157194,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16329]]></sku>
   <barcode/>
-  <price><![CDATA[5354]]></price>
+  <price><![CDATA[5677]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157250,7 +157250,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16330]]></sku>
   <barcode/>
-  <price><![CDATA[8479]]></price>
+  <price><![CDATA[9229]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157590,7 +157590,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16335]]></sku>
   <barcode/>
-  <price><![CDATA[51347]]></price>
+  <price><![CDATA[52605]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157658,7 +157658,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16336]]></sku>
   <barcode/>
-  <price><![CDATA[10146]]></price>
+  <price><![CDATA[10243]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158071,7 +158071,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16342]]></sku>
   <barcode/>
-  <price><![CDATA[5135]]></price>
+  <price><![CDATA[5274]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158347,7 +158347,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16346]]></sku>
   <barcode/>
-  <price><![CDATA[8477]]></price>
+  <price><![CDATA[9434]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158550,7 +158550,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16349]]></sku>
   <barcode/>
-  <price><![CDATA[20344]]></price>
+  <price><![CDATA[22828]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158619,7 +158619,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16350]]></sku>
   <barcode/>
-  <price><![CDATA[1349]]></price>
+  <price><![CDATA[1477]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158687,7 +158687,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16351]]></sku>
   <barcode/>
-  <price><![CDATA[2906]]></price>
+  <price><![CDATA[3409]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158810,7 +158810,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16353]]></sku>
   <barcode/>
-  <price><![CDATA[3352]]></price>
+  <price><![CDATA[3804]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158879,7 +158879,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16354]]></sku>
   <barcode/>
-  <price><![CDATA[4898]]></price>
+  <price><![CDATA[6158]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158950,7 +158950,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16355]]></sku>
   <barcode/>
-  <price><![CDATA[6323]]></price>
+  <price><![CDATA[6704]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159088,7 +159088,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16357]]></sku>
   <barcode/>
-  <price><![CDATA[2188]]></price>
+  <price><![CDATA[2321]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159371,7 +159371,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16361]]></sku>
   <barcode/>
-  <price><![CDATA[7023]]></price>
+  <price><![CDATA[7446]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159515,7 +159515,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16363]]></sku>
   <barcode/>
-  <price><![CDATA[13169]]></price>
+  <price><![CDATA[13961]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159584,7 +159584,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16364]]></sku>
   <barcode/>
-  <price><![CDATA[13487]]></price>
+  <price><![CDATA[14298]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159655,7 +159655,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16365]]></sku>
   <barcode/>
-  <price><![CDATA[11471]]></price>
+  <price><![CDATA[9731]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159726,7 +159726,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16366]]></sku>
   <barcode/>
-  <price><![CDATA[12746]]></price>
+  <price><![CDATA[9009]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159800,7 +159800,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16367]]></sku>
   <barcode/>
-  <price><![CDATA[16389]]></price>
+  <price><![CDATA[17374]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160008,7 +160008,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16370]]></sku>
   <barcode/>
-  <price><![CDATA[29266]]></price>
+  <price><![CDATA[31024]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160152,7 +160152,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16372]]></sku>
   <barcode/>
-  <price><![CDATA[35133]]></price>
+  <price><![CDATA[35739]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160637,7 +160637,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16379]]></sku>
   <barcode/>
-  <price><![CDATA[13030]]></price>
+  <price><![CDATA[13412]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160703,7 +160703,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16380]]></sku>
   <barcode/>
-  <price><![CDATA[16215]]></price>
+  <price><![CDATA[16921]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160967,7 +160967,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16384]]></sku>
   <barcode/>
-  <price><![CDATA[29998]]></price>
+  <price><![CDATA[25628]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -161748,7 +161748,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16396]]></sku>
   <barcode/>
-  <price><![CDATA[12746]]></price>
+  <price><![CDATA[7554]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -161816,7 +161816,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16397]]></sku>
   <barcode/>
-  <price><![CDATA[20868]]></price>
+  <price><![CDATA[22122]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -161945,7 +161945,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16399]]></sku>
   <barcode/>
-  <price><![CDATA[26513]]></price>
+  <price><![CDATA[25521]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162010,7 +162010,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16400]]></sku>
   <barcode/>
-  <price><![CDATA[1835]]></price>
+  <price><![CDATA[1984]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162077,7 +162077,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16401]]></sku>
   <barcode/>
-  <price><![CDATA[2670]]></price>
+  <price><![CDATA[2697]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162285,7 +162285,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16404]]></sku>
   <barcode/>
-  <price><![CDATA[8998]]></price>
+  <price><![CDATA[10942]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162547,7 +162547,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16408]]></sku>
   <barcode/>
-  <price><![CDATA[3487]]></price>
+  <price><![CDATA[3816]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163093,7 +163093,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16416]]></sku>
   <barcode/>
-  <price><![CDATA[9670]]></price>
+  <price><![CDATA[10252]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163235,7 +163235,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16418]]></sku>
   <barcode/>
-  <price><![CDATA[9942]]></price>
+  <price><![CDATA[10179]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163381,7 +163381,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16420]]></sku>
   <barcode/>
-  <price><![CDATA[12746]]></price>
+  <price><![CDATA[10599]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163456,7 +163456,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16421]]></sku>
   <barcode/>
-  <price><![CDATA[15798]]></price>
+  <price><![CDATA[18068]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163593,7 +163593,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16423]]></sku>
   <barcode/>
-  <price><![CDATA[25494]]></price>
+  <price><![CDATA[24280]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163667,7 +163667,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16424]]></sku>
   <barcode/>
-  <price><![CDATA[25494]]></price>
+  <price><![CDATA[26202]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163740,7 +163740,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16425]]></sku>
   <barcode/>
-  <price><![CDATA[45402]]></price>
+  <price><![CDATA[45996]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163813,7 +163813,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16426]]></sku>
   <barcode/>
-  <price><![CDATA[50807]]></price>
+  <price><![CDATA[52525]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>

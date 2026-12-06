@@ -1,10 +1,14 @@
 # Sistem durumu
 
-Son çalışma: **06.12.2026 15:01** (Türkiye saati)
+Son çalışma: **06.12.2026 19:58** (Türkiye saati)
 
-## 🟢 Her şey yolunda
+## 🔴 Dikkat: 1 grup sorunlu
 
-Bütün kaynaklar okundu.
+Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
+
+| Grup | Durum |
+|---|---|
+| KLAS KART | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (127 ürün) |
 
 ## Gruplar
 
@@ -25,9 +29,8 @@ Bütün kaynaklar okundu.
 | EKİNCİ | kaynakta 1169 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
-| KLAS KART | kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0 |
-| RAKİBE GÖRE FİYAT | 205 ürün, değişen 83 |
+| RAKİBE GÖRE FİYAT | 205 ürün, değişen 45 |
 | YENİ FİYAT KURALI (Nikon) | 71 üründe geçerli, normal fiyattan farklı uygulanan 65 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 938 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 933 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
