@@ -1,11 +1,11 @@
-2026-12-05 16:18 UTC
+2026-12-06 01:45 UTC
 klas makine: 330 ürün (227 stokta) <- https://www.klasfoto.com.tr/kategori/fotograf-makineleri
 klas lens: 808 ürün (496 stokta) <- https://www.klasfoto.com.tr/kategori/lensler-2
 nova makine: 388 ürün (172 stokta) <- https://www.novafotograf.com/kategori/fotograf-makineleri
-nova lens: 1593 ürün (1033 stokta) <- https://www.novafotograf.com/kategori/lensler
+nova lens: 1593 ürün (1031 stokta) <- https://www.novafotograf.com/kategori/lensler
 ak makine: 23 ürün (12 stokta) <- https://www.akelektronik.com/kategori/dslr-fotograf-makineler
 ak lens: 652 ürün (380 stokta) <- https://www.akelektronik.com/kategori/lensler
 ak makine_tum: 320 ürün (126 stokta) <- birleşik: https://www.akelektronik.com/kategori/dslr-fotograf-makineler, https://www.akelektronik.com/kategori/kompakt-fotograf-makineleri, https://www.akelektronik.com/kategori/aynasiz-fotograf-makineleri, https://www.akelektronik.com/kategori/su-alti-fotograf-makineleri, https://www.akelektronik.com/kategori/yari-profesyonel-fotograf-makineleri
-fotografium makine: 473 ürün (185 stokta) <- https://fotografium.com/fotograf-makineleri
-fotografium lens_aynasiz: 1132 ürün (618 stokta) <- https://fotografium.com/aynasiz-makine-lensleri
+fotografium makine: 444 ürün (168 stokta) <- https://fotografium.com/fotograf-makineleri
+fotografium lens_aynasiz: 1123 ürün (611 stokta) <- https://fotografium.com/aynasiz-makine-lensleri
 fotografium lens_dslr: 318 ürün (34 stokta) <- https://fotografium.com/dslr-makine-lensleri

@@ -129,7 +129,6 @@ Samyang AF 60-180mm F2.8 FE Zoom Lens (Sony E Mount),64073.49,1,/urun/samyang-af
 "TTArtisan AF 27mm F2.8 Lens (Sony E, Siyah)",10465.20,1,/urun/ttartisan-af-27mm-f2-8-lens-sony-e-siyah
 "TTArtisan APS-C 7.5mm F2 Lens (Nikon Z, Siyah)",9234.00,1,/urun/ttartisan-aps-c-7-5mm-f2-lens-nikon-z-siyah
 "TTArtisan APS-C 7.5mm F2 Lens (Fuji X, Siyah)",9234.00,1,/urun/ttartisan-aps-c-7-5mm-f2-lens-fuji-x-siyah
-"TTArtisan APS-C 7.5mm F2 Lens (Sony E, Siyah)",9234.00,1,/urun/ttartisan-aps-c-7-5mm-f2-lens-sony-e-siyah
 "TTArtisan APS-C 40mm F2.8 Macro Lens (Nikon Z, Siyah)",8618.40,1,/urun/ttartisan-aps-c-40mm-f2-8-macro-lens-nikon-z-siyah
 "TTArtisan APS-C 40mm F2.8 Macro Lens (Fuji X, Siyah)",8618.40,1,/urun/ttartisan-aps-c-40mm-f2-8-macro-lens-fuji-x-siyah
 "TTArtisan APS-C 40mm F2.8 Macro Lens (Sony E, Siyah)",8618.40,1,/urun/ttartisan-aps-c-40mm-f2-8-macro-lens-sony-e-siyah
@@ -142,7 +141,6 @@ Samyang AF 60-180mm F2.8 FE Zoom Lens (Sony E Mount),64073.49,1,/urun/samyang-af
 "TTArtisan APS-C 50mm F1.2 Lens (Sony E, Siyah)",7695.00,1,/urun/ttartisan-aps-c-50mm-f1-2-lens-sony-e-siyah
 "TTArtisan AF 17mm F1.8 Air Lens (Sony E, Siyah)",10773.00,1,/urun/ttartisan-af-17mm-f1-8-air-lens-sony-e-siyah
 "TTArtisan AF 23mm F1.8 Lens (Sony E, Siyah)",10773.00,1,/urun/ttartisan-af-23mm-f1-8-lens-sony-e-siyah
-"TTArtisan AF 35mm F1.8 Ⅱ Lens (Sony E, Siyah)",9234.00,1,/urun/ttartisan-af-35mm-f1-8-ii-lens-sony-e-siyah
 "TTArtisan AF 40mm F2 Lens (Nikon Z, Siyah)",12312.00,1,/urun/ttartisan-af-40mm-f2-lens-nikon-z-siyah
 "TTArtisan AF 40mm F2 Lens (Sony E, Siyah)",12312.00,1,/urun/ttartisan-af-40mm-f2-lens-sony-e-siyah
 "TTArtisan AF 56mm F1.8 Lens (Sony E, Siyah)",9234.00,1,/urun/ttartisan-af-56mm-f1-8-lens-sony-e-siyah
@@ -404,6 +402,8 @@ Canon RF 135mm f/1.8 L IS USM Lens,135000.00,1,/urun/canon-rf-135mm-f-1-8-l-is-u
 Nikon Z 600mm F/4 TC VR S Lens (55.000 ₺ Geri Ödeme),808999.00,1,/urun/nikon-z-600mm-f-4-tc-vr-s-lens
 Samyang V-AF 45mm T1.9 Cine Lens (Sony E),39090.60,1,/urun/samyang-v-af-45mm-t1-9-cine-lens-sony-e
 "Samyang Video V-AF 3'lü set (24mm, 35mm, 75mm T1.9) (Sony E)",121734.90,1,/urun/samyang-video-af-3lu-set-24mm-35mm-75mm-t1-9-sony-e
+Samyang V-AF 75mm T1.9 Cine Lens (Sony E),39090.60,1,/urun/samyang-v-af-75mm-t1-9-lens-sony-e
+Samyang V-AF 35mm T1.9 Cine Lens (Sony E),39090.60,1,/urun/samyang-v-af-35mm-t1-9-lens-sony-e
 Tokina ATX-M 11-18mm F/2.8 Lens (Sony E),43563.96,1,/urun/tokina-atx-m-11-18mm-f-2-8-lens-sony-e
 Tamron 20-40mm F/2.8 Di III VXD Lens (Sony E),49498.99,1,/urun/tamron-20-40mm-f-2-8-di-iii-vxd-sony-e
 Nikon Z 17-28mm f/2.8 Lens (11.000 ₺ Geri Ödeme),59949.00,1,/urun/nikon-z-17-28mm-f-2-8-lens
@@ -428,11 +428,9 @@ Sigma 56mm F/1.4 DC DN Contemporary Lens (Fujifilm X),25598.70,1,/urun/sigma-56m
 Sigma 16mm f/1.4 DC DN Contemporary Lens (Fujifilm X),19999.00,1,/urun/sigma-16mm-f-1-4-dc-dn-contemporary-lens-fujifim-x
 Sigma 30mm f/1.4 DC DN Lens (Fujifilm X),15599.00,1,/urun/sigma-30mm-f-1-4-dc-dn-contemporary-lens-fujifilm-x
 Samyang AF 50mm f/1.4 FE II Lens (Sony E),48016.80,1,/urun/samyang-af-50mm-f-1-4-fe-ii-lens-sony-e
-Samyang V-AF 75mm T1.9 Cine Lens (Sony E),39090.60,1,/urun/samyang-v-af-75mm-t1-9-lens-sony-e
-Samyang V-AF 35mm T1.9 Cine Lens (Sony E),39090.60,1,/urun/samyang-v-af-35mm-t1-9-lens-sony-e
-Samyang V-AF 24mm T1.9 Cine Lens (Sony E),41501.91,1,/urun/samyang-v-af-24mm-t1-9-cine-lens
 Samyang AF 135mm f/1.8 FE Lens (Sony E),58943.70,1,/urun/samyang-af-135mm-f-1-8-fe-lens-sony-e
 Nikon Z 400mm f/2.8 TC VR S Lens (55.000 ₺ Geri Ödeme),857301.00,1,/urun/nikon-z-400mm-f-2-8-tc-vr-s-lens
+Samyang V-AF 24mm T1.9 Cine Lens (Sony E),41501.91,1,/urun/samyang-v-af-24mm-t1-9-cine-lens
 Nikon Z 28-75mm f/2.8 Lens (5.500 ₺ Geri Ödeme),43999.00,1,/urun/nikon-z-28-75mm-f-2-8-lens
 Nikon Z 28mm f/2.8 Lens (2.750 ₺ Geri Ödeme),13999.00,1,/urun/nikon-z-28mm-f-2-8-lens
 Nikon Z 24-120mm f/4 S Lens (11.000 ₺ Geri Ödeme),55999.00,1,/urun/nikon-z-24-120mm-f-4-s-lens
@@ -1051,9 +1049,9 @@ Voigtländer lens F2.0/28mm VM ULTRON Type II (B),55352.91,0,/urun/voigtlander-l
 Voigtländer lens F2.0/28mm VM ULTRON Type II (S),55352.91,0,/urun/voigtlander-lens-f2-0-28mm-vm-ultron-type-ii-s
 Voigtländer lens F2.0/28mm VM ULTRON Type I,43040.91,0,/urun/voigtlander-lens-f2-0-28mm-vm-ultron-type-i
 Voigtländer lens F1.5/28mm VM NOKTON Vintage Line II (S),64586.91,0,/urun/voigtlander-lens-f1-5-28mm-vm-nokton-vintage-line-ii-s
-Sirui PL - Canon RF-Mount Kamera Adaptörü,11491.41,0,/urun/sirui-pl-canon-rf-mount-kamera-adaptoru
 Voigtländer lens F1.5/28mm VM NOKTON Vintage Line I (Matte B),61508.91,0,/urun/voigtlander-lens-f1-5-28mm-vm-nokton-vintage-line-i-matte-b
 Voigtländer lens F1.5/28mm VM NOKTON Vintage Line I (S),61508.91,0,/urun/voigtlander-lens-f1-5-28mm-vm-nokton-vintage-line-i-s
+Sirui PL - Canon RF-Mount Kamera Adaptörü,11491.41,0,/urun/sirui-pl-canon-rf-mount-kamera-adaptoru
 Voigtländer lens F4.0/21mm VM P COLOR-SKOPAR,28163.70,0,/urun/voigtlander-lens-f4-0-21mm-vm-p-color-skopar
 Voigtländer lens F3.5/21mm VM COLOR-SKOPAR VL Type II (B),46631.70,0,/urun/voigtlander-lens-f3-5-21mm-vm-color-skopar-vl-type-ii-b
 Voigtländer lens F3.5/21mm VM COLOR-SKOPAR VL Type II (S),46631.70,0,/urun/voigtlander-lens-f3-5-21mm-vm-color-skopar-vl-type-ii-s
@@ -1078,9 +1076,9 @@ Freewell SHERPA SERIES 1.55X GOLD ANAMOPRHIC LENS,14620.50,0,/urun/freewell-sher
 Freewell SHERPA 17mm mount 1.33x Anamorphic Lens With Blue Flare,8156.70,0,/urun/freewell-sherpa-17mm-mount-1-33x-anamorphic-lens-with-blue-flare
 Freewell SHERPA 17mm mount 1.55x Anamorphic Lens With Blue Flare,12773.70,0,/urun/freewell-sherpa-17mm-mount-1-55x-anamorphic-lens-with-blue-flare
 Freewell SHERPA 17mm mount 1.7x Telephoto Lens,8156.70,0,/urun/freewell-sherpa-17mm-mount-1-7x-telephoto-lens
-Sirui 1.25x Anamorfik Adaptör (Venus 1.6x Lensler İçin),23905.59,0,/urun/sirui-1-25x-anamorfik-adaptor-venus-1-6x-lensler-icin
 Freewell SHERPA 17mm mount 18mm Wide Angle Lens,8977.29,0,/urun/freewell-sherpa-17mm-mount-18mm-wide-angle-lens
 Freewell SHERPA 17mm mount 45x Macro Lens,6412.71,0,/urun/freewell-sherpa-17mm-mount-45x-macro-lens
+Sirui 1.25x Anamorfik Adaptör (Venus 1.6x Lensler İçin),23905.59,0,/urun/sirui-1-25x-anamorfik-adaptor-venus-1-6x-lensler-icin
 Freewell SHERPA SERIES 18MM WIDE ANGLE LENS,9541.80,0,/urun/freewell-sherpa-series-18mm-wide-angle-lens
 Freewell SHERPA SERIES 1.7X TELEPHOTO LENS,9541.80,0,/urun/freewell-sherpa-series-1-7x-telephoto-lens
 Freewell SHERPA SERIES 200° FISHEYE LENS,14620.50,0,/urun/freewell-sherpa-series-200deg-fisheye-lens
@@ -1105,9 +1103,9 @@ LAOWA 0.7XFOCAL REZUCER FOR PROBE LENS(PL-R),17955.00,0,/urun/laowa-0-7xfocal-re
 LAOWA 0.7XFOCAL REZUCER FOR PROBE LENS(PL-M43),17955.00,0,/urun/laowa-0-7xfocal-rezucer-for-probe-lens-pl-m43
 TILTA Tiltaing Canon RF Mount to PL Mount Adapter with Back Focus TA-RF-PL2,33345.00,0,/urun/tilta-tiltaing-canon-rf-mount-to-pl-mount-adapter-with-back-focus-ta-rf-pl2
 LAOWA 1.4X FULL FRAME EXPANDER (PL-PL),48735.00,0,/urun/laowa-1-4x-full-frame-expander-pl-pl
-Tamron 28-75mm f/2.8 Di III VXD G2 Lens (Nikon Z),52498.99,0,/urun/tamron-28-75mm-f-2-8-di-iii-vxd-g2-lens-nikon-z
 LAOWA LENS TUBE SLIP ING FOR AUROGON,4104.00,0,/urun/laowa-lens-tube-slip-ing-for-aurogon
 LAOWA INTERCHANGEABLE FOR 24MM T8 - BAYONET SONY FE,4617.00,0,/urun/laowa-interchangeable-for-24mm-t8-bayonet-sony-fe
+Tamron 28-75mm f/2.8 Di III VXD G2 Lens (Nikon Z),52498.99,0,/urun/tamron-28-75mm-f-2-8-di-iii-vxd-g2-lens-nikon-z
 LAOWA INTERCHANGEABLE FOR 24MM T8 - BAYONET CANON EF,4617.00,0,/urun/laowa-interchangeable-for-24mm-t8-bayonet-canon-ef
 LAOWA VEAU1050PL AUROGON FF 10-50X NA0.5 SUPERMICRO APO - ARRI PL,115425.00,0,/urun/laowa-veau1050pl-aurogon-ff-10-50x-na0-5-supermicro-apo-arri-pl
 LAOWA INTERCHANGEABLE FOR 24MM T8 - BAYONET CANON RF,4617.00,0,/urun/laowa-interchangeable-for-24mm-t8-bayonet-canon-rf
@@ -1250,7 +1248,9 @@ Micro Four-Thirds Uyumlu,61.56,0,/urun/micro-four-thirds-uyumlu-42361
 Fujifilm X Uyumlu,61.56,0,/urun/fujifilm-x-uyumlu-42360
 Canon M Uyumlu,61.56,0,/urun/canon-m-uyumlu-42359
 Sirui VP-1 Vision Prime T1.4 Full-Frame Multi-Mount Cine 3'lü Lens Kit,112808.70,0,/urun/sirui-vp-1-vision-prime-t1-4-full-frame-multi-mount-cine-3lu-lens-kit
+"TTArtisan APS-C 7.5mm F2 Lens (Sony E, Siyah)",9234.00,0,/urun/ttartisan-aps-c-7-5mm-f2-lens-sony-e-siyah
 "TTArtisan AF 23mm F1.8 Lens (Fuji X, Siyah)",10773.00,0,/urun/ttartisan-af-23mm-f1-8-lens-fuji-x-siyah
+"TTArtisan AF 35mm F1.8 Ⅱ Lens (Sony E, Siyah)",9234.00,0,/urun/ttartisan-af-35mm-f1-8-ii-lens-sony-e-siyah
 Canon RF 20-50mm f/4L IS USM PZ Lens,81000.00,0,/urun/canon-rf-20-50mm-f-4l-is-usm-pz-lens-49071
 Viltrox AF 35mm F1.2 Lab Nikon Z Mount Full Frame Lens,66999.00,0,/urun/viltrox-af-35mm-f1-2-lab-nikon-z-mount-full-frame-lens-48600
 Viltrox AF 35mm F1.8 II Evo FE Sony E Mount Full Frame Lens,23999.00,0,/urun/viltrox-af-35mm-f1-8-ii-evo-fe-sony-e-mount-full-frame-lens-49001
