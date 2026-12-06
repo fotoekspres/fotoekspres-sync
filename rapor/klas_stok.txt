@@ -1,8 +1,8 @@
-2026-12-06 01:46 UTC
+2026-12-06 02:51 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 11 ürün
+Dünden bu yana değişen: 4 ürün
+Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 Yeni fiyat kuralı: 303 üründe geçerli, normal fiyattan farklı uygulanan: 218 ürün
 
 Yeni fiyat kuralıyla belirlenenler:
@@ -13,9 +13,9 @@ FE-CNN-13053 Canon EOS R3 Body: normal 309319 -> kural 291327 (Fotografium 27824
 FE-CNN-13055 Canon EOS RP + RF 24-240mm f/4-6.3 IS USM Lens: normal 83599 -> kural 83759 (Fotografium 79999 x 1,047)
 FE-CNN-13057 Canon EOS R5 Body + RF 24-105mm f/4L IS USM Lens: normal 224674 -> kural 217775 (Fotografium 207999 x 1,047)
 FE-CNN-13059 Canon EOS R100 18-45mm + 75-300mm Lens Kit: normal 44934 -> kural 43973 (Ak Elektronik 41999 x 1,047)
-FE-CNN-13066 Canon EOS R50 Travel Kit: normal 54339 -> kural 48161 (Nova 45999 x 1,047)
+FE-CNN-13066 Canon EOS R50 Travel Kit: normal 49114 -> kural 48161 (Nova 45999 x 1,047)
 FE-CNN-13068 Canon IXUS 285 HS Dijital Fotoğraf Makinesi: normal 27169 -> kural 26383 (Fotografium 25199 x 1,047)
-FE-CNN-13070 Canon EOS R50 RF-S 18-45mm + 75-300mm Lens Kit: normal 64266 -> kural 60725 (Klas 57999 x 1,047)
+FE-CNN-13070 Canon EOS R50 RF-S 18-45mm + 75-300mm Lens Kit: normal 60609 -> kural 60725 (Klas 57999 x 1,047)
 FE-CNN-13074 Canon RF 20-50mm f/4 L IS USM PZ Lens: normal 106589 -> kural 91088 (Ak Elektronik 86999 x 1,047)
 FE-CNN-13076 Canon EOS R6 V Aynasız Fotoğraf Makinesi: normal 136894 -> kural 137156 (Klas 130999 x 1,047)
 FE-CNN-13084 Canon EOS R5 Mark II RF 24-70 2.8 L Lensli Fotoğra: normal 313499 -> kural 314099 (Klas 299999 x 1,047)
@@ -49,8 +49,8 @@ FE-CNN-13157 Canon RF 20mm f/1.4 L VCM Lens: normal 91959 -> kural 88983 (Fotogr
 FE-CNN-13159 Canon RF 16-28mm f/2.8 IS STM Lens: normal 63744 -> kural 60725 (Fotografium 57999 x 1,047)
 FE-CNN-13179 Canon RF 24mm f/1.4 L VCM Lens: normal 76284 -> kural 76430 (Fotografium 72999 x 1,047)
 FE-CNN-13182 Canon RF 50mm f/1.4 L VCM Lens: normal 72626 -> kural 72765 (Fotografium 69499 x 1,047)
-FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): normal 167199 -> kural 166986 (Klas 159490 x 1,047)
-FE-CNN-13191 Canon EOS R50 RF 18-150mm IS STM Lens: normal 62699 -> kural 58631 (Klas 55999 x 1,047)
+FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): normal 166667 -> kural 166986 (Klas 159490 x 1,047)
+FE-CNN-13191 Canon EOS R50 RF 18-150mm IS STM Lens: normal 58519 -> kural 58631 (Klas 55999 x 1,047)
 FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: normal 63221 -> kural 63342 (Klas 60499 x 1,047)
 FE-CNN-13207 Canon EOS R1 Fotoğraf Makinesi (Body): normal 391874 -> kural 386342 (Fotografium 368999 x 1,047)
 FE-CNN-13210 Canon EOS R5 Mark II Body: normal 197505 -> kural 194008 (Nova 185299 x 1,047)
@@ -71,7 +71,7 @@ FE-CNN-13265 Canon PowerShot V10 Vlog Kamera: normal 29781 -> kural 29838 (Klas 
 FE-CNN-13269 Canon RF 100-300mm f/2.8 L IS USM Lens: normal 655214 -> kural 647568 (Ak Elektronik 618499 x 1,047)
 FE-CNN-13275 Canon RF 24-50mm f/4.5-6.3 IS STM Lens: normal 16196 -> kural 16227 (Fotografium 15499 x 1,047)
 FE-CNN-13280 Canon EOS R50 Body: normal 47024 -> kural 47114 (Klas 44999 x 1,047)
-FE-CNN-13283 Canon EOS R50 RF 18-45mm Lens: normal 49636 -> kural 46590 (Klas 44499 x 1,047)
+FE-CNN-13283 Canon EOS R50 RF 18-45mm Lens: normal 46501 -> kural 46590 (Klas 44499 x 1,047)
 FE-CNN-13289 Canon EOS R8 Body: normal 84644 -> kural 83759 (Fotografium 79999 x 1,047)
 FE-CNN-13303 Canon EOS R5 C + RF 24-70mm f/2.8 Lens: normal 219449 -> kural 219869 (Klas 209999 x 1,047)
 FE-CNN-13307 Canon EOS R6 Mark II Body + RF 50mm 1.8 STM Lens: normal 118084 -> kural 118310 (Klas 112999 x 1,047)
@@ -87,10 +87,10 @@ FE-CNN-13339 Canon EOS R10 Body + RF 16mm f/2.8 STM Lens: normal 68969 -> kural 
 FE-CNN-13342 Canon EOS R10 Body + RF 50mm f/1.8 STM Lens: normal 62699 -> kural 62819 (Klas 59999 x 1,047)
 FE-CNN-13355 Canon EOS R7 RF 16mm f/2.8 STM Lens: normal 98124 -> kural 98312 (Klas 93899 x 1,047)
 FE-CNN-13365 Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens: normal 30043 -> kural 30100 (Klas 28749 x 1,047)
-FE-CNN-13368 Canon EOS R10 Body: normal 54339 -> kural 53396 (Klas 50999 x 1,047)
-FE-CNN-13373 Canon EOS R10 18-150mm Lensli Fotoğraf Makinesi: normal 72617 -> kural 72242 (Klas 68999 x 1,047)
+FE-CNN-13368 Canon EOS R10 Body: normal 53294 -> kural 53396 (Klas 50999 x 1,047)
+FE-CNN-13373 Canon EOS R10 18-150mm Lensli Fotoğraf Makinesi: normal 72104 -> kural 72242 (Klas 68999 x 1,047)
 FE-CNN-13377 Canon EOS R7 Body: normal 81500 -> kural 80880 (Fotografium 77249 x 1,047)
-FE-CNN-13380 Canon EOS R7 + RF-S 18-150mm F3.5-6.3 IS STM Lens: normal 102931 -> kural 92658 (Klas 88499 x 1,047)
+FE-CNN-13380 Canon EOS R7 + RF-S 18-150mm F3.5-6.3 IS STM Lens: normal 92481 -> kural 92658 (Klas 88499 x 1,047)
 FE-CNN-13390 Canon EOS R5 C Body: normal 104499 -> kural 104699 (Fotografium 99999 x 1,047)
 FE-CNN-13396 Canon RF 16mm f/2.8 STM Lens: normal 17659 -> kural 17693 (Fotografium 16899 x 1,047)
 FE-CNN-13399 Canon RF 100-400mm f/5.6-8 IS USM Lens: normal 42321 -> kural 41355 (Fotografium 39499 x 1,047)
@@ -107,8 +107,8 @@ FE-CNN-13446 Canon RF 24-105mm f/4-7.1 IS STM Lens: normal 29050 -> kural 29001 
 FE-CNN-13450 Canon EOS R5 Body: normal 160929 -> kural 151322 (Ak Elektronik 144529 x 1,047)
 FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: normal 119129 -> kural 119357 (Klas 113999 x 1,047)
 FE-CNN-13461 Canon RF 15-35mm f/2.8L IS USM Lens: normal 122264 -> kural 114960 (Fotografium 109799 x 1,047)
-FE-CNN-13464 Canon PowerShot G7X Mark III - Silver: normal 75218 -> kural 75278 (Klas 71899 x 1,047)
-FE-CNN-13467 Canon PowerShot G7X Mark III - Black: normal 75214 -> kural 75278 (Klas 71899 x 1,047)
+FE-CNN-13464 Canon PowerShot G7X Mark III - Silver: normal 75134 -> kural 75278 (Klas 71899 x 1,047)
+FE-CNN-13467 Canon PowerShot G7X Mark III - Black: normal 75134 -> kural 75278 (Klas 71899 x 1,047)
 FE-CNN-13470 Canon RF 85mm f/1.2L USM Lens: normal 146299 -> kural 146579 (Fotografium 139999 x 1,047)
 FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: normal 50159 -> kural 50255 (Klas 47999 x 1,047)
 FE-SNY-13050 Sony SEL 50mm f/1.8 OSS Lens (Black): normal 20585 -> kural 20625 (Klas 19699 x 1,047)
@@ -225,15 +225,8 @@ FE-SNY-13472 Sony E PZ 18-105mm f/4 G OSS Lens: normal 33230 -> kural 27744 (Nov
 FE-SNY-13474 Sony E 35mm f/1.8 OSS Lens: normal 28214 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13477 Sony E 55-210mm f/4.5-6.3 OSS Lens (Black): normal 20899 -> kural 19892 (Fotografium 18999 x 1,047)
 
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13102 Canon EOS R6 Mark III + Canon RF 70-200mm f/4L IS : XML 219999 < Klas 265999 -> Klas fiyatı esas alındı
-FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: XML 13499 < Klas 14949 -> Klas fiyatı esas alındı
-FE-CNN-13255 Canon EOS R100 Aynasız Fotoğraf Makinesi (Body): XML 29999 < Klas 31999 -> Klas fiyatı esas alındı
-FE-CNN-13258 Canon EOS R100 RF-S 18-45mm Lensli Aynasız Fotoğra: XML 31999 < Klas 34999 -> Klas fiyatı esas alındı
-FE-CNN-13336 Canon EOS R7 + RF 50mm f/1.8 STM Lens: XML 86899 < Klas 89899 -> Klas fiyatı esas alındı
-FE-CNN-13339 Canon EOS R10 Body + RF 16mm f/2.8 STM Lens: XML 61999 < Klas 65999 -> Klas fiyatı esas alındı
-FE-CNN-13355 Canon EOS R7 RF 16mm f/2.8 STM Lens: XML 91899 < Klas 93899 -> Klas fiyatı esas alındı
-FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: XML 16999 < Klas 17799 -> Klas fiyatı esas alındı
-FE-CNN-13427 Canon RF 70-200mm f/4L IS USM Lens: XML 87499 < Klas 89499 -> Klas fiyatı esas alındı
-FE-CNN-13441 Canon RF 70-200mm f/2.8L IS USM Lens: XML 132999 < Klas 135999 -> Klas fiyatı esas alındı
-FE-SNY-13400 Sony BC-QZ1 Şarj Cihazı (FZ100 Batarya için): XML 6799 < Klas 6899 -> Klas fiyatı esas alındı
+Değişenler:
+FE-DJI-12974 DJI Osmo 360 II Adventure Combo: fiyat 41039 -> 37583, stok 5 -> 5
+FE-CNN-13349 Canon EOS R10 18-45mm Lens + EF-EOS R Adaptör: fiyat 63744 -> 60609, stok 5 -> 5
+FE-CNN-13358 Canon EOS R7 18-150mm Lens + EF-EOS R Adaptör: fiyat 103454 -> 98229, stok 5 -> 5
+FE-CNN-13362 Canon EOS R7 Body + EF-EOS R Adaptör: fiyat 88824 -> 86734, stok 5 -> 5
