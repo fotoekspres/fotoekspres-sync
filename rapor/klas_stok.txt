@@ -1,7 +1,7 @@
-2026-12-06 02:51 UTC
+2026-12-06 12:42 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 4 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 Yeni fiyat kuralı: 303 üründe geçerli, normal fiyattan farklı uygulanan: 218 ürün
 
@@ -224,9 +224,3 @@ FE-SNY-13469 Sony FE 24-70mm f/4 ZA OSS Lens: normal 37619 -> kural 34550 (Nova 
 FE-SNY-13472 Sony E PZ 18-105mm f/4 G OSS Lens: normal 33230 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13474 Sony E 35mm f/1.8 OSS Lens: normal 28214 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13477 Sony E 55-210mm f/4.5-6.3 OSS Lens (Black): normal 20899 -> kural 19892 (Fotografium 18999 x 1,047)
-
-Değişenler:
-FE-DJI-12974 DJI Osmo 360 II Adventure Combo: fiyat 41039 -> 37583, stok 5 -> 5
-FE-CNN-13349 Canon EOS R10 18-45mm Lens + EF-EOS R Adaptör: fiyat 63744 -> 60609, stok 5 -> 5
-FE-CNN-13358 Canon EOS R7 18-150mm Lens + EF-EOS R Adaptör: fiyat 103454 -> 98229, stok 5 -> 5
-FE-CNN-13362 Canon EOS R7 Body + EF-EOS R Adaptör: fiyat 88824 -> 86734, stok 5 -> 5
