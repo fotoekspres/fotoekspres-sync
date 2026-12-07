@@ -1,1 +1,1 @@
-klas_yeni.xml
+rakip_makine.xml
