@@ -1,8 +1,8 @@
-2026-12-07 02:10 UTC
+2026-12-07 02:58 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 39 ürün
-Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Dünden bu yana değişen: 0 ürün
+Klas sitesi: 0 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 Yeni fiyat kuralı: 292 üründe geçerli, normal fiyattan farklı uygulanan: 211 ürün
 
 Yeni fiyat kuralıyla belirlenenler:
@@ -217,44 +217,3 @@ FE-SNY-13469 Sony FE 24-70mm f/4 ZA OSS Lens: normal 37619 -> kural 34550 (Nova 
 FE-SNY-13472 Sony E PZ 18-105mm f/4 G OSS Lens: normal 33230 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13474 Sony E 35mm f/1.8 OSS Lens: normal 28214 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13477 Sony E 55-210mm f/4.5-6.3 OSS Lens (Black): normal 20899 -> kural 19892 (Fotografium 18999 x 1,047)
-
-Değişenler:
-FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: fiyat 68054 -> 70148, stok 5 -> 5
-FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: fiyat 15652 -> 15683, stok 5 -> 5
-FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): fiyat 166986 -> 166995, stok 5 -> 5
-FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: fiyat 63342 -> 65845, stok 5 -> 5
-FE-CNN-13275 Canon RF 24-50mm f/4.5-6.3 IS STM Lens: fiyat 16227 -> 16196, stok 5 -> 5
-FE-CNN-13333 Canon RF 24mm f/1.8 Macro IS STM Lens: fiyat 32770 -> 34236, stok 5 -> 5
-FE-CNN-13365 Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens: fiyat 30100 -> 32456, stok 5 -> 5
-FE-CNN-13434 Canon RF 85mm f/2 Macro IS STM Lens: fiyat 32979 -> 34539, stok 5 -> 5
-FE-CNN-13437 Canon RF 85mm f/1.2L USM DS Lens (Defocus Smoothin: fiyat 198929 -> 202071, stok 5 -> 5
-FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: fiyat 119357 -> 120299, stok 5 -> 5
-FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: fiyat 50255 -> 51291, stok 5 -> 5
-FE-SNY-13050 Sony SEL 50mm f/1.8 OSS Lens (Black): fiyat 20625 -> 20585, stok 5 -> 5
-FE-SNY-13060 Sony FE 8-14mm F3.5 Fisheye G Lens: fiyat 98626 -> 99464, stok 5 -> 5
-FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: fiyat 80464 -> 92135, stok 5 -> 5
-FE-SNY-13126 Sony FE 50-150mm f/2 GM Lens: fiyat 206804 -> 243322, stok 5 -> 5
-FE-SNY-13135 Sony FE 16mm f/1.8 G Lens (Sony E): fiyat 51302 -> 52349, stok 5 -> 5
-FE-SNY-13137 Sony FE 400-800mm f/6.3-8 G OSS Lens (Sony E): fiyat 162284 -> 170334, stok 5 -> 5
-FE-SNY-13169 Sony FE 16-25mm f/2.8 G Lens: fiyat 67216 -> 68787, stok 5 -> 5
-FE-SNY-13177 Sony FE 300mm f/2.8 GM OSS Lens: fiyat 417753 -> 445475, stok 5 -> 5
-FE-SNY-13215 Sony FE 70-200mm f/4 Macro G OSS II Lens: fiyat 101558 -> 106008, stok 5 -> 5
-FE-SNY-13240 Sony FE 20-70mm f/4 G Lens: fiyat 70253 -> 74692, stok 5 -> 5
-FE-SNY-13271 Sony E 10-20mm f/4 PZ G Lens: fiyat 42926 -> 43387, stok 5 -> 5
-FE-SNY-13274 Sony 15mm f/1.4 G Lens: fiyat 34550 -> 34484, stok 5 -> 5
-FE-SNY-13290 Sony FE 70-200mm f/2.8 GM OSS II Lens: fiyat 125639 -> 130874, stok 5 -> 5
-FE-SNY-13314 Sony FE 35mm f/1.4 GM Lens: fiyat 67007 -> 67133, stok 5 -> 5
-FE-SNY-13357 Sony FE 35mm f/1.8 Lens: fiyat 37691 -> 40099, stok 5 -> 5
-FE-SNY-13369 Sony E 16-55mm f/2.8 G Lens: fiyat 39261 -> 39186, stok 5 -> 5
-FE-SNY-13378 Sony FE 135mm f/1.8 GM Lens: fiyat 103652 -> 107735, stok 5 -> 5
-FE-SNY-13391 Sony FE 24mm f/1.4 GM Lens: fiyat 68996 -> 70148, stok 5 -> 5
-FE-SNY-13408 Sony FE 85mm f/1.8 Lens: fiyat 25546 -> 25497, stok 5 -> 5
-FE-SNY-13412 Sony FE 24-105mm f/4 G OSS Lens: fiyat 65960 -> 70148, stok 5 -> 5
-FE-SNY-13415 Sony FE 100-400mm f/4.5-5.6 GM OSS Lens: fiyat 150348 -> 153908, stok 5 -> 5
-FE-SNY-13420 Sony FE 12-24mm f/4 G Lens: fiyat 87582 -> 88994, stok 5 -> 5
-FE-SNY-13432 Sony FE 50mm F/1.8 Full Frame Lens: fiyat 12134 -> 12111, stok 5 -> 5
-FE-SNY-13435 Sony FE 70-300mm f/4.5-5.6 G OSS Lens: fiyat 60673 -> 64789, stok 5 -> 5
-FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: fiyat 84282 -> 85738, stok 5 -> 5
-FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: fiyat 76849 -> 77927, stok 5 -> 5
-FE-SNY-13454 Sony FE 28mm f/2 Lens: fiyat 27849 -> 27796, stok 5 -> 5
-FE-SNY-13459 Sony FE 90mm f/2.8 Macro G OSS Lens: fiyat 50246 -> 51825, stok 5 -> 5
