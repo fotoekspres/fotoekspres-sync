@@ -90,7 +90,7 @@ def ideasoft_liste(url):
         yeni = 0
         for p in parcalar:
             m = re.search(r'showcase-title.*?<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', p, re.S)
-            sirali = [dosya_adi(x) for x in re.findall(r"/shop/\w+/\d+/(myassets/products/\d+/[^\"'\s)]+)", p)]
+            sirali = [dosya_adi(x) for x in re.findall(r"/(?:shop|idea)/\w+/\d+/(myassets/products/\d+/[^\"'\s)]+)", p)]
             dosyalar = set(sirali)
             if not m or not dosyalar:
                 continue
