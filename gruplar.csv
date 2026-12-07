@@ -15,3 +15,6 @@ EKİNCİ,https://xml1.xmlbankasi.com/p1/ekincifotograf/image/data/xml/ekincimark
 KAMER,https://www.kamerithalat.com/outputxml/index.php?xml_service_id=36,xml,0,2.5,
 HOBİFOTO INSTAX,"https://www.hobifoto.com/wp-json/wc/store/v1/products?category=69,1932",woo,0,18,
 KLAS KART,https://www.klasfoto.com.tr/kategori/hafiza-kartlari?stoktakiler=1,ideasoft,0,5,
+KLAS CANON,https://www.klasfoto.com.tr/marka/canon?stoktakiler=1,ideasoft,1000,4.5,
+KLAS SONY,https://www.klasfoto.com.tr/marka/sony?stoktakiler=1,ideasoft,1000,4.5,
+KLAS DJI,https://www.klasfoto.com.tr/marka/dji?stoktakiler=1,ideasoft,1000,8,
