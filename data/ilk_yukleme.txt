@@ -1,1 +1,1 @@
-rakip_kart.xml
+klas_yeni.xml
