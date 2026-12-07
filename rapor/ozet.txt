@@ -1,10 +1,10 @@
-2026-12-06 20:42 UTC
+2026-12-07 02:22 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 139, eşleşen 136, değişen 65, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483
-FOTOKOLİK TELESİN: kaynakta 296 ürün, bizde 225, eşleşen 225, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-TLS-13639, FE-TLS-13643, FE-TLS-13678, FE-TLS-13696, FE-TLS-13704, FE-TLS-13707, FE-TLS-13722, FE-TLS-13729, FE-TLS-13733, FE-TLS-13788, FE-TLS-13799, FE-TLS-13813, FE-TLS-13818, FE-TLS-13842, FE-TLS-13845
+FOTOKOLİK TELESİN: kaynakta 296 ürün, bizde 225, eşleşen 225, değişen 1, stoğu sıfırlanan 1
+  stokta olmayan/bulunamayan: FE-TLS-13639, FE-TLS-13643, FE-TLS-13678, FE-TLS-13696, FE-TLS-13704, FE-TLS-13707, FE-TLS-13722, FE-TLS-13729, FE-TLS-13733, FE-TLS-13788, FE-TLS-13799, FE-TLS-13813, FE-TLS-13818, FE-TLS-13822, FE-TLS-13842, FE-TLS-13845
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13908, FE-RDE-13934
 FOTOGRAFIUM SARAMONİC: kaynakta 42 ürün, bizde 35, eşleşen 34, değişen 0, stoğu sıfırlanan 0
@@ -26,6 +26,6 @@ KAMER: kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıf�
   stokta olmayan/bulunamayan: FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15908, FE-KTA-15993, FE-KTA-16006
 HOBİFOTO INSTAX: kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
-KLAS KART: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (127 ürün)
-RAKİBE GÖRE FİYAT: 205 ürün, değişen 0
-YENİ FİYAT KURALI (Nikon): 71 üründe geçerli, normal fiyattan farklı uygulanan 65
+KLAS KART: kaynakta 132 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0
+RAKİBE GÖRE FİYAT: 205 ürün, değişen 83
+YENİ FİYAT KURALI (Nikon): 63 üründe geçerli, normal fiyattan farklı uygulanan 46

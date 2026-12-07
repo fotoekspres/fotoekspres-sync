@@ -1,12 +1,12 @@
-2026-12-06 21:03 UTC
+2026-12-07 02:10 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 405 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
-Yeni fiyat kuralı: 303 üründe geçerli, normal fiyattan farklı uygulanan: 218 ürün
+Dünden bu yana değişen: 39 ürün
+Klas sitesi: 974 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Yeni fiyat kuralı: 292 üründe geçerli, normal fiyattan farklı uygulanan: 211 ürün
 
 Yeni fiyat kuralıyla belirlenenler:
-FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: normal 67924 -> kural 68054 (Klas 64999 x 1,047)
+FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: normal 67924 -> kural 70148 (Fotografium 66999 x 1,047)
 FE-CNN-13049 Canon EOS R5 Body + RF 24-105mm f/4-7.1 STM Lens: normal 188099 -> kural 188459 (Klas 179999 x 1,047)
 FE-CNN-13051 Canon RF 100mm f/2.8L Macro IS USM Lens: normal 73149 -> kural 69604 (Fotografium 66479 x 1,047)
 FE-CNN-13053 Canon EOS R3 Body: normal 309319 -> kural 291327 (Fotografium 278249 x 1,047)
@@ -42,16 +42,16 @@ FE-CNN-13131 Canon EOS C50 Body + RF 85mm f/1.4 L VCM Lens: normal 266474 -> kur
 FE-CNN-13133 Canon EOS C50 Body + RF 24-105mm F4L IS USM Lens: normal 229899 -> kural 230339 (Klas 219999 x 1,047)
 FE-CNN-13136 Canon RF 85mm f/1.4 L VCM Lens: normal 80986 -> kural 81141 (Fotografium 77499 x 1,047)
 FE-CNN-13138 Canon EOS C50 Aynasız Sinema Kamera ( 512GB Kart H: normal 164064 -> kural 164378 (Klas 156999 x 1,047)
-FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: normal 15622 -> kural 15652 (Klas 14949 x 1,047)
+FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: normal 15622 -> kural 15683 (Fotografium 14979 x 1,047)
 FE-CNN-13148 Canon PowerShot V1 Fotoğraf Makinesi: normal 61654 -> kural 61720 (Fotografium 58949 x 1,047)
 FE-CNN-13155 Canon RF-S 14-30mm f/4-6.3 IS STM PZ Lens: normal 20899 -> kural 20939 (Fotografium 19999 x 1,047)
 FE-CNN-13157 Canon RF 20mm f/1.4 L VCM Lens: normal 91959 -> kural 88983 (Fotografium 84989 x 1,047)
 FE-CNN-13159 Canon RF 16-28mm f/2.8 IS STM Lens: normal 63744 -> kural 60725 (Fotografium 57999 x 1,047)
 FE-CNN-13179 Canon RF 24mm f/1.4 L VCM Lens: normal 76284 -> kural 76430 (Fotografium 72999 x 1,047)
 FE-CNN-13182 Canon RF 50mm f/1.4 L VCM Lens: normal 72626 -> kural 72765 (Fotografium 69499 x 1,047)
-FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): normal 166667 -> kural 166986 (Klas 159490 x 1,047)
+FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): normal 166667 -> kural 166995 (Fotografium 159499 x 1,047)
 FE-CNN-13191 Canon EOS R50 RF 18-150mm IS STM Lens: normal 58519 -> kural 58631 (Klas 55999 x 1,047)
-FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: normal 63221 -> kural 63342 (Klas 60499 x 1,047)
+FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: normal 63221 -> kural 65845 (Nova 62889 x 1,047)
 FE-CNN-13207 Canon EOS R1 Fotoğraf Makinesi (Body): normal 391874 -> kural 386342 (Fotografium 368999 x 1,047)
 FE-CNN-13210 Canon EOS R5 Mark II Body: normal 197505 -> kural 194008 (Nova 185299 x 1,047)
 FE-CNN-13213 Canon EOS R5 Mark II 24-105mm f/4L IS USM Lens: normal 267519 -> kural 263843 (Fotografium 251999 x 1,047)
@@ -69,7 +69,6 @@ FE-CNN-13258 Canon EOS R100 RF-S 18-45mm Lensli Aynasız Fotoğra: normal 36574 
 FE-CNN-13262 Canon EOS R50 Content Creator Kit: normal 56429 -> kural 48161 (Nova 45999 x 1,047)
 FE-CNN-13265 Canon PowerShot V10 Vlog Kamera: normal 29781 -> kural 29838 (Klas 28499 x 1,047)
 FE-CNN-13269 Canon RF 100-300mm f/2.8 L IS USM Lens: normal 655214 -> kural 647568 (Ak Elektronik 618499 x 1,047)
-FE-CNN-13275 Canon RF 24-50mm f/4.5-6.3 IS STM Lens: normal 16196 -> kural 16227 (Fotografium 15499 x 1,047)
 FE-CNN-13280 Canon EOS R50 Body: normal 47024 -> kural 47114 (Klas 44999 x 1,047)
 FE-CNN-13283 Canon EOS R50 RF 18-45mm Lens: normal 46501 -> kural 46590 (Klas 44499 x 1,047)
 FE-CNN-13289 Canon EOS R8 Body: normal 84644 -> kural 83759 (Fotografium 79999 x 1,047)
@@ -81,12 +80,12 @@ FE-CNN-13318 Canon EOS R6 Mark II RF 24-105mm f/4 L IS USM Lens: normal 175559 -
 FE-CNN-13322 Canon EOS R6 Mark II + 24-105mm f/4-7.1 IS STM Len: normal 135849 -> kural 136109 (Klas 129999 x 1,047)
 FE-CNN-13325 Canon EOS R6 Mark II Body: normal 106589 -> kural 106793 (Klas 101999 x 1,047)
 FE-CNN-13330 Canon RF 15-30mm f/4.5-6.3 IS STM Lens: normal 34066 -> kural 31409 (Nova 29999 x 1,047)
-FE-CNN-13333 Canon RF 24mm f/1.8 Macro IS STM Lens: normal 32707 -> kural 32770 (Klas 31299 x 1,047)
+FE-CNN-13333 Canon RF 24mm f/1.8 Macro IS STM Lens: normal 32707 -> kural 34236 (Fotografium 32699 x 1,047)
 FE-CNN-13336 Canon EOS R7 + RF 50mm f/1.8 STM Lens: normal 93944 -> kural 94124 (Klas 89899 x 1,047)
 FE-CNN-13339 Canon EOS R10 Body + RF 16mm f/2.8 STM Lens: normal 68969 -> kural 69101 (Klas 65999 x 1,047)
 FE-CNN-13342 Canon EOS R10 Body + RF 50mm f/1.8 STM Lens: normal 62699 -> kural 62819 (Klas 59999 x 1,047)
 FE-CNN-13355 Canon EOS R7 RF 16mm f/2.8 STM Lens: normal 98124 -> kural 98312 (Klas 93899 x 1,047)
-FE-CNN-13365 Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens: normal 30043 -> kural 30100 (Klas 28749 x 1,047)
+FE-CNN-13365 Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens: normal 30043 -> kural 32456 (Fotografium 30999 x 1,047)
 FE-CNN-13368 Canon EOS R10 Body: normal 53294 -> kural 53396 (Klas 50999 x 1,047)
 FE-CNN-13373 Canon EOS R10 18-150mm Lensli Fotoğraf Makinesi: normal 72104 -> kural 72242 (Klas 68999 x 1,047)
 FE-CNN-13377 Canon EOS R7 Body: normal 81500 -> kural 80880 (Fotografium 77249 x 1,047)
@@ -98,28 +97,27 @@ FE-CNN-13409 Canon RF 14-35mm f/4L IS USM Lens: normal 82031 -> kural 82188 (Fot
 FE-CNN-13411 Canon RF 400mm f/2.8L IS USM Lens: normal 699105 -> kural 696255 (Ak Elektronik 665000 x 1,047)
 FE-CNN-13414 Canon PowerShot G7X Mark III Vlogger Kit: normal 85689 -> kural 85853 (Klas 81999 x 1,047)
 FE-CNN-13424 Canon RF 600mm f/11 IS STM Lens: normal 55384 -> kural 52349 (Fotografium 49999 x 1,047)
-FE-CNN-13427 Canon RF 70-200mm f/4L IS USM Lens: normal 93526 -> kural 93705 (Klas 89499 x 1,047)
+FE-CNN-13427 Canon RF 70-200mm f/4L IS USM Lens: normal 93526 -> kural 93705 (Nova 89499 x 1,047)
 FE-CNN-13430 Canon RF 50mm f/1.8 STM Lens: normal 13584 -> kural 12929 (Fotografium 12349 x 1,047)
-FE-CNN-13434 Canon RF 85mm f/2 Macro IS STM Lens: normal 32916 -> kural 32979 (Klas 31499 x 1,047)
-FE-CNN-13437 Canon RF 85mm f/1.2L USM DS Lens (Defocus Smoothin: normal 198549 -> kural 198929 (Klas 189999 x 1,047)
+FE-CNN-13434 Canon RF 85mm f/2 Macro IS STM Lens: normal 32916 -> kural 34539 (Fotografium 32989 x 1,047)
+FE-CNN-13437 Canon RF 85mm f/1.2L USM DS Lens (Defocus Smoothin: normal 198549 -> kural 202071 (Nova 193000 x 1,047)
 FE-CNN-13441 Canon RF 70-200mm f/2.8L IS USM Lens: normal 142119 -> kural 139250 (Fotografium 132999 x 1,047)
 FE-CNN-13446 Canon RF 24-105mm f/4-7.1 IS STM Lens: normal 29050 -> kural 29001 (Nova 27699 x 1,047)
 FE-CNN-13450 Canon EOS R5 Body: normal 160929 -> kural 151322 (Ak Elektronik 144529 x 1,047)
-FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: normal 119129 -> kural 119357 (Klas 113999 x 1,047)
+FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: normal 119129 -> kural 120299 (Nova 114899 x 1,047)
 FE-CNN-13461 Canon RF 15-35mm f/2.8L IS USM Lens: normal 122264 -> kural 114960 (Fotografium 109799 x 1,047)
 FE-CNN-13464 Canon PowerShot G7X Mark III - Silver: normal 75134 -> kural 75278 (Klas 71899 x 1,047)
 FE-CNN-13467 Canon PowerShot G7X Mark III - Black: normal 75134 -> kural 75278 (Klas 71899 x 1,047)
 FE-CNN-13470 Canon RF 85mm f/1.2L USM Lens: normal 146299 -> kural 146579 (Fotografium 139999 x 1,047)
-FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: normal 50159 -> kural 50255 (Klas 47999 x 1,047)
-FE-SNY-13050 Sony SEL 50mm f/1.8 OSS Lens (Black): normal 20585 -> kural 20625 (Klas 19699 x 1,047)
+FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: normal 50159 -> kural 51291 (Fotografium 48989 x 1,047)
 FE-SNY-13052 Sony FE 24mm f/2.8 G Lens: normal 42426 -> kural 38738 (Fotografium 36999 x 1,047)
 FE-SNY-13056 Sony FE 50mm f/2.5 G Lens: normal 39291 -> kural 38214 (Nova 36499 x 1,047)
-FE-SNY-13060 Sony FE 8-14mm F3.5 Fisheye G Lens: normal 98438 -> kural 98626 (Klas 94199 x 1,047)
+FE-SNY-13060 Sony FE 8-14mm F3.5 Fisheye G Lens: normal 98438 -> kural 99464 (Fotografium 94999 x 1,047)
 FE-SNY-13062 Sony FE 600mm f/6.3 GM OSS Lens: normal 249754 -> kural 232535 (Nova 222096 x 1,047)
 FE-SNY-13063 Sony FE 400mm F4.5 GM OSS Lens: normal 160929 -> kural 159751 (Fotografium 152580 x 1,047)
 FE-SNY-13065 Sony FE 100-400mm f/5.6-8 OSS Lens: normal 53085 -> kural 52271 (Fotografium 49925 x 1,047)
 FE-SNY-13071 Sony RX10 V Dijital Kamera: normal 149329 -> kural 149615 (Klas 142899 x 1,047)
-FE-SNY-13073 Sony FE 100-400mm f/4.5 GM OSS Lens: normal 271072 -> kural 271591 (Klas 259399 x 1,047)
+FE-SNY-13073 Sony FE 100-400mm f/4.5 GM OSS Lens: normal 271072 -> kural 271591 (Nova 259399 x 1,047)
 FE-SNY-13075 Sony a7R VI Aynasız Fotoğraf Makinesi: normal 233034 -> kural 233480 (Ak Elektronik 222999 x 1,047)
 FE-SNY-13081 Sony A7 V Body + Sony FE 24-70mm f/2.8 GM II Lens: normal 223629 -> kural 219869 (Fotografium 209999 x 1,047)
 FE-SNY-13083 Sony A7 V Body + Sigma 24-70mm f/2.8 DG DN II Art : normal 191443 -> kural 191809 (Klas 183199 x 1,047)
@@ -127,13 +125,14 @@ FE-SNY-13087 Sony a7 V 28-70mm OSS II Lensli Kit: normal 153196 -> kural 153489 
 FE-SNY-13090 Sony A7 V Body Full Frame Fotoğraf Makinesi (Body): normal 131555 -> kural 131807 (Ak Elektronik 125890 x 1,047)
 FE-SNY-13091 Sony A7 IV Body + Tamron 28-75mm F/2.8 DI III VXD : normal 132714 -> kural 132968 (Fotografium 126999 x 1,047)
 FE-SNY-13104 Sony A6700 LB Ultimate Creator Kit: normal 94049 -> kural 94229 (Klas 89999 x 1,047)
+FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: normal 80464 -> kural 92135 (Ak Elektronik 87999 x 1,047)
 FE-SNY-13115 Sony RX1R III Dijital Fotoğraf Makinesi: normal 261249 -> kural 261749 (Klas 249999 x 1,047)
 FE-SNY-13117 Sony FX3A Body Sinema Kamerası: normal 182456 -> kural 186993 (Ak Elektronik 178599 x 1,047)
+FE-SNY-13126 Sony FE 50-150mm f/2 GM Lens: normal 206804 -> kural 243322 (Ak Elektronik 232399 x 1,047)
 FE-SNY-13128 Sony A7R V Body + Sony FE 50mm F1.2 GM Lens: normal 263339 -> kural 263843 (Klas 251999 x 1,047)
 FE-SNY-13130 Sony A7CR Body + Sony FE 24-50mm f/2.8 G Lens (Sil: normal 211089 -> kural 211493 (Klas 201999 x 1,047)
 FE-SNY-13132 Sony A7CR Body + Sony FE 24-50mm f/2.8 G Lens (Bla: normal 211089 -> kural 211493 (Klas 201999 x 1,047)
-FE-SNY-13135 Sony FE 16mm f/1.8 G Lens (Sony E): normal 51204 -> kural 51302 (Klas 48999 x 1,047)
-FE-SNY-13137 Sony FE 400-800mm f/6.3-8 G OSS Lens (Sony E): normal 170334 -> kural 162284 (Nova 154999 x 1,047)
+FE-SNY-13135 Sony FE 16mm f/1.8 G Lens (Sony E): normal 51204 -> kural 52349 (Nova 49999 x 1,047)
 FE-SNY-13141 Sony FX30 Body + Sigma 18-50mm f/2.8 Lens: normal 111709 -> kural 116216 (Fotografium 110999 x 1,047)
 FE-SNY-13150 Sony FE 28-70mm F2 GM Lens: normal 180784 -> kural 179036 (Nova 170999 x 1,047)
 FE-SNY-13152 Sony Alpha A1 II Body: normal 385604 -> kural 379013 (Fotografium 361999 x 1,047)
@@ -142,9 +141,9 @@ FE-SNY-13158 Sony FE 85mm f/1.4 GM II Lens: normal 96139 -> kural 91957 (Ak Elek
 FE-SNY-13160 Sony A7 IV Body + Sigma 24-70mm f/2.8 DG DN II Art: normal 151524 -> kural 151814 (Klas 144999 x 1,047)
 FE-SNY-13163 Sony ZV-E10 II Body Fotoğraf Makinesi (Siyah): normal 52144 -> kural 52244 (Klas 49899 x 1,047)
 FE-SNY-13166 Sony ZV-E10 II 16-50mm Lensli Fotoğraf Makinesi (S: normal 54172 -> kural 54275 (Fotografium 51839 x 1,047)
-FE-SNY-13169 Sony FE 16-25mm f/2.8 G Lens: normal 67088 -> kural 67216 (Klas 64199 x 1,047)
+FE-SNY-13169 Sony FE 16-25mm f/2.8 G Lens: normal 67088 -> kural 68787 (Ak Elektronik 65699 x 1,047)
 FE-SNY-13172 Sony FE 24-50mm f/2,8 G Lens: normal 61654 -> kural 60725 (Nova 57999 x 1,047)
-FE-SNY-13177 Sony FE 300mm f/2.8 GM OSS Lens: normal 416955 -> kural 417753 (Klas 399000 x 1,047)
+FE-SNY-13177 Sony FE 300mm f/2.8 GM OSS Lens: normal 416955 -> kural 445475 (Fotografium 425478 x 1,047)
 FE-SNY-13190 Sony A7 IV Body + Sony 24-70mm f/2.8 GM Lens: normal 179739 -> kural 180083 (Klas 171999 x 1,047)
 FE-SNY-13193 Sony A7C II Body (Silver): normal 113590 -> kural 105746 (Nova 100999 x 1,047)
 FE-SNY-13197 Sony A7C II Body (Black): normal 117666 -> kural 105746 (Nova 100999 x 1,047)
@@ -152,27 +151,26 @@ FE-SNY-13199 Sony A7C II 28-60mm Lensli Kit (Black): normal 129579 -> kural 1251
 FE-SNY-13203 Sony A7CR Body (Black): normal 166154 -> kural 166472 (Klas 158999 x 1,047)
 FE-SNY-13206 Sony A7CR Body (Silver): normal 166154 -> kural 166472 (Klas 158999 x 1,047)
 FE-SNY-13209 Sony FE 16-35mm f/2.8 GM II Lens: normal 96139 -> kural 96323 (Fotografium 91999 x 1,047)
-FE-SNY-13215 Sony FE 70-200mm f/4 Macro G OSS II Lens: normal 101364 -> kural 101558 (Klas 96999 x 1,047)
+FE-SNY-13215 Sony FE 70-200mm f/4 Macro G OSS II Lens: normal 101364 -> kural 106008 (Ak Elektronik 101249 x 1,047)
 FE-SNY-13218 Sony A6700 Body: normal 76284 -> kural 76430 (Klas 72999 x 1,047)
 FE-SNY-13220 Sony A6700 16-50mm Lens: normal 79419 -> kural 78513 (Fotografium 74989 x 1,047)
 FE-SNY-13223 Sony A6700 18-135mm Lensli Aynasız Fotoğraf Makine: normal 108679 -> kural 108887 (Klas 103999 x 1,047)
 FE-SNY-13225 Sony ZV-1 II Dijital Fotoğraf Makinesi: normal 55384 -> kural 50402 (Ak Elektronik 48139 x 1,047)
 FE-SNY-13230 Sony ZV-E1 Body: normal 130624 -> kural 130874 (Klas 124999 x 1,047)
 FE-SNY-13234 Sony ZV-E1 28-60mm Lensli Kit: normal 149016 -> kural 149301 (Klas 142599 x 1,047)
-FE-SNY-13240 Sony FE 20-70mm f/4 G Lens: normal 70118 -> kural 70253 (Klas 67099 x 1,047)
+FE-SNY-13240 Sony FE 20-70mm f/4 G Lens: normal 70118 -> kural 74692 (Ak Elektronik 71339 x 1,047)
 FE-SNY-13247 Sony A7R V Body + 24mm f/1.4 GM Lens: normal 226764 -> kural 227198 (Klas 216999 x 1,047)
 FE-SNY-13250 Sony A7R V Body + 16-35mm F/2.8 GM Lens: normal 258114 -> kural 258608 (Klas 246999 x 1,047)
 FE-SNY-13253 Sony A7R V Body + 24-70mm F/2.8 GM II Lens: normal 243484 -> kural 243950 (Klas 232999 x 1,047)
 FE-SNY-13257 Sony A7R V Body + 70-200mm f/2.8 GM OSS II Lens: normal 270654 -> kural 271172 (Klas 258999 x 1,047)
 FE-SNY-13260 Sony A7R V Body + SEL 100-400mm GM Lens: normal 296779 -> kural 297347 (Klas 283999 x 1,047)
 FE-SNY-13266 Sony FX30 Dijital Sinema Kamerası: normal 82502 -> kural 82921 (Fotografium 79199 x 1,047)
-FE-SNY-13271 Sony E 10-20mm f/4 PZ G Lens: normal 42844 -> kural 42926 (Klas 40999 x 1,047)
-FE-SNY-13274 Sony 15mm f/1.4 G Lens: normal 34484 -> kural 34550 (Klas 32999 x 1,047)
+FE-SNY-13271 Sony E 10-20mm f/4 PZ G Lens: normal 42844 -> kural 43387 (Ak Elektronik 41439 x 1,047)
 FE-SNY-13278 Sony E 11mm f/1.8 Lens: normal 31872 -> kural 30467 (Ak Elektronik 29099 x 1,047)
 FE-SNY-13281 Sony FE 24-70mm f/2.8 GM II Lens: normal 93004 -> kural 88994 (Nova 84999 x 1,047)
 FE-SNY-13284 Sony FE PZ 16-35mm f/4 G Lens: normal 77329 -> kural 64389 (Nova 61499 x 1,047)
 FE-SNY-13287 Sony A7 IV 28-70mm Lensli Fotoğraf Makinesi: normal 104394 -> kural 104594 (Klas 99899 x 1,047)
-FE-SNY-13290 Sony FE 70-200mm f/2.8 GM OSS II Lens: normal 125399 -> kural 125639 (Klas 119999 x 1,047)
+FE-SNY-13290 Sony FE 70-200mm f/2.8 GM OSS II Lens: normal 125399 -> kural 130874 (Fotografium 124999 x 1,047)
 FE-SNY-13294 Sony ZV-E10 Body + Sigma 30mm f/1.4 DC DN Contempo: normal 48487 -> kural 48580 (Klas 46399 x 1,047)
 FE-SNY-13296 Sony ZV-E10 Body: normal 28214 -> kural 28268 (Klas 26999 x 1,047)
 FE-SNY-13301 Sony ZV-E10 16-50mm Lensli Kit: normal 32916 -> kural 32979 (Klas 31499 x 1,047)
@@ -180,7 +178,7 @@ FE-SNY-13304 Sony FE 14mm f/1.8 GM Lens: normal 78165 -> kural 75383 (Nova 71999
 FE-SNY-13305 Sony FE 40mm f/2.5 G Lens: normal 45456 -> kural 42141 (Nova 40249 x 1,047)
 FE-SNY-13308 Sony FE 50mm f/1.2 GM Lens: normal 100110 -> kural 99359 (Fotografium 94899 x 1,047)
 FE-SNY-13311 Sony Alpha A1 Fotoğraf Makinesi (Body): normal 267519 -> kural 264603 (Ak Elektronik 252725 x 1,047)
-FE-SNY-13314 Sony FE 35mm f/1.4 GM Lens: normal 66879 -> kural 67007 (Klas 63999 x 1,047)
+FE-SNY-13314 Sony FE 35mm f/1.4 GM Lens: normal 66879 -> kural 67133 (Ak Elektronik 64119 x 1,047)
 FE-SNY-13316 Sony A7S III 35mm f/1.8 Lens: normal 184546 -> kural 184899 (Klas 176599 x 1,047)
 FE-SNY-13319 Sony A7S III 24mm f/1.4 GM Lens: normal 213910 -> kural 214320 (Klas 204699 x 1,047)
 FE-SNY-13321 Sony A7S III 24-70mm f/2.8 GM Lens: normal 237005 -> kural 237459 (Klas 226799 x 1,047)
@@ -192,35 +190,71 @@ FE-SNY-13341 Sony A7C 28-60mm Lens (Silver): normal 80046 -> kural 80199 (Klas 7
 FE-SNY-13344 Sony A7S III (Body): normal 172424 -> kural 169089 (Nova 161499 x 1,047)
 FE-SNY-13350 Sony FE 20mm f/1.8 G Lens: normal 55375 -> kural 54443 (Fotografium 51999 x 1,047)
 FE-SNY-13354 Sony A6400 16-50mm Lensli Vlogger Set: normal 57787 -> kural 57898 (Klas 55299 x 1,047)
-FE-SNY-13357 Sony FE 35mm f/1.8 Lens: normal 37619 -> kural 37691 (Klas 35999 x 1,047)
+FE-SNY-13357 Sony FE 35mm f/1.8 Lens: normal 37619 -> kural 40099 (Nova 38299 x 1,047)
 FE-SNY-13360 Sony A6400 Body + Sigma 16mm DC DN F1.4 Lens: normal 63326 -> kural 63447 (Klas 60599 x 1,047)
 FE-SNY-13363 Sony A6400 Body + Sigma 30mm DC DN F1.4 Lens: normal 57474 -> kural 57584 (Klas 54999 x 1,047)
 FE-SNY-13366 Sony E 70-350mm f/4.5-6.3 G OSS Lens: normal 49114 -> kural 48161 (Nova 45999 x 1,047)
-FE-SNY-13369 Sony E 16-55mm f/2.8 G Lens: normal 39186 -> kural 39261 (Klas 37499 x 1,047)
 FE-SNY-13372 Sony FE 600mm f/4 GM OSS Lens: normal 867375 -> kural 869009 (Nova 829999 x 1,047)
 FE-SNY-13375 Sony FE 200-600mm f/5.6-6.3 G OSS Lens: normal 126444 -> kural 116844 (Ak Elektronik 111599 x 1,047)
-FE-SNY-13378 Sony FE 135mm f/1.8 GM Lens: normal 103454 -> kural 103652 (Klas 98999 x 1,047)
+FE-SNY-13378 Sony FE 135mm f/1.8 GM Lens: normal 103454 -> kural 107735 (Fotografium 102899 x 1,047)
 FE-SNY-13381 Sony a6400 18-135mm Lensli Fotoğraf Makinesi: normal 60609 -> kural 60725 (Klas 57999 x 1,047)
 FE-SNY-13384 Sony A6400 16-50mm Lensli Fotoğraf Makinesi: normal 49093 -> kural 49187 (Klas 46979 x 1,047)
 FE-SNY-13387 Sony A6400 Body: normal 43262 -> kural 43345 (Klas 41399 x 1,047)
-FE-SNY-13391 Sony FE 24mm f/1.4 GM Lens: normal 68864 -> kural 68996 (Klas 65899 x 1,047)
+FE-SNY-13391 Sony FE 24mm f/1.4 GM Lens: normal 68864 -> kural 70148 (Ak Elektronik 66999 x 1,047)
 FE-SNY-13403 Sony A7 III 28-70mm OSS Lensli Kit: normal 82554 -> kural 86900 (Fotografium 82999 x 1,047)
 FE-SNY-13405 Sony A7 III Body: normal 72626 -> kural 78524 (Fotografium 74999 x 1,047)
-FE-SNY-13408 Sony FE 85mm f/1.8 Lens: normal 25497 -> kural 25546 (Klas 24399 x 1,047)
-FE-SNY-13412 Sony FE 24-105mm f/4 G OSS Lens: normal 65834 -> kural 65960 (Klas 62999 x 1,047)
-FE-SNY-13415 Sony FE 100-400mm f/4.5-5.6 GM OSS Lens: normal 150061 -> kural 150348 (Klas 143599 x 1,047)
+FE-SNY-13412 Sony FE 24-105mm f/4 G OSS Lens: normal 65834 -> kural 70148 (Fotografium 66999 x 1,047)
+FE-SNY-13415 Sony FE 100-400mm f/4.5-5.6 GM OSS Lens: normal 150061 -> kural 153908 (Fotografium 146999 x 1,047)
 FE-SNY-13418 Sony FE 16-35mm f/2.8 GM Lens: normal 89764 -> kural 89936 (Fotografium 85899 x 1,047)
-FE-SNY-13420 Sony FE 12-24mm f/4 G Lens: normal 87414 -> kural 87582 (Klas 83650 x 1,047)
-FE-SNY-13432 Sony FE 50mm F/1.8 Full Frame Lens: normal 12111 -> kural 12134 (Klas 11589 x 1,047)
-FE-SNY-13435 Sony FE 70-300mm f/4.5-5.6 G OSS Lens: normal 64789 -> kural 60673 (Ak Elektronik 57949 x 1,047)
-FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: normal 84121 -> kural 84282 (Klas 80499 x 1,047)
+FE-SNY-13420 Sony FE 12-24mm f/4 G Lens: normal 87414 -> kural 88994 (Fotografium 84999 x 1,047)
+FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: normal 84121 -> kural 85738 (Fotografium 81889 x 1,047)
 FE-SNY-13442 Sony FE 85mm f/1.4 GM Lens: normal 75239 -> kural 74074 (Nova 70749 x 1,047)
-FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: normal 76702 -> kural 76849 (Klas 73399 x 1,047)
-FE-SNY-13454 Sony FE 28mm f/2 Lens: normal 27796 -> kural 27849 (Klas 26599 x 1,047)
+FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: normal 76702 -> kural 77927 (Ak Elektronik 74429 x 1,047)
 FE-SNY-13457 Sony FE PZ 28-135mm F4 G OSS Lens: normal 130519 -> kural 117786 (Ak Elektronik 112499 x 1,047)
-FE-SNY-13459 Sony FE 90mm f/2.8 Macro G OSS Lens: normal 50150 -> kural 50246 (Klas 47990 x 1,047)
+FE-SNY-13459 Sony FE 90mm f/2.8 Macro G OSS Lens: normal 50150 -> kural 51825 (Nova 49499 x 1,047)
 FE-SNY-13462 Sony FE 24-240mm f/3.5-6.3 OSS Lens: normal 50672 -> kural 47114 (Nova 44999 x 1,047)
 FE-SNY-13469 Sony FE 24-70mm f/4 ZA OSS Lens: normal 37619 -> kural 34550 (Nova 32999 x 1,047)
 FE-SNY-13472 Sony E PZ 18-105mm f/4 G OSS Lens: normal 33230 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13474 Sony E 35mm f/1.8 OSS Lens: normal 28214 -> kural 27744 (Nova 26499 x 1,047)
 FE-SNY-13477 Sony E 55-210mm f/4.5-6.3 OSS Lens (Black): normal 20899 -> kural 19892 (Fotografium 18999 x 1,047)
+
+Değişenler:
+FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: fiyat 68054 -> 70148, stok 5 -> 5
+FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: fiyat 15652 -> 15683, stok 5 -> 5
+FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): fiyat 166986 -> 166995, stok 5 -> 5
+FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: fiyat 63342 -> 65845, stok 5 -> 5
+FE-CNN-13275 Canon RF 24-50mm f/4.5-6.3 IS STM Lens: fiyat 16227 -> 16196, stok 5 -> 5
+FE-CNN-13333 Canon RF 24mm f/1.8 Macro IS STM Lens: fiyat 32770 -> 34236, stok 5 -> 5
+FE-CNN-13365 Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens: fiyat 30100 -> 32456, stok 5 -> 5
+FE-CNN-13434 Canon RF 85mm f/2 Macro IS STM Lens: fiyat 32979 -> 34539, stok 5 -> 5
+FE-CNN-13437 Canon RF 85mm f/1.2L USM DS Lens (Defocus Smoothin: fiyat 198929 -> 202071, stok 5 -> 5
+FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: fiyat 119357 -> 120299, stok 5 -> 5
+FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: fiyat 50255 -> 51291, stok 5 -> 5
+FE-SNY-13050 Sony SEL 50mm f/1.8 OSS Lens (Black): fiyat 20625 -> 20585, stok 5 -> 5
+FE-SNY-13060 Sony FE 8-14mm F3.5 Fisheye G Lens: fiyat 98626 -> 99464, stok 5 -> 5
+FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: fiyat 80464 -> 92135, stok 5 -> 5
+FE-SNY-13126 Sony FE 50-150mm f/2 GM Lens: fiyat 206804 -> 243322, stok 5 -> 5
+FE-SNY-13135 Sony FE 16mm f/1.8 G Lens (Sony E): fiyat 51302 -> 52349, stok 5 -> 5
+FE-SNY-13137 Sony FE 400-800mm f/6.3-8 G OSS Lens (Sony E): fiyat 162284 -> 170334, stok 5 -> 5
+FE-SNY-13169 Sony FE 16-25mm f/2.8 G Lens: fiyat 67216 -> 68787, stok 5 -> 5
+FE-SNY-13177 Sony FE 300mm f/2.8 GM OSS Lens: fiyat 417753 -> 445475, stok 5 -> 5
+FE-SNY-13215 Sony FE 70-200mm f/4 Macro G OSS II Lens: fiyat 101558 -> 106008, stok 5 -> 5
+FE-SNY-13240 Sony FE 20-70mm f/4 G Lens: fiyat 70253 -> 74692, stok 5 -> 5
+FE-SNY-13271 Sony E 10-20mm f/4 PZ G Lens: fiyat 42926 -> 43387, stok 5 -> 5
+FE-SNY-13274 Sony 15mm f/1.4 G Lens: fiyat 34550 -> 34484, stok 5 -> 5
+FE-SNY-13290 Sony FE 70-200mm f/2.8 GM OSS II Lens: fiyat 125639 -> 130874, stok 5 -> 5
+FE-SNY-13314 Sony FE 35mm f/1.4 GM Lens: fiyat 67007 -> 67133, stok 5 -> 5
+FE-SNY-13357 Sony FE 35mm f/1.8 Lens: fiyat 37691 -> 40099, stok 5 -> 5
+FE-SNY-13369 Sony E 16-55mm f/2.8 G Lens: fiyat 39261 -> 39186, stok 5 -> 5
+FE-SNY-13378 Sony FE 135mm f/1.8 GM Lens: fiyat 103652 -> 107735, stok 5 -> 5
+FE-SNY-13391 Sony FE 24mm f/1.4 GM Lens: fiyat 68996 -> 70148, stok 5 -> 5
+FE-SNY-13408 Sony FE 85mm f/1.8 Lens: fiyat 25546 -> 25497, stok 5 -> 5
+FE-SNY-13412 Sony FE 24-105mm f/4 G OSS Lens: fiyat 65960 -> 70148, stok 5 -> 5
+FE-SNY-13415 Sony FE 100-400mm f/4.5-5.6 GM OSS Lens: fiyat 150348 -> 153908, stok 5 -> 5
+FE-SNY-13420 Sony FE 12-24mm f/4 G Lens: fiyat 87582 -> 88994, stok 5 -> 5
+FE-SNY-13432 Sony FE 50mm F/1.8 Full Frame Lens: fiyat 12134 -> 12111, stok 5 -> 5
+FE-SNY-13435 Sony FE 70-300mm f/4.5-5.6 G OSS Lens: fiyat 60673 -> 64789, stok 5 -> 5
+FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: fiyat 84282 -> 85738, stok 5 -> 5
+FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: fiyat 76849 -> 77927, stok 5 -> 5
+FE-SNY-13454 Sony FE 28mm f/2 Lens: fiyat 27849 -> 27796, stok 5 -> 5
+FE-SNY-13459 Sony FE 90mm f/2.8 Macro G OSS Lens: fiyat 50246 -> 51825, stok 5 -> 5
