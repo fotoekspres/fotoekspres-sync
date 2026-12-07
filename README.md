@@ -25,7 +25,6 @@ Site fiyatları ancak İdeaSoft'ta ilgili entegrasyon güncellendiğinde ("Dosya
 |---|---|---|
 | Gunluk fiyat-stok (`sync.yml` → `sync.py`) | 3 saatte bir (:17) | Bütün grupları tarar, `feed/fotoekspres.xml`, Erdijital dosyaları ve raporları üretir |
 | Klas DJI-Sony-Canon Excel (`klas_stok.yml` → `klas_stok.py`) | 3 saatte bir (:47) | `feed/klas_stok.xls` |
-| Yeni fiyat kurali (`fiyat_kurali.yml` → `analiz_topla.py` + `fiyat_kurali.py`) | Her gün 05:23 | Sony/Canon/Nikon makine + lens: rakip listelerini toplar, `data/fiyat_kurali.csv` |
 | Klas hafiza karti urunleri (`klas_kart.yml`) | Elle | Klas hafıza kartı ürünlerini ilk kez üretir (yapıldı) |
 | Erdijital yeni urunler eklendi (`er_eklendi.yml`) | Elle | Erdijital'den yeni ürünler siteye yüklendikten sonra çalıştırılır |
 
@@ -57,19 +56,6 @@ Her ürünün `category` alanı hangi gruba (kaynağa) bağlı olduğunu söyler
 Ayrıca: **Erdijital** (`er_uret.py`, sadece stok) ve **DJI / Sony / Canon** (`klas_stok.py`, Excel; marjlar dosyanın içinde: DJI %8, Canon %4,5, Sony %4,5).
 
 Marj değiştirmek için `gruplar.csv`'de `marj` sütununu değiştirmek yeterli.
-
-## Yeni fiyat kuralı (Sony / Canon / Nikon makine + lens, Aralık 2026)
-
-`data/fiyat_kurali_urunler.csv` içindeki ürünlerde (313 ürün) fiyat `fiyat_kurali.py` ile belirlenir:
-
-- Maliyet = stokta olan en ucuz resmi satıcı (Klas, Nova, Fotografium, Ak Elektronik). Nikon'da Nova hesaba katılmaz.
-- Satış = maliyet × 1,047 (%3 kart komisyonu + %1,5 reklam), tam TL.
-- Fiyat değişmez, `rapor/fiyat_kurali.txt` "Claude kontrolü" bölümüne yazılır: en ucuz satıcı 2.den %10+ ucuzsa, eşleşme yaklaşıksa,
-  yeni fiyat normal fiyattan %20+ farklıysa (bu sonuncusu `rapor/klas_stok.txt` / `rapor/ozet.txt` içinde).
-- Hiçbir satıcıda stok yoksa normal fiyat (Klas + marj) kalır. Stok her zaman Klas'a göre.
-- Sony/Canon fiyatı Excel'e (`klas_stok.py`), Nikon fiyatı `feed/fotoekspres.xml`'e (`sync.py`) yazılır.
-- Güvenlik: `data/fiyat_kurali.csv` 2 günden eskiyse kullanılmaz; o sabah okunamayan rakip listesi hesaba katılmaz.
-- Bir ürünü kuraldan çıkarmak için satırını `data/fiyat_kurali_urunler.csv`'den silmek yeterli.
 
 ## Rakibe göre fiyat (KLAS KART)
 

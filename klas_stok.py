@@ -17,8 +17,6 @@ Kurallar:
   Güvenlik (Aralık 2026): XML'deki fiyat, ürünün Klas sitesindeki güncel fiyatından düşükse
   (XML eski kalmışsa) Klas sitesinin fiyatı esas alınır; böylece zararına satış olmaz.
   Klas sitesi okunamazsa sadece XML kullanılır (eski davranış).
-  Yeni fiyat kuralı (Aralık 2026): Sony/Canon makine ve lenslerde data/fiyat_kurali.csv'deki fiyat kullanılır
-  (en ucuz resmi satıcı x 1,047; ayrıntı fiyat_kurali.py). Dosya yoksa / eskiyse yukarıdaki normal fiyat geçerli.
 """
 import csv
 import html
@@ -187,14 +185,7 @@ def calistir():
         print(f"klas_stok: Klas sitesi okunamadı ({e}), sadece XML kullanılıyor")
         klas = {}
 
-    try:
-        import fiyat_kurali
-        kurallar = fiyat_kurali.yukle()
-    except Exception as e:  # noqa: BLE001
-        print(f"klas_stok: fiyat kuralı okunamadı ({e})")
-        fiyat_kurali, kurallar = None, {}
-
-    satirlar, yeni, degisen, uyari, kayip, klasa_gore, kurala_gore = [], [], [], [], [], [], []
+    satirlar, yeni, degisen, uyari, kayip, klasa_gore = [], [], [], [], [], []
     for u in urunler:
         sku = u["sku"]
         onek, no = sku.split("-")[1], sku.split("-")[-1]
@@ -214,13 +205,6 @@ def calistir():
                 else:
                     uyari.append(f"{sku} {u['ad']}: Klas fiyatı {tl(k[0])} XML'in ({tl(taban)}) çok üstünde, kullanılmadı")
             fiyat = tl(taban * (1 + marj / 100))
-            if kurallar:
-                kf, notu = fiyat_kurali.fiyat(kurallar, sku, fiyat)
-                if notu:
-                    uyari.append(notu)
-                elif kf != fiyat:
-                    kurala_gore.append(f"{sku} {u['ad'][:50]}: normal {fiyat} -> kural {kf} ({kurallar[sku]['kaynak']} {kurallar[sku]['maliyet']} x 1,047)")
-                    fiyat = kf
             stok = STOK_VAR if x[1] else 0
             if fiyat <= 0:
                 fiyat = onceki.get(sku, (0, 0))[0]
@@ -252,13 +236,9 @@ def calistir():
              f"Excel hazır: feed/klas_stok.xls — {len(satirlar)} ürün ({stokta} stokta, {len(satirlar) - stokta} stok 0)",
              "Marjlar: " + ", ".join(f"{k} %{v[1]:g}" for k, v in KAYNAK.items()),
              f"Dünden bu yana değişen: {len(degisen)} ürün",
-             f"Klas sitesi: {len(klas)} ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: {len(klasa_gore)} ürün",
-             f"Yeni fiyat kuralı: {len(kurallar)} üründe geçerli, normal fiyattan farklı uygulanan: {len(kurala_gore)} ürün"
-             + ("" if kurallar else " (data/fiyat_kurali.csv yok veya 2 günden eski; normal fiyatlar kullanıldı)")]
+             f"Klas sitesi: {len(klas)} ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: {len(klasa_gore)} ürün"]
     if uyari:
         rapor += ["", "DİKKAT:"] + uyari
-    if kurala_gore:
-        rapor += ["", "Yeni fiyat kuralıyla belirlenenler:"] + kurala_gore
     if klasa_gore:
         rapor += ["", "Klas fiyatı esas alınanlar (XML eski kalmış):"] + klasa_gore
     if kayip:
