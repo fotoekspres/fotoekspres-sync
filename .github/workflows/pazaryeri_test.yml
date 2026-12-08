@@ -1,0 +1,21 @@
+name: Pazaryeri test (dal)
+on:
+  push:
+    branches: [pazaryeri-telesin]
+    paths: ["pazaryeri_uret.py", "data/pazaryeri_ayar.csv", ".github/workflows/pazaryeri_test.yml"]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python pazaryeri_uret.py
+      - run: |
+          git config user.name "fotoekspres-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add feed/pazaryeri_telesin.xml rapor/pazaryeri.csv rapor/pazaryeri.txt data/ham/fotokolik_eski.xml
+          git commit -m "Pazaryeri test ciktisi" && git push

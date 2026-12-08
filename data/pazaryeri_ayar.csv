@@ -1,0 +1,38 @@
+kod,islem,hedef,not
+TLQ-001,ESLE,358548,Eski ilan TLQ-006 ile aynı ürün; kod değişmiş. Eski ilan güncellenir yeni ilan açılmaz
+P5-FLT-022,HARIC,,Toplu (varyantları birleştirilmiş) ürün; varyantları eski ilanlarda zaten var
+KF31.188,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.9901.0070,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.0501.0020,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.0201.0020,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.9901.0080,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.9901.0010,HARIC,,Panelde erdijital XML'inden zaten var
+KF01.1114,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.0201.0010,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.0101.0010,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.9901.0040,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.9902.0120,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.0102.0010,HARIC,,Panelde erdijital XML'inden zaten var
+KF0103.0202.0010,HARIC,,Panelde erdijital XML'inden zaten var
+KF20.0021,HARIC,,Panelde erdijital XML'inden zaten var
+KF31.234,HARIC,,Panelde erdijital XML'inden zaten var
+KF34.040S2,HARIC,,Panelde erdijital XML'inden zaten var
+KF12.0026,HARIC,,Panelde erdijital XML'inden zaten var
+KF31.169V1,HARIC,,Panelde erdijital XML'inden zaten var
+KF20.0018,HARIC,,Panelde erdijital XML'inden zaten var
+KF31.164,HARIC,,Panelde erdijital XML'inden zaten var
+KF09.180S1,HARIC,,Panelde erdijital XML'inden zaten var
+KF15.0007,HARIC,,Panelde erdijital XML'inden zaten var
+KF20.0022,HARIC,,Panelde erdijital XML'inden zaten var
+KF31.185,HARIC,,Panelde erdijital XML'inden zaten var
+KF31.182,HARIC,,Panelde erdijital XML'inden zaten var
+KF34.036,HARIC,,Panelde erdijital XML'inden zaten var
+KF09.127V1,HARIC,,Panelde erdijital XML'inden zaten var
+KF09.166,HARIC,,Panelde erdijital XML'inden zaten var
+KF09.101V1,HARIC,,Panelde erdijital XML'inden zaten var
+SKU.2077V1,HARIC,,Erdijital'deki SKU.2713 ile aynı ürün olabilir (kontrol edilecek)
+KF0103.9901.0060,HARIC,,Erdijital'deki KF0103.9901.0050 ile aynı ürün olabilir (kontrol edilecek)
+KF0103.9902.0130,HARIC,,Erdijital'deki KF0103.0302.0010 ile aynı ürün olabilir (kontrol edilecek)
+KF31.132,HARIC,,Erdijital'deki KF1523 ile aynı ürün olabilir (kontrol edilecek)
+KF15.0026,HARIC,,Erdijital'deki KF01.2901V2 ile aynı ürün olabilir (kontrol edilecek)
+KF15.0027,HARIC,,Erdijital'deki KF01.2902V2 ile aynı ürün olabilir (kontrol edilecek)
