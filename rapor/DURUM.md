@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **08.12.2026 07:33** (Türkiye saati)
+Son çalışma: **08.12.2026 11:01** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -33,7 +33,8 @@ Bütün kaynaklar okundu.
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| RAKİBE GÖRE FİYAT | 205 ürün, değişen 84 |
+| RAKİBE GÖRE FİYAT | 205 ürün, değişen 83 |
+| ÇOK KAYNAKLI FİYAT (Sigma) | 51 ürün, değişen 0 |
 
 Yeni ürün adayı (kaynakta olup sitede olmayan): 1339 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
