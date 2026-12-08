@@ -497,13 +497,13 @@ def main():
     for u in urunler:
         if u["sku"] in tasima:
             u["category"] = tasima[u["sku"]]
-    # data/barkod.csv (sku,barkod): barkodu boş ürünlere elle verilen barkod (örn. stok kodu + "-F1")
+    # data/barkod.csv (sku,barkod): elle verilen barkod (örn. stok kodu + "-F1"); barkodu boş ya da başka ürünle çakışan ürünler için
     barkod_yol = os.path.join(KOK, "data", "barkod.csv")
     if os.path.exists(barkod_yol):
         barkod = {r["sku"].strip(): r["barkod"].strip() for r in csv.DictReader(open(barkod_yol, encoding="utf-8"))
                   if (r.get("sku") or "").strip() and (r.get("barkod") or "").strip()}
         for u in urunler:
-            if u["sku"] in barkod and not (u.get("barcode") or "").strip():
+            if u["sku"] in barkod:
                 u["barcode"] = barkod[u["sku"]]
     # data/gorsel.csv (sku,gorseller): görsel listesini düzeltir; gorseller '|' ile ayrılır, en fazla 8
     gorsel_yol = os.path.join(KOK, "data", "gorsel.csv")
