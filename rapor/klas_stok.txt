@@ -1,19 +1,17 @@
-2026-12-07 14:14 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (362 stokta, 21 stok 0)
+2026-12-08 04:38 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (361 stokta, 22 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 1 ürün
-Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 9 ürün
-
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: XML 64999 < Klas 67999 -> Klas fiyatı esas alındı
-FE-CNN-13325 Canon EOS R6 Mark II Body: XML 101999 < Klas 103999 -> Klas fiyatı esas alındı
-FE-CNN-13434 Canon RF 85mm f/2 Macro IS STM Lens: XML 31499 < Klas 32899 -> Klas fiyatı esas alındı
-FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: XML 47999 < Klas 48499 -> Klas fiyatı esas alındı
-FE-SNY-13152 Sony Alpha A1 II Body: XML 368999 < Klas 389999 -> Klas fiyatı esas alındı
-FE-SNY-13253 Sony A7R V Body + 24-70mm F/2.8 GM II Lens: XML 232999 < Klas 239599 -> Klas fiyatı esas alındı
-FE-SNY-13263 Sony A7R V Body: XML 129499 < Klas 147999 -> Klas fiyatı esas alındı
-FE-SNY-13296 Sony ZV-E10 Body: XML 26999 < Klas 32499 -> Klas fiyatı esas alındı
-FE-SNY-13301 Sony ZV-E10 16-50mm Lensli Kit: XML 31499 < Klas 37899 -> Klas fiyatı esas alındı
+Dünden bu yana değişen: 10 ürün
+Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Değişenler:
-FE-CNN-13325 Canon EOS R6 Mark II Body: fiyat 106589 -> 108679, stok 5 -> 5
+FE-DJI-13045 DJI ND Filtre Seti (Mavic 3) ND4, ND8, ND16, ND32: fiyat 4967 -> 4967, stok 5 -> 0
+FE-CNN-13086 Canon RF 7-14mm f/2.8-3.5 L Fisheye STM Lens: fiyat 88824 -> 84017, stok 5 -> 5
+FE-CNN-13116 Canon RF 45mm f/1.2 STM Lens: fiyat 26124 -> 24974, stok 5 -> 5
+FE-CNN-13136 Canon RF 85mm f/1.4 L VCM Lens: fiyat 80986 -> 80934, stok 5 -> 5
+FE-CNN-13231 Canon RF-S 10-18mm f/4.5-6.3 IS STM Lens: fiyat 18286 -> 17555, stok 5 -> 5
+FE-SNY-13081 Sony A7 V Body + Sony FE 24-70mm f/2.8 GM II Lens: fiyat 223629 -> 226764, stok 5 -> 5
+FE-SNY-13101 Sony FX2 Body + Sony FE 24-70mm f/2.8 GM II Lensli: fiyat 247664 -> 249754, stok 5 -> 5
+FE-SNY-13145 Sony FX3A Body + Sony FE 24-70mm 2.8 GM II Lens: fiyat 291554 -> 294689, stok 5 -> 5
+FE-SNY-13156 Sony RX100 VII Dijital Fotoğraf Makinesi: fiyat 62594 -> 60609, stok 5 -> 5
+FE-SNY-13281 Sony FE 24-70mm f/2.8 GM II Lens: fiyat 93004 -> 103454, stok 5 -> 5
