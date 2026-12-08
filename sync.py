@@ -16,6 +16,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -274,6 +275,39 @@ def xml_liste(url):
     return kartlar
 
 
+def ticimaxxml_liste(url):
+    """Ticimax özel XML'i (Fotokolik: Root > Urunler > Urun > UrunSecenek > Secenek).
+    Eşleştirme stok koduyla: kart url'si https://www.fotokolik.com/xml/<StokKodu (url kodlu)>; eslesme.csv bu adrese bağlar.
+    Kartta marka da tutulur; gruplar.csv filtresi "marka + ad" üzerinde çalışır (örn. ^Telesin, ^K&F, ^PULUZ).
+    Ham dosya data/ham/fotokolik.xml olarak saklanır (yeni ürün üretimi için). Stok adedi gerçek değerdir."""
+    h = getir(url)
+    if not h or "<Urun>" not in h:
+        return None
+    os.makedirs(os.path.join(KOK, "data", "ham"), exist_ok=True)
+    with open(os.path.join(KOK, "data", "ham", "fotokolik.xml"), "w", encoding="utf-8") as f:
+        f.write(h)
+
+    def alan(i, ad):
+        m = re.search(rf"<{ad}>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{ad}>", i, re.S)
+        return m.group(1).strip() if m else ""
+    kartlar = []
+    h = re.sub(r"<!\[CDATA\[.*?\]\]>", "", h, flags=re.S)  # açıklama HTML'i etiket aramasını bozmasın
+    for u in re.findall(r"<Urun>.*?</Urun>", h, re.S):
+        ad = temiz(alan(u, "UrunAdi"))
+        for s in re.findall(r"<Secenek>.*?</Secenek>", u, re.S):
+            kod = alan(s, "StokKodu")
+            if not kod:
+                continue
+            try:
+                fiyat, adet = float(alan(s, "SatisFiyati") or 0), int(float(alan(s, "StokAdedi") or 0))
+            except ValueError:
+                fiyat, adet = 0.0, 0
+            kartlar.append(dict(anahtar=set(), ilk="", ad=ad, marka=temiz(alan(u, "Marka")),
+                                url="https://www.fotokolik.com/xml/" + urllib.parse.quote(kod, safe=""),
+                                fiyat=fiyat, stok=adet > 0, adet=adet))
+    return kartlar
+
+
 def shopify_ham():
     """data/ham_kaynak.txt içindeki Shopify mağazalarının ham ürün verisini data/ham/<alan>.json olarak kaydeder."""
     yol = os.path.join(KOK, "data", "ham_kaynak.txt")
@@ -495,10 +529,10 @@ def main():
         ad, url, tip, alt = g["grup"], g["url"], g["tip"], float(g.get("min_fiyat") or 0)
         marj = float(g.get("marj") or 2)
         print(f"== {ad}: {url}")
-        kartlar = ideasoft_liste(url) if tip == "ideasoft" else tsoft_liste(url) if tip == "tsoft" else fotocarsi_liste(url) if tip == "fotocarsi" else shopify_liste(url) if tip == "shopify" else xml_liste(url) if tip == "xml" else __import__("hobi_uret").woo_liste(url) if tip == "woo" else ticimax_liste(url)
+        kartlar = ideasoft_liste(url) if tip == "ideasoft" else tsoft_liste(url) if tip == "tsoft" else fotocarsi_liste(url) if tip == "fotocarsi" else shopify_liste(url) if tip == "shopify" else xml_liste(url) if tip == "xml" else ticimaxxml_liste(url) if tip == "ticimaxxml" else __import__("hobi_uret").woo_liste(url) if tip == "woo" else ticimax_liste(url)
         filtre = (g.get("filtre") or "").strip()
         if kartlar and filtre:
-            kartlar = [c for c in kartlar if re.search(filtre, c["ad"], re.I)]
+            kartlar = [c for c in kartlar if re.search(filtre, (c.get("marka", "") + " " + c["ad"]).strip(), re.I)]
         bizim = [u for u in urunler if u["category"] == ad]
         if not kartlar:
             ozet.append(f"{ad}: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi ({len(bizim)} ürün)")
@@ -528,7 +562,7 @@ def main():
                     # XML fiyatı olduğu gibi (para birimi ve KDV ayarı sitede yapılır); kuruş korunur
                     plan[u["sku"]] = (f"{kart['fiyat'] * (1 + marj / 100):.2f}".rstrip("0").rstrip("."), str(STOK_VAR))
                 else:
-                    plan[u["sku"]] = (str(satis_fiyati(kart["fiyat"], marj)), str(STOK_VAR))
+                    plan[u["sku"]] = (str(satis_fiyati(kart["fiyat"], marj)), str(kart.get("adet") or STOK_VAR))
             else:
                 plan[u["sku"]] = (u["price"], "0")
         oran = len(eslesen) / max(1, len(bizim))
