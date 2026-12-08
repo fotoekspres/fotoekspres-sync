@@ -19955,6 +19955,60 @@
 
 
 <item>
+<stockCode><![CDATA[109KAISER4474]]></stockCode>
+<label><![CDATA[Kaiser Kolon 1,00m (4474)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER4474]]></rootProductStockCode>
+<marketPrice><![CDATA[568.00]]></marketPrice>
+<price1><![CDATA[568.00]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f64/kaiser-kolon-1-00m-4474-_MTAyNjQ0MTMz_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f64/kaiser-kolon-1-00m-4474-_MTAyNjQxNjEy_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[]]></picture3Path>
+<picture4Path><![CDATA[]]></picture4Path>
+<picture5Path><![CDATA[]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[]]></barcode>
+</item>
+
+
+<item>
+<stockCode><![CDATA[109KAISER4475]]></stockCode>
+<label><![CDATA[Kaiser Column 1m, with gear rack and fine drive (4475)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER4475]]></rootProductStockCode>
+<marketPrice><![CDATA[1384.20]]></marketPrice>
+<price1><![CDATA[1384.20]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f65/kaiser-column-1m-with-gear-rack-_MTAyNjUzOTIy_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f65/kaiser-column-1m-with-gear-rack-_MTAyNjUyODA3_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[]]></picture3Path>
+<picture4Path><![CDATA[]]></picture4Path>
+<picture5Path><![CDATA[]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[]]></barcode>
+</item>
+
+
+<item>
 <stockCode><![CDATA[144TEN636-355]]></stockCode>
 <label><![CDATA[Tenba Tools Soft Lens Pouch 30 x 13 cm]]></label>
 <status>1</status>

@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **08.12.2026 11:01** (Türkiye saati)
+Son çalışma: **08.12.2026 12:02** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -21,9 +21,9 @@ Bütün kaynaklar okundu.
 | FOTOGRAFIUM SES | kaynakta 445 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 342 ürün, bizde 22, eşleşen 22, değişen 0, stoğu sıfırlanan 0 |
-| GDX | kaynakta 405 ürün, bizde 401, eşleşen 397, değişen 0, stoğu sıfırlanan 0 |
+| GDX | kaynakta 405 ürün, bizde 401, eşleşen 397, değişen 1, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1169 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
-| KAMER | kaynakta 1083 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
+| KAMER | kaynakta 1085 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 133 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0 |
 | KLAS CANON | kaynakta 185 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0 |
@@ -34,7 +34,7 @@ Bütün kaynaklar okundu.
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 83 |
-| ÇOK KAYNAKLI FİYAT (Sigma) | 51 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 1 |
 
 Yeni ürün adayı (kaynakta olup sitede olmayan): 1339 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
