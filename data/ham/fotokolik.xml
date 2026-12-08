@@ -11363,7 +11363,7 @@
         <Secenek>
           <StokKodu>S6-PRC-05-TDJ</StokKodu>
           <Barkod>6974944463938</Barkod>
-          <StokAdedi>20</StokAdedi>
+          <StokAdedi>19</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1699.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -15090,7 +15090,7 @@
         <Secenek>
           <StokKodu>S2-HNB-004</StokKodu>
           <Barkod>6974944462894</Barkod>
-          <StokAdedi>37</StokAdedi>
+          <StokAdedi>36</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -18487,7 +18487,7 @@
         <Secenek>
           <StokKodu>S1-TSS-07-TDJ</StokKodu>
           <Barkod>6974944467226</Barkod>
-          <StokAdedi>34</StokAdedi>
+          <StokAdedi>33</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -21203,7 +21203,7 @@
         <Secenek>
           <StokKodu>S6-PTC</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>36</StokAdedi>
+          <StokAdedi>34</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -21236,7 +21236,7 @@
         <Secenek>
           <StokKodu>S6-PTC-11BU</StokKodu>
           <Barkod>6974944466816</Barkod>
-          <StokAdedi>17</StokAdedi>
+          <StokAdedi>16</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -21269,7 +21269,7 @@
         <Secenek>
           <StokKodu>S6-PTC-11OG</StokKodu>
           <Barkod>6974944466809</Barkod>
-          <StokAdedi>19</StokAdedi>
+          <StokAdedi>18</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -26106,7 +26106,7 @@
         <Secenek>
           <StokKodu>GP-HBM-001-D</StokKodu>
           <Barkod>6974944461668</Barkod>
-          <StokAdedi>42</StokAdedi>
+          <StokAdedi>41</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -26157,7 +26157,7 @@
         <Secenek>
           <StokKodu>GP-HBM-MT2</StokKodu>
           <Barkod>6972860171265</Barkod>
-          <StokAdedi>50</StokAdedi>
+          <StokAdedi>49</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -26209,7 +26209,7 @@
         <Secenek>
           <StokKodu>GP-MNP-002</StokKodu>
           <Barkod>6974944460531</Barkod>
-          <StokAdedi>19</StokAdedi>
+          <StokAdedi>18</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -26592,7 +26592,7 @@
         <Secenek>
           <StokKodu>QHM-001</StokKodu>
           <Barkod>6974944461484</Barkod>
-          <StokAdedi>27</StokAdedi>
+          <StokAdedi>25</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
