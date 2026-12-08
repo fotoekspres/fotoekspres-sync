@@ -1,4 +1,4 @@
-2026-12-08 10:18 UTC
+2026-12-08 10:34 UTC
 FE-SGM-16606 Sigma MC-11 Mount Converter (Canon EF - Sony E): 13656 -> 13656 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 12245, Klas 13257, Nova 14877
 FE-SGM-16607 Sigma 100-400mm f/5-6.3 DG DN OS Contemporary Lens (Sony E): 62157 -> 62157 (stok 5) | tek firma (Klas) + %6 | Klas 58638
 FE-SGM-16608 Sigma 105mm f/2.8 DG DN Macro Art Lens (Sony E): 40045 -> 40045 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 38424, Fotografium 38878, Ak Elektronik 39117, Klas 40537
@@ -59,7 +59,7 @@ FE-SGM-16662 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Canon RF
 FE-SGM-16663 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Fujifilm X): 25488 -> 25488 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24649, Fotografium 24745, Klas 25495, Ak Elektronik 28050
 FE-SGM-16664 Sigma 12mm f/1.4 DC Contemporary Lens (Fujifilm X): 29590 -> 29590 (stok 5) | 2. ucuz (Nova) + %3 | Klas 28044, Nova 28728, Fotografium 28878, Ak Elektronik 32538
 FE-SGM-16665 Sigma 12mm f/1.4 DC Contemporary Lens (Canon RF): 29745 -> 29745 (stok 5) | 2. ucuz (Fotografium) + %3 | Klas 28044, Fotografium 28878, Nova 29549, Ak Elektronik 32538
-FE-SGM-16666 Sigma 17-40mm f/1.8 DC Art Lens (Canon RF): 45702 -> 44385 (stok 5) | 2. ucuz (Nova) + %3 | Fotografium 41735, Nova 43092, Ak Elektronik 44370, Klas 45381
+FE-SGM-16666 Sigma 17-40mm f/1.8 DC Art Lens (Canon RF): 44385 -> 44385 (stok 5) | 2. ucuz (Nova) + %3 | Fotografium 41735, Nova 43092, Ak Elektronik 44370, Klas 45381
 FE-SGM-16667 Sigma 17-40mm f/1.8 DC Art Lens (Fujifilm X): 41148 -> 41148 (stok 5) | 2. ucuz (Klas) + %3 | Nova 39489, Klas 39949, Fotografium 41735, Ak Elektronik 43860
 FE-SGM-16668 Sigma 56mm f/1.4 DC DN Contemporary Lens (Nikon Z): 27748 -> 27748 (stok 5) | 2. ucuz (Fotografium) + %3 | Ak Elektronik 26724, Fotografium 26939, Klas 28554, Nova 30267
 FE-SGM-16669 Sigma 56mm f/1.4 DC DN Contemporary Lens (Canon RF): 24925 -> 24925 (stok 5) | 2. ucuz (Nova) + %3 | Fotografium 21837, Nova 24199, Klas 25495, Ak Elektronik 26469
