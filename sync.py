@@ -560,6 +560,12 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"rakip_fiyat hata: {e}")
         ozet.append(f"RAKİBE GÖRE FİYAT: HATA ({e}), bu turda uygulanmadı")
+    try:
+        import coklu_fiyat  # data/coklu_kaynak.csv: dört firmadan çok kaynaklı fiyat/stok (Sigma)
+        coklu_fiyat.uygula(sys.modules[__name__], urunler, ozet)
+    except Exception as e:  # noqa: BLE001
+        print(f"coklu_fiyat hata: {e}")
+        ozet.append(f"ÇOK KAYNAKLI FİYAT: HATA ({e}), bu turda uygulanmadı")
     eski = {}
     if os.path.exists(KAYNAK):
         eski = {r["sku"]: r["url"] for r in csv.DictReader(open(KAYNAK, encoding="utf-8"))}
