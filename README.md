@@ -15,6 +15,8 @@ Foto Ekspres (fotoekspres.com, İdeaSoft) ürünlerinin fiyat ve stoklarını ba
 | Excel-Platinium | `feed/klas_stok.xls` | DJI / Sony / Canon (sadece **Stok + Fiyat** adımı) |
 | XML BANKASI, ANADOLUİRFAN, ANADOLUİRFA1 | `feed/bos.xml` | Boş dosya. Eski entegrasyonlar yanlışlıkla çekilirse ürün açılmasın diye. **Silinmemeli.** |
 
+| 3E Commerce paneli (pazaryerleri), "fotokolik" XML kaynağı | `feed/pazaryeri_telesin.xml` | Telesin + K&F Concept + PULUZ, eski Fotokolik XML yapısında (`pazaryeri_uret.py`) |
+
 Linkler `https://raw.githubusercontent.com/fotoekspres/fotoekspres-sync/main/feed/<dosya>` biçimindedir. Bu dosyaların adı değişirse İdeaSoft'taki link de değiştirilmelidir.
 
 Site fiyatları ancak İdeaSoft'ta ilgili entegrasyon güncellendiğinde ("Dosyayı Çek") değişir.
@@ -29,6 +31,16 @@ Site fiyatları ancak İdeaSoft'ta ilgili entegrasyon güncellendiğinde ("Dosya
 | Erdijital yeni urunler eklendi (`er_eklendi.yml`) | Elle | Erdijital'den yeni ürünler siteye yüklendikten sonra çalıştırılır |
 
 Elle çalıştırmak için: **Actions** → işi seç → **Run workflow**.
+
+## Pazaryeri dosyası (`pazaryeri_uret.py`)
+
+Pazaryerlerine ürün gönderen 3E Commerce panelinin "fotokolik" kaynağı için `feed/pazaryeri_telesin.xml` üretilir (sync işiyle birlikte, 3 saatte bir).
+
+- Eski Fotokolik XML'indeki ürünler (pazaryerinde görünürlük almış ilanlar) **aynen** kopyalanır: UrunKartiID, ad, açıklama, görsel, kategori, VaryasyonID, stok kodu, barkod değişmez. Sadece stok ve fiyat yeni XML'den gelir.
+- Yeni XML'de olmayan eski ürünler: stok 0 (silinmez).
+- Yeni XML'de olup eski XML'de olmayanlar yeni ürün olarak eklenir (UrunKartiID = sitedeki stok kodu, barkodu yoksa `-F1`).
+- `data/pazaryeri_ayar.csv`: `ESLE` (yeni stok kodu → eski UrunKartiID) ve `HARIC` (panelde başka kaynaktan zaten olan ürünler) kuralları.
+- Fiyat: XML'deki satış fiyatı olduğu gibi (panel eskiden de böyle çekiyordu). Rapor: `rapor/pazaryeri.csv`, `rapor/pazaryeri.txt`.
 
 ## Gruplar (`gruplar.csv`)
 

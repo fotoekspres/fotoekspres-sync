@@ -21,6 +21,8 @@ jobs:
           python-version: "3.12"
       - name: Kaynaklari tara, feed'i guncelle
         run: python sync.py
+      - name: Pazaryeri dosyasi (Telesin, K&F, PULUZ)
+        run: python pazaryeri_uret.py || echo "pazaryeri dosyasi bu turda guncellenmedi"
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "fotoekspres-bot"
