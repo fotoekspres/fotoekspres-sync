@@ -1,1 +1,1 @@
-sigma_sony.xml
+sigma_diger.xml
