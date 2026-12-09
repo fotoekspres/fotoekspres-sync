@@ -1,19 +1,20 @@
-2026-12-08 18:30 UTC
+2026-12-09 05:52 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 137, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589, FE-NKN-16577
 NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483
-FOTOKOLİK TELESİN: kaynakta 233 ürün, bizde 233, eşleşen 233, değişen 10, stoğu sıfırlanan 0
+FOTOKOLİK TELESİN: kaynakta 232 ürün, bizde 233, eşleşen 232, değişen 16, stoğu sıfırlanan 1
+  stokta olmayan/bulunamayan: FE-TLS-13661
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13908, FE-RDE-13934
-FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 33, değişen 4, stoğu sıfırlanan 1
+FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 33, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-SRM-13950, FE-SRM-13957
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK SES: kaynakta 545 ürün, bizde 95, eşleşen 95, değişen 1, stoğu sıfırlanan 0
+FOTOKOLİK SES: kaynakta 545 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-ULZ-14065
 FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14157, FE-BOY-14161
-FOTOGRAFIUM SES: kaynakta 444 ürün, bizde 69, eşleşen 63, değişen 43, stoğu sıfırlanan 0
+FOTOGRAFIUM SES: kaynakta 444 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-LUC-14097, FE-LUC-14098, FE-MAO-14120, FE-MAO-14121, FE-MAO-14123, FE-SNY-14293
 KLAS SES: kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
 NOVA SES: kaynakta 342 ürün, bizde 22, eşleşen 22, değişen 0, stoğu sıfırlanan 0
@@ -33,7 +34,7 @@ NOVA MAKİNE: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıf�
 FOTOGRAFIUM MAKİNE: kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0
 AK DSLR: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
 AK AYNASIZ: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK K&F: kaynakta 132 ürün, bizde 132, eşleşen 132, değişen 0, stoğu sıfırlanan 0
+FOTOKOLİK K&F: kaynakta 145 ürün, bizde 132, eşleşen 132, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0
-RAKİBE GÖRE FİYAT: 205 ürün, değişen 164
-ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 44
+RAKİBE GÖRE FİYAT: 205 ürün, değişen 83
+ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 0
