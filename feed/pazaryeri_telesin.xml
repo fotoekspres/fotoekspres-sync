@@ -321,7 +321,7 @@ Küresel adaptör malzemesi: Alüminyum alaşımı<br />
           <VaryasyonID>22689</VaryasyonID>
           <StokKodu>TE-SUC-010</StokKodu>
           <Barkod>6972860176758</Barkod>
-          <StokAdedi>19</StokAdedi>
+          <StokAdedi>17</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1699.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -569,7 +569,7 @@ Montaj Seçenekleri: 1x Soğuk Ayak Yuvası, 1x 1/4" Dişli Delik, Hızlı Kilit
           <VaryasyonID>22695</VaryasyonID>
           <StokKodu>S6-FMS-13BK-TDJ</StokKodu>
           <Barkod>6974944465468</Barkod>
-          <StokAdedi>15</StokAdedi>
+          <StokAdedi>14</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2399.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -1029,7 +1029,7 @@ S2-CGP-01GY (Gri)<br />
           <VaryasyonID>22712</VaryasyonID>
           <StokKodu>S2-CGP-01</StokKodu>
           <Barkod>736561553081</Barkod>
-          <StokAdedi>50</StokAdedi>
+          <StokAdedi>59</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -1100,7 +1100,7 @@ Sabitleme kayışı * 1</span><br />
           <VaryasyonID>22713</VaryasyonID>
           <StokKodu>P2-HNB-02</StokKodu>
           <Barkod>606227050073</Barkod>
-          <StokAdedi>37</StokAdedi>
+          <StokAdedi>84</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -1404,9 +1404,9 @@ Alüminyum Alaşım, Silikon, Plastik, Paslanmaz Çelik</span><br />
           <VaryasyonID>22719</VaryasyonID>
           <StokKodu>S1-MNP-09/10/11</StokKodu>
           <Barkod>176370799410</Barkod>
-          <StokAdedi>83</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>999.00</SatisFiyati>
+          <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -1533,12 +1533,12 @@ Kullanımı Kolay: Basit kurulum ve sökme, kurulumlar arasında hızlıca geçi
       <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
       <UrunUrl>https://www.fotokolik.com/telesin-motosiklet-ruzgarlik-cami-kamera-montaji-klipsi</UrunUrl>
       <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-e41a09.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-4cda-2.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-532-52.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik--9a66-.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-bf-177.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-81cb7-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-3a8a-e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik--cdc9-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik--9433-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik--91ef-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik-18-293.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-aksiyon-kameralar-icin-motosik--4bcd-.jpg</Resim>
       </Resimler>
       <UrunSecenek>
         <Secenek>
@@ -1794,7 +1794,7 @@ Maksimum: Boyun askısı * 1 + Manyetik parça * 1 (Kullanım için telefon kıl
           <VaryasyonID>22728</VaryasyonID>
           <StokKodu>MNM-002</StokKodu>
           <Barkod>6974944462856</Barkod>
-          <StokAdedi>22</StokAdedi>
+          <StokAdedi>21</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1699.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -2634,7 +2634,7 @@ Not: Kameranızın kaybolmaması için su sporlarında kullanmayınız.<br />
           <VaryasyonID>22764</VaryasyonID>
           <StokKodu>TE-HNB-001-01</StokKodu>
           <Barkod>176370799710</Barkod>
-          <StokAdedi>2</StokAdedi>
+          <StokAdedi>1</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -4124,7 +4124,7 @@ Elastik bant: akrilik yüksek elastik iplik + Tay lateks ipliği</span><br />
           <VaryasyonID>22798</VaryasyonID>
           <StokKodu>QHM-001</StokKodu>
           <Barkod>6974944461484</Barkod>
-          <StokAdedi>23</StokAdedi>
+          <StokAdedi>22</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -4176,7 +4176,7 @@ DJI Osmo 360</span><br />
           <VaryasyonID>22799</VaryasyonID>
           <StokKodu>S7-JBK-23-TDJ</StokKodu>
           <Barkod>6974944466182</Barkod>
-          <StokAdedi>91</StokAdedi>
+          <StokAdedi>90</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -5110,7 +5110,7 @@ Taban Montaj Vidası *1</span><br />
           <VaryasyonID>22820</VaryasyonID>
           <StokKodu>P3-FS-01</StokKodu>
           <Barkod>6974944463334</Barkod>
-          <StokAdedi>10</StokAdedi>
+          <StokAdedi>9</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -5890,7 +5890,7 @@ Yelek tarzı göğüs kemeri. Orta düğmeli toka tasarımı, giyilmesi kolaydı
           <VaryasyonID>22838</VaryasyonID>
           <StokKodu>GP-UCS-001</StokKodu>
           <Barkod>6974944461422</Barkod>
-          <StokAdedi>93</StokAdedi>
+          <StokAdedi>92</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1250.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -6257,7 +6257,7 @@ DJI Manyetik Bağlantı</span><br />
           <VaryasyonID>23030</VaryasyonID>
           <StokKodu>S6-FMS-35-TDJ</StokKodu>
           <Barkod>6974944466540</Barkod>
-          <StokAdedi>33</StokAdedi>
+          <StokAdedi>32</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -7754,7 +7754,7 @@ Taşınabilirlik: Kompakt boyutu sayesinde çantanızda veya cebinizde kolayca t
           <VaryasyonID>23877</VaryasyonID>
           <StokKodu>S6-FMS-36PU-TDJ</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>39</StokAdedi>
+          <StokAdedi>38</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>5999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -7824,7 +7824,7 @@ Hızlı Kilit Sistemi: Kamerayı anında takıp çıkarmanızı sağlayan standa
           <VaryasyonID>23879</VaryasyonID>
           <StokKodu>S2-HNB-09</StokKodu>
           <Barkod>755794082267</Barkod>
-          <StokAdedi>38</StokAdedi>
+          <StokAdedi>86</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -7882,7 +7882,7 @@ Kaymaz Taban: Ayak uçlarındaki silikon destekler, pürüzsüz yüzeylerde bile
           <VaryasyonID>23880</VaryasyonID>
           <StokKodu>S3-EAK-06</StokKodu>
           <Barkod>6974944466892</Barkod>
-          <StokAdedi>33</StokAdedi>
+          <StokAdedi>32</StokAdedi>
           <AlisFiyati>525.00</AlisFiyati>
           <SatisFiyati>699.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -9085,7 +9085,7 @@ Müdahale gerektirmez : Kameranızın bağlantısını, performansını veya dü
           <VaryasyonID>24510</VaryasyonID>
           <StokKodu>S6-PRC-24BK</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>30</StokAdedi>
+          <StokAdedi>104</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -9422,7 +9422,7 @@ Akıllıca tasarlanmış düzeniyle bu kompakt çanta, aksiyon kameranız, filtr
           <VaryasyonID>24592</VaryasyonID>
           <StokKodu>S7-BAG-02BK</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>48</StokAdedi>
+          <StokAdedi>66</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -10278,7 +10278,7 @@ Osmo Action 5 Pro</span><br />
           <VaryasyonID>25124</VaryasyonID>
           <StokKodu>S7-JBK-15-TDJ</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>20</StokAdedi>
+          <StokAdedi>19</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -12524,7 +12524,7 @@ Müdahale gerektirmez : Kameranızın bağlantısını, performansını veya dü
           <VaryasyonID>25538</VaryasyonID>
           <StokKodu>S6-PTC-11BU</StokKodu>
           <Barkod>763759818325</Barkod>
-          <StokAdedi>15</StokAdedi>
+          <StokAdedi>32</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -12580,7 +12580,7 @@ Müdahale gerektirmez : Kameranızın bağlantısını, performansını veya dü
           <VaryasyonID>25540</VaryasyonID>
           <StokKodu>S6-PTC-11OG</StokKodu>
           <Barkod>763759818325</Barkod>
-          <StokAdedi>18</StokAdedi>
+          <StokAdedi>17</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -13473,7 +13473,7 @@ Yeni DJI Osmo Pocket 3/4/4P kameraya sahipsiniz ve ekstra ayarlama gerektirmeyen
           <VaryasyonID>25872</VaryasyonID>
           <StokKodu>S6-PRC-26BK-TDJ</StokKodu>
           <Barkod>6974944467479</Barkod>
-          <StokAdedi>38</StokAdedi>
+          <StokAdedi>76</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -13531,7 +13531,7 @@ Yeni DJI Osmo Pocket 3/4/4P kameraya sahipsiniz ve ekstra ayarlama gerektirmeyen
           <VaryasyonID>25874</VaryasyonID>
           <StokKodu>S6-PRC-26SR-TDJ</StokKodu>
           <Barkod>0798156790554</Barkod>
-          <StokAdedi>38</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -14335,9 +14335,9 @@ Alttan açık tasarım, selfie çubuğu takılıyken bile rahatça saklanmasın�
           <VaryasyonID>26564</VaryasyonID>
           <StokKodu>S6-PRC-32SR-TDJ</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>49</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1199.00</SatisFiyati>
+          <SatisFiyati>1799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -14387,7 +14387,7 @@ Alttan açık tasarım, selfie çubuğu takılıyken bile rahatça saklanmasın�
           <VaryasyonID>26565</VaryasyonID>
           <StokKodu>S6-PRC-32BK-TDJ</StokKodu>
           <Barkod>6974944467349</Barkod>
-          <StokAdedi>37</StokAdedi>
+          <StokAdedi>86</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -14502,9 +14502,9 @@ Telesin Hızlı Açılabilir Kamera Bilek Kayışı - Polyester Malzemeden Üret
           <VaryasyonID>26567</VaryasyonID>
           <StokKodu>S2-WFS-016PU</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>13</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>399.00</SatisFiyati>
+          <SatisFiyati>450.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -14554,9 +14554,9 @@ Telesin Hızlı Açılabilir Kamera Bilek Kayışı - Polyester Malzemeden Üret
           <VaryasyonID>26568</VaryasyonID>
           <StokKodu>S2-WFS-016WH</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>15</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>399.00</SatisFiyati>
+          <SatisFiyati>450.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -14605,7 +14605,7 @@ Telesin Hızlı Açılabilir Kamera Bilek Kayışı - Polyester Malzemeden Üret
           <VaryasyonID>26569</VaryasyonID>
           <StokKodu>S2-WFS-016BK</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>18</StokAdedi>
+          <StokAdedi>46</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>399.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -15006,7 +15006,7 @@ Insta360 X4, X5, Luna Ultra vb.</span><br />
           <VaryasyonID>26643</VaryasyonID>
           <StokKodu>S1-TSS-09</StokKodu>
           <Barkod>6974944467790</Barkod>
-          <StokAdedi>12</StokAdedi>
+          <StokAdedi>11</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1299.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -15123,12 +15123,17 @@ Insta360 X4, X5, Luna Ultra vb.</span><br />
     <Urun>
       <UrunKartiID>358468</UrunKartiID>
       <UrunAdi>Telesin Luna Ultra Için Geniş Açı Lens</UrunAdi>
-      <Aciklama><![CDATA[<DIV style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Telesin Luna Ultra Geniş Açı Lens - Luna Ultra Wide-Angle Lens</SPAN></DIV>
-<OL style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; MARGIN-TOP: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial">
-<LI style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">0,75x Geniş Açılı Lens</SPAN></LI>
-<LI style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Görüş alanını 115°'ye genişletir</SPAN></LI>
-<LI style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Geniş sahneleri ve doğal olarak daha ince portreleri kolayca yakalayın</SPAN></LI></OL>
-<DIV style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="Telesin Luna Ultra Geniş Açı Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinLunaUltraGenisAciLens.jpg"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="Telesin Luna Ultra Geniş Açı Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinLunaUltraGenisAciLens2.jpg"><BR style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="Telesin Luna Ultra Geniş Açı Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinLunaUltraGenisAciLens3.jpg"></DIV>]]></Aciklama>
+      <Aciklama><![CDATA[<div style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Telesin Luna Ultra Geniş Açı Lens - Luna Ultra Wide-Angle Lens</span></div>
+
+<ol style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; MARGIN-TOP: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial">
+	<li style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">0,75x Geniş Açılı Lens</span></li>
+	<li style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Görüş alanını 115°'ye genişletir</span></li>
+	<li style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Geniş sahneleri ve doğal olarak daha ince portreleri kolayca yakalayın</span></li>
+</ol>
+
+<div style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><img alt="Telesin Luna Ultra Geniş Açı Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinLunaUltraGenisAciLens.jpg" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /><img alt="Telesin Luna Ultra Geniş Açı Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinLunaUltraGenisAciLens2.jpg" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /><br style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important" />
+<img alt="Telesin Luna Ultra Geniş Açı Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinLunaUltraGenisAciLens3.jpg" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /></div>
+]]></Aciklama>
       <Marka>TELESIN</Marka>
       <SatisBirimi></SatisBirimi>
       <KategoriID>13</KategoriID>
@@ -15166,10 +15171,19 @@ Insta360 X4, X5, Luna Ultra vb.</span><br />
     <Urun>
       <UrunKartiID>358477</UrunKartiID>
       <UrunAdi>Telesın Djı Osmo Action 3/4/5 Pro Su Geçirmez Kılıf</UrunAdi>
-      <Aciklama><![CDATA[<DIV style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><STRONG style="BOX-SIZING: border-box; FONT-WEIGHT: bolder; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Telesin DJI Osmo Action 3/4/5 Su Geçirmez Kılıf | DJI Osmo Action 3/4/5 Waterproof Case</SPAN></STRONG></DIV>
-<OL style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; MARGIN-TOP: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial">
-<LI style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">DJI Osmo Action 3, Osmo Action 4 ve Osmo Action 5 ile uyumlu 45 Metre'ye kadar dayanıklı su geçirmez kılıf.</SPAN></LI></OL><BR style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial">
-<DIV style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><SPAN style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="Telesin DJI Osmo Action 34 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinDJIOsmoAction34SuGecirmezKilif.png"><BR style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="DJI Osmo Action 3 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/DJIOsmoAction3SuGecirmezKilif.png"><BR style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="DJI Osmo Action 4 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/DJIOsmoAction4SuGecirmezKilif.webp"><BR style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="Telesin DJI Osmo Action 3-4 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinDJIOsmoAction3-4SuGecirmezKilif.webp"><BR style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" alt="DJI Osmo Action 3-4 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/DJIOsmoAction3-4SuGecirmezKilif.webp"></SPAN></DIV><BR class=Apple-interchange-newline>]]></Aciklama>
+      <Aciklama><![CDATA[<div style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><strong style="BOX-SIZING: border-box; FONT-WEIGHT: bolder; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">Telesin DJI Osmo Action 3/4/5 Su Geçirmez Kılıf | DJI Osmo Action 3/4/5 Waterproof Case</span></strong></div>
+
+<ol style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; MARGIN-TOP: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial">
+	<li style="LIST-STYLE-TYPE: none; BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none !important; PADDING-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert !important; PADDING-RIGHT: 0px"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important">DJI Osmo Action 3, Osmo Action 4 ve Osmo Action 5 ile uyumlu 45 Metre'ye kadar dayanıklı su geçirmez kılıf.</span></li>
+</ol>
+&nbsp;
+
+<div style="BOX-SIZING: border-box; FONT-SIZE: 12px; FONT-FAMILY: Rubik, sans-serif; WHITE-SPACE: normal; WORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(34,34,34); OUTLINE-WIDTH: medium !important; FONT-STYLE: normal; TEXT-ALIGN: left; OUTLINE-STYLE: none !important; ORPHANS: 2; WIDOWS: 2; LETTER-SPACING: normal; OUTLINE-COLOR: invert !important; BACKGROUND-COLOR: rgb(255,255,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial"><span style="BOX-SIZING: border-box; FONT-SIZE: 14pt; FONT-FAMILY: verdana, geneva, sans-serif; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important"><img alt="Telesin DJI Osmo Action 34 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinDJIOsmoAction34SuGecirmezKilif.png" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /><br style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important" />
+<img alt="DJI Osmo Action 3 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/DJIOsmoAction3SuGecirmezKilif.png" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /><br style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important" />
+<img alt="DJI Osmo Action 4 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/DJIOsmoAction4SuGecirmezKilif.webp" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /><br style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important" />
+<img alt="Telesin DJI Osmo Action 3-4 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/TelesinDJIOsmoAction3-4SuGecirmezKilif.webp" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /><br style="BOX-SIZING: border-box; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; OUTLINE-COLOR: invert !important" />
+<img alt="DJI Osmo Action 3-4 Su Geçirmez Kılıf" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin/DJIOsmoAction3-4SuGecirmezKilif.webp" style="BOX-SIZING: border-box; MAX-WIDTH: 100%; BORDER-TOP: 0px; HEIGHT: auto; BORDER-RIGHT: 0px; VERTICAL-ALIGN: middle; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: medium !important; OUTLINE-STYLE: none !important; MARGIN-LEFT: auto; BORDER-LEFT: 0px; DISPLAY: block; OUTLINE-COLOR: invert !important; MARGIN-RIGHT: auto" /></span></div>
+]]></Aciklama>
       <Marka>TELESIN</Marka>
       <SatisBirimi></SatisBirimi>
       <KategoriID>13</KategoriID>
@@ -15265,7 +15279,7 @@ Insta360 X4, X5, Luna Ultra vb.</span><br />
           <VaryasyonID>26752</VaryasyonID>
           <StokKodu>TE-HNB-002</StokKodu>
           <Barkod>178971378810</Barkod>
-          <StokAdedi>2</StokAdedi>
+          <StokAdedi>1</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1399.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -16917,7 +16931,7 @@ Dijital zoom görüntüyü kırpıp büyütür, detay kaybolur. Bu lens ışığ
           <VaryasyonID>26977</VaryasyonID>
           <StokKodu>P5-FLT-015-TIP-18PROMAX</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>4</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>6499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -17141,7 +17155,7 @@ Dijital zoom görüntüyü kırpıp büyütür, detay kaybolur. Bu lens ışığ
           <VaryasyonID>26981</VaryasyonID>
           <StokKodu>P5-FLT-015-TIP-17PROMAX</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>5</StokAdedi>
+          <StokAdedi>9</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>6499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -18201,9 +18215,9 @@ Saniyede Anında Hızlı Çıkarma: Yenilikçi hızlı çıkarma ankraj sistemiy
           <VaryasyonID>27344</VaryasyonID>
           <StokKodu>S2-WFS-012</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>27</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>2299.00</SatisFiyati>
+          <SatisFiyati>2999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -18259,9 +18273,9 @@ Kameralar, Telefonlar, Ekipmanlar ile Uyumlu</span><br />
           <VaryasyonID>27345</VaryasyonID>
           <StokKodu>S2-WFS-011</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>59</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1199.00</SatisFiyati>
+          <SatisFiyati>1699.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -19248,7 +19262,7 @@ Diğer renk için Siyah rengine, daha geniş bir seçenek için Genişletilmiş 
           <VaryasyonID>27359</VaryasyonID>
           <StokKodu>S5-BGD-18-TDJ</StokKodu>
           <Barkod>6974944468797</Barkod>
-          <StokAdedi>46</StokAdedi>
+          <StokAdedi>45</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -19354,7 +19368,7 @@ En düşük parlaklıkta yaklaşık 11 saat 51 dakika, en yüksek parlaklıkta 2
           <VaryasyonID>27375</VaryasyonID>
           <StokKodu>S5-BGD-18-TDJ</StokKodu>
           <Barkod>6974944468797</Barkod>
-          <StokAdedi>46</StokAdedi>
+          <StokAdedi>45</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -20316,7 +20330,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-KAF-16834</VaryasyonID>
           <StokKodu>KF0912.0502.0020</StokKodu>
           <Barkod>6942052585347</Barkod>
-          <StokAdedi>40</StokAdedi>
+          <StokAdedi>39</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -21664,7 +21678,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-PLZ-16914</VaryasyonID>
           <StokKodu>PU791B</StokKodu>
           <Barkod>FE-PLZ-16914-F1</Barkod>
-          <StokAdedi>97</StokAdedi>
+          <StokAdedi>96</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -26914,7 +26928,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
     </Urun>
     <Urun>
       <UrunKartiID>FE-TLS-16735</UrunKartiID>
-      <UrunAdi>Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı Black</UrunAdi>
+      <UrunAdi>Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı</UrunAdi>
       <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı - 3-in-1 Quick-Release Camera Strap<br></span></strong><span style="color: #e03e2d; font-size: 14pt; font-family: verdana, geneva, sans-serif;">**Aksiyon Kamera bağlantısı için Aksiyon Kameranızın Koruyucu Çerçevesi olmalıdır. </span><br>
 <ol>
 <li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">1 Saniyede Anında Hızlı Çıkarma: Yenilikçi hızlı çıkarma ankraj sistemiyle tasarlanan askı, spontane anları asla kaçırmamanızı sağlayacak 1 saniyede yıldırım hızında takma imkanı sunar.</span></li>
@@ -26930,68 +26944,37 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
       <KategoriID>13</KategoriID>
       <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
       <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-3u-1-arada-hizli-cikarma-ozellikli-kamera-askisi-black-359696</UrunUrl>
+      <UrunUrl>https://www.fotokolik.com/telesin-3u-1-arada-hizli-cikarma-ozellikli-kamera-askisi-359695</UrunUrl>
       <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-2337.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-12bc.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-134b.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-c1e9.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-3de6.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-65c4.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-12a8.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-f38e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-a3b6.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-7b00.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-10eb.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-f0f7.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-efaa.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-430e.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-784-47.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-cf0b78.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-0833ba.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-de-e1b.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-2b4-bc.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-514273.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-155bfb.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-6634-2.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-ccfb-5.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-7c28-4.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-0ce-55.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-751-4f.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-5e-84d.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell-aaeb02.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-3u-1-arada-hizli-cikarma-ozell--99800.png</Resim>
       </Resimler>
       <UrunSecenek>
         <Secenek>
           <VaryasyonID>FE-TLS-16735</VaryasyonID>
           <StokKodu>S2-WFS-012BK</StokKodu>
           <Barkod>6974944468094</Barkod>
-          <StokAdedi>12</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>2299.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-TLS-16736</UrunKartiID>
-      <UrunAdi>Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı Khaki</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı - 3-in-1 Quick-Release Camera Strap<br></span></strong><span style="color: #e03e2d; font-size: 14pt; font-family: verdana, geneva, sans-serif;">**Aksiyon Kamera bağlantısı için Aksiyon Kameranızın Koruyucu Çerçevesi olmalıdır. </span><br>
-<ol>
-<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">1 Saniyede Anında Hızlı Çıkarma: Yenilikçi hızlı çıkarma ankraj sistemiyle tasarlanan askı, spontane anları asla kaçırmamanızı sağlayacak 1 saniyede yıldırım hızında takma imkanı sunar.</span></li>
-<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">2. Çok Yönlü Modüler Kendin Yap Yapılandırması: 70-150 cm arasında ayarlanabilen 3 parçalı bağımsız bir yapıyla tasarlanan askı, kullanıcıların 4 mod arasında (çapraz askı, bilek ve boyun askısı) özgürce kendin yapmasına olanak tanır.</span></li>
-<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">3. 30 kg Sıfır Arıza Güvenliği: Ağır hizmet tipi ankraj bağlantısı, 30 kg'a kadar büyük bir çekme yüküne dayanarak, zorlu açık hava sporları sırasında düşme endişesini ortadan kaldırır.</span></li>
-<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">4. Modaya Uygun Estetik: Hacimli, geleneksel fotoğraf ekipmanı tarzından sıyrılarak, trend bir yaşam tarzı moda aksesuarı olarak hizmet eder.</span></li>
-<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">5. Ultra Hafif Ergonomi: Ağırlık sorunlarını çözmek için en uygun şekilde tasarlanan askı, modern içerik üreticileri için ağırlıksız ve rahat bir taşıma deneyimi sunar.</span></li>
-</ol>
-<div><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi2.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi3.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi4.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi5.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi9.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi6.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi7.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/TELESIN-3/Telesin3u1AradaHizliCikarmaOzellikliKameraAskisi8.webp" alt="Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı" style="display: block; margin-left: auto; margin-right: auto;"></div>
-<h3 style="font-family: Verdana, Geneva, sans-serif; font-size: 16pt;">Paket İçeriği</h3><ul style="font-family: Verdana, Geneva, sans-serif; font-size: 14pt; list-style: disc outside; padding-left: 22px; margin: 0 0 14px 0;"><li style="margin-bottom: 4px;">1 adet Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı</li></ul><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> S2-WFS-012<br><strong>Seçenek kodları:</strong> S2-WFS-012BK, S2-WFS-012BW</p>]]></Aciklama>
-      <Marka>Telesin</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>13</KategoriID>
-      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
-      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-3u-1-arada-hizli-cikarma-ozellikli-kamera-askisi-khaki-359697</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-36df.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-3572.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-53e6.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-c9fd.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-7894.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-51f8.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-3u-1-Arada-Hizli-Cikarma-Ozellik-0bdc.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-TLS-16736</VaryasyonID>
-          <StokKodu>S2-WFS-012BW</StokKodu>
-          <Barkod>6974944468100</Barkod>
-          <StokAdedi>15</StokAdedi>
+          <StokAdedi>27</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2299.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -27006,7 +26989,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
     </Urun>
     <Urun>
       <UrunKartiID>FE-TLS-16761</UrunKartiID>
-      <UrunAdi>Telesin Örgülü Kamera Bilek Kayışı Black</UrunAdi>
+      <UrunAdi>Telesin Örgülü Kamera Bilek Kayışı</UrunAdi>
       <Aciklama><![CDATA[<strong><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Telesin Örgülü Kamera Bilek Kayışı - Telesin Quick-Release Camera wrist Strap</span></strong><br /><br /><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Öne Çıkan Özellikler </span><br />
 <ol>
 <li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">1. Bir Saniyede Hızlı Çıkarma Tasarımı</span></li>
@@ -27022,117 +27005,50 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
       <KategoriID>13</KategoriID>
       <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
       <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-orgulu-kamera-bilek-kayisi-black-359699</UrunUrl>
+      <UrunUrl>https://www.fotokolik.com/telesin-orgulu-kamera-bilek-kayisi-359698</UrunUrl>
       <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-0474.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-a455.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-f548.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-8f44.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-9fd2.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-8d68.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-c802.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Black-2147.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-2391.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-87fc.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-e867.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-de39.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-fbe9.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-152d.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-ecb0.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-a46e.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-59523-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--4f5b-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--8c40-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-9756-d.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-ed6b2a.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-a9f848.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--4789-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-18e9d2.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-9893-c.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--4a64-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-a34-82.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--8135-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-b0-7bb.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-2c5b6-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-276811.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--0024-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-0f2-97.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-8-4c04.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi--97d00.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-952a21.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-e79-43.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-a-255f.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-b793-7.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-441e-b.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-b177-f.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-5-4ab6.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-orgulu-kamera-bilek-kayisi-b6f8-3.png</Resim>
       </Resimler>
       <UrunSecenek>
         <Secenek>
           <VaryasyonID>FE-TLS-16761</VaryasyonID>
           <StokKodu>S2-WFS-011BK</StokKodu>
           <Barkod>6974944467691</Barkod>
-          <StokAdedi>19</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1199.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-TLS-16763</UrunKartiID>
-      <UrunAdi>Telesin Örgülü Kamera Bilek Kayışı Orange</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Telesin Örgülü Kamera Bilek Kayışı - Telesin Quick-Release Camera wrist Strap</span></strong><br /><br /><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Öne Çıkan Özellikler </span><br />
-<ol>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">1. Bir Saniyede Hızlı Çıkarma Tasarımı</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">2. Ayarlanabilir Güvenli Uyum</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">3. Canlı, Trend Belirleyici Stil</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">4. Çok Yönlü ve Yaratıcı Kendin Yap</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">5. Ultra Dayanıklı 18 İplikli Örgülü Tasarım </span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Kameralar, Telefonlar, Ekipmanlar ile Uyumlu</span></li>
-</ol>
-<div style="text-align: center;"><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayis.jpg" style="display: block; margin-left: auto; margin-right: auto;" /><br /><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayisi2.jpg" alt="Telesin Hızlı Çıkarma Özellikli Örgülü Bilek Kayış" style="display: block; margin-left: auto; margin-right: auto;" /><br /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayis3.jpg" alt="Telesin Hızlı Çıkarma Özellikli Örgülü Bilek Kayış" style="display: block; margin-left: auto; margin-right: auto;" /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı - </span><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><img src="/class/INNOVAEditor/assets/TELESIN-3/S2-WFS-011OG.jpg" alt="S2-WFS-011OG" style="display: block; margin-left: auto; margin-right: auto;" /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı - </span><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayis15.jpg" alt="Telesin Hızlı Çıkarma Özellikli Örgülü Bilek Kayış" style="display: block; margin-left: auto; margin-right: auto;" /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı - </span></span><span style="font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span></div><p class="syd-urun-kodu"><strong>Seçenek kodları:</strong> S2-WFS-011BK, S2-WFS-011BW</p>]]></Aciklama>
-      <Marka>Telesin</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>13</KategoriID>
-      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
-      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-orgulu-kamera-bilek-kayisi-orange-359700</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-2c04.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-cf8e.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-cdc4.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-dec8.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-c2e2.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-b15a.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-2458.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Orang-3180.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-TLS-16763</VaryasyonID>
-          <StokKodu>S2-WFS-011OG</StokKodu>
-          <Barkod>6974944467677</Barkod>
-          <StokAdedi>20</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1199.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-TLS-16762</UrunKartiID>
-      <UrunAdi>Telesin Örgülü Kamera Bilek Kayışı Khaki</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Telesin Örgülü Kamera Bilek Kayışı - Telesin Quick-Release Camera wrist Strap</span></strong><br /><br /><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Öne Çıkan Özellikler </span><br />
-<ol>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">1. Bir Saniyede Hızlı Çıkarma Tasarımı</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">2. Ayarlanabilir Güvenli Uyum</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">3. Canlı, Trend Belirleyici Stil</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">4. Çok Yönlü ve Yaratıcı Kendin Yap</span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">5. Ultra Dayanıklı 18 İplikli Örgülü Tasarım </span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Kameralar, Telefonlar, Ekipmanlar ile Uyumlu</span></li>
-</ol>
-<div style="text-align: center;"><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayis.jpg" style="display: block; margin-left: auto; margin-right: auto;" /><br /><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayisi2.jpg" alt="Telesin Hızlı Çıkarma Özellikli Örgülü Bilek Kayış" style="display: block; margin-left: auto; margin-right: auto;" /><br /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayis3.jpg" alt="Telesin Hızlı Çıkarma Özellikli Örgülü Bilek Kayış" style="display: block; margin-left: auto; margin-right: auto;" /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı - </span><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><img src="/class/INNOVAEditor/assets/TELESIN-3/S2-WFS-011OG.jpg" alt="S2-WFS-011OG" style="display: block; margin-left: auto; margin-right: auto;" /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı - </span><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span><br /><img src="/class/INNOVAEditor/assets/TELESIN-3/TelesinHizliCikarmaOzellikliOrguluBilekKayis15.jpg" alt="Telesin Hızlı Çıkarma Özellikli Örgülü Bilek Kayış" style="display: block; margin-left: auto; margin-right: auto;" /><span style="font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı - </span></span><span style="font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">Telesin Örgülü Kamera Bilek Kayışı</span></div><p class="syd-urun-kodu"><strong>Seçenek kodları:</strong> S2-WFS-011BK, S2-WFS-011BW</p>]]></Aciklama>
-      <Marka>Telesin</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>13</KategoriID>
-      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
-      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-orgulu-kamera-bilek-kayisi-khaki-359701</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-a881.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-98ac.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-3dd7.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-712f.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-5d67.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-80bb.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-a613.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Telesin-Orgulu-Kamera-Bilek-Kayisi-Khaki-acdc.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-TLS-16762</VaryasyonID>
-          <StokKodu>S2-WFS-011BW</StokKodu>
-          <Barkod>6974944467684</Barkod>
-          <StokAdedi>20</StokAdedi>
+          <StokAdedi>59</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -27793,7 +27709,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-KAF-16808</VaryasyonID>
           <StokKodu>KF01.1870</StokKodu>
           <Barkod>6942052585170</Barkod>
-          <StokAdedi>19</StokAdedi>
+          <StokAdedi>40</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -27808,7 +27724,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
     </Urun>
     <Urun>
       <UrunKartiID>FE-KAF-16867</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için CPL Filtre Black</UrunAdi>
+      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için CPL Filtre</UrunAdi>
       <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için CPL Filtre | </span><span style="font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">iPhone 17 Pro CPL Filtre / </span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max CPL Filtre</span></span></strong><br><span style="font-family: verdana, geneva, sans-serif;"><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max/17 Pro için Geçmeli CPL Filtre, 9.5g Ultra Hafif Polarize Filtre, Geçmeli Dekoratif Montaj Aparatı, AGC Cam 28 Katmanlı Yansıma Önleyici Kaplama</span><br><br></span></span>
 <div><span style="font-size: 18.6667px;">Ürün Tanımı</span></div>
 <div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Geçmeli Tasarım ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir 1:1 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sallanmayı ve ışık sızıntısını önler. Sadece 9,5 g ± 1 g ağırlığında olan bu ürün, gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
@@ -27821,154 +27737,54 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
       <KategoriID>139</KategoriID>
       <Kategori>Telefon ve Tablet Tutucuları</Kategori>
       <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-cpl-filtre-black-359750</UrunUrl>
+      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-cpl-filtre-359749</UrunUrl>
       <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-4823.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-bada.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-cb3d.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-b529.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-5cb0.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-e8a5.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-7965.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-5ec2.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-4f7f.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-f2fd.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-f066.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-63b1.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-49f8.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-d1e8.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-35b2.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-816-81.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-580231.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-0-9429.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-94f481.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-b9a-44.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-0993ee.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--e5c0-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--4444-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-5b5-a7.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-4-25a6.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--c3ed2.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-26-88e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-54-4be.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--981a-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-719a-4.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-01-91d.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-04566b.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-e-90de.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-44f0-b.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-b19f4c.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-2f556d.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-f8-45e.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-0a92c2.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-c3d-8b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-498f-9.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--e0c3f.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-e5af99.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-7a1293.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-4f-961.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-429956.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-a-45d9.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-37c3-e.jpg</Resim>
       </Resimler>
       <UrunSecenek>
         <Secenek>
           <VaryasyonID>FE-KAF-16867</VaryasyonID>
           <StokKodu>KF15.0056</StokKodu>
           <Barkod>6942052585286</Barkod>
-          <StokAdedi>10</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1599.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-KAF-16868</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için CPL Filtre Blue</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için CPL Filtre | </span><span style="font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">iPhone 17 Pro CPL Filtre / </span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max CPL Filtre</span></span></strong><br><span style="font-family: verdana, geneva, sans-serif;"><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max/17 Pro için Geçmeli CPL Filtre, 9.5g Ultra Hafif Polarize Filtre, Geçmeli Dekoratif Montaj Aparatı, AGC Cam 28 Katmanlı Yansıma Önleyici Kaplama</span><br><br></span></span>
-<div><span style="font-size: 18.6667px;">Ürün Tanımı</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Geçmeli Tasarım ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir 1:1 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sallanmayı ve ışık sızıntısını önler. Sadece 9,5 g ± 1 g ağırlığında olan bu ürün, gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Engellenmemiş Manyetik:</span> Lütfen bu telefon filtresinin, kamera DECO alanını tamamen kaplayan kılıflarla (tam kaplama kılıflar) uyumlu OLMADIĞINI unutmayın. Sadece belirli açık pencereli kılıflarla (kamera alanının etrafında kesik bulunan kılıflar) uyumludur. Takıldıktan sonra, manyetik halka şarj cihazları, power bank'ler veya manyetik tripodlarla kullanım için tamamen açıkta kalır. Ultra ince taban, kılıfınızı çıkarmadan hızlı bir şekilde takılmasını sağlar, böylece kılıfın tekrar tekrar çıkarılmasından kaynaklanan aşınma ve yıpranmayı azaltır ve her zaman mükemmel fotoğrafı çekmeye hazır olursunuz.</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* 28 Katmanlı Nano Kaplama ve HD Netlik: </span>28 katmanlı çift taraflı çok katmanlı kaplamaya sahip birinci sınıf AGC optik cam içeren bu CPL, %99,5'e kadar ışık geçirgenliği sunar. Su, cam ve metal olmayan yüzeylerden gelen istenmeyen yansımaları etkili bir şekilde ortadan kaldırırken, daha derin gökyüzü ve canlı yapraklar için renk doygunluğunu artırır. Hassas sönümleme yapısı, ProRAW ve Log video kaydının yüksek çözünürlüklü gereksinimlerini karşılamak için parlamayı ve hayalet görüntüyü azaltarak, kademesiz ve sorunsuz ayarlama sağlar.</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Gimbal Uyumlu ve 9,5 g Hafif:</span> Mobil içerik üreticileri için tasarlanan CNC işlenmiş alüminyum çerçeve, ağırlığı sadece 9,5 g'a düşürüyor; buda geleneksel klipsli filtrelerin yaklaşık 1/10'u kadar. Bu ultra hafif profil, gimbal kullanımı için son derece uygundur; DJIOM veya benzeri sabitleyicilerinizi yeniden dengelemeye gerek kalmadan anında çekim yapmanızı sağlar. Gimbal motorlarınızı gereksiz zorlanmadan koruyarak, uzun süreli vlog çekimleri ve açık hava etkinlikleri için ideal optik aksesuar haline gelir.</span></div>
-<div style="text-align: left;"><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Hassas CNC Alüminyum ve Çizilme Koruması:</span><span style="font-size: 18.6667px;"> Yüksek kaliteli alüminyum alaşımdan hassas CNC işleme yöntemiyle üretilen bu filtre, üstün metalik doku ve dayanıklılık sunar. Özel tonlu kaplama, kusursuz bir görünüm için iPhone 17 Pro/Max estetiğiyle uyum sağlar. İç montaj parçasında bulunan kauçuk halka, güvenli ve kaymaz bir tutuş sağlarken, takma ve çıkarma sırasında lens modülünüz için güvenilir çizilme koruması sunar.</span><br><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProCPLFiltre.jpg" alt="K&F Concept iPhone 17 Pro CPL Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProCPLFiltre2.jpg" alt="K&F Concept iPhone 17 Pro CPL Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre2.jpg" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"></span><br><br><br><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre3.jpg" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span><br><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre4.png" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span></span></div><p class="syd-boyut"><strong>Boyut:</strong> iPhone 17 Pro ve 17 Pro Max için özel ölçü</p><p class="syd-urun-kodu"><strong>K&F Concept ürün kodu (model no):</strong> KF15.0053/54/55/56<br><strong>Seçenek kodları:</strong> KF15.0056, KF15.0055, KF15.0054, KF15.0053</p>]]></Aciklama>
-      <Marka>K&amp;F Concept</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>139</KategoriID>
-      <Kategori>Telefon ve Tablet Tutucuları</Kategori>
-      <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-cpl-filtre-blue-359751</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-cb13.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-462b.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-216e.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-8348.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-58ed.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-5b25.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-d829.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-f702.jpg</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-KAF-16868</VaryasyonID>
-          <StokKodu>KF15.0055</StokKodu>
-          <Barkod>6942052585262</Barkod>
-          <StokAdedi>10</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1599.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-KAF-16869</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için CPL Filtre Orange</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için CPL Filtre | </span><span style="font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">iPhone 17 Pro CPL Filtre / </span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max CPL Filtre</span></span></strong><br><span style="font-family: verdana, geneva, sans-serif;"><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max/17 Pro için Geçmeli CPL Filtre, 9.5g Ultra Hafif Polarize Filtre, Geçmeli Dekoratif Montaj Aparatı, AGC Cam 28 Katmanlı Yansıma Önleyici Kaplama</span><br><br></span></span>
-<div><span style="font-size: 18.6667px;">Ürün Tanımı</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Geçmeli Tasarım ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir 1:1 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sallanmayı ve ışık sızıntısını önler. Sadece 9,5 g ± 1 g ağırlığında olan bu ürün, gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Engellenmemiş Manyetik:</span> Lütfen bu telefon filtresinin, kamera DECO alanını tamamen kaplayan kılıflarla (tam kaplama kılıflar) uyumlu OLMADIĞINI unutmayın. Sadece belirli açık pencereli kılıflarla (kamera alanının etrafında kesik bulunan kılıflar) uyumludur. Takıldıktan sonra, manyetik halka şarj cihazları, power bank'ler veya manyetik tripodlarla kullanım için tamamen açıkta kalır. Ultra ince taban, kılıfınızı çıkarmadan hızlı bir şekilde takılmasını sağlar, böylece kılıfın tekrar tekrar çıkarılmasından kaynaklanan aşınma ve yıpranmayı azaltır ve her zaman mükemmel fotoğrafı çekmeye hazır olursunuz.</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* 28 Katmanlı Nano Kaplama ve HD Netlik: </span>28 katmanlı çift taraflı çok katmanlı kaplamaya sahip birinci sınıf AGC optik cam içeren bu CPL, %99,5'e kadar ışık geçirgenliği sunar. Su, cam ve metal olmayan yüzeylerden gelen istenmeyen yansımaları etkili bir şekilde ortadan kaldırırken, daha derin gökyüzü ve canlı yapraklar için renk doygunluğunu artırır. Hassas sönümleme yapısı, ProRAW ve Log video kaydının yüksek çözünürlüklü gereksinimlerini karşılamak için parlamayı ve hayalet görüntüyü azaltarak, kademesiz ve sorunsuz ayarlama sağlar.</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Gimbal Uyumlu ve 9,5 g Hafif:</span> Mobil içerik üreticileri için tasarlanan CNC işlenmiş alüminyum çerçeve, ağırlığı sadece 9,5 g'a düşürüyor; buda geleneksel klipsli filtrelerin yaklaşık 1/10'u kadar. Bu ultra hafif profil, gimbal kullanımı için son derece uygundur; DJIOM veya benzeri sabitleyicilerinizi yeniden dengelemeye gerek kalmadan anında çekim yapmanızı sağlar. Gimbal motorlarınızı gereksiz zorlanmadan koruyarak, uzun süreli vlog çekimleri ve açık hava etkinlikleri için ideal optik aksesuar haline gelir.</span></div>
-<div style="text-align: left;"><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Hassas CNC Alüminyum ve Çizilme Koruması:</span><span style="font-size: 18.6667px;"> Yüksek kaliteli alüminyum alaşımdan hassas CNC işleme yöntemiyle üretilen bu filtre, üstün metalik doku ve dayanıklılık sunar. Özel tonlu kaplama, kusursuz bir görünüm için iPhone 17 Pro/Max estetiğiyle uyum sağlar. İç montaj parçasında bulunan kauçuk halka, güvenli ve kaymaz bir tutuş sağlarken, takma ve çıkarma sırasında lens modülünüz için güvenilir çizilme koruması sunar.</span><br><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProCPLFiltre.jpg" alt="K&F Concept iPhone 17 Pro CPL Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProCPLFiltre2.jpg" alt="K&F Concept iPhone 17 Pro CPL Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre2.jpg" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"></span><br><br><br><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre3.jpg" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span><br><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre4.png" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span></span></div><p class="syd-boyut"><strong>Boyut:</strong> iPhone 17 Pro ve 17 Pro Max için özel ölçü</p><p class="syd-urun-kodu"><strong>K&F Concept ürün kodu (model no):</strong> KF15.0053/54/55/56<br><strong>Seçenek kodları:</strong> KF15.0056, KF15.0055, KF15.0054, KF15.0053</p>]]></Aciklama>
-      <Marka>K&amp;F Concept</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>139</KategoriID>
-      <Kategori>Telefon ve Tablet Tutucuları</Kategori>
-      <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-cpl-filtre-orange-359752</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-bedb.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-b6e4.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-c009.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-08ef.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-79d2.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-9d83.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-4215.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-KAF-16869</VaryasyonID>
-          <StokKodu>KF15.0054</StokKodu>
-          <Barkod>6942052581981</Barkod>
-          <StokAdedi>30</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1599.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-KAF-16870</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için CPL Filtre Silver</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için CPL Filtre | </span><span style="font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">iPhone 17 Pro CPL Filtre / </span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max CPL Filtre</span></span></strong><br><span style="font-family: verdana, geneva, sans-serif;"><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">iPhone 17 Pro Max/17 Pro için Geçmeli CPL Filtre, 9.5g Ultra Hafif Polarize Filtre, Geçmeli Dekoratif Montaj Aparatı, AGC Cam 28 Katmanlı Yansıma Önleyici Kaplama</span><br><br></span></span>
-<div><span style="font-size: 18.6667px;">Ürün Tanımı</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Geçmeli Tasarım ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir 1:1 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sallanmayı ve ışık sızıntısını önler. Sadece 9,5 g ± 1 g ağırlığında olan bu ürün, gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Engellenmemiş Manyetik:</span> Lütfen bu telefon filtresinin, kamera DECO alanını tamamen kaplayan kılıflarla (tam kaplama kılıflar) uyumlu OLMADIĞINI unutmayın. Sadece belirli açık pencereli kılıflarla (kamera alanının etrafında kesik bulunan kılıflar) uyumludur. Takıldıktan sonra, manyetik halka şarj cihazları, power bank'ler veya manyetik tripodlarla kullanım için tamamen açıkta kalır. Ultra ince taban, kılıfınızı çıkarmadan hızlı bir şekilde takılmasını sağlar, böylece kılıfın tekrar tekrar çıkarılmasından kaynaklanan aşınma ve yıpranmayı azaltır ve her zaman mükemmel fotoğrafı çekmeye hazır olursunuz.</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* 28 Katmanlı Nano Kaplama ve HD Netlik: </span>28 katmanlı çift taraflı çok katmanlı kaplamaya sahip birinci sınıf AGC optik cam içeren bu CPL, %99,5'e kadar ışık geçirgenliği sunar. Su, cam ve metal olmayan yüzeylerden gelen istenmeyen yansımaları etkili bir şekilde ortadan kaldırırken, daha derin gökyüzü ve canlı yapraklar için renk doygunluğunu artırır. Hassas sönümleme yapısı, ProRAW ve Log video kaydının yüksek çözünürlüklü gereksinimlerini karşılamak için parlamayı ve hayalet görüntüyü azaltarak, kademesiz ve sorunsuz ayarlama sağlar.</span></div>
-<div><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Gimbal Uyumlu ve 9,5 g Hafif:</span> Mobil içerik üreticileri için tasarlanan CNC işlenmiş alüminyum çerçeve, ağırlığı sadece 9,5 g'a düşürüyor; buda geleneksel klipsli filtrelerin yaklaşık 1/10'u kadar. Bu ultra hafif profil, gimbal kullanımı için son derece uygundur; DJIOM veya benzeri sabitleyicilerinizi yeniden dengelemeye gerek kalmadan anında çekim yapmanızı sağlar. Gimbal motorlarınızı gereksiz zorlanmadan koruyarak, uzun süreli vlog çekimleri ve açık hava etkinlikleri için ideal optik aksesuar haline gelir.</span></div>
-<div style="text-align: left;"><span style="font-size: 18.6667px;"><span style="color: #e03e2d;">* Hassas CNC Alüminyum ve Çizilme Koruması:</span><span style="font-size: 18.6667px;"> Yüksek kaliteli alüminyum alaşımdan hassas CNC işleme yöntemiyle üretilen bu filtre, üstün metalik doku ve dayanıklılık sunar. Özel tonlu kaplama, kusursuz bir görünüm için iPhone 17 Pro/Max estetiğiyle uyum sağlar. İç montaj parçasında bulunan kauçuk halka, güvenli ve kaymaz bir tutuş sağlarken, takma ve çıkarma sırasında lens modülünüz için güvenilir çizilme koruması sunar.</span><br><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProCPLFiltre.jpg" alt="K&F Concept iPhone 17 Pro CPL Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProCPLFiltre2.jpg" alt="K&F Concept iPhone 17 Pro CPL Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre2.jpg" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"></span><br><br><br><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre3.jpg" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span><br><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxCPLFiltre4.png" alt="K&F Concept iPhone 17 Pro Max CPL Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span></span></div><p class="syd-boyut"><strong>Boyut:</strong> iPhone 17 Pro ve 17 Pro Max için özel ölçü</p><p class="syd-urun-kodu"><strong>K&F Concept ürün kodu (model no):</strong> KF15.0053/54/55/56<br><strong>Seçenek kodları:</strong> KF15.0056, KF15.0055, KF15.0054, KF15.0053</p>]]></Aciklama>
-      <Marka>K&amp;F Concept</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>139</KategoriID>
-      <Kategori>Telefon ve Tablet Tutucuları</Kategori>
-      <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-cpl-filtre-silver-359753</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-f258.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-f36b.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-f24a.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-989c.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-90c3.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-7ffd.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-b15f.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-0d83.jpg</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-KAF-16870</VaryasyonID>
-          <StokKodu>KF15.0053</StokKodu>
-          <Barkod>6942052585279</Barkod>
-          <StokAdedi>9</StokAdedi>
+          <StokAdedi>59</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1599.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -27983,7 +27799,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
     </Urun>
     <Urun>
       <UrunKartiID>FE-KAF-16873</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre Blue</UrunAdi>
+      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre</UrunAdi>
       <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre</span></strong><br><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Değişken 5 Durak | ND2/ND4/ND8/ND16/ND32 Filtre </span><br>
 <div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Ürün Tanımı</span></div>
 <div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Geçmeli Deco Uyumlu ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir %100 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sıfır sallanma ve ışık sızıntısı sağlar. Sadece 11,2 g ± 1 g ağırlığında olup gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
@@ -27995,109 +27811,59 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
       <KategoriID>139</KategoriID>
       <Kategori>Telefon ve Tablet Tutucuları</Kategori>
       <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-nd2-32-filtre-blue-359755</UrunUrl>
+      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-nd2-32-filtre-359754</UrunUrl>
       <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-aaf8.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-6540.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-a674.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-cc9f.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-dd52.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-6122.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-70e6.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-14ee.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-6cf6.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-c79f.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-71a7.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-7e4b.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-039e.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-8ada.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-7317.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-0991.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-0adb7a.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-2dc97c.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-153be8.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-26ad34.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-d8-447.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-8c5-08.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-2-a520.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--8e9ef.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-5c-4ed.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-3f-aef.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-6c8804.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--9365-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--791a2.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-b8-907.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-99-8a0.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-fa-3c1.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-1ae570.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-c4f-e1.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-ba11ed.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--08441.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--406a-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-a2adf0.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-6157-4.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-a7-42e.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-834d3a.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-93e07d.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-8f3a-b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-9d6-5e.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-a-88f5.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-429-4b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-419d-a.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-36879c.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-8141-2.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--8f50-.png</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic-02b-0f.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/kf-concept-iphone-17-pro-ve-pro-max-ic--d3f4-.jpg</Resim>
       </Resimler>
       <UrunSecenek>
         <Secenek>
           <VaryasyonID>FE-KAF-16873</VaryasyonID>
           <StokKodu>KF15.0050</StokKodu>
           <Barkod>6942052585231</Barkod>
-          <StokAdedi>10</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1999.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-KAF-16874</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre Orange</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre</span></strong><br><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Değişken 5 Durak | ND2/ND4/ND8/ND16/ND32 Filtre </span><br>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Ürün Tanımı</span></div>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Geçmeli Deco Uyumlu ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir %100 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sıfır sallanma ve ışık sızıntısı sağlar. Sadece 11,2 g ± 1 g ağırlığında olup gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Engellenmemiş Manyetik:</span> Lütfen bu telefon filtresinin, kamera DECO alanını tamamen kaplayan kılıflarla (tam kaplama kılıflar) uyumlu OLMADIĞINI unutmayın. Sadece belirli açık pencereli kılıflarla (kamera alanının etrafında kesik bulunan kılıflar) uyumludur. Takıldıktan sonra, manyetik halka şarj cihazları, power bank'ler veya manyetik tripodlarla kullanım için tamamen açıkta kalır. Ultra ince taban, kılıfınızı çıkarmadan hızlı bir şekilde takılmasını sağlar, böylece kılıfın tekrar tekrar çıkarılmasından kaynaklanan aşınma ve yıpranmayı azaltır ve her zaman mükemmel fotoğrafı çekmeye hazır olursunuz.</span></div>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Gelişmiş ND2-32 ve X-Cross Teknolojisi Yok: </span>28 katmanlı nano kaplamalı birinci sınıf AGC optik cam içeren bu değişken ND2-32 filtre, 1-5 stop ışık kontrolü sağlar. Çerçeve, sorunsuz ve kademesiz ayarlama için kendiliğinden kilitlenen teknolojiye sahiptir ve değişken filtrelerde yaygın olan "Siyah Çapraz" desenini etkili bir şekilde ortadan kaldırır. Parlak ışıkta bile daha geniş diyafram açıklıkları veya daha yavaş deklanşör hızlarına olanak tanıyarak ProRAW ve Log video formatlarının yüksek çözünürlüklü gereksinimlerini karşılar.</span></div>
-<div style="text-align: left;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Hassas CNC Alüminyum ve Çizilme Koruması:</span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 14pt;"> Yüksek kaliteli alüminyum alaşımdan hassas CNC işleme yöntemiyle üretilen bu filtre, üstün metalik doku ve dayanıklılık sunar. Özel tonlu kaplama, kusursuz bir görünüm için iPhone 17 Pro/Max estetiğiyle uyum sağlar. İç montaj parçasında bulunan kauçuk halka, güvenli ve kaymaz bir tutuş sağlarken, takma ve çıkarma sırasında lens modülünüz için güvenilir çizilme koruması sunar.</span></span><br><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 14pt; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProveProMaxicinND2-32Filtre.jpg" alt="K&F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProND2-32Filtre.jpg" alt="K&F Concept iPhone 17 Pro ND2-32 Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxND2-32Filtre.jpg" alt="K&F Concept iPhone 17 Pro Max ND2-32 Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxND2-32Filtre2.jpg" alt="K&F Concept iPhone 17 Pro Max ND2-32 Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"></span></span><br><span style="font-family: verdana, geneva, sans-serif;"><span style="margin-left: auto; margin-right: auto;"><span style="margin-left: auto; margin-right: auto;"><span style="font-size: 8pt;"> </span><span style="font-size: 14pt; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxND2-32Filtre3.png" alt="K&F Concept iPhone 17 Pro Max ND2-32 Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span></span></span></span><br><br><br></span></div><p class="syd-boyut"><strong>Boyut:</strong> iPhone 17 Pro ve 17 Pro Max için özel ölçü</p><p class="syd-urun-kodu"><strong>K&F Concept ürün kodu (model no):</strong> KF15.0049/50/51/52<br><strong>Seçenek kodları:</strong> KF15.0050, KF15.0049, KF15.0052, KF15.0051</p>]]></Aciklama>
-      <Marka>K&amp;F Concept</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>139</KategoriID>
-      <Kategori>Telefon ve Tablet Tutucuları</Kategori>
-      <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-nd2-32-filtre-orange-359756</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-27ea.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-17e4.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-272a.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-524c.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-aa2b.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-6c76.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-0b03.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-47cd.jpg</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-KAF-16874</VaryasyonID>
-          <StokKodu>KF15.0049</StokKodu>
-          <Barkod>6942052581974</Barkod>
-          <StokAdedi>28</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1999.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-KAF-16872</UrunKartiID>
-      <UrunAdi>K&amp;F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre Black</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre</span></strong><br><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Değişken 5 Durak | ND2/ND4/ND8/ND16/ND32 Filtre </span><br>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Ürün Tanımı</span></div>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Geçmeli Deco Uyumlu ve Ultra Hafif:</span> iPhone 17 Pro/Max kamera DECO'suna doğrudan takılarak kusursuz bir %100 uyum sağlar. Bu yenilikçi yapı, klips veya mıknatıslara göre üstün stabilite sunarak hareket sırasında sıfır sallanma ve ışık sızıntısı sağlar. Sadece 11,2 g ± 1 g ağırlığında olup gimbal kullanımına uygundur ve profesyonel vlog çekimleri için telefonunuzun dengesini korur. <strong><span style="color: #e03e2d;">(17 Pro/Max için özel olarak tasarlanmıştır; 16/15/14 Pro ile de uyumludur, ancak flaşı veya LiDAR'ı engelleyebilir).</span></strong></span></div>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Engellenmemiş Manyetik:</span> Lütfen bu telefon filtresinin, kamera DECO alanını tamamen kaplayan kılıflarla (tam kaplama kılıflar) uyumlu OLMADIĞINI unutmayın. Sadece belirli açık pencereli kılıflarla (kamera alanının etrafında kesik bulunan kılıflar) uyumludur. Takıldıktan sonra, manyetik halka şarj cihazları, power bank'ler veya manyetik tripodlarla kullanım için tamamen açıkta kalır. Ultra ince taban, kılıfınızı çıkarmadan hızlı bir şekilde takılmasını sağlar, böylece kılıfın tekrar tekrar çıkarılmasından kaynaklanan aşınma ve yıpranmayı azaltır ve her zaman mükemmel fotoğrafı çekmeye hazır olursunuz.</span></div>
-<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Gelişmiş ND2-32 ve X-Cross Teknolojisi Yok: </span>28 katmanlı nano kaplamalı birinci sınıf AGC optik cam içeren bu değişken ND2-32 filtre, 1-5 stop ışık kontrolü sağlar. Çerçeve, sorunsuz ve kademesiz ayarlama için kendiliğinden kilitlenen teknolojiye sahiptir ve değişken filtrelerde yaygın olan "Siyah Çapraz" desenini etkili bir şekilde ortadan kaldırır. Parlak ışıkta bile daha geniş diyafram açıklıkları veya daha yavaş deklanşör hızlarına olanak tanıyarak ProRAW ve Log video formatlarının yüksek çözünürlüklü gereksinimlerini karşılar.</span></div>
-<div style="text-align: left;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="color: #e03e2d;">* Hassas CNC Alüminyum ve Çizilme Koruması:</span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 14pt;"> Yüksek kaliteli alüminyum alaşımdan hassas CNC işleme yöntemiyle üretilen bu filtre, üstün metalik doku ve dayanıklılık sunar. Özel tonlu kaplama, kusursuz bir görünüm için iPhone 17 Pro/Max estetiğiyle uyum sağlar. İç montaj parçasında bulunan kauçuk halka, güvenli ve kaymaz bir tutuş sağlarken, takma ve çıkarma sırasında lens modülünüz için güvenilir çizilme koruması sunar.</span></span><br><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 14pt; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProveProMaxicinND2-32Filtre.jpg" alt="K&F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProND2-32Filtre.jpg" alt="K&F Concept iPhone 17 Pro ND2-32 Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxND2-32Filtre.jpg" alt="K&F Concept iPhone 17 Pro Max ND2-32 Filtre" style="display: block; margin: 0px auto; padding-top: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxND2-32Filtre2.jpg" alt="K&F Concept iPhone 17 Pro Max ND2-32 Filtre" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"></span></span><br><span style="font-family: verdana, geneva, sans-serif;"><span style="margin-left: auto; margin-right: auto;"><span style="margin-left: auto; margin-right: auto;"><span style="font-size: 8pt;"> </span><span style="font-size: 14pt; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConceptiPhone17ProMaxND2-32Filtre3.png" alt="K&F Concept iPhone 17 Pro Max ND2-32 Filtre (2)" style="display: block; margin-left: auto; margin-right: auto;"></span></span></span></span><br><br><br></span></div><p class="syd-boyut"><strong>Boyut:</strong> iPhone 17 Pro ve 17 Pro Max için özel ölçü</p><p class="syd-urun-kodu"><strong>K&F Concept ürün kodu (model no):</strong> KF15.0049/50/51/52<br><strong>Seçenek kodları:</strong> KF15.0050, KF15.0049, KF15.0052, KF15.0051</p>]]></Aciklama>
-      <Marka>K&amp;F Concept</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>139</KategoriID>
-      <Kategori>Telefon ve Tablet Tutucuları</Kategori>
-      <KategoriTree>MOBİL FOTOĞRAFÇILIK /Telefon ve Tablet Tutucuları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-iphone-17-pro-ve-pro-max-icin-nd2-32-filtre-black-359757</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-13a2.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-adb7.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-3c21.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-d616.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-27ff.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-2daf.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-c795.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-iPhone-17-Pro-ve-Pro-Max-icin-44c9.jpg</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-KAF-16872</VaryasyonID>
-          <StokKodu>KF15.0052</StokKodu>
-          <Barkod>6942052585255</Barkod>
-          <StokAdedi>20</StokAdedi>
+          <StokAdedi>63</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -28657,7 +28423,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-KAF-16852</VaryasyonID>
           <StokKodu>SKU.2283V1</StokKodu>
           <Barkod>6942052582124</Barkod>
-          <StokAdedi>15</StokAdedi>
+          <StokAdedi>14</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -29016,7 +28782,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-KAF-16801</VaryasyonID>
           <StokKodu>KF31.044V1</StokKodu>
           <Barkod>6942052582025</Barkod>
-          <StokAdedi>3</StokAdedi>
+          <StokAdedi>10</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -29176,7 +28942,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-KAF-16764</VaryasyonID>
           <StokKodu>KF31.053</StokKodu>
           <Barkod>6942052582049</Barkod>
-          <StokAdedi>42</StokAdedi>
+          <StokAdedi>41</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -29232,7 +28998,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-KAF-16890</VaryasyonID>
           <StokKodu>KF20.0023</StokKodu>
           <Barkod>6942052582018</Barkod>
-          <StokAdedi>17</StokAdedi>
+          <StokAdedi>16</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -30536,6 +30302,381 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <StokAdedi>1</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>3999.00</SatisFiyati>
+          <KDVDahil>true</KDVDahil>
+          <KdvOrani>20</KdvOrani>
+          <ParaBirimi>TL</ParaBirimi>
+          <ParaBirimiKodu>TRY</ParaBirimiKodu>
+          <Desi>0</Desi>
+          <EkSecenekOzellik />
+        </Secenek>
+      </UrunSecenek>
+      <TeknikDetaylar />
+    </Urun>
+    <Urun>
+      <UrunKartiID>FE-TLS-13705</UrunKartiID>
+      <UrunAdi>Aksiyon Kameralar için Mini Taşıma Çantası Black</UrunAdi>
+      <Aciklama><![CDATA[<div><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin-2/TELESINMiniStorageBag-Black.jpg" alt="telesin Mini Storage Bag-Black" style="display: block; margin-left: auto; margin-right: auto;" /></span></div><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> S6-PRC-24BK</p>]]></Aciklama>
+      <Marka>Telesin</Marka>
+      <SatisBirimi>ADET</SatisBirimi>
+      <KategoriID>13</KategoriID>
+      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
+      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
+      <UrunUrl>https://www.fotokolik.com/aksiyon-kameralar-icin-mini-tasima-cantasi-black-359884</UrunUrl>
+      <Resimler>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-6f94.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-c5df.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-0ecb.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-b3ea.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-e6ff.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-a203.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-a29b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kameralar-icin-Mini-Tasima-Canta-674a.jpg</Resim>
+      </Resimler>
+      <UrunSecenek>
+        <Secenek>
+          <VaryasyonID>FE-TLS-13705</VaryasyonID>
+          <StokKodu>S6-PRC-24BK</StokKodu>
+          <Barkod>6974944466489</Barkod>
+          <StokAdedi>30</StokAdedi>
+          <AlisFiyati>0.00</AlisFiyati>
+          <SatisFiyati>999.00</SatisFiyati>
+          <KDVDahil>true</KDVDahil>
+          <KdvOrani>20</KdvOrani>
+          <ParaBirimi>TL</ParaBirimi>
+          <ParaBirimiKodu>TRY</ParaBirimiKodu>
+          <Desi>0</Desi>
+          <EkSecenekOzellik />
+        </Secenek>
+      </UrunSecenek>
+      <TeknikDetaylar />
+    </Urun>
+    <Urun>
+      <UrunKartiID>FE-TLS-13750</UrunKartiID>
+      <UrunAdi>Osmo Action 6 için Silikon Koruyucu Kılıf Grey</UrunAdi>
+      <Aciklama><![CDATA[<div><img src="/class/INNOVAEditor/assets/Telesin-2/DJIOSMOAction6SiliconeCover-grey.jpg" alt="DJI OSMO Action 6 Silicone Cover-grey" style="display: block; margin-left: auto; margin-right: auto;" /></div><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> S6-PTC-11BU</p>]]></Aciklama>
+      <Marka>Telesin</Marka>
+      <SatisBirimi>ADET</SatisBirimi>
+      <KategoriID>13</KategoriID>
+      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
+      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
+      <UrunUrl>https://www.fotokolik.com/osmo-action-6-icin-silikon-koruyucu-kilif-grey-359890</UrunUrl>
+      <Resimler>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-c511.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-6ec6.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-7805.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-5ff8.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-bc54.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-cc17.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-a565.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Osmo-Action-6-icin-Silikon-Koruyucu-Kili-f757.jpg</Resim>
+      </Resimler>
+      <UrunSecenek>
+        <Secenek>
+          <VaryasyonID>FE-TLS-13750</VaryasyonID>
+          <StokKodu>S6-PTC-11BU</StokKodu>
+          <Barkod>6974944466816</Barkod>
+          <StokAdedi>15</StokAdedi>
+          <AlisFiyati>0.00</AlisFiyati>
+          <SatisFiyati>899.00</SatisFiyati>
+          <KDVDahil>true</KDVDahil>
+          <KdvOrani>20</KdvOrani>
+          <ParaBirimi>TL</ParaBirimi>
+          <ParaBirimiKodu>TRY</ParaBirimiKodu>
+          <Desi>0</Desi>
+          <EkSecenekOzellik />
+        </Secenek>
+      </UrunSecenek>
+      <TeknikDetaylar />
+    </Urun>
+    <Urun>
+      <UrunKartiID>FE-TLS-16727</UrunKartiID>
+      <UrunAdi>TELESIN Action Camera Neck Holder SE2.0 Siyah (S2-HNB-09)</UrunAdi>
+      <Aciklama><![CDATA[<span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><strong>TELESIN Action Camera Neck Holder SE2.0 <br />TELESIN Aksiyon Kameralar için Esnek Boyun Askısı </strong></span><br /><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;"><br />Uyumluluk </span><br />
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">GoPro Hero (Tüm Seriler), DJI Osmo Action, Insta360 (Tüm Modeller) ve standart aksiyon kamera bağlantılı tüm cihazlar.</span></span></li>
+</ol>
+<div>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Mükemmel POV (Bakış Açısı) Çekimleri</span></div>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Eller Serbest, Dünyanızı Birinci Gözden Kaydedin!</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">TELESIN Action Camera Neck Holder SE 2.0, aksiyon kamerası montajında konfor, güvenlik ve mükemmel bakış açısını (POV) bir araya getiriyor. Maceralarınızı, vlog içeriklerinizi veya günlük anlarınızı tıpkı gözlerinizle gördüğünüz gibi yakalamak için tasarlanan bu boyun askısı, hafif yapısı ve ergonomik tasarımıyla vazgeçilmeziniz olacak.</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">1. Ergonomik ve Konforlu Tasarım</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Geleneksel, sert göğüs veya kafa bantlarının aksine, SE 2.0 modeli uzun süreli kullanım için geliştirilmiştir:</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Esnek Silikon Malzeme: Boyun ve omuz hatlarınıza mükemmel uyum sağlayan, yumuşak, cilt dostu ve hafif sıvı silikon ile kaplanmıştır. Terlemeyi en aza indirir.</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Hafif Yapı: Boynunuzda ağırlık yapmaz, yürüyüş, koşu veya sürüş sırasında bile hareket özgürlüğünüzü korur.</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Ayarlanabilir Boyut: Herkese uyum sağlaması için kolayca esneyebilir ve şeklini korur.</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">2. Mükemmel Birinci Göz (POV) Açısı</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Boyun askısı, kameranızı tam olarak göz seviyenize yakın konumlandırır. Bu sayede izleyicilerinizin maceranıza sizin gözünüzden katılmasına olanak tanır.</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Gerçekçi Çekimler: Bisiklet, yürüyüş, yemek pişirme veya tamir işleri yaparken, ellerinizin hareketini ve tüm çevrenizi doğal bir şekilde kaydeder.</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">360° Dönebilen Kafa (Opsiyonel): Çoğu modelde bulunan bilyeli kafa sayesinde, kamerayı dikey (Portre/TikTok), yatay (Manzara) veya hafif açılı pozisyonlara hızlıca getirebilirsiniz.</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">3. Gelişmiş Güvenlik ve Stabilite</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Güçlü İç Yapı: İç kısımda sağlam alüminyum veya dayanıklı polikarbonat iskelet bulunur, bu sayede kamera sarsıntısız bir şekilde sabit kalır.</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Hızlı Kilit Sistemi: Kamerayı anında takıp çıkarmanızı sağlayan standart aksiyon kamera bağlantı noktasına sahiptir.</span></li>
+</ol>
+<span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin-2/TELESINActionCameraNeckHolderSE2_0.jpg" alt="TELESIN Action Camera Neck Holder SE2.0 " style="display: block; margin-left: auto; margin-right: auto;" /></span><br /><img src="/class/INNOVAEditor/assets/Telesin-2/TELESINActionCameraNeckHolderSE2_02.jpg" alt="TELESIN Action Camera Neck Holder SE2.0 " style="display: block; margin-left: auto; margin-right: auto;" /><br /><img src="/class/INNOVAEditor/assets/Telesin-2/TELESINActionCameraNeckHolderSE2_03.jpg" alt="TELESIN Action Camera Neck Holder SE2.0 " style="display: block; margin-left: auto; margin-right: auto;" /><br /><img src="/class/INNOVAEditor/assets/Telesin-2/TELESINAksiyonKameralaricinEsnekBoyunAskisi.jpg" alt="TELESIN Aksiyon Kameralar için Esnek Boyun Askısı " style="display: block; margin-left: auto; margin-right: auto;" /><br /><img src="/class/INNOVAEditor/assets/Telesin-2/goproboyunaskisi.jpg" alt="gopro boyun askısı" style="display: block; margin-left: auto; margin-right: auto;" /><br /><img src="/class/INNOVAEditor/assets/Telesin-2/osmoactionboyunaskisi.jpg" alt="osmo action boyun askısı" style="display: block; margin-left: auto; margin-right: auto;" /><br /><img src="/class/INNOVAEditor/assets/Telesin-2/insta360boyunaskisi.jpg" alt="insta360 boyun askısı" style="display: block; margin-left: auto; margin-right: auto;" /><br /><img src="/class/INNOVAEditor/assets/Telesin-2/TELESINActionCameraNeckHolderSE2_0kutuicerigi.jpg" alt="TELESIN Action Camera Neck Holder SE2.0 kutu içeriği" style="display: block; margin-left: auto; margin-right: auto;" /><br /><br /><br /><br /></div>
+<h3 style="font-family: Verdana, Geneva, sans-serif; font-size: 16pt;">Paket İçeriği</h3><ul style="font-family: Verdana, Geneva, sans-serif; font-size: 14pt; list-style: disc outside; padding-left: 22px; margin: 0 0 14px 0;"><li style="margin-bottom: 4px;">1 adet Boyun Tutucu</li><li style="margin-bottom: 4px;">1 adet Sabitleme Vidası</li><li style="margin-bottom: 4px;">1 adet Göğüs Kayışı</li><li style="margin-bottom: 4px;">1 adet 1/4 İnç Adaptör Bağlantısı</li><li style="margin-bottom: 4px;">1 adet Kullanım Kılavuzu</li></ul><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> S2-HNB-09/09-GY<br><strong>Seçenek kodları:</strong> S2-HNB-09, S2-HNB-09-GY</p>]]></Aciklama>
+      <Marka>Telesin</Marka>
+      <SatisBirimi>ADET</SatisBirimi>
+      <KategoriID>13</KategoriID>
+      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
+      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
+      <UrunUrl>https://www.fotokolik.com/telesin-action-camera-neck-holder-se20-siyah-s2-hnb-09-359901</UrunUrl>
+      <Resimler>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--619f.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--3bea.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--ff8b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--5e64.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--89a6.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--fffc.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--465a.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Action-Camera-Neck-Holder-SE2.0--89c3.jpg</Resim>
+      </Resimler>
+      <UrunSecenek>
+        <Secenek>
+          <VaryasyonID>FE-TLS-16727</VaryasyonID>
+          <StokKodu>S2-HNB-09</StokKodu>
+          <Barkod>6974944464430</Barkod>
+          <StokAdedi>37</StokAdedi>
+          <AlisFiyati>0.00</AlisFiyati>
+          <SatisFiyati>1999.00</SatisFiyati>
+          <KDVDahil>true</KDVDahil>
+          <KdvOrani>20</KdvOrani>
+          <ParaBirimi>TL</ParaBirimi>
+          <ParaBirimiKodu>TRY</ParaBirimiKodu>
+          <Desi>0</Desi>
+          <EkSecenekOzellik />
+        </Secenek>
+      </UrunSecenek>
+      <TeknikDetaylar />
+    </Urun>
+    <Urun>
+      <UrunKartiID>FE-TLS-16719</UrunKartiID>
+      <UrunAdi>Aksiyon Kamera Göğüs Askısı (Vest Chest) S2-CGP-01 (Siyah)</UrunAdi>
+      <Aciklama><![CDATA[<span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><strong><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 14pt;">TELESIN Aksiyon Kamera Göğüs Askısı (Vest Chest) | Hızlı Çıkarılabilir Yelek Göğüs Kayışı | TELESIN Quick-release Vest Chest Strap</span></span></strong><br /></span></span>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><br />Temel Özellikler</span></span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">◎ Hızlı Montaj ve Demontaj</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">◎ Kapsamlı İstikrar</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">◎ Yüksek Elastikiyetli Kayışla</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">◎ Tüm Aksiyon Kameralar ile uyumludur.</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">◎ GoPro, Osmo Action, Insta360 gibi aksiyon kameralar ile uyumludur.</span></span></li>
+</ol>
+<div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Stok Kodu</span></span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">S2-CGP-01 (Siyah)</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">S2-CGP-01GY (Gri)</span></span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"> </span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Kutu İçeriği</span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">- Üç uçlu Hızlı Çıkarılabilir Kapak ×1</span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">- Hızlı Çıkarılabilir Göğüs Askısı ×1</span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">- Düz Sıkma Vidası ×1</span></span></div>
+<div style="text-align: center;"><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">- 1/4 Adaptör ×1</span></span><br /><br /><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINAksiyonKameraGogusAskisiYeni.jpg" alt="TELESIN Aksiyon Kamera Göğüs Askısı (Yeni)" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/GoProGogusAskisiChesty.jpg" alt="GoPro Göğüs Askısı (Chesty)" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINAksiyonKameraGogusAskisiYeni2.jpg" alt="TELESIN Aksiyon Kamera Göğüs Askısı (Yeni)" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/DJIOsmoActionGogusAskisi.jpg" alt="DJI Osmo Action Göğüs Askısı" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/insta360gogusaskisi.jpg" alt="insta360 göğüs askısı" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINQuick-releaseVestChestStrap.jpg" alt="TELESIN Quick-release Vest Chest Strap" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/Bisikletgoguskemeri.jpg" alt="Bisiklet göğüs kemeri" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/telesingoguskemeri.jpg" alt="telesin göğüs kemeri" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINQuick-releaseVestChestStrap2.jpg" alt="TELESIN Quick-release Vest Chest Strap" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINQuick-releaseVestChestStrap3.jpg" alt="TELESIN Quick-release Vest Chest Strap (2)" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px; margin-left: auto; margin-right: auto;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINQuick-releaseVestChestStrap4.jpg" alt="TELESIN Quick-release Vest Chest Strap" style="display: block; margin-left: auto; margin-right: auto;" /></span></span><br /></span></span></div>
+</div><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> S2-CGP-01/01GY</p>]]></Aciklama>
+      <Marka>Telesin</Marka>
+      <SatisBirimi>ADET</SatisBirimi>
+      <KategoriID>13</KategoriID>
+      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
+      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
+      <UrunUrl>https://www.fotokolik.com/aksiyon-kamera-gogus-askisi-vest-chest-s2-cgp-01-siyah-359941</UrunUrl>
+      <Resimler>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-8f2a.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-d2a5.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-ab77.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-34af.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-a2d7.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-73f5.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-73b0.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/Aksiyon-Kamera-Gogus-Askisi-Vest-Chest-S-d0d0.jpg</Resim>
+      </Resimler>
+      <UrunSecenek>
+        <Secenek>
+          <VaryasyonID>FE-TLS-16719</VaryasyonID>
+          <StokKodu>S2-CGP-01</StokKodu>
+          <Barkod>6974944462535</Barkod>
+          <StokAdedi>49</StokAdedi>
+          <AlisFiyati>0.00</AlisFiyati>
+          <SatisFiyati>1499.00</SatisFiyati>
+          <KDVDahil>true</KDVDahil>
+          <KdvOrani>20</KdvOrani>
+          <ParaBirimi>TL</ParaBirimi>
+          <ParaBirimiKodu>TRY</ParaBirimiKodu>
+          <Desi>0</Desi>
+          <EkSecenekOzellik />
+        </Secenek>
+      </UrunSecenek>
+      <TeknikDetaylar />
+    </Urun>
+    <Urun>
+      <UrunKartiID>FE-TLS-16726</UrunKartiID>
+      <UrunAdi>TELESIN 2in1 Magnetic Neck Mount Siyah (P2-HNB-02)</UrunAdi>
+      <Aciklama><![CDATA[<div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><b>TELESIN Neck Holder SE 2.0 ve Magnetic Bracket | TELESIN 2in1 Magnetic Neck Mount </b></span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><b>Telesin Magnetic Neck Holder SE 2.0 (Magsafe Uyumlu) | Telesin Cep Telefonu için Mıknatıslı Boyun Askısı</b></span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><b>Cep Telefonları ve Aksiyon Kameralar ile uyumlu</b></span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><b> </b></span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><b>Uyumlu Aksiyon Kameralar</b></span></span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">GoPro HERO13/12/11/10/9/8/7</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Osmo Action 3/4/5 Pro </span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Tüm Insta360 Modelleri</span></span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"><b>Uyumlu Cep Telefonları</b></span></span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Magsafe Özellikli iPhone Modelleri<b> </b></span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Kutu içeriğindeki Manyetik parça ile Android Telefonlar<b> </b></span></span></li>
+</ol>
+</div>
+<br />
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Özellikler</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">1. Manyetik hızlı çıkarma özelliğiyle ellerinizi serbest bırakın ve cep telefonunuzla birinci şahıs nişancılık deneyimi yaşayın;</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">2. Paslanmaz çelik kaz boynu, desteği sağlamak için sağlam alüminyum çubuklarla sarılmıştır ve dış katman, rahat kullanım için cilt dostu silikonla kaplanmıştır .</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">3. Yatay ve dikey ekranlar ve çoklu açı modları arasında geçiş yapın. Kısa videoların temel çekim ihtiyaçlarını karşılayın, yatay ekran, dikey ekran, yukarıdan çekim ve yukarı doğru çekim arasında istediğiniz gibi geçiş yapın.</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">4. Max ve normal versiyonlar arasındaki farklar : Max'in kaz ayağı borusunun uzunluğu , daha uzun boylu kullanıcıların ihtiyaçlarını karşılamak için 200 mm artırıldı; telefon tutucu  kısmı ağırlığı azaltmak için içi boş bir tasarıma dönüştürüldü; koşu veya bisiklet sahnelerinde stabilite için eklenebilen bir göğüs kayışı pakete eklendi.</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Uyumluluk</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">iPhone 12 ve üzeri seri cep telefonları veya MAGSAFE fonksiyonlu cep telefonu kılıfları için doğrudan uygundur; manyetik çekim plakası (pakete dahil) sayesinde Android telefonlarla da uyumludur.</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Kullanım Alanları</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Günlük vlog çekimi, koşu, seyahat, hiking vb. durumlarda telefonunuzun düşmesinden endişe ediyorsanız paket içeriğinde bulunan emniyet ipini kullanabilirsiniz.</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Kutu İçeriği</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Boyun askısı * 1 <br />Manyetik parça * 1 (Kullanım için telefon kılıfının içine takılır) <br />Temizleme kiti * 1 <br />Kullanım kılavuzu * 1 <br />Emniyet ipi 1 <br />Sabitleme kayışı * 1</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINNeckHolderSE2_0veMagneticBracket.jpg" alt="TELESIN Neck Holder SE 2.0 ve Magnetic Bracket" style="display: block; margin-left: auto; margin-right: auto;" /></span><br /><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINNeckHolderSE2_0veMagneticBracket2.jpg" alt="TELESIN Neck Holder SE 2.0 ve Magnetic Bracket" style="display: block; margin-left: auto; margin-right: auto;" /></span><br /><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINNeckHolderSE2_0veMagneticBracket3.jpg" alt="TELESIN Neck Holder SE 2.0 ve Magnetic Bracket" style="display: block; margin-left: auto; margin-right: auto;" /></span><br /><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINNeckHolderSE2_0veMagneticBracket4.jpg" alt="TELESIN Neck Holder SE 2.0 ve Magnetic Bracket" style="display: block; margin-left: auto; margin-right: auto;" /></span><br /><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINNeckHolderSE2_0veMagneticBracket5.jpg" alt="TELESIN Neck Holder SE 2.0 ve Magnetic Bracket" style="display: block; margin-left: auto; margin-right: auto;" /></span></div><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> P2-HNB-02/02-GY<br><strong>Seçenek kodları:</strong> P2-HNB-02, P2-HNB-02-GY</p>]]></Aciklama>
+      <Marka>Telesin</Marka>
+      <SatisBirimi>ADET</SatisBirimi>
+      <KategoriID>13</KategoriID>
+      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
+      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
+      <UrunUrl>https://www.fotokolik.com/telesin-2in1-magnetic-neck-mount-siyah-p2-hnb-02-359944</UrunUrl>
+      <Resimler>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-2ec6.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-4b31.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-ba93.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-d421.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-43cd.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-3cec.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-5817.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-2in1-Magnetic-Neck-Mount-Siyah-P-725f.jpg</Resim>
+      </Resimler>
+      <UrunSecenek>
+        <Secenek>
+          <VaryasyonID>FE-TLS-16726</VaryasyonID>
+          <StokKodu>P2-HNB-02</StokKodu>
+          <Barkod>6974944464676</Barkod>
+          <StokAdedi>36</StokAdedi>
+          <AlisFiyati>0.00</AlisFiyati>
+          <SatisFiyati>1799.00</SatisFiyati>
+          <KDVDahil>true</KDVDahil>
+          <KdvOrani>20</KdvOrani>
+          <ParaBirimi>TL</ParaBirimi>
+          <ParaBirimiKodu>TRY</ParaBirimiKodu>
+          <Desi>0</Desi>
+          <EkSecenekOzellik />
+        </Secenek>
+      </UrunSecenek>
+      <TeknikDetaylar />
+    </Urun>
+    <Urun>
+      <UrunKartiID>FE-TLS-16733</UrunKartiID>
+      <UrunAdi>TELESIN Selfie Stick (Aluminium Alloy)</UrunAdi>
+      <Aciklama><![CDATA[<div><strong><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">TELESIN Selfie Stick (Aluminium Alloy)</span></span></strong></div>
+<div><strong><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">90cm/120cm/150cm Aluminum Alloy High Strength Selfie Stick</span></span></strong></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;"> </span></span></div>
+<div><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">Ürün Kodları:</span></span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">90cm - S1-MNP-09</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">120cm - S1-MNP-10</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif;"><span style="font-size: 18.6667px;">150cm - S1-MNP-11</span></span></li>
+</ol>
+<span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">Temel Özellikler</span></span>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">◎ Eşsiz Teleskopik Deneyim – Rakiplerinden daha pürüzsüz uzatma.</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">◎ Uçak Sınıfı Alüminyum – Birinci sınıf hafif dayanıklılık.</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">◎ Olağanüstü Denge – Tam uzatmada sallanma olmaz.</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">◎ Gelişmiş Uzun Ömürlülük – Tekrarlanan kullanımlar için titizlikle test edilmiştir.</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">◎ 3 Boyut Mevcuttur – Her türlü çekim senaryosu için mükemmeldir.</span></span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif;">◎ Kompakt ve Çok Yönlü – Selfie'ler/çok açılı çekimler için ergonomik tutuş + aksesuarlar için 1/4" diş.</span></span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Boyutlar</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Çap: φ2.82cm</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Katlanmış Boyut: 23,7 cm</span></li>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Genişletilmiş Boyut: 152,5 cm</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Ağırlık</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">154 gr</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Malzemeler</span></div>
+<ol>
+<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">Alüminyum Alaşım, Silikon, Plastik, Paslanmaz Çelik</span></li>
+</ol>
+<div><span style="font-family: verdana, geneva, sans-serif;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINSelfieStickAluminiumAlloy.jpg" alt="TELESIN Selfie Stick (Aluminium Alloy)" style="display: block; margin-left: auto; margin-right: auto; margin-bottom: 0px; padding-bottom: 0px;"><img src="/class/INNOVAEditor/assets/Telesin/TELESINSelfieStick90cmAluminiumAlloy.jpg" alt="TELESIN Selfie Stick 90cm (Aluminium Alloy)" style="display: block; margin-left: auto; margin-right: auto; margin-top: 0px; padding-top: 0px;"><br><img src="/class/INNOVAEditor/assets/Telesin/TELESINSelfieStick120cmAluminiumAlloy.jpg" alt="TELESIN Selfie Stick 120cm (Aluminium Alloy)" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/Telesin/TELESINSelfieStick150cmAluminiumAlloy.jpg" alt="TELESIN Selfie Stick 150cm (Aluminium Alloy)" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/Telesin/GoProSelfieStick.jpg" alt="gopro selfie stick" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/Telesin/OsmoActionSelfieStick.jpg" alt="Osmo Action Selfie Stick" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/Telesin/insta360SelfieStick.jpg" alt="insta360 Selfie Stick" style="display: block; margin-left: auto; margin-right: auto;"><br><img src="/class/INNOVAEditor/assets/Telesin/Telesinselfiestick.jpg" alt="Telesin selfie stick" style="display: block; margin-left: auto; margin-right: auto;"><br><br><br><br></span></div>
+<h3 style="font-family: Verdana, Geneva, sans-serif; font-size: 16pt;">Paket İçeriği</h3><ul style="font-family: Verdana, Geneva, sans-serif; font-size: 14pt; list-style: disc outside; padding-left: 22px; margin: 0 0 14px 0;"><li style="margin-bottom: 4px;">1 adet TELESIN Selfie Stick (Aluminium Alloy)</li></ul><p class="syd-urun-kodu"><strong>Telesin ürün kodu (model no):</strong> S1-MNP-09/10/11</p>]]></Aciklama>
+      <Marka>Telesin</Marka>
+      <SatisBirimi>ADET</SatisBirimi>
+      <KategoriID>13</KategoriID>
+      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
+      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
+      <UrunUrl>https://www.fotokolik.com/telesin-selfie-stick-aluminium-alloy-359949</UrunUrl>
+      <Resimler>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-551d.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-eb1e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-805b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-afec.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-6f39.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-c2cd.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-1519.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/TELESIN-Selfie-Stick-Aluminium-Alloy-2988.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-55-c4e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-034f02.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-1-d520.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-46b-62.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-1-4236.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-f-49a2.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-5e-46b.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy--ba0e-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-9bb-ab.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-20439f.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-8df-48.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-d-51a6.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-e-5a51.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-5cd28c.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-f9250e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-18-432.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-4aa4-9.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-8c93-6.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-e55-89.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy--47f8-.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-f6-ab5.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-9fe-9e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-40-4c1.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-f2700e.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-368-c5.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-ff4809.jpg</Resim>
+        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-selfie-stick-aluminium-alloy-d6991-.jpg</Resim>
+      </Resimler>
+      <UrunSecenek>
+        <Secenek>
+          <VaryasyonID>FE-TLS-16733</VaryasyonID>
+          <StokKodu>S1-MNP-09</StokKodu>
+          <Barkod>6974944464638</Barkod>
+          <StokAdedi>83</StokAdedi>
+          <AlisFiyati>0.00</AlisFiyati>
+          <SatisFiyati>999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -33181,6 +33322,10 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
     <Marka>
       <MarkaID>421</MarkaID>
       <Tanim>PULUZ</Tanim>
+    </Marka>
+    <Marka>
+      <MarkaID>422</MarkaID>
+      <Tanim>Pdx</Tanim>
     </Marka>
   </Markalar>
 </Root>

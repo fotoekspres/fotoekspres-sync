@@ -8,7 +8,7 @@
   <barcode><![CDATA[FE-TLS-16718-F1]]></barcode>
   <price><![CDATA[1529]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[60]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -49,7 +49,7 @@
   <barcode><![CDATA[6974944462535]]></barcode>
   <price><![CDATA[1529]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[50]]></stock>
+  <stock><![CDATA[59]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -90,7 +90,7 @@
   <barcode><![CDATA[FE-TLS-16720-F1]]></barcode>
   <price><![CDATA[1019]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[104]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -206,7 +206,7 @@
   <barcode><![CDATA[FE-TLS-16723-F1]]></barcode>
   <price><![CDATA[1529]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[66]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -349,7 +349,7 @@
   <barcode><![CDATA[6974944464676]]></barcode>
   <price><![CDATA[1835]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[37]]></stock>
+  <stock><![CDATA[84]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -395,7 +395,7 @@
   <barcode><![CDATA[6974944464430]]></barcode>
   <price><![CDATA[2039]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[38]]></stock>
+  <stock><![CDATA[86]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -662,7 +662,7 @@
   <barcode><![CDATA[6974944465468]]></barcode>
   <price><![CDATA[2447]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[15]]></stock>
+  <stock><![CDATA[14]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -708,9 +708,9 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-16733]]></sku>
   <barcode><![CDATA[6974944464638]]></barcode>
-  <price><![CDATA[1223]]></price>
+  <price><![CDATA[1019]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[29]]></stock>
+  <stock><![CDATA[83]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -744,7 +744,7 @@
   <barcode><![CDATA[FE-TLS-16734-F1]]></barcode>
   <price><![CDATA[2345]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[27]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -785,7 +785,7 @@
   <barcode><![CDATA[6974944468094]]></barcode>
   <price><![CDATA[2345]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[12]]></stock>
+  <stock><![CDATA[27]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -1331,7 +1331,7 @@
   <barcode><![CDATA[FE-TLS-16745-F1]]></barcode>
   <price><![CDATA[407]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[46]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -1395,7 +1395,7 @@
   <barcode><![CDATA[6974944468209]]></barcode>
   <price><![CDATA[407]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[18]]></stock>
+  <stock><![CDATA[46]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -1844,7 +1844,7 @@
   <barcode><![CDATA[6974944468797]]></barcode>
   <price><![CDATA[1529]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[46]]></stock>
+  <stock><![CDATA[45]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -2006,7 +2006,7 @@
   <barcode><![CDATA[FE-TLS-16754-F1]]></barcode>
   <price><![CDATA[1223]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[86]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -2066,7 +2066,7 @@
   <barcode><![CDATA[798156790561]]></barcode>
   <price><![CDATA[1937]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[38]]></stock>
+  <stock><![CDATA[76]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -2182,7 +2182,7 @@
   <barcode><![CDATA[6972860178875]]></barcode>
   <price><![CDATA[1223]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[2]]></stock>
+  <stock><![CDATA[1]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -2311,7 +2311,7 @@
   <barcode><![CDATA[FE-TLS-16760-F1]]></barcode>
   <price><![CDATA[1223]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[59]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -2350,7 +2350,7 @@
   <barcode><![CDATA[6974944467691]]></barcode>
   <price><![CDATA[1223]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[19]]></stock>
+  <stock><![CDATA[59]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -2467,7 +2467,7 @@
   <barcode><![CDATA[6942052582049]]></barcode>
   <price><![CDATA[1529]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[42]]></stock>
+  <stock><![CDATA[41]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -4319,7 +4319,7 @@
   <barcode><![CDATA[6942052582025]]></barcode>
   <price><![CDATA[2549]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[3]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -4661,7 +4661,7 @@
   <barcode><![CDATA[6942052585170]]></barcode>
   <price><![CDATA[2039]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[19]]></stock>
+  <stock><![CDATA[40]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -6281,7 +6281,7 @@
   <barcode><![CDATA[6942052585347]]></barcode>
   <price><![CDATA[1019]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[40]]></stock>
+  <stock><![CDATA[39]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -7316,7 +7316,7 @@
   <barcode><![CDATA[6942052582124]]></barcode>
   <price><![CDATA[1223]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[15]]></stock>
+  <stock><![CDATA[14]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -7653,7 +7653,7 @@
   <barcode><![CDATA[6942052563123]]></barcode>
   <price><![CDATA[4589]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[7]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8026,7 +8026,7 @@
   <barcode><![CDATA[FE-KAF-16866-F1]]></barcode>
   <price><![CDATA[1631]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[59]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8069,7 +8069,7 @@
   <barcode><![CDATA[6942052585286]]></barcode>
   <price><![CDATA[1631]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[59]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8244,7 +8244,7 @@
   <barcode><![CDATA[FE-KAF-16871-F1]]></barcode>
   <price><![CDATA[2039]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[63]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8330,7 +8330,7 @@
   <barcode><![CDATA[6942052585231]]></barcode>
   <price><![CDATA[2039]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[63]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9056,7 +9056,7 @@
   <barcode><![CDATA[6942052582018]]></barcode>
   <price><![CDATA[1529]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[17]]></stock>
+  <stock><![CDATA[16]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -10664,7 +10664,7 @@
   <barcode><![CDATA[FE-PLZ-16914-F1]]></barcode>
   <price><![CDATA[2549]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[97]]></stock>
+  <stock><![CDATA[96]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK PULUZ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">

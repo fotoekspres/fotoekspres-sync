@@ -1,40 +1,42 @@
-2026-12-09 05:52 UTC
+2026-12-09 21:06 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 137, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13589, FE-NKN-16577
-NOVA GİMBAL: kaynakta 7 ürün, bizde 10, eşleşen 7, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483
-FOTOKOLİK TELESİN: kaynakta 232 ürün, bizde 233, eşleşen 232, değişen 16, stoğu sıfırlanan 1
-  stokta olmayan/bulunamayan: FE-TLS-13661
-FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
+NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 2, stoğu sıfırlanan 2
+  stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483, FE-BNR-13484, FE-BNR-13487
+FOTOKOLİK TELESİN: kaynakta 234 ürün, bizde 233, eşleşen 219, değişen 42, stoğu sıfırlanan 13
+  stokta olmayan/bulunamayan: FE-TLS-13661, FE-TLS-13687, FE-TLS-13704, FE-TLS-13764, FE-TLS-13807, FE-TLS-13830, FE-TLS-13834, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16734, FE-TLS-16745, FE-TLS-16754, FE-TLS-16760
+FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 86, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13908, FE-RDE-13934
-FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 33, değişen 0, stoğu sıfırlanan 0
+FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 33, değişen 3, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-SRM-13950, FE-SRM-13957
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK SES: kaynakta 545 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-ULZ-14065
+FOTOKOLİK SES: kaynakta 545 ürün, bizde 95, eşleşen 95, değişen 71, stoğu sıfırlanan 1
+  stokta olmayan/bulunamayan: FE-ULZ-14065, FE-HLL-14278
 FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14157, FE-BOY-14161
-FOTOGRAFIUM SES: kaynakta 444 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-LUC-14097, FE-LUC-14098, FE-MAO-14120, FE-MAO-14121, FE-MAO-14123, FE-SNY-14293
-KLAS SES: kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
-NOVA SES: kaynakta 342 ürün, bizde 22, eşleşen 22, değişen 0, stoğu sıfırlanan 0
+FOTOGRAFIUM SES: kaynakta 444 ürün, bizde 69, eşleşen 60, değişen 41, stoğu sıfırlanan 3
+  stokta olmayan/bulunamayan: FE-TSC-14008, FE-LUC-14097, FE-LUC-14098, FE-MAO-14119, FE-MAO-14120, FE-MAO-14121, FE-MAO-14123, FE-SYN-14125, FE-SNY-14293
+KLAS SES: kaynakta 170 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
+NOVA SES: kaynakta 322 ürün, bizde 22, eşleşen 21, değişen 1, stoğu sıfırlanan 1
+  stokta olmayan/bulunamayan: FE-LNG-14049
 GDX: kaynakta 405 ürün, bizde 401, eşleşen 397, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-GDX-14321, FE-GDX-14322, FE-GDX-14333, FE-GDX-14340, FE-GDX-14346, FE-GDX-14348, FE-GDX-14349, FE-GDX-14350, FE-GDX-14364, FE-GDX-14365, FE-GDX-14371, FE-GDX-14372, FE-GDX-14373, FE-GDX-14378, FE-GDX-14396, FE-GDX-14412, FE-GDX-14413, FE-GDX-14414, FE-GDX-14415, FE-GDX-14426, FE-GDX-14428, FE-GDX-14432, FE-GDX-14433, FE-GDX-14439, FE-GDX-14441, FE-GDX-14456, FE-GDX-14465, FE-GDX-14466, FE-GDX-14467, FE-GDX-14468, FE-GDX-14469, FE-GDX-14473, FE-GDX-14478, FE-GDX-14482, FE-GDX-14488, FE-GDX-14491, FE-GDX-14495, FE-GDX-14496, FE-GDX-14508, FE-GDX-14511, FE-GDX-14520, FE-GDX-14523, FE-GDX-14531, FE-GDX-14542, FE-GDX-14547, FE-GDX-14593, FE-GDX-14620, FE-GDX-14623, FE-GDX-14624, FE-GDX-14669, FE-GDX-14671, FE-GDX-14673, FE-GDX-14677, FE-GDX-14680, FE-GDX-14681, FE-GDX-14683, FE-GDX-14695
-EKİNCİ: kaynakta 1169 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-KNK-14768, FE-KNK-14889, FE-VNG-14947, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15401, FE-VNG-15427, FE-VNG-15430
-KAMER: kaynakta 1085 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15908, FE-KTA-15993, FE-KTA-16006
+EKİNCİ: kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 1, stoğu sıfırlanan 1
+  stokta olmayan/bulunamayan: FE-KNK-14768, FE-KNK-14889, FE-VNG-14947, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15301, FE-VNG-15401, FE-VNG-15427, FE-VNG-15430
+KAMER: kaynakta 1085 ürün, bizde 716, eşleşen 716, değişen 3, stoğu sıfırlanan 3
+  stokta olmayan/bulunamayan: FE-BNR-15602, FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15897, FE-KSR-15908, FE-KSR-15912, FE-KTA-15993, FE-KTA-16006
 HOBİFOTO INSTAX: kaynakta 152 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
-KLAS KART: kaynakta 133 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0
+KLAS KART: kaynakta 136 ürün, bizde 127, eşleşen 127, değişen 83, stoğu sıfırlanan 0
 KLAS CANON: kaynakta 184 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0
-KLAS SONY: kaynakta 165 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0
+KLAS SONY: kaynakta 163 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0
 KLAS DJI: kaynakta 70 ürün, bizde 3, eşleşen 3, değişen 0, stoğu sıfırlanan 0
 NOVA MAKİNE: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
-FOTOGRAFIUM MAKİNE: kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0
+FOTOGRAFIUM MAKİNE: UYARI eşleşme oranı düşük (%25, kaynakta 4 kart), grup güncellenmedi
 AK DSLR: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
 AK AYNASIZ: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK K&F: kaynakta 145 ürün, bizde 132, eşleşen 132, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0
-RAKİBE GÖRE FİYAT: 205 ürün, değişen 83
-ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 0
+FOTOKOLİK K&F: kaynakta 144 ürün, bizde 132, eşleşen 130, değişen 11, stoğu sıfırlanan 2
+  stokta olmayan/bulunamayan: FE-KAF-16866, FE-KAF-16871
+FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 1, stoğu sıfırlanan 0
+RAKİBE GÖRE FİYAT: 205 ürün, değişen 155
+ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 72

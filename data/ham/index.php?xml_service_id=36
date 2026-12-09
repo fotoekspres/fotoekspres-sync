@@ -97,7 +97,7 @@
 <price1><![CDATA[60.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[6]]></stockAmount>
+<stockAmount><![CDATA[5]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f42/Benro-82mm-Slim-UD-CPL-HD-Circul_8742_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f42/Benro-82mm-Slim-UD-CPL-HD-Circul_8742_2.jpg]]></picture2Path>
@@ -259,7 +259,7 @@
 <price1><![CDATA[24.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[4]]></stockAmount>
+<stockAmount><![CDATA[3]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f75/Benro-82-mm-Slim-UD-UV-SC-filtre_8775_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f75/Benro-82-mm-Slim-UD-UV-SC-filtre_8775_2.jpg]]></picture2Path>
@@ -340,7 +340,7 @@
 <price1><![CDATA[20.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[14]]></stockAmount>
+<stockAmount><![CDATA[13]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f78/Benro-67-mm-Slim-UD-UV-SC-filtre_8778_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f78/Benro-67-mm-Slim-UD-UV-SC-filtre_8778_2.jpg]]></picture2Path>
@@ -1960,7 +1960,7 @@
 <price1><![CDATA[212.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[6]]></stockAmount>
+<stockAmount><![CDATA[5]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f26/Benro-FIF28AIB2-Aluminium-Tripod_9026_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f26/Benro-FIF28AIB2-Aluminium-Tripod_9026_2.jpg]]></picture2Path>
@@ -2203,7 +2203,7 @@
 <price1><![CDATA[49.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[10]]></stockAmount>
+<stockAmount><![CDATA[8]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f40/Benro-T-800EX-Photo-ve-Video-Tri_9040_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f40/Benro-T-800EX-Photo-ve-Video-Tri_9040_2.jpg]]></picture2Path>
@@ -2878,7 +2878,7 @@
 <price1><![CDATA[266.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[12]]></stockAmount>
+<stockAmount><![CDATA[10]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f42/Benro-TMA37AL-Mach3-Aluminum-Tri_9542_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f42/Benro-TMA37AL-Mach3-Aluminum-Tri_9542_2.jpg]]></picture2Path>
@@ -6469,7 +6469,7 @@
 <price1><![CDATA[122.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[5]]></stockAmount>
+<stockAmount><![CDATA[4]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f23/benro-t981ex-photo-video-tripod-_10023_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f23/benro-t981ex-photo-video-tripod-_10023_2.jpg]]></picture2Path>
@@ -6523,7 +6523,7 @@
 <price1><![CDATA[18.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[5]]></stockAmount>
+<stockAmount><![CDATA[4]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f25/benro-arca-tipi-durbun-tutucu_MTAwMjUxNjI4_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f25/benro-binocular-bracket_10025_2.jpg]]></picture2Path>
@@ -6766,7 +6766,7 @@
 <price1><![CDATA[399.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[3]]></stockAmount>
+<stockAmount><![CDATA[2]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f0/benro-gh2n-aluminum-gimbal-basli_MTAxMDA0ODU1_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f0/benro-gh2n-aluminum-gimbal-basli_MTAxMDA0ODU2_2.jpg]]></picture2Path>
@@ -7144,7 +7144,7 @@
 <price1><![CDATA[551.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[1]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f10/benro-cyanbird-2-carbon-fiber-tr_MTAyMTA1OTUw_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f10/benro-cyanbird-2-carbon-fiber-tr_MTAyMTA1OTUx_2.jpg]]></picture2Path>
@@ -13975,7 +13975,7 @@
 <price1><![CDATA[75.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[21]]></stockAmount>
+<stockAmount><![CDATA[16]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f16/Kaiser-Negative-Filing-Sheets-35_8516_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f16/Kaiser-Negative-Filing-Sheets-35_8516_2.jpg]]></picture2Path>
@@ -16162,7 +16162,7 @@
 <price1><![CDATA[75.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[1]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/Kaiser-Negative-Filing-Sheets-60_9597_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/Kaiser-Negative-Filing-Sheets-60_9597_2.jpg]]></picture2Path>
@@ -17053,7 +17053,7 @@
 <price1><![CDATA[7.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[23]]></stockAmount>
+<stockAmount><![CDATA[24]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f51/Kaiser-Mikro-Fiber-Temizlik-Bezi_9651_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[]]></picture2Path>
@@ -18106,7 +18106,7 @@
 <price1><![CDATA[346.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[1]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f31/kaiser-led-slimlite-isikli-kutu-_MTAxMzE1MzU0_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f31/kaiser-led-slimlite-isikli-kutu-_MTAxMzEwMDU2_2.jpg]]></picture2Path>
@@ -20752,7 +20752,7 @@
 <price1><![CDATA[386.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[10]]></stockAmount>
+<stockAmount><![CDATA[9]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f6/tenba-axis-v2-backpack-black-32l_10006_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f6/tenba-axis-v2-backpack-black-32l_10006_2.jpg]]></picture2Path>
@@ -21157,7 +21157,7 @@
 <price1><![CDATA[71.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[19]]></stockAmount>
+<stockAmount><![CDATA[18]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f66/tenba-v2-shoulder-bag-black-_MTAwNjY1OTEy_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f66/tenba-v2-shoulder-bag-black-_MTAwNjY1OTEz_2.jpg]]></picture2Path>
@@ -21184,7 +21184,7 @@
 <price1><![CDATA[79.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[18]]></stockAmount>
+<stockAmount><![CDATA[17]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f67/tenba-v2-shoulder-bag-black-_MTAwNjcwNjQw_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f67/tenba-v2-shoulder-bag-black-_MTAwNjcwNjQx_2.jpg]]></picture2Path>
