@@ -1,21 +1,9 @@
-2026-12-08 19:04 UTC
+2026-12-09 06:09 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (361 stokta, 22 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 6 ürün
-Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 6 ürün
-
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-DJI-12986 DJI Dock 3 Drone: XML 810690 < Klas 812757 -> Klas fiyatı esas alındı
-FE-DJI-13165 DJI Mavic 2 Enterprise Zoom Fly More Combo: XML 181015 < Klas 181476 -> Klas fiyatı esas alındı
-FE-DJI-13171 DJI Mavic 2 Enterprise Zoom Drone: XML 135124 < Klas 135468 -> Klas fiyatı esas alındı
-FE-CNN-13076 Canon EOS R6 V Aynasız Fotoğraf Makinesi: XML 130999 < Klas 132499 -> Klas fiyatı esas alındı
-FE-SNY-13237 Sony FE 50mm f/1.4 GM Lens: XML 78999 < Klas 84999 -> Klas fiyatı esas alındı
-FE-SNY-13459 Sony FE 90mm f/2.8 Macro G OSS Lens: XML 47990 < Klas 50999 -> Klas fiyatı esas alındı
+Dünden bu yana değişen: 2 ürün
+Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Değişenler:
-FE-DJI-12986 DJI Dock 3 Drone: fiyat 875545 -> 877777, stok 5 -> 5
-FE-DJI-13165 DJI Mavic 2 Enterprise Zoom Fly More Combo: fiyat 195496 -> 195994, stok 5 -> 5
-FE-DJI-13171 DJI Mavic 2 Enterprise Zoom Drone: fiyat 145933 -> 146305, stok 5 -> 5
-FE-CNN-13076 Canon EOS R6 V Aynasız Fotoğraf Makinesi: fiyat 136894 -> 138461, stok 5 -> 5
-FE-SNY-13237 Sony FE 50mm f/1.4 GM Lens: fiyat 82554 -> 88824, stok 5 -> 5
-FE-SNY-13459 Sony FE 90mm f/2.8 Macro G OSS Lens: fiyat 50150 -> 53294, stok 5 -> 5
+FE-SNY-13263 Sony A7R V Body: fiyat 154659 -> 135326, stok 5 -> 5
+FE-SNY-13391 Sony FE 24mm f/1.4 GM Lens: fiyat 68864 -> 67924, stok 5 -> 5
