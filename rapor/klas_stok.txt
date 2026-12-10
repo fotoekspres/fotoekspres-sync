@@ -1,13 +1,14 @@
-2026-12-09 21:43 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (361 stokta, 22 stok 0)
+2026-12-10 09:58 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (360 stokta, 23 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 2 ürün
-Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
-
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: XML 60499 < Klas 62499 -> Klas fiyatı esas alındı
-FE-SNY-13062 Sony FE 600mm f/6.3 GM OSS Lens: XML 238999 < Klas 246899 -> Klas fiyatı esas alındı
+Dünden bu yana değişen: 7 ürün
+Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Değişenler:
-FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: fiyat 63221 -> 65311, stok 5 -> 5
-FE-SNY-13062 Sony FE 600mm f/6.3 GM OSS Lens: fiyat 249754 -> 258009, stok 5 -> 5
+FE-DJI-12972 DJI Osmo 360 II Motosiklet Set 256GB Hafıza Kartı : fiyat 46979 -> 44225, stok 5 -> 5
+FE-DJI-12973 DJI Osmo 360 II Motosiklet Set 128GB Hafıza Kartı : fiyat 45791 -> 42119, stok 5 -> 5
+FE-DJI-12974 DJI Osmo 360 II Adventure Combo: fiyat 37583 -> 35639, stok 5 -> 5
+FE-DJI-12975 DJI Osmo 360 II Limitless Riding Combo: fiyat 36438 -> 34127, stok 5 -> 5
+FE-CNN-13074 Canon RF 20-50mm f/4 L IS USM PZ Lens: fiyat 106589 -> 84645, stok 5 -> 5
+FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: fiyat 18600 -> 17764, stok 5 -> 5
+FE-SNY-13058 Sony NP-AMQZ1K Multi Batarya Şarj Adaptör Kiti: fiyat 28214 -> 28214, stok 5 -> 0
