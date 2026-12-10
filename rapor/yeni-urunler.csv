@@ -1,21 +1,7 @@
 grup,urun,kaynak_fiyat,url
 KLAS NİKON,Nikon DSLR Omuz Çantası,1018.04,/urun/nikon-dslr-omuz-cantasi
 NOVA GİMBAL,DJI RS 5 Gimbal,30849.00,/urun/dji-rs-5-gimbal-48460
-FOTOKOLİK TELESİN,Osmo Action 6 için Taşıma Çantası Grey,1499.00,https://www.fotokolik.com/xml/S7-BAG-02GY
-FOTOKOLİK TELESİN,Aksiyon Kameralar için Mini Taşıma Çantası Black,999.00,https://www.fotokolik.com/xml/S6-PRC-24BK
-FOTOKOLİK TELESİN,Aksiyon Kameralar için Mini Taşıma Çantası Grey,999.00,https://www.fotokolik.com/xml/S6-PRC-24GY
-FOTOKOLİK TELESİN,Aksiyon Kameralar için Mini Taşıma Çantası Orange,999.00,https://www.fotokolik.com/xml/S6-PRC-24OG
-FOTOKOLİK TELESİN,Osmo Action 6 için Silikon Koruyucu Kılıf Grey,899.00,https://www.fotokolik.com/xml/S6-PTC-11BU
-FOTOKOLİK TELESİN,Osmo Action 6 için Silikon Koruyucu Kılıf Orange,899.00,https://www.fotokolik.com/xml/S6-PTC-11OG
-FOTOKOLİK TELESİN,TELESIN Action Camera Neck Holder SE2.0 Siyah (S2-HNB-09),1999.00,https://www.fotokolik.com/xml/S2-HNB-09
-FOTOKOLİK TELESİN,TELESIN Action Camera Neck Holder SE2.0 Gri (S2-HNB-09-GY),1999.00,https://www.fotokolik.com/xml/S2-HNB-09-GY
-FOTOKOLİK TELESİN,Aksiyon Kamera Göğüs Askısı (Vest Chest) S2-CGP-01 (Siyah),1499.00,https://www.fotokolik.com/xml/S2-CGP-01
-FOTOKOLİK TELESİN,Aksiyon Kamera Göğüs Askısı (Vest Chest) S2-CGP-01GY (Gri),1499.00,https://www.fotokolik.com/xml/S2-CGP-01GY
-FOTOKOLİK TELESİN,TELESIN 2in1 Magnetic Neck Mount Siyah (P2-HNB-02),1799.00,https://www.fotokolik.com/xml/P2-HNB-02
-FOTOKOLİK TELESİN,TELESIN 2in1 Magnetic Neck Mount Gri (P2-HNB-02-GY),1799.00,https://www.fotokolik.com/xml/P2-HNB-02-GY
-FOTOKOLİK TELESİN,TELESIN Selfie Stick (Aluminium Alloy) S1-MNP-09 / 90cm,1199.00,https://www.fotokolik.com/xml/S1-MNP-09
-FOTOKOLİK TELESİN,TELESIN Selfie Stick (Aluminium Alloy) S1-MNP-10 / 120cm,1399.00,https://www.fotokolik.com/xml/S1-MNP-10
-FOTOKOLİK TELESİN,TELESIN Selfie Stick (Aluminium Alloy) S1-MNP-11 / 150cm,1699.00,https://www.fotokolik.com/xml/S1-MNP-11
+FOTOKOLİK TELESİN,Telesin DJI Osmo Nano Şarj Standı (500 mAh Bataryalı),1999.00,https://www.fotokolik.com/xml/S7-JBK-33-TDJ
 FOTOKOLİK RODE,Rode Wireless ME Kompakt Kablosuz Mikrofon Sistemi,10538.85,https://www.fotokolik.com/rode-wireless-me-kompakt-kablosuz-mikrofon-sistemi
 FOTOKOLİK RODE,RODE NTH-50,9821.54,https://www.fotokolik.com/rode-nth-50
 FOTOGRAFIUM SARAMONİC,Saramonic WiTalk5 WT9S 9 Kişilik İnterkom Sistemi,84799.00,https://fotografium.com/saramonic-witalk5-wt9s-9-kisilik-interkom-sistemi
@@ -291,7 +277,6 @@ FOTOGRAFIUM SES,Tascam MH-8 8 Kanal Kulaklık Amfisi,43612.00,https://fotografiu
 FOTOGRAFIUM SES,Tascam iXZ Apple Uyumlu Mikrofon ve Enstrüman Bağlantı Adaptörü,5493.00,https://fotografium.com/tascam-ixz-apple-uyumlu-mikrofon-ve-enstruman-baglanti-adaptoru
 FOTOGRAFIUM SES,Rode NTG4+ (NTG4 Plus) Boom Mikrofon,25075.00,https://fotografium.com/rode-ntg-4-plus-boom-mikrofon
 FOTOGRAFIUM SES,Rode NTG4 Plus HDSLR Kit 1,45197.00,https://fotografium.com/rode-ntg4-hdslr-kit-1
-FOTOGRAFIUM SES,Rode VideoMic Pro Plus Shotgun Mikrofon,27118.00,https://fotografium.com/rode-videomic-pro-plus-shotgun-mikrofon
 FOTOGRAFIUM SES,RODE Broadcaster Mikrofon,37383.00,https://fotografium.com/rode-broadcaster-mikrofon
 FOTOGRAFIUM SES,RODE NT55 Mikrofon,29110.00,https://fotografium.com/rode-nt55-mikrofon
 FOTOGRAFIUM SES,RODE NT55-MP Matched Pair Mikrofon,62356.00,https://fotografium.com/rode-nt55-mp-mikrofon
@@ -660,6 +645,7 @@ NOVA SES,RODE SC4 3.5mm TRSS Erkek - TRS PATCH CABLE,1333.29,/urun/rode-sc4-3-5m
 NOVA SES,RODE SC6 2 x TRRS giriş / 1 stereo kulaklık çıkış breakout box,1855.01,/urun/rode-sc6-2-x-trrs-giris-1-stereo-kulaklik-cikis-breakout-box
 NOVA SES,Oem Marka AA-17 Pro Ayaklı Mikrofon Standı,1299.00,/urun/oem-marka-aa-17-pro-ayakli-mikrofon-standi-49702
 NOVA SES,Oem Marka AA-20 Pro Masa Üstü Mikrofon Standı,1728.96,/urun/oem-marka-aa-20-pro-masa-ustu-mikrofon-standi-49703
+NOVA SES,K&F Concept 100cm Duvara Monte Üçgen Bom Kolu,2299.00,/urun/k-f-concept-100cm-duvara-monte-ucgen-bom-kolu
 NOVA SES,Elgato 10AAG9901 Multi Mount Solid Arm Yayıncı Ekipmanı,2051.79,/urun/elgato-10aag9901-multi-mount-solid-arm-yayinci-ekipmani
 NOVA SES,SmallRig BSM2352 Mikrofon Tutucu,2799.00,/urun/smallrig-bsm2352-mikrofon-tutucu-47808
 NOVA SES,Boya BY-BA30 Profesyonel Masa Tipi Mikrofon Standı,5999.90,/urun/boya-by-ba30-profesyonel-masa-tipi-mikrofon-standi-1
@@ -738,7 +724,6 @@ NOVA SES,Boya BY-MM1 Pro Çift Kafalı Shotgun Mikrofon,2999.90,/urun/boya-by-mm
 NOVA SES,Boya BY-MM3 Çift Kafa Mini Stereo Mikrofon,1499.90,/urun/boya-by-mm3-cift-kafa-mini-stereo-mikrofon-1
 NOVA SES,Boya BY-MM1+ Condenser Shotgun Mikrofon,1499.90,/urun/boya-by-mm1-condenser-shotgun-mikrofon-2
 NOVA SES,Boya BY-DM100-OP Dji Osmo Pocket Shotgun Mikrofon,2199.90,/urun/boya-by-dm100-op-dji-osmo-pocket-shotgun-mikrofon-1
-NOVA SES,Boya BY-VM01 Mini Kamera Mikrofonu,1199.90,/urun/boya-by-vm01-mini-kamera-mikrofonu
 NOVA SES,Synco G1A1 Pro Kablosuz Mikrofon Sistemi,6720.30,/urun/synco-g1a1-pro-kablosuz-mikrofon-sistemi
 NOVA SES,Synco G1A2 Pro 2 Kişilik Kablosuz Mikrofon Sistemi,9182.70,/urun/synco-g1a2-pro-2-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,SmallRig 3495 Wave W1-C Kablosuz Yaka Mikrofonu,1998.96,/urun/smallrig-wave-w1-c-kablosuz-yaka-mikrofonu-3495
@@ -747,6 +732,7 @@ NOVA SES,Saramonic Blink500 ProX Q20 Kablosuz İkili Mikrofon,5999.00,/urun/sara
 NOVA SES,Relacart Mi1 Kablosuz Yaka Mikrofonu,9664.92,/urun/relacart-mi1-kablosuz-yaka-mikrofonu
 NOVA SES,Rode Wireless GO II Single,22318.07,/urun/rode-wireless-go-ii-single-kablosuz-yaka-mikrofonu
 NOVA SES,RODE Lavalier GO Yaka Mikrofonu,7072.22,/urun/rode-lavalier-go
+NOVA SES,Boya BY-VM01 Mini Kamera Mikrofonu,1199.90,/urun/boya-by-vm01-mini-kamera-mikrofonu
 NOVA SES,Boya BY-BM3011 Kompakt Shotgun Mikrofon,1499.90,/urun/boya-by-bm3011-kompakt-shotgun-mikrofon-1
 NOVA SES,Boya BY-BM3032 Prof. Shotgun Mikrofon,5499.90,/urun/boya-by-bm3032-prof-shotgun-mikrofon-1
 NOVA SES,Boya BY-BM2021 Süper Cardioid Shotgun Mikrofon,1499.90,/urun/boya-by-bm2021-super-cardioid-shotgun-mikrofon-1
@@ -793,7 +779,7 @@ NOVA SES,DJI Mic Mini 2S (1 TX + 1 RX),5379.00,/urun/dji-mic-mini-2s-1-tx-1-rx-4
 NOVA SES,DJI Mic Mini 2S Transmitter,4899.00,/urun/dji-mic-mini-2s-transmitter-49815
 NOVA SES,Apexel 2 li Kablosuz Yaka Mikrofonu,1949.40,/urun/apexel-2-li-kablosuz-yaka-mikrofonu
 NOVA SES,Apexel Kablosuz Yaka Mikrofonu 2 si 1 Arada,2534.22,/urun/apexel-kablosuz-yaka-mikrofonu-2-si-1-arada
-NOVA SES,TELESIN Type-C Kablosuz Mikrofon,3599.10,/urun/telesin-type-c-kablosuz-mikrofon
+NOVA SES,TELESIN Type-C Kablosuz Mikrofon,3999.00,/urun/telesin-type-c-kablosuz-mikrofon
 NOVA SES,Insta360 Mic Pro Kablosuz Mikrofon Sistemi ( Tek Kişilik),16999.00,/urun/insta360-mic-pro-kablosuz-mikrofon-sistemi-tek-kisilik-49364
 NOVA SES,DJI Mic Mini 2 Kablosuz Mikrofon (2 TX + 1 Mobil RX + Şarj Kutusu),6499.00,/urun/dji-mic-mini-2-kablosuz-mikrofon-2-tx-1-mobil-rx-sarj-kutusu-49080
 NOVA SES,DJI Mic Mini 2 Kompakt Dijital Kablosuz Mikrofon Sistemi ( İki Kişilik),5749.00,/urun/dji-mic-mini-2-kompakt-dijital-kablosuz-mikrofon-sistemi-iki-kisilik-49072
@@ -813,7 +799,7 @@ NOVA SES,SmallRig 3487 Forevala W60 Kablosuz Mikrofon,5399.04,/urun/smallrig-348
 NOVA SES,SmallRig 4934 S60 Kablosuz Mikrofon (Siyah / USB-C Versiyonu),4979.04,/urun/smallrig-4934-s60-kablosuz-mikrofon-siyah-usb-c-versiyonu-46673
 NOVA SES,Rode Wireless GO (Gen 3) 2 Kişilik Kablosuz Yaka Mikrofonu,17622.58,/urun/rode-wireless-go-gen-3-2-kisilik-kablosuz-yaka-mikrofonu-45165
 NOVA SES,SmallRig 4706 S60 Kablosuz Mikrofon (Beyaz / USB-C Versiyonu),4979.04,/urun/smallrig-4706-s60-kablosuz-mikrofon-beyaz-usb-c-versiyonu-43206
-NOVA SES,Saramonic Ultra 03 2 Kişilik Kablosuz Lavalier Yaka Mikrofonu,14999.00,/urun/saramonic-ultra-03-2-kisilik-kablosuz-lavalier-yaka-mikrofonu-43174
+NOVA SES,Saramonic Ultra 03 2 Kişilik Kablosuz Lavalier Yaka Mikrofonu,13599.00,/urun/saramonic-ultra-03-2-kisilik-kablosuz-lavalier-yaka-mikrofonu-43174
 NOVA SES,BOYA Omic-D Wireless İkili Yaka Mikrofonu Lightning (Siyah),3999.90,/urun/boya-omic-d-wireless-ikili-yaka-mikrofonu-lightning-siyah-43009
 NOVA SES,Comica CVM-WM200C Tekli Yaka Mikrofonu,1998.96,/urun/comica-cvm-wm200c-tekli-yaka-mikrofonu
 NOVA SES,Boya BY-LM40 Dijital USB Yaka Mikrofonu,1199.90,/urun/boya-by-lm40-dijital-usb-yaka-mikrofonu-1
@@ -1016,7 +1002,6 @@ KLAS CANON,Canon EOS R100 RF-S 18-45mm Lensli Aynasız Fotoğraf Makinesi,34999.
 KLAS CANON,Canon EOS R50 Content Creator Kit,53999.00,/urun/canon-eos-r50-content-creator-kit
 KLAS CANON,Canon PowerShot V10 Vlog Kamera,28499.00,/urun/canon-powershot-v10-vlog-kamera
 KLAS CANON,Canon RF 100-300mm f/2.8 L IS USM Lens,626999.00,/urun/canon-rf-100-300mm-f-2-8-l-is-usm-lens
-KLAS CANON,Canon 10x20 IS Image-Stabilizer Dürbün,25399.00,/urun/canon-10x20-is-image-stabilizer-durbun
 KLAS CANON,Canon XA60B 4K Profesyonel Video Kamera,58999.00,/urun/canon-xa60b-4k-profesyonel-video-kamera
 KLAS CANON,Canon RF 24-50mm f/4.5-6.3 IS STM Lens,15499.00,/urun/canon-rf-24-50mm-f-4-5-6-3-is-stm-lens
 KLAS CANON,Canon EOS R50 Body,44999.00,/urun/canon-eos-r50-body
@@ -1324,7 +1309,6 @@ KLAS DJI,Dji Wireless Microphone Transmitter (Pocket 2 için),4699.00,/urun/dji-
 KLAS DJI,Dji Mavic 2 Enterprise Zoom Fly More Combo,181476.00,/urun/dji-mavic-2-enterprise-fly-more-combo
 KLAS DJI,Dji Ronin-S Multi-Camera Control Cable (Sony Multi Port),1799.00,/urun/dji-ronin-s-multi-camera-control-cable-sony-multi-port
 KLAS DJI,Dji Mavic 2 Enterprise Zoom Drone,135468.00,/urun/dji-mavic-2-enterprise
-FOTOKOLİK K&F,K&F Concept iPhone 17 Pro ve Pro Max için ND2-32 Filtre Silver,1999.00,https://www.fotokolik.com/xml/KF15.0051
 FOTOKOLİK K&F,K&F Concept 82 mm CPL Lens Filtresi (Nano-C Serisi),1499.00,https://www.fotokolik.com/xml/KF01.1442
 FOTOKOLİK K&F,K&F Concept 77 mm CPL Lens Filtresi (Nano-C Serisi),1499.00,https://www.fotokolik.com/xml/KF01.1441
 FOTOKOLİK K&F,"K&F Concept 280 cm Paslanmaz Çelik Işık Standı (Yaylı, 10 kg Taşıma)",2599.00,https://www.fotokolik.com/xml/KF34.044
@@ -1338,3 +1322,9 @@ FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max ND2-32 Değişken ND Filtr
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max ND2-32 Değişken ND Filtre (Kırmızı),2399.00,https://www.fotokolik.com/xml/KF0105.0201.0010
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max CPL Filtre (Siyah),1999.00,https://www.fotokolik.com/xml/KF0105.0101.0040
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max CPL Filtre (Kırmızı),1999.00,https://www.fotokolik.com/xml/KF0105.0101.0010
+FOTOKOLİK K&F,K&F Concept 82 mm ND2-32+CPL Filtre (2'si 1 Arada),5999.00,https://www.fotokolik.com/xml/KF01.1088V2
+FOTOKOLİK K&F,K&F Concept 67 mm ND2-32+CPL Filtre (2'si 1 Arada),5499.00,https://www.fotokolik.com/xml/KF01.1085V2
+FOTOKOLİK K&F,K&F Concept 67 mm CPL Lens Filtresi (Nano-C Serisi),1199.00,https://www.fotokolik.com/xml/KF01.1439
+FOTOKOLİK K&F,K&F Concept 67 mm ND2-400 Lens Filtresi (Nano-B Serisi),1899.00,https://www.fotokolik.com/xml/KF01.1111
+FOTOKOLİK K&F,K&F Concept 100cm Duvara Monte Üçgen Bom Kolu,2299.00,https://www.fotokolik.com/xml/KF34.047
+FOTOKOLİK K&F,K&F Concept 9.8'' Magic Arm with Super Clamp,1999.00,https://www.fotokolik.com/xml/KF31.131
