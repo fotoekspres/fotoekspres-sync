@@ -1,1 +1,1 @@
-fotokolik_yeni.xml
+batarya_yeni.xml
