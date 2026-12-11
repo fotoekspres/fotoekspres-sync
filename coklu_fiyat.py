@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Çok kaynaklı fiyat ve stok (şimdilik Sigma).
+"""Çok kaynaklı fiyat ve stok (Sigma ve batarya/şarj ürünleri).
 
-Hangi ürünler: data/coklu_kaynak.csv (sku, model, klas, nova, ak, fotografium).
+Hangi ürünler: data/coklu_kaynak.csv (Sigma) ve data/coklu_kaynak_batarya.csv (sku, model, klas, nova, ak, fotografium).
 Her sütunda o firmadaki ürün sayfasının yolu yazar; boşsa o firma o ürünü satmıyor demektir.
-Dört firmanın Sigma marka sayfaları (sadece stoktakiler) her çalışmada okunur.
+Dört firmanın ilgili liste sayfaları (PROFILLER, sadece stoktakiler) her çalışmada okunur.
 
 Kural (sadece stokta olan firmalar dikkate alınır):
   - En az 2 firmada stok: fiyat = 2. en ucuz firmanın fiyatı + %3
@@ -25,38 +25,77 @@ import time
 import rakip_fiyat as rf
 
 KOK = os.path.dirname(os.path.abspath(__file__))
-LISTE = os.path.join(KOK, "data", "coklu_kaynak.csv")
-RAPOR = os.path.join(KOK, "rapor", "coklu_fiyat.txt")
+RAPOR = os.path.join(KOK, "rapor", "coklu_fiyat.txt")  # profil başına: rapor/coklu_fiyat.txt, rapor/coklu_fiyat_batarya.txt
 IKINCI_MARJ = 1.03   # 2. en ucuz firma + %3
 TEK_MARJ = 1.06      # tek firma + %6
 ALT_SINIR = 0.5
 STOK_VAR = "5"
-KAYNAKLAR = {
-    "klas": ("Klas", "https://www.klasfoto.com.tr/marka/sigma?stoktakiler=1", "ideasoft"),
-    "nova": ("Nova", "https://www.novafotograf.com/marka/sigma?stoktakiler=1", "ideasoft"),
-    "ak": ("Ak Elektronik", "https://www.akelektronik.com/marka/sigma-1?stoktakiler=1", "ideasoft"),
-    "fotografium": ("Fotografium", "https://fotografium.com/sigma?stock=1", "tsoft"),
-}
+FIRMALAR = {"klas": "Klas", "nova": "Nova", "ak": "Ak Elektronik", "fotografium": "Fotografium"}
+# Her liste dosyası için firmaların okunacak sayfaları (sadece stoktakiler). Bir firmanın sayfalarından biri
+# okunamazsa o firma o listede bu turda hiç hesaba katılmaz.
+PROFILLER = [
+    ("Sigma", os.path.join(KOK, "data", "coklu_kaynak.csv"), {
+        "klas": [("https://www.klasfoto.com.tr/marka/sigma?stoktakiler=1", "ideasoft")],
+        "nova": [("https://www.novafotograf.com/marka/sigma?stoktakiler=1", "ideasoft")],
+        "ak": [("https://www.akelektronik.com/marka/sigma-1?stoktakiler=1", "ideasoft")],
+        "fotografium": [("https://fotografium.com/sigma?stock=1", "tsoft")],
+    }),
+    ("Batarya", os.path.join(KOK, "data", "coklu_kaynak_batarya.csv"), {
+        "klas": [("https://www.klasfoto.com.tr/kategori/batarya-ve-sarj-cihazlari?stoktakiler=1", "ideasoft"),
+                 ("https://www.klasfoto.com.tr/marka/gopro?stoktakiler=1", "ideasoft")],
+        "nova": [("https://www.novafotograf.com/kategori/batarya-sarj?stoktakiler=1", "ideasoft"),
+                 ("https://www.novafotograf.com/marka/gopro?stoktakiler=1", "ideasoft")],
+        "ak": [("https://www.akelektronik.com/kategori/batarya-sarj-cihazlari?stoktakiler=1", "ideasoft"),
+               ("https://www.akelektronik.com/marka/gopro?stoktakiler=1", "ideasoft")],
+        "fotografium": [("https://fotografium.com/bataryalar?stock=1", "tsoft"),
+                        ("https://fotografium.com/sarj-cihazlari?stock=1", "tsoft"),
+                        ("https://fotografium.com/batarya-sarj-setleri?stock=1", "tsoft"),
+                        ("https://fotografium.com/ac-adaptorler?stock=1", "tsoft"),
+                        ("https://fotografium.com/gopro?stock=1", "tsoft")],
+    }),
+]
+KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
 def uygula(sync, urunler, ozet):
+    for ad, liste, sayfalar in PROFILLER:
+        try:
+            _uygula(sync, urunler, ozet, ad, liste, sayfalar)
+        except Exception as e:  # noqa: BLE001
+            print(f"coklu_fiyat {ad}: hata {e}")
+            ozet.append(f"ÇOK KAYNAKLI FİYAT ({ad}): HATA ({e}), bu turda uygulanmadı")
+
+
+def _oku(sync, sayfalar):
+    birlesik = {}
+    for url, tip in sayfalar:
+        k = rf._ideasoft(sync, url) if tip == "ideasoft" else rf._tsoft(sync, url)
+        if not k:
+            return None
+        for yol_, (f, st) in k.items():
+            if yol_ not in birlesik or (st and not birlesik[yol_][1]):
+                birlesik[yol_] = (f, st)
+    return birlesik
+
+
+def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
     if not os.path.exists(LISTE):
         return
     satirlar = [r for r in csv.DictReader(open(LISTE, encoding="utf-8")) if (r.get("sku") or "").strip()]
     if not satirlar:
         return
     okunan = {}
-    for kod, (ad, url, tip) in KAYNAKLAR.items():
+    for kod, ad in FIRMALAR.items():
         try:
-            k = rf._ideasoft(sync, url) if tip == "ideasoft" else rf._tsoft(sync, url)
+            k = _oku(sync, SAYFALAR.get(kod, []))
         except Exception as e:  # noqa: BLE001
             print(f"coklu_fiyat: {ad} hata {e}")
             k = None
         okunan[kod] = k or None
-        print(f"coklu_fiyat: {ad} " + (f"{len(k)} ürün" if k else "okunamadı, bu turda hesaba katılmıyor"))
+        print(f"coklu_fiyat {profil}: {ad} " + (f"{len(k)} ürün" if k else "okunamadı, bu turda hesaba katılmıyor"))
     sku_urun = {u["sku"]: u for u in urunler}
     rapor, degisen = [], 0
-    okunamayan = [KAYNAKLAR[k][0] for k, v in okunan.items() if v is None]
+    okunamayan = [FIRMALAR[k] for k, v in okunan.items() if v is None]
     for r in satirlar:
         sku = r["sku"].strip()
         u = sku_urun.get(sku)
@@ -64,7 +103,7 @@ def uygula(sync, urunler, ozet):
             rapor.append(f"{sku}: listede yok, atlandı")
             continue
         aday, notlar, okundu = [], [], False
-        for kod, (ad, _, _) in KAYNAKLAR.items():
+        for kod, ad in FIRMALAR.items():
             hedef = (r.get(kod) or "").strip()
             if not hedef or okunan.get(kod) is None:
                 continue
@@ -99,8 +138,9 @@ def uygula(sync, urunler, ozet):
         sira = ", ".join(f"{a} {f:.0f}" for a, f in saticilar) or "-"
         rapor.append(f"{sku} {r.get('model', '')}: {eski[0]} -> {yeni[0]} (stok {yeni[1]}) | {kural} | {sira}"
                      + (f" | {'; '.join(notlar)}" if notlar else ""))
-    ozet.append(f"ÇOK KAYNAKLI FİYAT (Sigma): {len(satirlar)} ürün, değişen {degisen}"
+    ozet.append(f"ÇOK KAYNAKLI FİYAT ({profil}): {len(satirlar)} ürün, değişen {degisen}"
                 + (f", okunamayan firma: {', '.join(okunamayan)}" if okunamayan else ""))
-    os.makedirs(os.path.dirname(RAPOR), exist_ok=True)
-    with open(RAPOR, "w", encoding="utf-8") as f:
+    rapor_yol = RAPOR if profil == "Sigma" else RAPOR.replace(".txt", f"_{profil.lower()}.txt")
+    os.makedirs(os.path.dirname(rapor_yol), exist_ok=True)
+    with open(rapor_yol, "w", encoding="utf-8") as f:
         f.write(time.strftime("%Y-%m-%d %H:%M UTC\n", time.gmtime()) + "\n".join(rapor) + "\n")
