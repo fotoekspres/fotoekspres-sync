@@ -1,11 +1,5 @@
-2026-12-11 06:10 UTC
+2026-12-11 23:56 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (359 stokta, 24 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 4 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
-
-Değişenler:
-FE-DJI-12979 DJI Mic Mini 2S (2TX + 1RX + Şarj Kutusu): fiyat 10691 -> 10583, stok 5 -> 5
-FE-DJI-13018 DJI Osmo 360 Adventure Combo Aksiyon Kamerası: fiyat 36935 -> 33803, stok 5 -> 5
-FE-CNN-13272 Canon 10x20 IS Image-Stabilizer Dürbün: fiyat 26542 -> 26542, stok 5 -> 0
-FE-SNY-13067 Sony NP-SA100 Batarya: fiyat 8307 -> 10031, stok 5 -> 5
