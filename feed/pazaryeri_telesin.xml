@@ -503,7 +503,7 @@ Talimatlar x 1</span><br />
           <VaryasyonID>22694</VaryasyonID>
           <StokKodu>S2-HNB-01</StokKodu>
           <Barkod>176370799211</Barkod>
-          <StokAdedi>38</StokAdedi>
+          <StokAdedi>37</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -854,7 +854,7 @@ Magsafe özellikli telefonlar / Manyetik telefon kılıfı olan veya manyetik ha
           <Barkod>176370799310</Barkod>
           <StokAdedi>92</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>2499.00</SatisFiyati>
+          <SatisFiyati>1999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -1545,7 +1545,7 @@ Kullanımı Kolay: Basit kurulum ve sökme, kurulumlar arasında hızlıca geçi
           <VaryasyonID>22721</VaryasyonID>
           <StokKodu>S3-EAK-03</StokKodu>
           <Barkod>6974944464683</Barkod>
-          <StokAdedi>16</StokAdedi>
+          <StokAdedi>15</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -2701,7 +2701,7 @@ Mobil canlı yayın, kayıt, kısa video ve çekim sırasında güzelliğe ve do
           <VaryasyonID>22765</VaryasyonID>
           <StokKodu>P3-FS-02</StokKodu>
           <Barkod>6974944463365</Barkod>
-          <StokAdedi>2</StokAdedi>
+          <StokAdedi>1</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -6019,7 +6019,7 @@ TELESIN Master Grip iPhone 17 Pro Max Creator Combo</span></p>
           <VaryasyonID>22929</VaryasyonID>
           <StokKodu>P5-MCS-12-TIP</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>10</StokAdedi>
+          <StokAdedi>7</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>7999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -12523,7 +12523,7 @@ Müdahale gerektirmez : Kameranızın bağlantısını, performansını veya dü
           <VaryasyonID>25540</VaryasyonID>
           <StokKodu>S6-PTC-11OG</StokKodu>
           <Barkod>763759818325</Barkod>
-          <StokAdedi>17</StokAdedi>
+          <StokAdedi>16</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>899.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -15424,7 +15424,7 @@ TELESIN Elastik Aksiyon Kamera Gidon Montajı en iyi fiyatla <span style="color:
           <VaryasyonID>26803</VaryasyonID>
           <StokKodu>S0-BCG-07-TIS</StokKodu>
           <Barkod>6974944463402</Barkod>
-          <StokAdedi>20</StokAdedi>
+          <StokAdedi>19</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -21557,7 +21557,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-PLZ-16914</VaryasyonID>
           <StokKodu>PU791B</StokKodu>
           <Barkod>FE-PLZ-16914-F1</Barkod>
-          <StokAdedi>96</StokAdedi>
+          <StokAdedi>95</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -23487,7 +23487,7 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <VaryasyonID>FE-PLZ-16925</VaryasyonID>
           <StokKodu>PU1065T</StokKodu>
           <Barkod>FE-PLZ-16925-F1</Barkod>
-          <StokAdedi>97</StokAdedi>
+          <StokAdedi>95</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -30368,71 +30368,6 @@ Telesin Türkiye distribütörü SYD güvencesiyle, 24 ay garantili.</span></p>
           <StokAdedi>19</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>999.00</SatisFiyati>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>0</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>FE-KAF-16775</UrunKartiID>
-      <UrunAdi>K&amp;F Concept 190cm Alüminyum Tripod (S255A3+BH-36)</UrunAdi>
-      <Aciklama><![CDATA[<strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">K&F Concept 190cm Alüminyum Tripod (S255A3+BH-36) | Ürün Kodu: KF09.157</span></strong><br />
-<ol>
-<li><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;"><span style="font-family: verdana, geneva, sans-serif;">190cm Kamera Tripodu, Hafif Seyahat Dış Mekan DSLR Tripodları, 360 Derece Bilyalı Başlık, 8kg Taşıma Kapasitesi, Cep Telefonu Klipsi ve Akıllı Telefon Uzaktan Kumandası</span></span><br /><br /></span></span></li>
-</ol>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">Ürün Özellikleri | </span></span><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong></div>
-<ol>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">1. Başlık: BH-36</span></span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">2. </span></span><span style="color: #e03e2d; font-family: verdana, geneva, sans-serif; font-size: 18.6667px;">Ağırlık: 1.3kg </span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">3. Taşıma Kapasitesi: 8kg </span></span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">4. Taşınabilir Yükseklik: 50cm</span></span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">5. Minimum Tripod Yüksekliği: 48cm</span></span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">6. Maksimum Yükseklik: 190cm </span></span></li>
-<li><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif; color: #e03e2d;"><span style="font-family: verdana, geneva, sans-serif;">7. Malzeme: Alüminyum</span></span></li>
-</ol>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Yenilikçi Beşgen Boru Tasarımı | </span><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Stabilite ve taşınabilirlik için tasarlanan bu hafif (1,3 kg) tripod, gelişmiş dayanıklılık ve kolay katlama için benzersiz beşgen şekilli bir boruya sahiptir. Kompakt 48 cm katlanmış boyutuyla taşıması zahmetsizdir ve bu da onu seyahat, açık hava çekimleri ve engebeli arazilerde bile profesyonel kullanım için ideal hale getirir.</span></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Ayarlanabilir Yükseklik | </span><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Ağır yükler için kamera tripodu 58 cm'den 190 cm'ye kadar uzayabilir. Sağlam ve dengeli yapısıyla kamera, cep telefonu, projektör, web kamerası ve halka ışık için tasarlanmıştır. Fotoğrafçılık, video kaydı, canlı yayın ve vlog çekimi için mükemmeldir.</span></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">360 Derece Döndürülebilir Başlık | </span><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">36 mm'lik başlık istediğiniz herhangi bir açıya döndürülebilir ve bu da panlama sırasında kamera hareket aralığını iyileştirmeye yardımcı olur. 360 derecelik panlama kadranı, manzaraların güzelliğini yakalamak için hassas çekimler ayarlamanıza olanak tanır.</span></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Ayarlanabilir Şaft | </span><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Son derece pürüzsüz. Tripod tamamen açıldıktan sonra, şaft kontrol kolunu gevşeterek yüksekliği artırabilirsiniz; Orta şaftın altındaki kancaya, dengeyi artırmak için kamera çantası gibi diğer eşyaları asabilirsiniz.</span></div>
-<div><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Kaymaz Pedler | </span><strong><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong></div>
-<div style="text-align: left;"><span style="font-size: 14pt; font-family: verdana, geneva, sans-serif;">Çok yönlü kavramayı iyileştirir, yatay olmayan zeminlere daha iyi uyum sağlar ve tripodun her ortamda stabilitesini garanti eder.<br /><br /><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConcept190cmAluminyumTripodS255A3BH-36.jpg" alt="K&F Concept 190cm Alüminyum Tripod (S255A3+BH-36)" style="display: block; margin-left: auto; margin-right: auto;" /><br /><strong style="font-family: Arial, Helvetica, sans-serif; font-size: medium;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod | 190cm Alüminyum Tripod</span></strong><br /><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConcept190cmAluminyumTripodS255A3BH-363.jpg" alt="K&F Concept 190cm Alüminyum Tripod (S255A3+BH-36)" style="display: block; margin-left: auto; margin-right: auto;" /><br /><strong style="font-family: Arial, Helvetica, sans-serif; font-size: medium;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong><br /><img src="/class/INNOVAEditor/assets/01KFCONCEPT/KFConcept190cmAluminyumTripodS255A3BH-362.jpg" style="display: block; margin-left: auto; margin-right: auto;" /><br /><strong style="font-family: Arial, Helvetica, sans-serif; font-size: medium;"><span style="font-family: verdana, geneva, sans-serif; font-size: 14pt;">190cm Alüminyum Tripod</span></strong><br /><br /></span></div>
-<h3 style="font-family: Verdana, Geneva, sans-serif; font-size: 16pt;">Paket İçeriği</h3>
-<ul style="font-family: Verdana, Geneva, sans-serif; font-size: 14pt; list-style: disc outside; padding-left: 22px; margin: 0 0 14px 0;">
-<li style="margin-bottom: 4px;">1 adet K&F Concept 190cm Alüminyum Tripod (S255A3+BH-36)</li>
-</ul>]]></Aciklama>
-      <Marka>K&amp;F Concept</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>93</KategoriID>
-      <Kategori>Fotoğraf Masaüstü Tripodlar</Kategori>
-      <KategoriTree>TRİPODLAR /Fotoğraf Masaüstü Tripodlar</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/kf-concept-190cm-aluminyum-tripod-s255a3bh-36-359864</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-c6aa.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-fd13.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-356e.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-89e0.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-991b.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-704a.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-d364.jpg</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/KF-Concept-190cm-Aluminyum-Tripod-S255A3-f71d.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>FE-KAF-16775</VaryasyonID>
-          <StokKodu>KF09.157</StokKodu>
-          <Barkod>6942052581462</Barkod>
-          <StokAdedi>1</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>3999.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>

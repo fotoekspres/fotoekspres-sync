@@ -564,7 +564,7 @@ KLAS SES,Zoom H6 Essential Ses Kayıt Cihazı (Siyah),22237.20,/urun/zoom-h6esse
 KLAS SES,Hollyland LARK MAX 2 Combo 4 Kişilik Kablosuz Mikrofon Sistemi,22899.00,/urun/hollyland-lark-max-2-combo-4-kisilik-kablosuz-mikrofon-sistemi
 KLAS SES,Hollyland Cosmo C2 Wireless Video Solution 1TX + 1RX,67499.00,/urun/hollyland-cosmo-c2-wireless-video-solution-1tx-1rx
 KLAS SES,Hollyland LARK M2 Mini Combo Wireless Yaka Mikrofonu,5499.00,/urun/hollyland-lark-m2-mini-combo-wireless-yaka-mikrofonu
-KLAS SES,Hollyland LARK M2 Combo Kablosuz Yaka Mikrofonu,5749.00,/urun/hollyland-lark-m2-combo-kablosuz-yaka-mikrofonu
+KLAS SES,Hollyland LARK M2 Combo Kablosuz Yaka Mikrofonu,5999.00,/urun/hollyland-lark-m2-combo-kablosuz-yaka-mikrofonu
 KLAS SES,RODE RODECaster Video Core,53499.00,/urun/rode-rodecaster-video-core
 KLAS SES,Hollyland LARK M3 Kablosuz Mikrofon Kiti 2TX+1RX,6579.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-1rx
 KLAS SES,Hollyland Lark M3 Kablosuz Mikrofon Kiti 2TX+2RX,8399.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-2rx
@@ -621,6 +621,7 @@ NOVA SES,BOYA BY-V3RXU Type-C Mikrofon Alıcısı – V2.0 Receiver,1349.90,/uru
 NOVA SES,Comica CVM-D-MI 3.5mm TRS LİGHTNİNG Ses Çıkış Mikrofon Kablosu,1728.96,/urun/comica-cvm-d-mi-3-5mm-trs-lightning-ses-cikis-mikrofon-kablosu-45077
 NOVA SES,Comica CVM-D-UC II 3.5mm TRS USB-C Ses Çıkış Mikrofon Kablosu,1059.00,/urun/comica-cvm-d-uc-ii-3-5mm-trs-usb-c-ses-cikis-mikrofon-kablosu-45076
 NOVA SES,DJI Mic 2 Camera Adapter,3546.00,/urun/dji-mic-2-camera-adapter
+NOVA SES,SmallRig 6269 S70 Kablosuz Mikrofon için Silikon Kılıf Seti (9 Renk),1149.00,/urun/smallrig-6269-s70-kablosuz-mikrofon-icin-silikon-kilif-seti-9-renk-50260
 NOVA SES,Boya BY-T180 Profesyonel Shotgun Mikrofon Süngeri,1799.90,/urun/boya-by-t180-profesyonel-shotgun-mikrofon-sungeri-1
 NOVA SES,Boya BY-P160 Profesyonel Shotgun Mikrofon Tüyü,1199.90,/urun/boya-by-p160-profesyonel-shotgun-mikrofon-tuyu-1
 NOVA SES,Boya BY-P240 Profesyonel Shotgun Mikrofon Tüyü,1799.90,/urun/boya-by-p240-profesyonel-shotgun-mikrofon-tuyu-1
@@ -724,7 +725,6 @@ NOVA SES,Boya BY-MM1 Pro Çift Kafalı Shotgun Mikrofon,2999.90,/urun/boya-by-mm
 NOVA SES,Boya BY-MM3 Çift Kafa Mini Stereo Mikrofon,1499.90,/urun/boya-by-mm3-cift-kafa-mini-stereo-mikrofon-1
 NOVA SES,Boya BY-MM1+ Condenser Shotgun Mikrofon,1499.90,/urun/boya-by-mm1-condenser-shotgun-mikrofon-2
 NOVA SES,Boya BY-DM100-OP Dji Osmo Pocket Shotgun Mikrofon,2199.90,/urun/boya-by-dm100-op-dji-osmo-pocket-shotgun-mikrofon-1
-NOVA SES,Boya BY-VM01 Mini Kamera Mikrofonu,1199.90,/urun/boya-by-vm01-mini-kamera-mikrofonu
 NOVA SES,Synco G1A1 Pro Kablosuz Mikrofon Sistemi,6720.30,/urun/synco-g1a1-pro-kablosuz-mikrofon-sistemi
 NOVA SES,Synco G1A2 Pro 2 Kişilik Kablosuz Mikrofon Sistemi,9182.70,/urun/synco-g1a2-pro-2-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,SmallRig 3495 Wave W1-C Kablosuz Yaka Mikrofonu,1998.96,/urun/smallrig-wave-w1-c-kablosuz-yaka-mikrofonu-3495
@@ -733,6 +733,7 @@ NOVA SES,Saramonic Blink500 ProX Q20 Kablosuz İkili Mikrofon,5999.00,/urun/sara
 NOVA SES,Relacart Mi1 Kablosuz Yaka Mikrofonu,9664.92,/urun/relacart-mi1-kablosuz-yaka-mikrofonu
 NOVA SES,Rode Wireless GO II Single,22318.07,/urun/rode-wireless-go-ii-single-kablosuz-yaka-mikrofonu
 NOVA SES,RODE Lavalier GO Yaka Mikrofonu,7072.22,/urun/rode-lavalier-go
+NOVA SES,Boya BY-VM01 Mini Kamera Mikrofonu,1199.90,/urun/boya-by-vm01-mini-kamera-mikrofonu
 NOVA SES,Boya BY-BM3011 Kompakt Shotgun Mikrofon,1499.90,/urun/boya-by-bm3011-kompakt-shotgun-mikrofon-1
 NOVA SES,Boya BY-BM3032 Prof. Shotgun Mikrofon,5499.90,/urun/boya-by-bm3032-prof-shotgun-mikrofon-1
 NOVA SES,Boya BY-BM2021 Süper Cardioid Shotgun Mikrofon,1499.90,/urun/boya-by-bm2021-super-cardioid-shotgun-mikrofon-1
@@ -921,9 +922,9 @@ KLAS KART,Sony SL-MG5 500GB 1000MB/S Tough SSD Type-C Taşınabilir Disk,6999.00
 KLAS KART,Sony 480GB CFexpress 4.0 Type A TOUGH Hafıza Kartı,24899.00,/urun/sony-480gb-cfexpress-4-0-type-a-tough-hafiza-karti
 KLAS KART,Sony 640GB CFexpress Type A TOUGH Hafıza Kartı,49599.00,/urun/sony-640gb-cfexpress-type-a-tough-hafiza-karti
 KLAS KART,Sony 160GB CFexpress Tough Hafıza Kartı,23999.00,/urun/sony-160gb-cfexpress-tough-hafiza-karti
-KLAS CANON,Canon RF 24-105mm f/4L IS USM Lens,67999.00,/urun/canon-rf-24-105mm-f-4l-is-usm-lens
+KLAS CANON,Canon RF 24-105mm f/4L IS USM Lens,66899.00,/urun/canon-rf-24-105mm-f-4l-is-usm-lens
 KLAS CANON,Canon EOS R5 Body + RF 24-105mm f/4-7.1 STM Lens,179999.00,/urun/canon-eos-r5-body-rf-24-105mm-f-4-7-1-stm-lens
-KLAS CANON,Canon RF 100mm f/2.8L Macro IS USM Lens,69999.00,/urun/canon-rf-100mm-f-2-8l-macro-is-usm-lens
+KLAS CANON,Canon RF 100mm f/2.8L Macro IS USM Lens,66399.00,/urun/canon-rf-100mm-f-2-8l-macro-is-usm-lens
 KLAS CANON,Canon EOS R3 Body,295999.00,/urun/canon-eos-r3-aynasiz-fotograf-makinesi-body
 KLAS CANON,Canon EOS RP + RF 24-240mm f/4-6.3 IS USM Lens,79999.00,/urun/canon-eos-rp-rf-24-240mm-f-4-6-3-is-usm-lens
 KLAS CANON,Canon EOS R5 Body + RF 24-105mm f/4L IS USM Lens,214999.00,/urun/canon-eos-r5-body-rf-24-105mm-f-4l-lens
@@ -982,37 +983,39 @@ KLAS CANON,Canon XS-20L Kare Renkli Mürekkep/Kağıt Seti (20 Adet),2099.00,/ur
 KLAS CANON,Canon XA75 UHD 4K Profesyonel Video Kamera,133499.00,/urun/canon-xa75-uhd-4k-profesyonel-video-kamera
 KLAS CANON,Canon XA70 4K Profesyonel Video Kamera,112599.00,/urun/canon-xa70-4k-profesyonel-video-kamera
 KLAS CANON,Canon RF 24mm f/1.4 L VCM Lens,72999.00,/urun/canon-rf-24mm-f-1-4-l-vcm-lens
-KLAS CANON,Canon RF 50mm f/1.4 L VCM Lens,69499.00,/urun/canon-rf-50mm-f-1-4-l-vcm-lens
-KLAS CANON,Canon RF 70-200mm f/2.8 L IS USM Z Lens (White),159490.00,/urun/canon-rf-70-200mm-f-2-8-l-is-usm-z-lens-white
+KLAS CANON,Canon RF 50mm f/1.4 L VCM Lens,69449.00,/urun/canon-rf-50mm-f-1-4-l-vcm-lens
+KLAS CANON,Canon RF 70-200mm f/2.8 L IS USM Z Lens (White),159299.00,/urun/canon-rf-70-200mm-f-2-8-l-is-usm-z-lens-white
 KLAS CANON,Canon EOS R50 RF 18-150mm IS STM Lens,55999.00,/urun/canon-eos-r50-rf-18-150mm-is-stm-lens
-KLAS CANON,Canon RF 28-70mm f/2.8 IS STM Lens,62499.00,/urun/canon-rf-28-70mm-f-2-8-is-stm-lens
+KLAS CANON,Canon RF 28-70mm f/2.8 IS STM Lens,61799.00,/urun/canon-rf-28-70mm-f-2-8-is-stm-lens
 KLAS CANON,Canon EOS C80 6K Full-Frame Cinema Camera (Canon RF),294799.00,/urun/canon-eos-c80-6k-full-frame-cinema-camera-canon-rf
 KLAS CANON,Canon LP-E6P Lithium-Ion Batarya,5999.00,/urun/canon-lp-e6p-lithium-ion-battery
 KLAS CANON,Canon BG-R20 Battery Grip,24999.00,/urun/canon-bg-r20-battery-grip
 KLAS CANON,Canon EOS R1 Fotoğraf Makinesi (Body),374999.00,/urun/canon-eos-r1-fotograf-makinesi-body
-KLAS CANON,Canon EOS R5 Mark II Body,189000.00,/urun/canon-eos-r5-mark-ii-body
+KLAS CANON,Canon EOS R5 Mark II Body,184490.00,/urun/canon-eos-r5-mark-ii-body
 KLAS CANON,Canon EOS R5 Mark II 24-105mm f/4L IS USM Lens,255999.00,/urun/canon-eos-r5-mark-ii-24-105mm-f-4l-is-usm-lens
 KLAS CANON,Canon Zoemini 2 Taşınabilir Yazıcı,7849.00,/urun/canon-zoemini-2-tasinabilir-yazici
 KLAS CANON,Canon EOS R8 Body + RF 24-105mm f/4-7.1 IS STM Lens,100999.00,/urun/canon-eos-r8-body-rf-24-105mm-f-4-7-1-is-stm-lens
 KLAS CANON,Canon EOS R8 Body + RF 50mm f/1.8 STM Lens,90999.00,/urun/canon-eos-r8-body-rf-50mm-f-1-8-stm-lens
 KLAS CANON,Canon EOS RP 24-105mm f/4-7.1 IS STM + 50mm f/1.8 STM Lens,74999.00,/urun/canon-eos-rp-24-105mm-f-4-7-1-is-stm-50mm-f-1-8-stm-lens
-KLAS CANON,Canon RF-S 10-18mm f/4.5-6.3 IS STM Lens,16799.00,/urun/canon-rf-s-10-18mm-f-4-5-6-3-is-stm-lens
-KLAS CANON,Canon RF 200-800mm f/6.3-9 IS USM Lens,106349.00,/urun/canon-rf-200-800mm-f-6-3-9-is-usm-lens
+KLAS CANON,Canon RF-S 10-18mm f/4.5-6.3 IS STM Lens,16599.00,/urun/canon-rf-s-10-18mm-f-4-5-6-3-is-stm-lens
+KLAS CANON,Canon RF 200-800mm f/6.3-9 IS USM Lens,104999.00,/urun/canon-rf-200-800mm-f-6-3-9-is-usm-lens
 KLAS CANON,Canon RF 24-105mm f/2.8 L IS USM Z Lens,164999.00,/urun/canon-rf-24-105mm-f-2-8-l-is-usm-z-lens
-KLAS CANON,Canon RF 10-20mm f/4 L IS STM Lens,118999.00,/urun/canon-rf-10-20mm-f-4-l-is-stm-lens
+KLAS CANON,Canon RF 10-20mm f/4 L IS STM Lens,115499.00,/urun/canon-rf-10-20mm-f-4-l-is-stm-lens
 KLAS CANON,Canon CG-800 Şarj Cihazı,3799.00,/urun/canon-cg-800-sarj-cihazi
 KLAS CANON,Canon EOS R6 Mark II + RF 24-70mm f/2.8L IS USM Lens Kit,209999.00,/urun/canon-eos-r6-mark-ii-rf-24-70mm-f-2-8l-is-usm-lens-kit
 KLAS CANON,Canon EOS R6 Mark II Body + EF EOS R Mount Adaptör,106499.00,/urun/canon-eos-r6-mark-ii-body-ef-eos-r-mount-adaptor
-KLAS CANON,Canon RF 28mm f/2.8 STM Lens,18999.00,/urun/canon-rf-28mm-f-2-8-stm-lens
+KLAS CANON,Canon RF 28mm f/2.8 STM Lens,17799.00,/urun/canon-rf-28mm-f-2-8-stm-lens
 KLAS CANON,Canon EOS R100 Aynasız Fotoğraf Makinesi (Body),31999.00,/urun/canon-eos-r100-aynasiz-fotograf-makinesi-body
 KLAS CANON,Canon EOS R100 RF-S 18-45mm Lensli Aynasız Fotoğraf Makinesi,34999.00,/urun/canon-eos-r100-18-45mm-lens
 KLAS CANON,Canon EOS R50 Content Creator Kit,53999.00,/urun/canon-eos-r50-content-creator-kit
 KLAS CANON,Canon PowerShot V10 Vlog Kamera,28499.00,/urun/canon-powershot-v10-vlog-kamera
-KLAS CANON,Canon RF 100-300mm f/2.8 L IS USM Lens,626999.00,/urun/canon-rf-100-300mm-f-2-8-l-is-usm-lens
+KLAS CANON,Canon RF 100-300mm f/2.8 L IS USM Lens,617999.00,/urun/canon-rf-100-300mm-f-2-8-l-is-usm-lens
 KLAS CANON,Canon XA60B 4K Profesyonel Video Kamera,58999.00,/urun/canon-xa60b-4k-profesyonel-video-kamera
 KLAS CANON,Canon RF 24-50mm f/4.5-6.3 IS STM Lens,15499.00,/urun/canon-rf-24-50mm-f-4-5-6-3-is-stm-lens
+KLAS CANON,Canon RF-S 55-210mm f/5-7.1 IS STM Lens,24999.00,/urun/canon-rf-s-55-210mm-f-5-7-1-is-stm-lens
 KLAS CANON,Canon EOS R50 Body,44999.00,/urun/canon-eos-r50-body
 KLAS CANON,Canon EOS R50 RF 18-45mm Lens,44499.00,/urun/canon-eos-r50-rf-18-45mm-lens
+KLAS CANON,Canon EOS R50 RF 18-45mm + 55-210mm Lens Kit,68999.00,/urun/canon-eos-r50-rf-18-45mm-55-210mm-lens-kit
 KLAS CANON,Canon EOS R8 Body,80999.00,/urun/canon-eos-r8-body
 KLAS CANON,Canon EOS R8 + RF 24-50mm f/4.5-6.3 IS STM Lens,83499.00,/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens
 KLAS CANON,Canon SELPHY CP1500 Compact Photo Printer (White),10899.00,/urun/canon-selphy-cp1500-compact-photo-printer-white
@@ -1027,22 +1030,22 @@ KLAS CANON,Canon EOS R3 Body + RF 24-70mm F/2.8L IS USM Lens,399999.00,/urun/can
 KLAS CANON,Canon Speedlite EL-5 Flaş,26999.00,/urun/canon-speedlite-el-5-flas
 KLAS CANON,Canon EOS R6 Mark II RF 24-105mm f/4 L IS USM Lens,167999.00,/urun/canon-eos-r6-mark-ii-24-105mm-f-4-lens
 KLAS CANON,Canon EOS R6 Mark II + 24-105mm f/4-7.1 IS STM Lens,129999.00,/urun/canon-eos-r6-mark-ii-24-105mm-f-4-7-1-lens
-KLAS CANON,Canon EOS R6 Mark II Body,103999.00,/urun/canon-eos-r6-mark-ii-body
-KLAS CANON,Canon RF 15-30mm f/4.5-6.3 IS STM Lens,32599.00,/urun/canon-rf-15-30mm-f-4-5-6-3-is-stm-lens
+KLAS CANON,Canon EOS R6 Mark II Body,103499.00,/urun/canon-eos-r6-mark-ii-body
+KLAS CANON,Canon RF 15-30mm f/4.5-6.3 IS STM Lens,31999.00,/urun/canon-rf-15-30mm-f-4-5-6-3-is-stm-lens
 KLAS CANON,Canon RF 24mm f/1.8 Macro IS STM Lens,31299.00,/urun/canon-rf-24mm-f-1-8-macro-is-stm-lens
 KLAS CANON,Canon EOS R7 + RF 50mm f/1.8 STM Lens,89899.00,/urun/canon-eos-r7-rf-50mm-f-1-8-stm-lens
 KLAS CANON,Canon EOS R10 Body + RF 16mm f/2.8 STM Lens,65999.00,/urun/canon-eos-r10-body-rf-16mm-f-2-8-stm-lens
 KLAS CANON,Canon EOS R10 Body + RF 50mm f/1.8 STM Lens,59999.00,/urun/canon-eos-r10-body-rf-50mm-f-1-8-stm-lens
 KLAS CANON,Canon EOS R10 18-150mm Lens + EF-EOS R Adaptör,75499.00,/urun/canon-eos-r10-18-150mm-lens-ef-eos-r-adaptor
-KLAS CANON,Canon EOS R10 18-45mm Lens + EF-EOS R Adaptör,57999.00,/urun/canon-eos-r10-18-45mm-lens-ef-eos-r-adaptor
-KLAS CANON,Canon EOS R10 Body + EF-EOS R Adaptör,55499.00,/urun/canon-eos-r10-body-ef-eos-r-adaptor
+KLAS CANON,Canon EOS R10 18-45mm Lens + EF-EOS R Adaptör,55999.00,/urun/canon-eos-r10-18-45mm-lens-ef-eos-r-adaptor
+KLAS CANON,Canon EOS R10 Body + EF-EOS R Adaptör,53499.00,/urun/canon-eos-r10-body-ef-eos-r-adaptor
 KLAS CANON,Canon EOS R7 RF 16mm f/2.8 STM Lens,93899.00,/urun/canon-eos-r7-rf-16mm-f-2-8-stm-lens
 KLAS CANON,Canon EOS R7 18-150mm Lens + EF-EOS R Adaptör,93999.00,/urun/canon-eos-r7-18-150mm-lens-ef-eos-r-adaptor
 KLAS CANON,Canon EOS R7 Body + EF-EOS R Adaptör,82999.00,/urun/canon-eos-r7-body-ef-eos-r-adaptor
 KLAS CANON,Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens,28749.00,/urun/canon-rf-s-18-150mm-f-3-5-6-3-is-stm-lens
-KLAS CANON,Canon EOS R10 Body,50999.00,/urun/canon-eos-r10-body
-KLAS CANON,Canon EOS R10 18-45mm Lensli Aynasız Fotoğraf Makinesi,52499.00,/urun/canon-eos-r10-18-45mm-lensli-aynasiz-fotograf-makinesi
-KLAS CANON,Canon EOS R10 18-150mm Lensli Fotoğraf Makinesi,68999.00,/urun/canon-eos-r10-18-150mm-lensli-fotograf-makinesi
+KLAS CANON,Canon EOS R10 Body,47999.00,/urun/canon-eos-r10-body
+KLAS CANON,Canon EOS R10 18-45mm Lensli Aynasız Fotoğraf Makinesi,48499.00,/urun/canon-eos-r10-18-45mm-lensli-aynasiz-fotograf-makinesi
+KLAS CANON,Canon EOS R10 18-150mm Lensli Fotoğraf Makinesi,68799.00,/urun/canon-eos-r10-18-150mm-lensli-fotograf-makinesi
 KLAS CANON,Canon EOS R7 Body,77990.00,/urun/canon-eos-r7-body
 KLAS CANON,Canon EOS R7 + RF-S 18-150mm F3.5-6.3 IS STM Lens,88499.00,/urun/canon-eos-r7-18-150mm-lensli-fotograf-makinesi
 KLAS CANON,Canon PowerShot PX Essential Kit (White),26499.00,/urun/canon-powershot-px-essential-kit-white
@@ -1050,7 +1053,7 @@ KLAS CANON,Canon PowerShot PX Essential Kit (Black),26499.00,/urun/canon-powersh
 KLAS CANON,Canon EOS R5 C Body,99999.00,/urun/canon-eos-r5-c-body
 KLAS CANON,Canon EOS R5 Body + Canon Mount Adaptör,157999.00,/urun/canon-eos-r5-body-canon-mount-adaptor
 KLAS CANON,Canon RF 16mm f/2.8 STM Lens,16899.00,/urun/canon-rf-16mm-f-2-8-stm-lens
-KLAS CANON,Canon RF 100-400mm f/5.6-8 IS USM Lens,40499.00,/urun/canon-rf-100-400mm-f-5-6-8-is-usm-lens
+KLAS CANON,Canon RF 100-400mm f/5.6-8 IS USM Lens,39199.00,/urun/canon-rf-100-400mm-f-5-6-8-is-usm-lens
 KLAS CANON,Canon RP-108 Fotoğraf Kağıt ve Kartuş Seti,2399.00,/urun/canon-rp-108-fotograf-kagit-ve-kartus-seti
 KLAS CANON,Canon KP-36IP Color INK Fotoğraf Baskı Kağıdı,1799.00,/urun/canon-kp-36ip-color-ink-fotograf-baski-kagidi
 KLAS CANON,Canon KP-108 Fotoğraf Baskı Kağıdı (Canon Selphy Yazıcılar için),2399.00,/urun/canon-kp-108-fotograf-baski-kagidi-canon-selphy-yazicilar-icin
@@ -1062,25 +1065,25 @@ KLAS CANON,Canon PowerShot G7X Mark III Vlogger Kit,81999.00,/urun/canon-powersh
 KLAS CANON,Canon RF 1.4X Extender,29349.00,/urun/canon-rf-1-4x-extender
 KLAS CANON,Canon RF 2X Extender,36499.00,/urun/canon-rf-2x-extender
 KLAS CANON,Canon RF 600mm f/11 IS STM Lens,52999.00,/urun/canon-rf-600mm-f-11-is-stm-lens
-KLAS CANON,Canon RF 70-200mm f/4L IS USM Lens,89499.00,/urun/canon-rf-70-200mm-f-4l-is-usm-lens
+KLAS CANON,Canon RF 70-200mm f/4L IS USM Lens,88999.00,/urun/canon-rf-70-200mm-f-4l-is-usm-lens
 KLAS CANON,Canon RF 50mm f/1.8 STM Lens,12179.00,/urun/canon-rf-50mm-f-1-8-stm-lens
-KLAS CANON,Canon RF 85mm f/2 Macro IS STM Lens,32899.00,/urun/canon-rf-85mm-f-2-macro-is-stm-lens
+KLAS CANON,Canon RF 85mm f/2 Macro IS STM Lens,32799.00,/urun/canon-rf-85mm-f-2-macro-is-stm-lens
 KLAS CANON,Canon RF 85mm f/1.2L USM DS Lens (Defocus Smoothing),189999.00,/urun/canon-rf-85mm-f-1-2l-usm-ds-lens-defocus-smoothing
-KLAS CANON,Canon RF 70-200mm f/2.8L IS USM Lens,135999.00,/urun/canon-rf-70-200mm-f-2-8l-is-usm-lens
+KLAS CANON,Canon RF 70-200mm f/2.8L IS USM Lens,132899.00,/urun/canon-rf-70-200mm-f-2-8l-is-usm-lens
 KLAS CANON,Canon NB-13L Lithium-Ion Batarya (Orijinal),4990.00,/urun/canon-nb-13l-lithium-ion-batarya-orjinal
 KLAS CANON,Canon RF 24-105mm f/4-7.1 IS STM Lens,27799.00,/urun/canon-rf-24-105mm-f-4-7-1-is-stm-lens
 KLAS CANON,Canon EOS R5 Body,153999.00,/urun/canon-eos-r5-body
 KLAS CANON,Canon BG-E22 Battery Grip (Canon EOS R),8399.00,/urun/canon-bg-e22-battery-grip-canon-eos-r
 KLAS CANON,Canon HG-100TBR Tripod Grip,5999.00,/urun/canon-hg-100tbr-tripod-grip
 KLAS CANON,Canon RF 24-70mm f/2.8L IS USM Lens,113999.00,/urun/canon-rf-24-70mm-f-2-8l-is-usm-lens
-KLAS CANON,Canon RF 15-35mm f/2.8L IS USM Lens,116999.00,/urun/canon-rf-15-35mm-f-2-8l-is-usm-lens
+KLAS CANON,Canon RF 15-35mm f/2.8L IS USM Lens,116899.00,/urun/canon-rf-15-35mm-f-2-8l-is-usm-lens
 KLAS CANON,Canon PowerShot G7X Mark III - Silver,71899.00,/urun/canon-powershot-g7x-mark-iii-silver
 KLAS CANON,Canon PowerShot G7X Mark III - Black,71899.00,/urun/canon-powershot-g7-x-mark-iii-black
-KLAS CANON,Canon RF 85mm f/1.2L USM Lens,139999.00,/urun/canon-rf-85mm-f-1-2l-usm-lens
+KLAS CANON,Canon RF 85mm f/1.2L USM Lens,139899.00,/urun/canon-rf-85mm-f-1-2l-usm-lens
 KLAS CANON,Canon RF 24-240mm f/4-6.3 IS USM Lens,48499.00,/urun/canon-rf-24-240mm-f-4-6-3-is-usm-lens
-KLAS CANON,Canon RF 35mm f/1.8 IS Macro STM Lens,28499.00,/urun/canon-rf-35mm-f-1-8-is-macro-stm-lens
-KLAS CANON,Canon RF 50mm f/1.2L USM Lens,114499.00,/urun/canon-rf-50mm-f-1-2l-usm-lens
-KLAS CANON,Canon RF 28-70mm f/2L USM Lens,159999.00,/urun/canon-rf-28-70mm-f-2l-usm-lens
+KLAS CANON,Canon RF 35mm f/1.8 IS Macro STM Lens,26199.00,/urun/canon-rf-35mm-f-1-8-is-macro-stm-lens
+KLAS CANON,Canon RF 50mm f/1.2L USM Lens,113999.00,/urun/canon-rf-50mm-f-1-2l-usm-lens
+KLAS CANON,Canon RF 28-70mm f/2L USM Lens,159499.00,/urun/canon-rf-28-70mm-f-2l-usm-lens
 KLAS CANON,Canon EOS RP 24-105mm f/4-7.1 IS STM Lens,64999.00,/urun/canon-eos-rp-24-105mm-lens
 KLAS CANON,Canon EOS RP Body,50999.00,/urun/canon-eos-rp-aynasiz-fotograf-makinesi-body
 KLAS CANON,Canon Zink Paper ZP-2030 50 Adet Fotoğraf Kağıdı,2199.00,/urun/canon-zink-paper-zp-2030-50-adet-fotograf-kagidi
@@ -1130,7 +1133,7 @@ KLAS SONY,Sony PXW Z200 Profesyonel Video Kamera,238736.00,/urun/sony-pxw-z200-p
 KLAS SONY,Sony FX30 Body + Sigma 24-70mm f/2.8 DG DN II Art Lens,137599.00,/urun/sony-fx30-body-sigma-24-70mm-f-2-8-dg-dn-ii-art-lens
 KLAS SONY,Sony BC-TRV Travel Şarj Cihazı,4949.00,/urun/sony-bc-trv-travel-sarj-cihazi
 KLAS SONY,Sony RX1R III Dijital Fotoğraf Makinesi – Full Frame Sensör | Üst Düzey Görüntü Kalitesi ve Kompakt Tasarım,249999.00,/urun/sony-rx1r-iii-dijital-fotograf-makinesi
-KLAS SONY,Sony FX3A Body Sinema Kamerası,174599.00,/urun/sony-fx3a-body-sinema-kamerasi
+KLAS SONY,Sony FX3A Body Sinema Kamerası,173999.00,/urun/sony-fx3a-body-sinema-kamerasi
 KLAS SONY,Sony FX30 16-50mm Lensli Dijital Sinema Kamerası,84999.00,/urun/sony-fx30-16-50mm-lensli-dijital-sinema-kamerasi
 KLAS SONY,Sony HVL-F46RM Flaş,27699.00,/urun/sony-hvl-f46rm-flas
 KLAS SONY,Sony DC-C1 DC Bağlantı Parçası,8699.00,/urun/sony-dc-c1-dc-baglanti-parcasi
@@ -1222,7 +1225,7 @@ KLAS SONY,Sony FE 600mm f/4 GM OSS Lens,830024.00,/urun/sony-fe-600mm-f-4-gm-oss
 KLAS SONY,Sony FE 200-600mm f/5.6-6.3 G OSS Lens,120999.00,/urun/sony-fe-200-600mm-f-5-6-6-3-g-oss-lens
 KLAS SONY,Sony FE 135mm f/1.8 GM Lens,98999.00,/urun/sony-fe-135mm-f-1-8-gm-lens
 KLAS SONY,Sony a6400 18-135mm Lensli Fotoğraf Makinesi,57999.00,/urun/sony-a6400-18-135mm-lensli-fotograf-makinesi
-KLAS SONY,Sony A6400 16-50mm Lensli Fotoğraf Makinesi,46979.00,/urun/sony-a6400-16-50mm-lensli-fotograf-makinesi
+KLAS SONY,Sony A6400 16-50mm Lensli Fotoğraf Makinesi,47499.00,/urun/sony-a6400-16-50mm-lensli-fotograf-makinesi
 KLAS SONY,Sony A6400 Body,41399.00,/urun/sony-a6400-fotograf-makinesi-body
 KLAS SONY,Sony FE 400mm f/2.8 GM OSS Lens,749520.00,/urun/sony-fe-400mm-f-2-8-gm-oss-lens
 KLAS SONY,Sony FE 24mm f/1.4 GM Lens,64999.00,/urun/sony-fe-24mm-f-1-4-gm-lens

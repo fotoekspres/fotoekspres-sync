@@ -503,7 +503,7 @@ Talimatlar x 1</span><br />
           <VaryasyonID>22694</VaryasyonID>
           <StokKodu>S2-HNB-01</StokKodu>
           <Barkod>176370799211</Barkod>
-          <StokAdedi>1</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -6399,7 +6399,7 @@ Hemen sipariş verin ve Osmo Action 6'nızla çektiğiniz macera dolu anlarda en
           <VaryasyonID>23041</VaryasyonID>
           <StokKodu>S4-WTP-12</StokKodu>
           <Barkod>6974944466861</Barkod>
-          <StokAdedi>6</StokAdedi>
+          <StokAdedi>5</StokAdedi>
           <AlisFiyati>1275.00</AlisFiyati>
           <SatisFiyati>1799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -7979,7 +7979,7 @@ Aksiyon kamerası aksesuarları alanında lider olan TELESIN, dünya çapında p
           <VaryasyonID>23889</VaryasyonID>
           <StokKodu>S1-CSS-08</StokKodu>
           <Barkod>6974944466878</Barkod>
-          <StokAdedi>4</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -9422,7 +9422,7 @@ Akıllıca tasarlanmış düzeniyle bu kompakt çanta, aksiyon kameranız, filtr
           <VaryasyonID>24592</VaryasyonID>
           <StokKodu>S7-BAG-02BK</StokKodu>
           <Barkod></Barkod>
-          <StokAdedi>3</StokAdedi>
+          <StokAdedi>2</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -10653,7 +10653,7 @@ Yoğun çekimler (yürüyüş, vlog çekimi veya açık hava maceraları) sıras
           <VaryasyonID>25149</VaryasyonID>
           <StokKodu>S0-BCG-46-TDJ</StokKodu>
           <Barkod>6974944467660</Barkod>
-          <StokAdedi>3</StokAdedi>
+          <StokAdedi>2</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2799.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -14657,7 +14657,7 @@ Mükemmel yapı kalitesi ve harika fiyat-performans oranı — Plastikten yapıl
           <VaryasyonID>26571</VaryasyonID>
           <StokKodu>S6-FMS-46-TDJ</StokKodu>
           <Barkod>6974944468636</Barkod>
-          <StokAdedi>2</StokAdedi>
+          <StokAdedi>1</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -18214,7 +18214,7 @@ Yol Gezisi Vlog'ları</span><br />
           <VaryasyonID>27346</VaryasyonID>
           <StokKodu>S2-HNB-27</StokKodu>
           <Barkod>6974944468902</Barkod>
-          <StokAdedi>4</StokAdedi>
+          <StokAdedi>3</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2699.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
