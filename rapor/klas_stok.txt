@@ -1,5 +1,12 @@
-2026-12-11 23:56 UTC
+2026-12-12 15:06 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (359 stokta, 24 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Dünden bu yana değişen: 2 ürün
+Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 1 ürün
+
+Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-SNY-13384 Sony A6400 16-50mm Lensli Fotoğraf Makinesi: XML 46979 < Klas 47499 -> Klas fiyatı esas alındı
+
+Değişenler:
+FE-CNN-13430 Canon RF 50mm f/1.8 STM Lens: fiyat 13584 -> 12727, stok 5 -> 5
+FE-SNY-13384 Sony A6400 16-50mm Lensli Fotoğraf Makinesi: fiyat 49093 -> 49636, stok 5 -> 5
