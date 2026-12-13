@@ -1,32 +1,5 @@
-2026-12-13 06:10 UTC
+2026-12-13 22:16 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (360 stokta, 23 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 25 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
-
-Değişenler:
-FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: fiyat 71059 -> 69909, stok 5 -> 5
-FE-CNN-13051 Canon RF 100mm f/2.8L Macro IS USM Lens: fiyat 73149 -> 69387, stok 5 -> 5
-FE-CNN-13182 Canon RF 50mm f/1.4 L VCM Lens: fiyat 72626 -> 72574, stok 5 -> 5
-FE-CNN-13185 Canon RF 70-200mm f/2.8 L IS USM Z Lens (White): fiyat 166667 -> 166467, stok 5 -> 5
-FE-CNN-13194 Canon RF 28-70mm f/2.8 IS STM Lens: fiyat 65311 -> 64580, stok 5 -> 5
-FE-CNN-13210 Canon EOS R5 Mark II Body: fiyat 197505 -> 192792, stok 5 -> 5
-FE-CNN-13231 Canon RF-S 10-18mm f/4.5-6.3 IS STM Lens: fiyat 17555 -> 17346, stok 5 -> 5
-FE-CNN-13233 Canon RF 200-800mm f/6.3-9 IS USM Lens: fiyat 111135 -> 109724, stok 5 -> 5
-FE-CNN-13241 Canon RF 10-20mm f/4 L IS STM Lens: fiyat 124354 -> 120696, stok 5 -> 5
-FE-CNN-13252 Canon RF 28mm f/2.8 STM Lens: fiyat 19854 -> 18600, stok 5 -> 5
-FE-CNN-13269 Canon RF 100-300mm f/2.8 L IS USM Lens: fiyat 655214 -> 645809, stok 5 -> 5
-FE-CNN-13286 Canon EOS R50 RF 18-45mm + 55-210mm Lens Kit: fiyat 72104 -> 72104, stok 0 -> 5
-FE-CNN-13325 Canon EOS R6 Mark II Body: fiyat 108679 -> 108156, stok 5 -> 5
-FE-CNN-13330 Canon RF 15-30mm f/4.5-6.3 IS STM Lens: fiyat 34066 -> 33439, stok 5 -> 5
-FE-CNN-13349 Canon EOS R10 18-45mm Lens + EF-EOS R Adaptör: fiyat 60609 -> 58519, stok 5 -> 5
-FE-CNN-13352 Canon EOS R10 Body + EF-EOS R Adaptör: fiyat 57996 -> 55906, stok 5 -> 5
-FE-CNN-13368 Canon EOS R10 Body: fiyat 53294 -> 50159, stok 5 -> 5
-FE-CNN-13373 Canon EOS R10 18-150mm Lensli Fotoğraf Makinesi: fiyat 72104 -> 71895, stok 5 -> 5
-FE-CNN-13399 Canon RF 100-400mm f/5.6-8 IS USM Lens: fiyat 42321 -> 40963, stok 5 -> 5
-FE-CNN-13427 Canon RF 70-200mm f/4L IS USM Lens: fiyat 93526 -> 93004, stok 5 -> 5
-FE-CNN-13434 Canon RF 85mm f/2 Macro IS STM Lens: fiyat 34379 -> 34275, stok 5 -> 5
-FE-CNN-13441 Canon RF 70-200mm f/2.8L IS USM Lens: fiyat 142119 -> 138879, stok 5 -> 5
-FE-CNN-13461 Canon RF 15-35mm f/2.8L IS USM Lens: fiyat 122264 -> 122159, stok 5 -> 5
-FE-CNN-13470 Canon RF 85mm f/1.2L USM Lens: fiyat 146299 -> 146194, stok 5 -> 5
-FE-SNY-13117 Sony FX3A Body Sinema Kamerası: fiyat 182456 -> 181829, stok 5 -> 5
