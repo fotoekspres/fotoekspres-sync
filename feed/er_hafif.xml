@@ -895,7 +895,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/247/kf13-1301-1-tr-850.jpg?revision=1796812527]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/247/kf13-1301-4-tr-850.jpg?revision=1796812527]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/247/kf13-1301-3-tr-850.jpg?revision=1796812527]]></picture3Path>
@@ -1129,7 +1129,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/234/sku-2289-1-1200x1200.jpg?revision=1795987257]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/234/sku2289-tr-1-850.jpg?revision=1795987257]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/234/sku2289-tr-2-850.jpg?revision=1795987257]]></picture3Path>
@@ -2119,7 +2119,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>30</stockAmount>
+  <stockAmount>29</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/196/6642-1.jpg?revision=1796192107]]></picture1Path>
   <picture2Path><![CDATA[]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
@@ -3692,7 +3692,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/135/6088-1.jpg?revision=1795722081]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/135/6088-2.jpg?revision=1795722081]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/135/6088-3.jpg?revision=1795722081]]></picture3Path>
@@ -3849,7 +3849,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/129/kf20-0021-1-tr-850x850.jpg?revision=1795640740]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/129/kf20-0021-2-tr-850x850.jpg?revision=1795640740]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/129/kf20-0021-3-tr-850x850.jpg?revision=1795640740]]></picture3Path>
@@ -4838,7 +4838,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/091/6776-1-jpg.jpg?revision=1795463608]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/091/6776-2-jpg.jpg?revision=1795463609]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/091/6776-3-jpg.jpg?revision=1795463609]]></picture3Path>
@@ -4978,7 +4978,7 @@ Arca-Swiss bağlantısı, NATO rayı, 1/4"-20 ve ARRI 3/8"-16 montaj noktaları 
   <barcode><![CDATA[4055655262729]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -4991,8 +4991,8 @@ Arca-Swiss bağlantısı, NATO rayı, 1/4"-20 ve ARRI 3/8"-16 montaj noktaları 
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>1849.0</priceWithTax>
+  <priceTaxWithCur>1849.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA 9429, PATONA DMW-BLK22, PATONA Panasonic güç adaptörü, Panasonic DMW-BLK22 güç adaptörü, Panasonic DMW-BLK22 kukla pil, Panasonic DMW-BLK22 dummy battery, Panasonic fotoğraf makinesi güç adaptörü, Panasonic kamera adaptör kiti, Panasonic Lumix güç adaptörü, Panasonic Lumix kukla pil, Panasonic DMW-BLK22 adaptör seti, Panasonic DMW-BLK22 AC adaptör, PATONA dummy battery, PATONA kukla batarya, Panasonic sürekli güç kaynağı, Panasonic kamera harici güç adaptörü, Panasonic batarya yerine adaptör, Panasonic fotoğraf makinesi elektrik adaptörü, Panasonic video çekim güç adaptörü, Panasonic stüdyo çekimi güç adaptörü, Panasonic uzun süreli çekim adaptörü, Panasonic Lumix batarya adaptörü, DMW-BLK22 uyumlu güç adaptörü, PATONA 9429 adaptör seti, Panasonic kesintisiz kamera güç kaynağı, Panasonic Lumix dummy pil Tümünü kopyala]]></keywords>
   <eans/>
@@ -5004,7 +5004,7 @@ Arca-Swiss bağlantısı, NATO rayı, 1/4"-20 ve ARRI 3/8"-16 montaj noktaları 
   <barcode><![CDATA[4055655262767]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>2290.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5017,8 +5017,8 @@ Arca-Swiss bağlantısı, NATO rayı, 1/4"-20 ve ARRI 3/8"-16 montaj noktaları 
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>2749.0</priceWithTax>
+  <priceTaxWithCur>2749.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA Sony NP-FZ100 güç adaptörü, PATONA NP-FZ100 kukla pil, Sony NP-FZ100 dummy battery, Sony NP-FZ100 adaptör seti, Sony NP-FZ100 sahte batarya, Sony NP-FZ100 AC güç adaptörü, Sony NP-FZ100 sürekli güç kaynağı, Sony fotoğraf makinesi güç adaptörü, Sony kamera kukla pil seti, Sony NP-FZ100 şarj adaptörü, Sony NP-FZ100 elektrik adaptörü, Sony NP-FZ100 batarya adaptörü, Sony NP-FZ100 kesintisiz güç, Sony NP-FZ100 DC coupler, Sony kamera harici güç kaynağı, Sony Alpha güç adaptörü, Sony A7 III kukla pil, Sony A7 IV güç adaptörü, Sony A7R IV dummy battery, Sony A7S III güç adaptörü, Sony A7C güç adaptörü, Sony A9 kukla pil, Sony A1 güç adaptörü, Sony FX3 kukla pil, Sony uzun süreli video çekim adaptörü, Sony canlı yayın güç adaptörü, Sony stüdyo çekimi güç adaptörü, PATONA Sony batarya adaptörü, Sony NP-FZ100 uyumlu güç adaptörü, PATONA dummy battery setiPATONA Nikon EN-EL15 Uyumlu Güç Adaptörü Seti – Kukla Pil ile Kesintisiz Güç
 Google Meta Açıklaması
@@ -5056,7 +5056,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262750]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5069,8 +5069,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>1849.0</priceWithTax>
+  <priceTaxWithCur>1849.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA Sony NP-FW50, PATONA NP-FW50 güç adaptörü, Sony NP-FW50 kukla pil, Sony NP-FW50 dummy battery, Sony NP-FW50 adaptör seti, Sony NP-FW50 güç kaynağı, Sony NP-FW50 sürekli güç adaptörü, Sony NP-FW50 sahte batarya, Sony NP-FW50 DC coupler, Sony fotoğraf makinesi güç adaptörü, Sony kamera kukla pil seti, Sony kamera harici güç kaynağı, Sony aynasız kamera adaptörü, NP-FW50 batarya adaptörü, NP-FW50 AC güç kiti, Sony kamera kesintisiz güç, Sony video çekim güç adaptörü, Sony uzun süreli çekim adaptörü, Sony stüdyo çekim güç adaptörü, Sony canlı yayın güç adaptörü, Sony kamera elektrik adaptörü, PATONA dummy battery kit, Sony NP-FW50 pil yerine adaptör, Sony kamera sabit güç çözümü, Sony fotoğraf makinesi elektrikle çalıştırma Tümünü KopyalaÖnerilen SEO Başlığı
 PATONA Nikon EN-EL15 Uyumlu Güç Adaptörü Seti – Kukla Pil ile Kesintisiz Güç
@@ -5109,7 +5109,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262743]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5122,8 +5122,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>1849.0</priceWithTax>
+  <priceTaxWithCur>1849.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA Sony NP-F550, PATONA NP-F550 güç adaptörü, Sony NP-F550 kukla pil, NP-F550 dummy battery, Sony NP-F550 adaptör seti, PATONA kukla pil seti, Sony NP-F550 AC adaptör, NP-F550 sahte pil, Sony NP-F550 güç kaynağı, NP-F550 sürekli güç adaptörü, Sony NP-F550 batarya adaptörü, PATONA NP-F550 dummy battery, Sony NP-F550 elektrik adaptörü, NP-F550 DC coupler, Sony NP-F550 pil yerine adaptör, NP-F550 kesintisiz güç çözümü, Sony NP-F serisi kukla pil, NP-F550 uyumlu güç adaptörü, fotoğraf makinesi kukla pil, video kamera güç adaptörü, kamera sürekli güç adaptörü, stüdyo çekimi güç adaptörü, video çekimi kukla pil, kamera batarya eliminatörü, Sony NP-F550 dummy pil, NP-F550 şebeke adaptörü, PATONA kamera güç aksesuarı, NP-F550 harici güç adaptörü, Sony NP-F550 pil adaptör seti, NP-F550 kukla batarya
 Önerilen SEO Başlığı
@@ -5163,7 +5163,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262729]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1749.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5176,8 +5176,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>2099.0</priceWithTax>
+  <priceTaxWithCur>2099.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA 9428, PATONA Nikon EN-EL15, Nikon EN-EL15 güç adaptörü, Nikon EN-EL15 kukla pil, Nikon EN-EL15 dummy battery, Nikon EN-EL15 adaptör seti, PATONA Nikon güç adaptörü, Nikon fotoğraf makinesi güç adaptörü, Nikon kamera adaptörü, Nikon sürekli güç adaptörü, Nikon sahte batarya, Nikon dummy batarya, EN-EL15 AC adaptör, Nikon harici güç kaynağı, Nikon batarya adaptörü, Nikon DSLR güç adaptörü, Nikon aynasız kamera güç adaptörü, Nikon kesintisiz güç çözümü, Nikon video çekim güç adaptörü, Nikon stüdyo çekimi güç adaptörü, Nikon uzun süreli çekim adaptörü, Nikon canlı yayın güç adaptörü, Nikon timelapse güç adaptörü, Nikon kamera elektrik adaptörü, PATONA kukla pil seti, Nikon EN-EL15 pil yuvası adaptörü, Nikon şebeke güç adaptörü, PATONA 9428 satın al, Nikon EN-EL15 adaptör fiyatı, PATONA Nikon aksesuarlarıÖnerilen SEO Başlığı
 PATONA Nikon EN-EL15 Uyumlu Güç Adaptörü Seti – Kukla Pil ile Kesintisiz Güç
@@ -5216,7 +5216,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262712]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5229,8 +5229,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>1849.0</priceWithTax>
+  <priceTaxWithCur>1849.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA NP-W235, PATONA Fuji NP-W235, PATONA Fujifilm NP-W235, NP-W235 güç adaptörü, NP-W235 kukla pil, Fuji NP-W235 adaptör seti, Fujifilm NP-W235 güç adaptörü seti, PATONA kukla pil seti, NP-W235 dummy battery, Fujifilm dummy battery, Fuji kukla batarya, Fujifilm sahte pil, NP-W235 DC coupler, NP-W235 AC adaptör, NP-W235 prizden güç, Fujifilm kesintisiz güç adaptörü, Fujifilm kamera güç kaynağı, Fujifilm harici güç adaptörü, Fujifilm batarya adaptörü, NP-W235 pil yerine adaptör, Fujifilm uzun süreli video çekimi, Fujifilm stüdyo güç adaptörü, Fujifilm canlı yayın güç adaptörü, PATONA fotoğraf makinesi adaptörü, Fujifilm X-T4 güç adaptörü, Fujifilm X-T5 kukla pil, Fujifilm X-H2 güç adaptörü, Fujifilm X-H2S kukla pil, Fujifilm GFX100S kukla pil, PATONA NP-W235 satın al Tümünü Kopyala
 
@@ -5257,7 +5257,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262705]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5270,8 +5270,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>1849.0</priceWithTax>
+  <priceTaxWithCur>1849.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA NP-W126S, PATONA Fuji NP-W126S, PATONA Fujifilm güç adaptörü, Fuji NP-W126S kukla pil, Fujifilm NP-W126S dummy battery, Fuji NP-W126S adaptör seti, Fujifilm kukla batarya, Fuji sahte pil adaptörü, Fujifilm sürekli güç adaptörü, Fuji fotoğraf makinesi güç adaptörü, NP-W126S AC adaptör, NP-W126S DC coupler, Fujifilm harici güç kaynağı, Fuji kamera elektrik adaptörü, Fujifilm kesintisiz güç kaynağı, PATONA dummy battery, Fujifilm batarya adaptörü, Fuji kamera kukla pil seti, NP-W126S güç kaynağı, Fujifilm video çekim güç adaptörü, Fujifilm stüdyo çekim adaptörü, Fujifilm uzun süreli çekim güç çözümü, Fuji pil yerine elektrik adaptörü, PATONA Fujifilm aksesuar, Fujifilm kamera güç besleme seti]]></keywords>
   <eans/>
@@ -5283,7 +5283,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262699]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>2290.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -5296,8 +5296,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>2749.0</priceWithTax>
+  <priceTaxWithCur>2749.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA 9425, PATONA Canon LP-E6P, PATONA LP-E6P güç adaptörü, Canon LP-E6P kukla pil, Canon LP-E6P dummy battery, Canon LP-E6P adaptör seti, Canon LP-E6P güç kaynağı, Canon LP-E6P sürekli güç adaptörü, PATONA 9425 adaptör seti, Canon fotoğraf makinesi güç adaptörü, Canon kamera kukla pil, Canon dummy battery adaptör, Canon LP-E6P şarj adaptörü, Canon LP-E6P AC adaptör, Canon LP-E6P batarya adaptörü, Canon kamera sürekli güç kaynağı, Canon DSLR güç adaptörü, Canon EOS R güç adaptörü, Canon kamera harici güç adaptörü, Canon fotoğraf makinesi kukla batarya, PATONA dummy battery, PATONA güç adaptörü seti, Canon video çekim güç adaptörü, Canon uzun süreli çekim adaptörü, Canon stüdyo çekim güç adaptörü, Canon canlı yayın güç adaptörü, Canon LP-E6P pil yerine adaptör, Canon kamera elektrik adaptörü, PATONA Canon batarya aksesuarları, PATONA 9425 kukla pil seti]]></keywords>
   <eans/>
@@ -5309,11 +5309,11 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <barcode><![CDATA[4055655262682]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>0.0</price1>
+  <price1>1415.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1999</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/078/9424-04-dummybatterypoweradaptercanonlp-e17.jpg?revision=1795453662]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/078/9424-01-dummybatterypoweradaptercanonlp-e17.jpg?revision=1795453662]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/078/9424-03-dummybatterypoweradaptercanonlp-e17.jpg?revision=1795453662]]></picture3Path>
@@ -5322,8 +5322,8 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>0.0</priceWithTax>
-  <priceTaxWithCur>0.0</priceTaxWithCur>
+  <priceWithTax>1699.0</priceWithTax>
+  <priceTaxWithCur>1699.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA Canon LP-E17, PATONA LP-E17 güç adaptörü, Canon LP-E17 kukla pil, Canon LP-E17 dummy battery, PATONA kukla batarya, Canon kamera güç adaptörü, Canon LP-E17 adaptör seti, Canon LP-E17 AC adaptör, Canon LP-E17 güç kaynağı, Canon LP-E17 batarya adaptörü, Canon EOS kukla pil, Canon EOS güç adaptörü, Canon kamera sürekli güç, Canon kamera elektrik adaptörü, Canon LP-E17 sahte pil, Canon LP-E17 dummy pil, PATONA Canon batarya adaptörü, Canon kamera şebeke adaptörü, Canon fotoğraf makinesi adaptörü, Canon video çekim güç adaptörü, Canon canlı yayın güç adaptörü, Canon stüdyo çekim adaptörü, Canon kesintisiz güç adaptörü, Canon LP-E17 pil yerine adaptör, Canon EOS harici güç kaynağı, Canon LP-E17 uyumlu adaptör, Canon kamera dummy battery seti, PATONA güç adaptörü seti, Canon LP-E17 kukla batarya seti, Canon kamera uzun süreli çekim adaptörü]]></keywords>
   <eans/>
@@ -5807,7 +5807,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>7</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/058/kf20-0001-1-1200x1200.jpg?revision=1796632533]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/058/kompakt-led-dolgu-isigi-tanitimi-3.png?revision=1796632534]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/058/saniyeler-icinde-kurulum-4.png?revision=1796632534]]></picture3Path>
@@ -6353,7 +6353,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>12</stockAmount>
+  <stockAmount>11</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/035/71bbenzvaal-ac-sl1500.jpg?revision=1795203163]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/035/61ptyvqeiwl-ac-sl1500.jpg?revision=1795203163]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/035/71bkjganvxl-ac-sl1500.jpg?revision=1795203163]]></picture3Path>
@@ -6639,7 +6639,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>20</stockAmount>
+  <stockAmount>19</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/024/kf33-068-1-1200x1200.jpg?revision=1795123705]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/024/kf33-068-2-1200x1200.jpg?revision=1795123705]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/024/kf33-068-3-1200x1200.jpg?revision=1795123705]]></picture3Path>
@@ -7133,7 +7133,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575591]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7146,8 +7146,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7159,7 +7159,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575584]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7172,8 +7172,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7185,7 +7185,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575577]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7198,8 +7198,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7211,7 +7211,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575683]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7224,8 +7224,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7237,7 +7237,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575676]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7250,8 +7250,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7263,7 +7263,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575669]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7276,8 +7276,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7289,7 +7289,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575652]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7302,8 +7302,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7315,7 +7315,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575645]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7328,8 +7328,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7341,7 +7341,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575638]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7354,8 +7354,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7367,7 +7367,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575621]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7380,8 +7380,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7393,7 +7393,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575614]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7406,8 +7406,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7419,11 +7419,11 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575607]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>10</stockAmount>
+  <stockAmount>9</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/994/81y6d4gcwel-ac-sl1500.jpg?revision=1795017912]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/994/71su5dyrctl-ac-sl1500.jpg?revision=1795017912]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/994/71tnrtfjhvl-ac-sl1500.jpg?revision=1795017912]]></picture3Path>
@@ -7432,8 +7432,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7445,7 +7445,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575560]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7458,8 +7458,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7471,7 +7471,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052575553]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[K&F Concept]]></category>
-  <price1>207.5</price1>
+  <price1>249.2</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7484,8 +7484,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>249.0</priceWithTax>
-  <priceTaxWithCur>249.0</priceTaxWithCur>
+  <priceWithTax>299.0</priceWithTax>
+  <priceTaxWithCur>299.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept lens kapağı, lens koruyucu kapak, askı ipli lens kapağı, kamera lens kapağı, fotoğraf makinesi lens kapağı, objektif ön kapağı, 95mm objektif kapağı, lens toz koruma kapağı, kamera aksesuarları, fotoğrafçılık ekipmanları, DSLR lens kapağı, video kamera lens kapağı, K&F Concept kamera aksesuarı, lens koruma aksesuarı, profesyonel fotoğraf ekipmanları.]]></keywords>
   <eans/>
@@ -7497,11 +7497,11 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052566711]]></barcode>
   <mainCategory><![CDATA[AKSESUAR]]></mainCategory>
   <category><![CDATA[Ekran Koruyucu]]></category>
-  <price1>499.2</price1>
+  <price1>540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/71cy3rbsxnl-ac-sl1500.jpg?revision=1795519973]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/s-l1600-1.png?revision=1795519973]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/s-l1600-2.png?revision=1795519973]]></picture3Path>
@@ -7510,8 +7510,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>599.0</priceWithTax>
-  <priceTaxWithCur>599.0</priceTaxWithCur>
+  <priceWithTax>649.0</priceWithTax>
+  <priceTaxWithCur>649.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept KF31.237, Sony A7 V ekran koruyucu, Sony A7R ekran koruyucu, Sony A7 V temperli cam, Sony A7R cam koruyucu, 9H kamera ekran koruyucu, Sony fotoğraf makinesi ekran koruyucu, kamera koruma camı, Sony ekran koruma seti, Hot Shoe koruyucu, kamera aksesuarları, fotoğraf makinesi temizlik seti, K&F Concept aksesuar, Sony kamera cam filmi, profesyonel kamera koruma]]></keywords>
   <eans/>
@@ -7523,7 +7523,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <barcode><![CDATA[6942052567275]]></barcode>
   <mainCategory><![CDATA[AKSESUAR]]></mainCategory>
   <category><![CDATA[Ekran Koruyucu]]></category>
-  <price1>499.2</price1>
+  <price1>540.8</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
@@ -7536,8 +7536,8 @@ kompakt fotoğraf flaşı]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>599.0</priceWithTax>
-  <priceTaxWithCur>599.0</priceTaxWithCur>
+  <priceWithTax>649.0</priceWithTax>
+  <priceTaxWithCur>649.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept KF31.213, Canon G7 X Mark III ekran koruyucu, Canon R8 ekran koruyucu, Canon R50 ekran koruyucu, Canon kamera ekran koruma, fotoğraf makinesi ekran koruyucu, kamera LCD koruyucu, kamera ekran filmi, 3 adet ekran koruyucu, K&F kamera aksesuarları, Canon fotoğraf makinesi koruyucu, dijital kamera ekran koruyucu.]]></keywords>
   <eans/>
@@ -8385,7 +8385,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>8</stockAmount>
+  <stockAmount>7</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-1-1200x1200.jpg?revision=1794934468]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-2-1200x1200.jpg?revision=1794934468]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-3-1200x1200.jpg?revision=1794934468]]></picture3Path>
@@ -17688,7 +17688,7 @@ LP600R K2,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>USD</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/142/k-f-concept-77mm-nano-x-mc-uv-28-cok-katmanli-kaplamaya-sahip-koruma-filtresi-hd-1.jpg?revision=1794854259]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/142/k-f-concept-77mm-nano-x-mc-uv-28-cok-katmanli-kaplamaya-sahip-koruma-filtresi-hd-2.jpg?revision=1794854259]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/142/k-f-concept-77mm-nano-x-mc-uv-28-cok-katmanli-kaplamaya-sahip-koruma-filtresi-hd-3.jpg?revision=1794854259]]></picture3Path>
@@ -21265,7 +21265,7 @@ SmallRig Karbon Fiber Video Monopod,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>14</stockAmount>
+  <stockAmount>13</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/040/5470-1-jpg.jpg?revision=1776453516]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/040/5470-4-jpg.jpg?revision=1776453516]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/040/5470-5-jpg.jpg?revision=1776453516]]></picture3Path>
@@ -25476,7 +25476,7 @@ SmallRig  4689 Tripod.]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>6</stockAmount>
+  <stockAmount>5</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/118/5474-1.jpg?revision=1796644081]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/118/5474-2.jpg?revision=1796644081]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/118/5474-3.jpg?revision=1796644081]]></picture3Path>
@@ -31022,7 +31022,7 @@ Hızlı Çıkarma Plakası,
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>8</stockAmount>
+  <stockAmount>7</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/468/1973b-1-1.jpg?revision=1751654368]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/468/1973b-1.jpg?revision=1751654368]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/468/1973b-3.jpg?revision=1751654368]]></picture3Path>
@@ -38610,7 +38610,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>6</stockAmount>
+  <stockAmount>5</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/809/4978-1.jpg?revision=1788258048]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/809/4978-2.jpg?revision=1788258048]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/809/4978-3.jpg?revision=1788258048]]></picture3Path>
@@ -42516,7 +42516,7 @@ djı fujifilm,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>31</stockAmount>
+  <stockAmount>30</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/350/4197c-1-jpg.jpg?revision=1787236043]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/350/4197c-2-jpg.jpg?revision=1787236044]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/350/4197c-4-jpg.jpg?revision=1787236044]]></picture3Path>
@@ -48408,7 +48408,7 @@ Backpacker Sony A7 V / A7C II,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>15</stockAmount>
+  <stockAmount>14</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/808/1688106968358.jpg?revision=1796736236]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/808/1685592067033.jpg?revision=1796736236]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/808/1685592066989.jpg?revision=1796736236]]></picture3Path>
@@ -50482,7 +50482,7 @@ Smallrig online satış]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/385/ad-s65s-18.jpg?revision=1795771113]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/385/ad-s65s-19.jpg?revision=1795771113]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/385/ad-s65s-20.jpg?revision=1795771113]]></picture3Path>
@@ -52519,7 +52519,7 @@ Fujifilm Kafes,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/280/x2ts-01.jpg?revision=1787583219]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/280/x2ts-02.jpg?revision=1787583219]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/280/x2ts-03.jpg?revision=1787583219]]></picture3Path>
@@ -55720,7 +55720,7 @@ Smallrig online satış]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>12</stockAmount>
+  <stockAmount>11</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/450/260t-1.jpg?revision=1787765595]]></picture1Path>
   <picture2Path><![CDATA[]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
@@ -58379,7 +58379,7 @@ Metal Monitör Ayağı,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>16</stockAmount>
+  <stockAmount>15</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/689/fdca68058-1.jpg?revision=1775220492]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/689/fdca68058-2.jpg?revision=1775220492]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/689/fdca68058-3.jpg?revision=1775220492]]></picture3Path>
@@ -61945,32 +61945,6 @@ SmallRig DBC2272B Evrensel 15mm Ray Taban Plakası]]></keywords>
   <priceWithTax>4.0</priceWithTax>
   <priceTaxWithCur>204.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
-  <keywords><![CDATA[]]></keywords>
-  <eans/>
- </item>
-<item>
-  <stockCode><![CDATA[JNPRVTHK]]></stockCode>
-  <label><![CDATA[Yongnuo YN622N i-TLL Tetikleyici Nikon Uyumlu (Çifli)]]></label>
-  <brand><![CDATA[YONGNUO]]></brand>
-  <barcode><![CDATA[6947110919041]]></barcode>
-  <mainCategory><![CDATA[FLAŞ & IŞIK EKİPMANLARI]]></mainCategory>
-  <category><![CDATA[Flaş Tetikleyicileri]]></category>
-  <price1>68.3</price1>
-  <tax>20</tax>
-  <currencyAbbr>USD</currencyAbbr>
-  <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>0</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/205/1447325402-1193861.jpg?revision=1789051762]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/205/wireless-remote-speedlite-flash-trigger-transceiver-for-nikon-yn-622n-2-4ghz-7-channels-1-8000s-59409.jpg?revision=1789051762]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/205/9871559491634.jpg?revision=1789051762]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/205/yongnuo-kablosuz-flas-tetik-seti-yn622n-kit-verici-denetleyici-yn622n-tx-nikon-i-ttl-telsiz-alici-yn622n.jpg?revision=1789051762]]></picture4Path>
-  <picture5Path><![CDATA[]]></picture5Path>
-  <picture6Path><![CDATA[]]></picture6Path>
-  <picture7Path><![CDATA[]]></picture7Path>
-  <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>82.0</priceWithTax>
-  <priceTaxWithCur>4182.0</priceTaxWithCur>
-  <title><![CDATA[Yongnuo YN622N İ-TLL Tetikleyici Nikon Uyumlu / Erdijital.com]]></title>
   <keywords><![CDATA[]]></keywords>
   <eans/>
  </item>
@@ -66885,58 +66859,6 @@ Smallrig online satış,]]></keywords>
   <priceWithTax>6.0</priceWithTax>
   <priceTaxWithCur>306.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
-  <keywords><![CDATA[]]></keywords>
-  <eans/>
- </item>
-<item>
-  <stockCode><![CDATA[CEGHKTG3]]></stockCode>
-  <label><![CDATA[Yongnuo YN-622C Modeli İçin  TX E-TTL Ekranlı Tetikleyici Canon Uyumlu (Tekli)]]></label>
-  <brand><![CDATA[YONGNUO]]></brand>
-  <barcode><![CDATA[6947110919102]]></barcode>
-  <mainCategory><![CDATA[FLAŞ & IŞIK EKİPMANLARI]]></mainCategory>
-  <category><![CDATA[Flaş Tetikleyicileri]]></category>
-  <price1>36.7</price1>
-  <tax>20</tax>
-  <currencyAbbr>USD</currencyAbbr>
-  <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>0</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/672/yongnuo-yn-622c-tx-05.jpg?revision=1789051771]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/672/488524479-tn50-1.jpg?revision=1789051771]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/672/1415739645000-img-438638.jpg?revision=1789051771]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/672/1415739645000-img-438637.jpg?revision=1789051771]]></picture4Path>
-  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/672/1415739645000-img-438639.jpg?revision=1789051771]]></picture5Path>
-  <picture6Path><![CDATA[]]></picture6Path>
-  <picture7Path><![CDATA[]]></picture7Path>
-  <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>44.0</priceWithTax>
-  <priceTaxWithCur>2244.0</priceTaxWithCur>
-  <title><![CDATA[Yongnuo YN-622C TX E-TTL Tetikleyici Canon Uyumlu / Erdijital.com]]></title>
-  <keywords><![CDATA[]]></keywords>
-  <eans/>
- </item>
-<item>
-  <stockCode><![CDATA[ACEGRTYH]]></stockCode>
-  <label><![CDATA[Yongnuo YN622N  İ-TTL Tetikleyici Nikon Uyumlu (Tekli)]]></label>
-  <brand><![CDATA[YONGNUO]]></brand>
-  <barcode><![CDATA[6947110919041]]></barcode>
-  <mainCategory><![CDATA[FLAŞ & IŞIK EKİPMANLARI]]></mainCategory>
-  <category><![CDATA[Flaş Tetikleyicileri]]></category>
-  <price1>35.0</price1>
-  <tax>20</tax>
-  <currencyAbbr>USD</currencyAbbr>
-  <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>0</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/669/1447344003000-img-553700.jpg?revision=1789051779]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/669/1447344003000-img-553701.jpg?revision=1789051779]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/669/1447344003000-img-553702.jpg?revision=1789051779]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/669/1447344003000-img-553703.jpg?revision=1789051779]]></picture4Path>
-  <picture5Path><![CDATA[]]></picture5Path>
-  <picture6Path><![CDATA[]]></picture6Path>
-  <picture7Path><![CDATA[]]></picture7Path>
-  <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>42.0</priceWithTax>
-  <priceTaxWithCur>2142.0</priceTaxWithCur>
-  <title><![CDATA[Yongnuo YN622N  İ-TTL Tetikleyici Nikon Uyumlu / Erdijital.com]]></title>
   <keywords><![CDATA[]]></keywords>
   <eans/>
  </item>
