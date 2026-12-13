@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
  <item>
+  <stockCode><![CDATA[KF13.1301V1]]></stockCode>
+  <label><![CDATA[K&F Concept KF13.1301V1 Orta Boy Kompakt Kamera Çantası EVA Kalıplı Darbe Korumalı Beyaz]]></label>
+  <brand><![CDATA[K&F Concept]]></brand>
+  <barcode><![CDATA[6942052569323]]></barcode>
+  <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
+  <category><![CDATA[K&F Concept]]></category>
+  <price1>832.5</price1>
+  <tax>20</tax>
+  <currencyAbbr>TL</currencyAbbr>
+  <systemCurrency><![CDATA[TL]]></systemCurrency>
+  <stockAmount>3</stockAmount>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/71nlce9xggl-ac-sl1500.jpg?revision=1797188691]]></picture1Path>
+  <picture2Path><![CDATA[]]></picture2Path>
+  <picture3Path><![CDATA[]]></picture3Path>
+  <picture4Path><![CDATA[]]></picture4Path>
+  <picture5Path><![CDATA[]]></picture5Path>
+  <picture6Path><![CDATA[]]></picture6Path>
+  <picture7Path><![CDATA[]]></picture7Path>
+  <picture8Path><![CDATA[]]></picture8Path>
+  <priceWithTax>999.0</priceWithTax>
+  <priceTaxWithCur>999.0</priceTaxWithCur>
+  <title><![CDATA[]]></title>
+  <keywords><![CDATA[K&F Concept KF13.1301V1, K&F kamera çantası, orta boy kamera çantası, kompakt kamera çantası, EVA korumalı kamera çantası, fotoğraf makinesi çantası, dijital fotoğraf makinesi çantası, beyaz kamera çantası, darbeye dayanıklı kamera çantası, fotoğraf makinesi taşıma çantası, kompakt fotoğraf makinesi kılıfı, koruyucu kamera çantası, kamera taşıma kılıfı, fotoğraf ekipman çantası, K&F Concept çanta, erdijital.com]]></keywords>
+  <eans/>
+ </item>
+<item>
   <stockCode><![CDATA[EDK-1310]]></stockCode>
   <label><![CDATA[Patona  LP-E8 LP-E8+ Platinum Batarya Canon için]]></label>
   <brand><![CDATA[PATONA]]></brand>
@@ -349,7 +375,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/272/kf09-085-tr-01.jpg?revision=1796238507]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/272/kf09-085-tr-06.jpg?revision=1796238507]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/272/kf09-085-tr-02.jpg?revision=1796238508]]></picture3Path>
@@ -947,7 +973,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/241/51nk95mwvll-ac-sl1500.jpg?revision=1795985342]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/241/fujifilm-x100-serisi-ozel-tasarim.png?revision=1795985342]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/241/karbon-fiber-kamera-ust-detaylari.png?revision=1795985343]]></picture3Path>
@@ -1415,7 +1441,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>8</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-siyah-silikon-kilif-seti-4.png?revision=1795980593]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-silikon-kilif-reklami-5.png?revision=1795980593]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-silikon-koruyucu-kilif-1.png?revision=1795980593]]></picture3Path>
@@ -2223,7 +2249,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>29</stockAmount>
+  <stockAmount>28</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/192/6582-1-jpg.jpg?revision=1795890758]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/192/6582-2-jpg.jpg?revision=1795890758]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/192/6582-3-jpg.jpg?revision=1795890758]]></picture3Path>
@@ -4028,11 +4054,11 @@ SmallRig 5117]]></keywords>
   <barcode><![CDATA[4055655225335]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
   <category><![CDATA[Patona Ürünleri]]></category>
-  <price1>999.2</price1>
+  <price1>1832.5</price1>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>10</stockAmount>
+  <stockAmount>9</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/122/1348-4.jpg?revision=1795631034]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/122/1348-5.jpg?revision=1795631034]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/122/1348-3.jpg?revision=1795631034]]></picture3Path>
@@ -4041,8 +4067,8 @@ SmallRig 5117]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>1199.0</priceWithTax>
-  <priceTaxWithCur>1199.0</priceTaxWithCur>
+  <priceWithTax>2199.0</priceWithTax>
+  <priceTaxWithCur>2199.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[PATONA batarya, PATONA Platinum, Canon LP-E17, LP-E17 batarya, LP E17 pil, Canon LP-E17 pil, Canon kamera bataryası, Canon fotoğraf makinesi pili, Canon EOS batarya, Canon EOS 200D batarya, Canon EOS 250D batarya, Canon EOS 750D batarya, Canon EOS 760D batarya, Canon EOS 800D batarya, Canon EOS 850D batarya, Canon EOS R8 batarya, Canon EOS R10 batarya, Canon EOS R50 batarya, Canon EOS R100 batarya, Canon EOS RP batarya, 1100mAh kamera bataryası, 7.2V kamera bataryası, şarjlı fotoğraf makinesi pili, yedek kamera bataryası, lityum iyon kamera pili, PATONA LP-E17.]]></keywords>
   <eans/>
@@ -4422,7 +4448,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>8</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/107/kf31-079-tr-1-850x850.jpg?revision=1795543895]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/107/kf31-079-tr-2-850x850.jpg?revision=1795543895]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/107/kf31-079-tr-3-850x850.jpg?revision=1795543895]]></picture3Path>
@@ -5599,7 +5625,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/066/kf18-0005-1-1200x1200.jpg?revision=1795377856]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/066/5-farkli-isik-etkisi-infografigi-1.png?revision=1795377856]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/066/5i-1-arada-reflektor-kullanim-rehberi-4.png?revision=1795377856]]></picture3Path>
@@ -7137,7 +7163,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/005/81y6d4gcwel-ac-sl1500.jpg?revision=1795019138]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/005/71su5dyrctl-ac-sl1500.jpg?revision=1795019138]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/005/71tnrtfjhvl-ac-sl1500.jpg?revision=1795019138]]></picture3Path>
@@ -7423,7 +7449,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>7</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/994/81y6d4gcwel-ac-sl1500.jpg?revision=1795017912]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/994/71su5dyrctl-ac-sl1500.jpg?revision=1795017912]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/994/71tnrtfjhvl-ac-sl1500.jpg?revision=1795017912]]></picture3Path>
@@ -7501,7 +7527,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/71cy3rbsxnl-ac-sl1500.jpg?revision=1795519973]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/s-l1600-1.png?revision=1795519973]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/s-l1600-2.png?revision=1795519973]]></picture3Path>
@@ -8376,7 +8402,7 @@ kompakt fotoğraf flaşı]]></keywords>
  </item>
 <item>
   <stockCode><![CDATA[KF15.0038]]></stockCode>
-  <label><![CDATA[K&F Concept KF15.0038 Evrensel Zemin Tablet ve Telefon Tutucu 165cm 2,89 kg 1,6 m Ayarlanabilir]]></label>
+  <label><![CDATA[K&F Concept KF15.0038 165 cm Universal Tablet ve Akıllı Telefon Standı Yükseklik Ayarlı Zemin Tipi Tutucu]]></label>
   <brand><![CDATA[K&F Concept]]></brand>
   <barcode><![CDATA[6942052568593]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
@@ -8386,13 +8412,13 @@ kompakt fotoğraf flaşı]]></keywords>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
   <stockAmount>7</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-1-1200x1200.jpg?revision=1794934468]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-2-1200x1200.jpg?revision=1794934468]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-3-1200x1200.jpg?revision=1794934468]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-4-1200x1200.jpg?revision=1794934468]]></picture4Path>
-  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-5-1200x1200.jpg?revision=1794934468]]></picture5Path>
-  <picture6Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-6-1200x1200.jpg?revision=1794934468]]></picture6Path>
-  <picture7Path><![CDATA[]]></picture7Path>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-1-tr-850.jpg?revision=1797162697]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-2-tr-850.jpg?revision=1797162697]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-3-tr-850.jpg?revision=1797162697]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-5-tr-850.jpg?revision=1797162697]]></picture4Path>
+  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-4-tr-850.jpg?revision=1797162697]]></picture5Path>
+  <picture6Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-6-tr-850.jpg?revision=1797162697]]></picture6Path>
+  <picture7Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-7-tr-850.jpg?revision=1797162697]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
   <priceWithTax>3199.0</priceWithTax>
   <priceTaxWithCur>3199.0</priceTaxWithCur>
@@ -27342,7 +27368,7 @@ K&F Concept online satış]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/225/fdca31817-12.jpg?revision=1787570010]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/225/fdca31817-1.jpg?revision=1787570010]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/225/fdca31817-2.jpg?revision=1787570010]]></picture3Path>
@@ -56159,7 +56185,7 @@ Mini Top Kafa,
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/577/3538-1-43260-1631098176.jpg?revision=1775052569]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/577/3538-2-51703-1631098179.jpg?revision=1775052569]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/577/3538-3-51160-1631098181.jpg?revision=1775052569]]></picture3Path>
