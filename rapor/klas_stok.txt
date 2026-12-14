@@ -1,5 +1,14 @@
-2026-12-13 22:16 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (360 stokta, 23 stok 0)
+2026-12-14 14:54 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (359 stokta, 24 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Dünden bu yana değişen: 3 ürün
+Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+
+Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-DJI-12974 DJI Osmo 360 II Adventure Combo: XML 32999 < Klas 35299 -> Klas fiyatı esas alındı
+FE-DJI-12978 DJI Osmo Mobile 8 (Sadece Cihaz): XML 6099 < Klas 6799 -> Klas fiyatı esas alındı
+
+Değişenler:
+FE-DJI-12974 DJI Osmo 360 II Adventure Combo: fiyat 35639 -> 38123, stok 5 -> 5
+FE-DJI-12978 DJI Osmo Mobile 8 (Sadece Cihaz): fiyat 6587 -> 7343, stok 5 -> 5
+FE-CNN-13200 Canon LP-E6P Lithium-Ion Batarya: fiyat 6269 -> 6269, stok 5 -> 0
