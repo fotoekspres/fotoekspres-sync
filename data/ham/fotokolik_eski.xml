@@ -1545,7 +1545,7 @@ Kullanımı Kolay: Basit kurulum ve sökme, kurulumlar arasında hızlıca geçi
           <VaryasyonID>22721</VaryasyonID>
           <StokKodu>S3-EAK-03</StokKodu>
           <Barkod>6974944464683</Barkod>
-          <StokAdedi>13</StokAdedi>
+          <StokAdedi>12</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
@@ -6257,7 +6257,7 @@ DJI Manyetik Bağlantı</span><br />
           <VaryasyonID>23030</VaryasyonID>
           <StokKodu>S6-FMS-35-TDJ</StokKodu>
           <Barkod>6974944466540</Barkod>
-          <StokAdedi>4</StokAdedi>
+          <StokAdedi>3</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2499.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>

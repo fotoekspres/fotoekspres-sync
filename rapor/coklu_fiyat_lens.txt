@@ -1,0 +1,65 @@
+2026-12-14 10:30 UTC
+FE-VLT-16989 Viltrox AF 13mm F1.4 Lens (Fujifilm X): 33279 -> 33279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 31999
+FE-VLT-16990 Viltrox AF 15mm F1.7 Air Lens (Fujifilm X): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 13599, Ak Elektronik 15499
+FE-VLT-16991 Viltrox AF 25mm F1.7 Air Lens (Fujifilm X): 12479 -> 12479 (stok 5) | tek firma (Nova) + %4 | Nova 11999
+FE-VLT-16992 Viltrox AF 28mm F4.5 Lens (Fujifilm X): 5719 -> 5719 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 5499
+FE-VLT-16993 Viltrox AF 33mm F1.4 Lens (Fujifilm X): 13311 -> 13311 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 12799
+FE-VLT-16994 Viltrox AF 35mm F1.7 Lens (Fujifilm X): 10399 -> 10399 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 9999, Fotografium 9999
+FE-VLT-16995 Viltrox AF 56mm F1.2 Pro Lens (Fujifilm X): 33279 -> 33279 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 31999, Fotografium 31999
+FE-VLT-16996 Viltrox AF 56mm F1.4 Lens (Fujifilm X): 13311 -> 13311 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 12799
+FE-VLT-16997 Viltrox AF 56mm F1.7 Lens (Fujifilm X): 10399 -> 10399 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 9499, Fotografium 9999
+FE-VLT-16998 Viltrox AF 75mm F1.2 Pro Lens (Fujifilm X): 37439 -> 37439 (stok 5) | 2. ucuz (Fotografium) + %4 | Ak Elektronik 34999, Fotografium 35999
+FE-VLT-16999 Viltrox AF 75mm F1.8 EVO Lens (Fujifilm X): 17679 -> 17679 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 16999, Fotografium 16999
+FE-VLT-17000 Viltrox AF 85mm F1.8 II Lens (Fujifilm X): 18719 -> 18719 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 17999
+FE-VLT-17001 Viltrox AF 90mm F2.2 EVO Lens (Fujifilm X): 19239 -> 19239 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18499, Nova 18499, Fotografium 18499
+FE-VLT-17002 Viltrox AF 9mm F2.8 Air Lens (Fujifilm X): 13519 -> 13519 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 12999, Fotografium 12999
+FE-VLT-17003 Viltrox AF 135mm F1.8 LAB Lens (Nikon Z): 51999 -> 51999 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 49999, Fotografium 49999
+FE-VLT-17004 Viltrox AF 14mm F4 Air Lens (Nikon Z): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 11489, Nova 12999
+FE-VLT-17005 Viltrox AF 15mm F1.7 Air Lens (Nikon Z): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Nova 11899, Ak Elektronik 15499
+FE-VLT-17006 Viltrox AF 20mm F2.8 Air Lens (Nikon Z): 12479 -> 12479 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Nova 11999, Ak Elektronik 11999
+FE-VLT-17007 Viltrox AF 25mm F1.7 Air Lens (Nikon Z): 12479 -> 12479 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 9999, Ak Elektronik 11999
+FE-VLT-17008 Viltrox AF 26mm F2.8 EVO Lens (Nikon Z): 19759 -> 19759 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18999, Nova 18999, Fotografium 18999
+FE-VLT-17009 Viltrox AF 28mm F4.5 Lens (Nikon Z): 6759 -> 6759 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 5499, Nova 6499
+FE-VLT-17010 Viltrox AF 35mm F1.2 LAB Lens (Nikon Z): 55119 -> 55119 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 52999
+FE-VLT-17011 Viltrox AF 40mm F2.5 Lens (Nikon Z): 10399 -> 10399 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 9799, Fotografium 9999
+FE-VLT-17012 Viltrox AF 50mm F1.4 Pro Lens (Nikon Z): 33279 -> 33279 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 31999, Fotografium 31999
+FE-VLT-17013 Viltrox AF 50mm F2 Air Lens (Nikon Z): 10815 -> 10815 (stok 5) | 2. ucuz (Fotografium) + %4 | Ak Elektronik 10399, Fotografium 10399, Nova 12999
+FE-VLT-17014 Viltrox AF 55mm F1.8 EVO Lens (Nikon Z): 19239 -> 19239 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 18499, Fotografium 18499, Ak Elektronik 21499
+FE-VLT-17015 Viltrox AF 56mm F1.2 Pro Lens (Nikon Z): 33279 -> 33279 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 31999, Fotografium 31999
+FE-VLT-17016 Viltrox AF 56mm F1.7 Air Lens (Nikon Z): 10390 -> 10390 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 9990
+FE-VLT-17017 Viltrox AF 75mm F1.8 EVO Lens (Nikon Z): 17679 -> 17679 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 16999, Fotografium 16999
+FE-VLT-17018 Viltrox AF 85mm F1.4 Pro Lens (Nikon Z): 35359 -> 35359 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 33999
+FE-VLT-17019 Viltrox AF 85mm F2 EVO Lens (Nikon Z): 15495 -> 15495 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 14599, Fotografium 14899
+FE-VLT-17020 Viltrox AF 90mm F2.2 EVO Lens (Nikon Z): 19239 -> 19239 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18499, Nova 18499
+FE-VLT-17021 Viltrox AF 9mm F2.8 Air Lens (Nikon Z): 12479 -> 12479 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Klas 11899, Ak Elektronik 11999, Fotografium 11999
+FE-VLT-17022 Viltrox AF 135mm F1.8 LAB Lens (Sony E): 51999 -> 51999 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 49999, Fotografium 49999
+FE-VLT-17023 Viltrox AF 13mm F1.4 Lens (Sony E): 25999 -> 25999 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 24499, Nova 24999
+FE-VLT-17024 Viltrox AF 14mm F4 Air Lens (Sony E): 12999 -> 12999 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Klas 12349, Ak Elektronik 12499, Fotografium 12999
+FE-VLT-17025 Viltrox AF 15mm F1.7 Air Lens (Sony E): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 13299, Ak Elektronik 15499, Nova 15999
+FE-VLT-17026 Viltrox AF 16mm F1.8 Lens (Sony E): 39831 -> 39831 (stok 5) | 2. ucuz (Klas) + %4 | Fotografium 36499, Klas 38299
+FE-VLT-17027 Viltrox AF 20mm F2.8 Air Lens (Sony E): 12479 -> 12479 (stok 5) | 2. ucuz (Nova) + %4 | Klas 11399, Nova 11999, Ak Elektronik 11999, Fotografium 11999
+FE-VLT-17028 Viltrox AF 25mm F1.7 Air Lens (Sony E): 12479 -> 12479 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 11799, Ak Elektronik 11999
+FE-VLT-17029 Viltrox AF 26mm F2.8 EVO Lens (Sony E): 19759 -> 19759 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18049, Nova 18999, Fotografium 18999
+FE-VLT-17030 Viltrox AF 27mm F1.2 Lens (Sony E): 30159 -> 30159 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 28999
+FE-VLT-17031 Viltrox AF 28mm F4.5 Lens (Sony E): 6187 -> 6427 (stok 5) | 2. ucuz (Klas) + %4 | Fotografium 5949, Klas 6179
+FE-VLT-17032 Viltrox AF 33mm F1.4 Lens (Sony E): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 12799, Nova 12999
+FE-VLT-17033 Viltrox AF 35mm F1.2 LAB Lens (Sony E): 65519 -> 65519 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 52999, Ak Elektronik 62999, Klas 63649
+FE-VLT-17034 Viltrox AF 35mm F1.7 Air Lens (Sony E): 11439 -> 11439 (stok 5) | tek firma (Klas) + %4 | Klas 10999
+FE-VLT-17035 Viltrox AF 35mm F1.8 EVO Lens (Sony E): 23399 -> 23399 (stok 5) | tek firma (Klas) + %4 | Klas 22499
+FE-VLT-17036 Viltrox AF 35mm F1.8 II EVO Lens (Sony E): 28454 -> 28454 (stok 5) | 2. ucuz (Klas) + %4 | Fotografium 21999, Klas 27359
+FE-VLT-17037 Viltrox AF 35mm F1.8 Lens (Sony E): 20279 -> 20279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 19499
+FE-VLT-17038 Viltrox AF 40mm F2.5 Lens (Sony E): 10399 -> 10399 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 9799, Fotografium 9999
+FE-VLT-17039 Viltrox AF 50mm F1.4 Pro Lens (Sony E): 33279 -> 33279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 31999
+FE-VLT-17040 Viltrox AF 50mm F1.8 Lens (Sony E): 18719 -> 18719 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 17999
+FE-VLT-17041 Viltrox AF 50mm F2 Air Lens (Sony E): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 10399, Nova 12999, Ak Elektronik 12999
+FE-VLT-17042 Viltrox AF 55mm F1.8 EVO Lens (Sony E): 19239 -> 19239 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18499, Nova 18499, Fotografium 18499, Ak Elektronik 21499
+FE-VLT-17043 Viltrox AF 56mm F1.2 Pro Lens (Sony E): 33279 -> 33279 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 31699, Fotografium 31999
+FE-VLT-17044 Viltrox AF 56mm F1.4 Lens (Sony E): 13311 -> 13311 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 12799
+FE-VLT-17045 Viltrox AF 56mm F1.7 Lens (Sony E): 9879 -> 9879 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 9479, Fotografium 9499
+FE-VLT-17046 Viltrox AF 75mm F1.2 Lens (Sony E): 29951 -> 29951 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 28799
+FE-VLT-17047 Viltrox AF 75mm F1.8 EVO Lens (Sony E): 17679 -> 17679 (stok 5) | 2. ucuz (Nova) + %4 | Klas 16999, Nova 16999, Fotografium 16999
+FE-VLT-17048 Viltrox AF 85mm F1.4 Pro Lens (Sony E): 35359 -> 35359 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 32999, Fotografium 33999, Ak Elektronik 35999
+FE-VLT-17049 Viltrox AF 85mm F1.8 II Lens (Sony E): 19759 -> 19759 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 18499, Nova 18999
+FE-VLT-17050 Viltrox AF 85mm F2 EVO Lens (Sony E): 17055 -> 17055 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 14899, Nova 16399
+FE-VLT-17051 Viltrox AF 90mm F2.2 EVO Lens (Sony E): 19239 -> 19239 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18499, Nova 18499, Fotografium 18499
+FE-VLT-17052 Viltrox AF 9mm F2.8 Air Lens (Sony E): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Klas 12999, Nova 12999, Ak Elektronik 12999, Fotografium 12999
