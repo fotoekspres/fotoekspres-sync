@@ -1,4 +1,4 @@
-2026-12-14 10:44 UTC
+2026-12-14 14:10 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9591 -> 9591 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8619, Nova 9593 | Fotografium stokta yok
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12732 -> 12732 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 12011, Nova 12055 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 16968 -> 16968 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 13872, Fotografium 16969, Nova 17032
@@ -56,7 +56,7 @@ FE-LXR-16387 Lexar Armor 700 4TB: 69299 -> 55261 (stok 5) | taban: en ucuz (Foto
 FE-PGD-16389 ProGrade COBALT CFexpress B 325GB: 21154 -> 21154 (stok 5) | tek satıcı (Nova) | Nova 19956 | Fotografium stokta yok
 FE-PGD-16390 ProGrade CFexpress B + SD USB 3.1 (PG-05.5): 7015 -> 7015 (stok 5) | tek satıcı (Nova) | Nova 6618 | Fotografium stokta yok
 FE-PGD-16391 ProGrade CFexpress A + SD USB 3.1 (PG-09): 7015 -> 7015 (stok 5) | tek satıcı (Nova) | Nova 6618 | Fotografium stokta yok
-FE-PGD-16392 ProGrade CFast 2.0 + SD Okuyucu: 8103 -> 8103 (stok 5) | tek satıcı (Nova) | Nova 7644 | Fotografium stokta yok
+FE-PGD-16392 ProGrade CFast 2.0 + SD Okuyucu: 8103 -> 8103 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok; Fotografium stokta yok
 FE-PGY-16388 PGYTECH CreateMate B/SD Siyah: 6309 -> 6309 (stok 5) | tek satıcı (Nova) | Nova 5951 | Fotografium stokta yok
 FE-SDK-16394 SanDisk PRO-CINEMA CFexpress A 480GB: 26838 -> 22259 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 20999, Ak Elektronik 21726, Klas 25560, Fotografium 30666
 FE-SDK-16395 SanDisk PRO-CINEMA CFexpress A 960GB: 53676 -> 48857 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 26999, Ak Elektronik 48858, Klas 51120, Fotografium 52567
