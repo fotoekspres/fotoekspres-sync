@@ -1,1 +1,1 @@
-viltrox_yeni.xml
+tamron_yeni.xml
