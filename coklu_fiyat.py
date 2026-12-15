@@ -65,7 +65,20 @@ PROFILLER.append(("Lens", os.path.join(KOK, "data", "coklu_kaynak_lens.csv"), {
     "fotografium": [("https://fotografium.com/tamron?stock=1", "tsoft"),
                     ("https://fotografium.com/viltrox?stock=1", "tsoft")],
 }))
-MARJLAR = {"Lens": (1.04, 1.04)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+# Diğer lensler (Canon/Nikon/Sony eksikleri ve diğer markalar): tüm lens kategorileri
+LENS_SAYFA = {
+    "klas": [("https://www.klasfoto.com.tr/kategori/lensler-2?stoktakiler=1", "ideasoft")],
+    "nova": [("https://www.novafotograf.com/kategori/lensler?stoktakiler=1", "ideasoft")],
+    "ak": [("https://www.akelektronik.com/kategori/lensler?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/aynasiz-makine-lensleri?stock=1", "tsoft"),
+                    ("https://fotografium.com/dslr-makine-lensleri?stock=1", "tsoft"),
+                    ("https://fotografium.com/cine-video-lensler?stock=1", "tsoft")],
+}
+# Canon/Nikon/Sony: normal marj %4,5 (2. ucuz veya tek firma). Nikon satırlarında Nova sütunu boş bırakılır.
+PROFILLER.append(("LensCSN", os.path.join(KOK, "data", "coklu_kaynak_lens_csn.csv"), LENS_SAYFA))
+# Diğer markalar (Sirui, Samyang, Voigtländer ...): az satan, stok ani bitebilir -> %6
+PROFILLER.append(("LensDiger", os.path.join(KOK, "data", "coklu_kaynak_lens_diger.csv"), LENS_SAYFA))
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
