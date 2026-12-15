@@ -1,4 +1,4 @@
-2026-12-15 17:38 UTC
+2026-12-15 20:19 UTC
 KLAS NİKON: kaynakta 143 ürün, bizde 141, eşleşen 137, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
@@ -6,7 +6,7 @@ NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıf
 FOTOKOLİK TELESİN: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (233 ürün)
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13929, FE-RDE-13934
-FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 32, değişen 1, stoğu sıfırlanan 1
+FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 32, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-SRM-13950, FE-SRM-13957, FE-SRM-13971
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK SES: kaynakta 546 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
@@ -42,4 +42,4 @@ RAKİBE GÖRE FİYAT: 205 ürün, değişen 72
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Lens): 101 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 0
-ÇOK KAYNAKLI FİYAT (LensDiger): 134 ürün, değişen 13
+ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 7
