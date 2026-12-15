@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **15.12.2026 18:58** (Türkiye saati)
+Son çalışma: **15.12.2026 20:38** (Türkiye saati)
 
 ## 🔴 Dikkat: 4 grup sorunlu
 
@@ -20,11 +20,11 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | KLAS NİKON | kaynakta 143 ürün, bizde 141, eşleşen 137, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
-| FOTOGRAFIUM SARAMONİC | kaynakta 42 ürün, bizde 35, eşleşen 33, değişen 0, stoğu sıfırlanan 0 |
+| FOTOGRAFIUM SARAMONİC | kaynakta 41 ürün, bizde 35, eşleşen 32, değişen 1, stoğu sıfırlanan 1 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SES | kaynakta 546 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK BOYA | kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0 |
-| FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0 |
+| FOTOGRAFIUM SES | kaynakta 441 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 170 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 322 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 405 ürün, bizde 401, eşleşen 397, değişen 0, stoğu sıfırlanan 0 |
@@ -43,7 +43,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 82 ürün, değişen 1 |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 134 ürün, değişen 13 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1321 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1320 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`

@@ -1,4 +1,4 @@
-2026-12-15 15:58 UTC
+2026-12-15 17:38 UTC
 KLAS NİKON: kaynakta 143 ürün, bizde 141, eşleşen 137, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
@@ -6,14 +6,14 @@ NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıf
 FOTOKOLİK TELESİN: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (233 ürün)
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13929, FE-RDE-13934
-FOTOGRAFIUM SARAMONİC: kaynakta 42 ürün, bizde 35, eşleşen 33, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-SRM-13950, FE-SRM-13957
+FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 32, değişen 1, stoğu sıfırlanan 1
+  stokta olmayan/bulunamayan: FE-SRM-13950, FE-SRM-13957, FE-SRM-13971
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
 FOTOKOLİK SES: kaynakta 546 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-ULZ-14065, FE-ULZ-14072, FE-HLL-14278
 FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14157, FE-BOY-14159, FE-BOY-14161
-FOTOGRAFIUM SES: kaynakta 442 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0
+FOTOGRAFIUM SES: kaynakta 441 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TSC-14008, FE-LUC-14097, FE-LUC-14098, FE-MAO-14119, FE-MAO-14120, FE-MAO-14121, FE-MAO-14123, FE-SYN-14125, FE-HLL-14261, FE-SNY-14293
 KLAS SES: kaynakta 170 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
 NOVA SES: kaynakta 322 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0
@@ -42,4 +42,4 @@ RAKİBE GÖRE FİYAT: 205 ürün, değişen 72
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Lens): 101 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 0
-ÇOK KAYNAKLI FİYAT (LensDiger): 82 ürün, değişen 1
+ÇOK KAYNAKLI FİYAT (LensDiger): 134 ürün, değişen 13
