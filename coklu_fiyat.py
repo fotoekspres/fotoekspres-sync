@@ -78,7 +78,14 @@ LENS_SAYFA = {
 PROFILLER.append(("LensCSN", os.path.join(KOK, "data", "coklu_kaynak_lens_csn.csv"), LENS_SAYFA))
 # Diğer markalar (Sirui, Samyang, Voigtländer ...): az satan, stok ani bitebilir -> %6
 PROFILLER.append(("LensDiger", os.path.join(KOK, "data", "coklu_kaynak_lens_diger.csv"), LENS_SAYFA))
-MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+# Profesyonel video kameralar (Canon, Sony, Panasonic, Blackmagic): 2. ucuz +%4,5, tek firma +%4,5 (kullanıcı kararı, Aralık 2026)
+PROFILLER.append(("Video", os.path.join(KOK, "data", "coklu_kaynak_video.csv"), {
+    "klas": [("https://www.klasfoto.com.tr/kategori/video-kameralar?stoktakiler=1", "ideasoft")],
+    "nova": [("https://www.novafotograf.com/kategori/profesyonel-video-kameralar?stoktakiler=1", "ideasoft")],
+    "ak": [("https://www.akelektronik.com/kategori/profesyonel-video-kameralar?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/profesyonel-video-kameralar?stock=1", "tsoft")],
+}))
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
