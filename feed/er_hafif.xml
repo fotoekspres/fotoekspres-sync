@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
  <item>
+  <stockCode><![CDATA[KF42.0015]]></stockCode>
+  <label><![CDATA[K&F Concept KF42.0015 2'si 1 Arada 36 Kapasiteli Hafıza Kartı Kutusu ve 4 Portlu Kart Okuyucu 12 SD + 24 Micro SD Su ve Darbe Dayanımlı]]></label>
+  <brand><![CDATA[K&F Concept]]></brand>
+  <barcode><![CDATA[6942052566285]]></barcode>
+  <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
+  <category><![CDATA[K&F Concept]]></category>
+  <price1>832.5</price1>
+  <tax>20</tax>
+  <currencyAbbr>TL</currencyAbbr>
+  <systemCurrency><![CDATA[TL]]></systemCurrency>
+  <stockAmount>10</stockAmount>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/396/142695-1.jpg?revision=1797281014]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/396/kf-4in1-14078.jpg?revision=1797281015]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/396/kf42-0006-1-1200x1200-07147.jpg?revision=1797281015]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/396/142695.jpg?revision=1797281015]]></picture4Path>
+  <picture5Path><![CDATA[]]></picture5Path>
+  <picture6Path><![CDATA[]]></picture6Path>
+  <picture7Path><![CDATA[]]></picture7Path>
+  <picture8Path><![CDATA[]]></picture8Path>
+  <priceWithTax>999.0</priceWithTax>
+  <priceTaxWithCur>999.0</priceTaxWithCur>
+  <title><![CDATA[]]></title>
+  <keywords><![CDATA[K&F Concept, K&F Concept KF42.0015, KF42.0015, 36'lı hafıza kartı kutusu, 4 portlu kart okuyucu, SD kart okuyucu, Micro SD kart okuyucu, TF kart okuyucu, hafıza kartı saklama kutusu, 12 SD 24 TF kart kutusu, su geçirmez hafıza kartı kutusu, darbe dayanımlı kart kutusu, 2'si 1 arada kart okuyucu, profesyonel hafıza kartı çantası, memory card case, memory card reader, K&F Concept Türkiye, K&F Concept aksesuarları, ER Dijital, erdijital.com]]></keywords>
+  <eans/>
+ </item>
+<item>
   <stockCode><![CDATA[KF13.1301V1]]></stockCode>
   <label><![CDATA[K&F Concept KF13.1301V1 Orta Boy Kompakt Kamera Çantası EVA Kalıplı Darbe Korumalı Beyaz]]></label>
   <brand><![CDATA[K&F Concept]]></brand>
@@ -12,12 +38,12 @@
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
   <stockAmount>3</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/71nlce9xggl-ac-sl1500.jpg?revision=1797188691]]></picture1Path>
-  <picture2Path><![CDATA[]]></picture2Path>
-  <picture3Path><![CDATA[]]></picture3Path>
-  <picture4Path><![CDATA[]]></picture4Path>
-  <picture5Path><![CDATA[]]></picture5Path>
-  <picture6Path><![CDATA[]]></picture6Path>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/kf-beyaz-kamera-cantasi-tr-05.jpg?revision=1797262144]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/kf-beyaz-kamera-cantasi-tr-06.jpg?revision=1797262144]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/kf-beyaz-kamera-cantasi-tr-03.jpg?revision=1797262144]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/kf-beyaz-kamera-cantasi-tr-04.jpg?revision=1797262144]]></picture4Path>
+  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/kf-beyaz-kamera-cantasi-tr-01.jpg?revision=1797262144]]></picture5Path>
+  <picture6Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/372/kf-beyaz-kamera-cantasi-tr-02.jpg?revision=1797262144]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
   <priceWithTax>999.0</priceWithTax>
@@ -2665,7 +2691,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>7</stockAmount>
+  <stockAmount>6</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/176/6213-1.jpg?revision=1795879348]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/176/6213-2.jpg?revision=1795879348]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/176/6213-4.jpg?revision=1795879348]]></picture3Path>
@@ -3614,7 +3640,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>18</stockAmount>
+  <stockAmount>17</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/139/kf31-164-tr-1-850x850.jpg?revision=1796311810]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/139/kf31-164-tr-2-850x850.jpg?revision=1796311810]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/139/kf31-164-tr-3-850x850.jpg?revision=1796311810]]></picture3Path>
@@ -4344,7 +4370,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>10</stockAmount>
+  <stockAmount>8</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/111/kf34-064-tr-1-850x850.jpg?revision=1795549105]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/111/kf34-064-tr-2-850x850.jpg?revision=1795549105]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/111/kf34-064-tr-3-850x850.jpg?revision=1795549105]]></picture3Path>
@@ -6171,7 +6197,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>8</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/045/71zpklxltdl-ac-sl1500.jpg?revision=1795279978]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/045/71f4m2xenal-ac-sl1500.jpg?revision=1795279979]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/045/71sgos3s-hl-ac-sl1500.jpg?revision=1795279979]]></picture3Path>
@@ -7527,7 +7553,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/71cy3rbsxnl-ac-sl1500.jpg?revision=1795519973]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/s-l1600-1.png?revision=1795519973]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/991/s-l1600-2.png?revision=1795519973]]></picture3Path>
@@ -16675,7 +16701,7 @@ K&F Concept 82mm NANO-X ND2-32  (1-5 Stop) True Color Ultra Düşük Yansımalı
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/649/kf01-2082-1-1200x1200.jpg?revision=1794862613]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/649/kf01-2082-3-1200x1200.jpg?revision=1794862613]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/649/kf01-2082-4-1200x1200.jpg?revision=1794862613]]></picture3Path>
@@ -25502,7 +25528,7 @@ SmallRig  4689 Tripod.]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/118/5474-1.jpg?revision=1796644081]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/118/5474-2.jpg?revision=1796644081]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/118/5474-3.jpg?revision=1796644081]]></picture3Path>
@@ -25922,7 +25948,7 @@ SmallRig  4689 Tripod.]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/280/5766-1.jpg?revision=1789137716]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/280/5766-4.jpg?revision=1789137716]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/280/5766-2.jpg?revision=1789137716]]></picture3Path>
@@ -30741,7 +30767,7 @@ LA300R K1 300W RGB LED Video Işığı,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>8</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/481/4839-1.jpg?revision=1753211858]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/481/4839-2.jpg?revision=1753211858]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/481/4839-3.jpg?revision=1753211858]]></picture3Path>
@@ -37481,7 +37507,7 @@ SmallRig Eklemli Shirli,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/847/4500-1.jpg?revision=1757439646]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/847/4500-2.jpg?revision=1757439646]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/847/4500-4.jpg?revision=1757439646]]></picture3Path>
@@ -38124,7 +38150,7 @@ Smallrig online satış]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/826/4771-1.jpg?revision=1787162073]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/826/4771-2.jpg?revision=1787162073]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/826/4771-3.jpg?revision=1787162073]]></picture3Path>
@@ -54250,7 +54276,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>20</stockAmount>
+  <stockAmount>19</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/744/1652929229977.jpg?revision=1769627920]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/744/1652929229971.jpg?revision=1769627920]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/744/1652929229981.jpg?revision=1769627920]]></picture3Path>
@@ -55194,7 +55220,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/293/mf-r76-02.jpg?revision=1787576419]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/293/mf-r76-01.jpg?revision=1787576419]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/293/mf-r76-03.jpg?revision=1787576419]]></picture3Path>
@@ -55684,7 +55710,7 @@ SmallRig Nikon  için Kamera Kafesi,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>26</stockAmount>
+  <stockAmount>25</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/463/3667-sony-a7-iv-r-7siii-a1-kafes-kiti-2.jpg?revision=1797232214]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/463/3667-sony-a7-iv-r-7siii-a1-kafes-kiti-1.jpg?revision=1797232214]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/463/3667-sony-a7-iv-r-7siii-a1-kafes-kiti-3.jpg?revision=1797232214]]></picture3Path>
@@ -60673,7 +60699,7 @@ SmallRig rod]]></keywords>
   <tax>20</tax>
   <currencyAbbr>USD</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>0</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/308/resim1-1.jpg?revision=1789043892]]></picture1Path>
   <picture2Path><![CDATA[]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
