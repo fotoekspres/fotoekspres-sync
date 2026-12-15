@@ -1,1 +1,2 @@
-voigtlander_lens.xml
+samyang_lens.xml
+ttartisan_lens.xml
