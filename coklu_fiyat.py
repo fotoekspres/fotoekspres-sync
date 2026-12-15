@@ -91,10 +91,19 @@ def uygula(sync, urunler, ozet):
             ozet.append(f"ÇOK KAYNAKLI FİYAT ({ad}): HATA ({e}), bu turda uygulanmadı")
 
 
+_ONBELLEK = {}  # aynı sayfa bir çalışmada birden fazla profilde okunmasın
+
+
+def _sayfa(sync, url, tip):
+    if url not in _ONBELLEK:
+        _ONBELLEK[url] = rf._ideasoft(sync, url) if tip == "ideasoft" else rf._tsoft(sync, url)
+    return _ONBELLEK[url]
+
+
 def _oku(sync, sayfalar):
     birlesik = {}
     for url, tip in sayfalar:
-        k = rf._ideasoft(sync, url) if tip == "ideasoft" else rf._tsoft(sync, url)
+        k = _sayfa(sync, url, tip)
         if not k:
             return None
         for yol_, (f, st) in k.items():
@@ -154,10 +163,10 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
             yeni, kural = (u["price"], "0"), "hiçbir firmada stok yok"
         elif len(saticilar) == 1:
             ad, f = saticilar[0]
-            yeni, kural = (str(int(math.ceil(f * tek_marj))), STOK_VAR), f"tek firma ({ad}) + %{round((tek_marj - 1) * 100)}"
+            yeni, kural = (str(int(math.ceil(f * tek_marj))), STOK_VAR), f"tek firma ({ad}) + %{(tek_marj - 1) * 100:g}"
         else:
             ad, f = saticilar[1]
-            yeni, kural = (str(int(math.ceil(f * ikinci_marj))), STOK_VAR), f"2. ucuz ({ad}) + %{round((ikinci_marj - 1) * 100)}"
+            yeni, kural = (str(int(math.ceil(f * ikinci_marj))), STOK_VAR), f"2. ucuz ({ad}) + %{(ikinci_marj - 1) * 100:g}"
         if yeni != eski:
             degisen += 1
             u["price"], u["stock"] = yeni
