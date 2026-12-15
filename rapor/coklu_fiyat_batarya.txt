@@ -1,4 +1,4 @@
-2026-12-15 15:02 UTC
+2026-12-15 15:31 UTC
 FE-CNN-16941 Canon NB-13L Batarya: 4424 -> 4424 (stok 5) | 2. ucuz (Fotografium) + %3 | Ak Elektronik 4129, Fotografium 4295, Nova 4299, Klas 4990
 FE-CNN-16942 Canon LP-E19 Batarya: 11329 -> 11329 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 10775, Klas 10999, Fotografium 10999
 FE-CNN-16943 Canon LP-E17 Batarya: 2977 -> 2977 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 2869, Klas 2890, Nova 2949, Ak Elektronik 3099
@@ -24,7 +24,7 @@ FE-SNY-16962 Sony BC-SAD1 Şarj Cihazı: 9784 -> 9784 (stok 5) | 2. ucuz (Fotogr
 FE-SNY-16963 Sony ACC-TRDCY Kit: 1059 -> 1059 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 999
 FE-SNY-16964 Sony NP-FV50A Batarya: 4633 -> 4633 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 4370
 FE-SNY-16965 Sony ACC-BBV5 Kit: 4133 -> 4133 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 3899
-FE-SNY-16966 Sony BP-U100 Batarya: 45016 -> 44915 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 42372
+FE-SNY-16966 Sony BP-U100 Batarya: 44915 -> 44915 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 42372
 FE-SNY-16967 Sony BP-U70 Batarya: 26287 -> 26287 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 24799
 FE-SNY-16968 Sony BC-TRW Şarj Cihazı: 4239 -> 4239 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 3999
 FE-NKN-16969 Nikon EN-EL18d Batarya: 17771 -> 17771 (stok 5) | tek firma (Nova) + %6 | Nova 16765
