@@ -1,4 +1,4 @@
-2026-12-15 20:19 UTC
+2026-12-15 22:17 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69964, Nova 70024
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69964, Nova 70024
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69964, Nova 70024
@@ -134,19 +134,19 @@ FE-TTA-17233 TTArtisan 50mm F2 Lens (Sony E-Mount): 6200 -> 6200 (stok 5) | 2. u
 FE-TTA-17234 TTArtisan AF 56mm F1.8 Lens (Sony E-Mount): 10812 -> 10812 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 9234, Ak Elektronik 10200
 FE-TTA-17235 TTArtisan AF 75mm F2 Lens (Sony E, Siyah): 14683 -> 14683 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 13770, Nova 13851
 FE-TKN-17236 Tokina FiRIN 100mm f/2.8 FE Macro Lens (Sony E): 41365 -> 41365 (stok 5) | 2. ucuz (Nova) + %6 | Klas 34250, Nova 39023
-FE-TKN-17237 Tokina ATX-i 100mm f/2.8 FF Macro Plus Lens (Nikon F): 31009 -> 31024 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28883, Fotografium 29267
-FE-TKN-17238 Tokina ATX-i 11-16mm f/2.8 CF Lens (Nikon F /Beyaz): 34864 -> 34881 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28627, Fotografium 32906
-FE-TKN-17239 Tokina ATX-M 11-18mm f/2.8 Lens (Sony E / Beyaz): 41923 -> 41944 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 38340, Fotografium 39569, Nova 43564
-FE-TKN-17240 Tokina AT-X 14-20mm f/2 PRO DX Lens (Nikon F): 55173 -> 55200 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 51120, Fotografium 52075, Nova 58304
+FE-TKN-17237 Tokina ATX-i 100mm f/2.8 FF Macro Plus Lens (Nikon F): 31024 -> 31024 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28883, Fotografium 29267
+FE-TKN-17238 Tokina ATX-i 11-16mm f/2.8 CF Lens (Nikon F /Beyaz): 34881 -> 34881 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28627, Fotografium 32906
+FE-TKN-17239 Tokina ATX-M 11-18mm f/2.8 Lens (Sony E / Beyaz): 41944 -> 41944 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 38340, Fotografium 39569, Nova 43564
+FE-TKN-17240 Tokina AT-X 14-20mm f/2 PRO DX Lens (Nikon F): 55200 -> 55200 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 51120, Fotografium 52075, Nova 58304
 FE-TKN-17241 Tokina Opera 16-28mm F2.8 FF Lens (Canon EF): 53165 -> 53165 (stok 5) | 2. ucuz (Nova) + %6 | Klas 43452, Nova 50156
 FE-TKN-17242 Tokina Firın 20mm F2 FE AF Lens (Sony E): 65270 -> 65270 (stok 5) | 2. ucuz (Nova) + %6 | Klas 54698, Nova 61575
 FE-TKN-17243 Tokina Firın 20mm f/2 FE MF (Sony E): 49455 -> 49455 (stok 5) | 2. ucuz (Nova) + %6 | Klas 41407, Nova 46655
 FE-TKN-17244 Tokina ATX-M 23mm F/1.4 X Lens (Fujifilm): 38931 -> 38931 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 32803, Nova 36727
 FE-TKN-17245 Tokina ATX-M 33mm F/1.4 E Lens (Sony E): 25558 -> 25558 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 23731, Nova 24111
 FE-TKN-17246 Tokina ATX-M 33mm f/1.4 X Lens (Fujifilm): 34552 -> 34552 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 29113, Nova 32596
-FE-TKN-17247 Tokina Opera 50mm f/1.4 FF Lens (Nikon F): 66197 -> 66229 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 60833, Fotografium 62480, Nova 69954
+FE-TKN-17247 Tokina Opera 50mm f/1.4 FF Lens (Nikon F): 66229 -> 66229 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 60833, Fotografium 62480, Nova 69954
 FE-TKN-17248 Tokina ATX-M 56mm F/1.4 E Lens (Sony E): 28549 -> 28549 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 26602, Nova 26932
-FE-TKN-17249 Tokina ATX-M 56mm F/1.4 E Lens (FujiFilm X): 29922 -> 29937 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 26932, Fotografium 28242
+FE-TKN-17249 Tokina ATX-M 56mm F/1.4 E Lens (FujiFilm X): 29937 -> 29937 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 26932, Fotografium 28242
 FE-TKN-17250 Tokina SZ 8mm f/2.8 Balıkgözü Lens (Sony E): 20379 -> 20379 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 17171, Nova 19225
 FE-TKN-17251 Tokina ATX-M 85mm f/1.8 FE Lens (Sony E): 42398 -> 42398 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 35725, Nova 39998
 FE-TKN-17252 Tokina SZ 900mm f/11 Pro Reflex MF CF Lens (Sony E): 46178 -> 46178 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39569, Nova 43564
@@ -163,5 +163,5 @@ FE-LAW-17262 Laowa 10mm f/2.8 Zero-D FF Autofocus Lens (Sony E): 59147 -> 59147 
 FE-LAW-17263 Laowa 10mm F/2.8 Zero-D FF - Nikon Z Geniş Açı Lens: 59147 -> 59147 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 55799, Ak Elektronik 55799, Fotografium 55799
 FE-PAN-17264 Panasonic Lumix G X Vario 12-35mm f/2.8 II ASPH. POWER O.I.S. Lens: 55974 -> 55974 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 49526, Ak Elektronik 52805, Klas 55520
 FE-PAN-17265 Panasonic Lumix G X Vario 35-100mm f/2.8 II POWER O.I.S. Lens: 60219 -> 60219 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Klas 55520, Ak Elektronik 56810
-FE-OMS-17266 OM SYSTEM M.Zuiko Digital ED 50-200mm f/2.8 IS PRO Lens: 271468 -> 271600 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 224877, Fotografium 256226
+FE-OMS-17266 OM SYSTEM M.Zuiko Digital ED 50-200mm f/2.8 IS PRO Lens: 271600 -> 271600 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 224877, Fotografium 256226
 FE-THY-17267 Thypoch Voyager AF 24–50mm f/2.8 Sony E Otofokus Zoom Lensi: 42399 -> 42399 (stok 5) | 2. ucuz (Klas) + %6 | Fotografium 38954, Klas 39999

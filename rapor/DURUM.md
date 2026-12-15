@@ -1,14 +1,15 @@
 # Sistem durumu
 
-Son çalışma: **15.12.2026 23:19** (Türkiye saati)
+Son çalışma: **16.12.2026 01:17** (Türkiye saati)
 
-## 🔴 Dikkat: 4 grup sorunlu
+## 🔴 Dikkat: 5 grup sorunlu
 
 Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 
 | Grup | Durum |
 |---|---|
 | FOTOKOLİK TELESİN | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (233 ürün) |
+| HOBİFOTO INSTAX | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün) |
 | FOTOGRAFIUM MAKİNE | UYARI eşleşme oranı düşük (%25, kaynakta 4 kart), grup güncellenmedi |
 | FOTOKOLİK K&F | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (132 ürün) |
 | FOTOKOLİK PULUZ | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (45 ürün) |
@@ -30,7 +31,6 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | GDX | kaynakta 405 ürün, bizde 401, eşleşen 397, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1085 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
-| HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 125 ürün, bizde 127, eşleşen 116, değişen 72, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 184 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 163 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0 |
@@ -43,7 +43,8 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 7 |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Video) | 9 ürün, değişen 0 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1320 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1313 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
