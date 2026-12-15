@@ -1,1 +1,1 @@
-tamron_yeni.xml
+csn_lens.xml
