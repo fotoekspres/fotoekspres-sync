@@ -1,14 +1,16 @@
-2026-12-14 14:54 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (359 stokta, 24 stok 0)
+2026-12-15 12:13 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (360 stokta, 23 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 3 ürün
-Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+Dünden bu yana değişen: 4 ürün
+Klas sitesi: 975 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 3 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-DJI-12974 DJI Osmo 360 II Adventure Combo: XML 32999 < Klas 35299 -> Klas fiyatı esas alındı
-FE-DJI-12978 DJI Osmo Mobile 8 (Sadece Cihaz): XML 6099 < Klas 6799 -> Klas fiyatı esas alındı
+FE-SNY-13163 Sony ZV-E10 II Body Fotoğraf Makinesi (Siyah): XML 49899 < Klas 52999 -> Klas fiyatı esas alındı
+FE-SNY-13166 Sony ZV-E10 II 16-50mm Lensli Fotoğraf Makinesi (S: XML 51839 < Klas 58499 -> Klas fiyatı esas alındı
+FE-SNY-13240 Sony FE 20-70mm f/4 G Lens: XML 67099 < Klas 70999 -> Klas fiyatı esas alındı
 
 Değişenler:
-FE-DJI-12974 DJI Osmo 360 II Adventure Combo: fiyat 35639 -> 38123, stok 5 -> 5
-FE-DJI-12978 DJI Osmo Mobile 8 (Sadece Cihaz): fiyat 6587 -> 7343, stok 5 -> 5
-FE-CNN-13200 Canon LP-E6P Lithium-Ion Batarya: fiyat 6269 -> 6269, stok 5 -> 0
+FE-CNN-13200 Canon LP-E6P Lithium-Ion Batarya: fiyat 6269 -> 6269, stok 0 -> 5
+FE-SNY-13163 Sony ZV-E10 II Body Fotoğraf Makinesi (Siyah): fiyat 52144 -> 55384, stok 5 -> 5
+FE-SNY-13166 Sony ZV-E10 II 16-50mm Lensli Fotoğraf Makinesi (S: fiyat 54172 -> 61131, stok 5 -> 5
+FE-SNY-13240 Sony FE 20-70mm f/4 G Lens: fiyat 70118 -> 74194, stok 5 -> 5
