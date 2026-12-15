@@ -1,2 +1,6 @@
-samyang_lens.xml
-ttartisan_lens.xml
+tokina_lens.xml
+7artisans_lens.xml
+laowa_lens.xml
+panasonic_lens.xml
+omsystem_lens.xml
+thypoch_lens.xml
