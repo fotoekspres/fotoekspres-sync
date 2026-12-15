@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **15.12.2026 18:37** (Türkiye saati)
+Son çalışma: **15.12.2026 18:58** (Türkiye saati)
 
 ## 🔴 Dikkat: 4 grup sorunlu
 
@@ -43,7 +43,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 47 ürün, değişen 5 |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 82 ürün, değişen 1 |
 
 Yeni ürün adayı (kaynakta olup sitede olmayan): 1321 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
