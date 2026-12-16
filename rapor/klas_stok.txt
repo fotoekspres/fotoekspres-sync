@@ -1,3 +1,3 @@
-2026-12-16 06:19 UTC
+2026-12-16 17:38 UTC
 HATA: DJI XML'i alınamadı veya eksik geldi (https://flymileturkiye.xyz/site-sync-feed/3.xml).
 feed/klas_stok.xls DEĞİŞTİRİLMEDİ, dünkü dosya geçerli. Bugün Excel-Platinium'u çekmenize gerek yok.
