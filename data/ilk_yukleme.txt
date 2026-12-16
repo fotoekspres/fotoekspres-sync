@@ -1,1 +1,1 @@
-video_kamera.xml
+handycam.xml
