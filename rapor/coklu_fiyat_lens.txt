@@ -1,4 +1,4 @@
-2026-12-16 08:34 UTC
+2026-12-16 09:34 UTC
 FE-VLT-16989 Viltrox AF 13mm F1.4 Lens (Fujifilm X): 33279 -> 33279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 31999
 FE-VLT-16990 Viltrox AF 15mm F1.7 Air Lens (Fujifilm X): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 13599, Ak Elektronik 15499
 FE-VLT-16991 Viltrox AF 25mm F1.7 Air Lens (Fujifilm X): 12479 -> 12479 (stok 5) | tek firma (Nova) + %4 | Nova 11999
@@ -43,10 +43,10 @@ FE-VLT-17029 Viltrox AF 26mm F2.8 EVO Lens (Sony E): 19759 -> 19759 (stok 5) | 2
 FE-VLT-17030 Viltrox AF 27mm F1.2 Lens (Sony E): 30159 -> 30159 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 28999
 FE-VLT-17031 Viltrox AF 28mm F4.5 Lens (Sony E): 6427 -> 6427 (stok 5) | 2. ucuz (Klas) + %4 | Fotografium 5949, Klas 6179
 FE-VLT-17032 Viltrox AF 33mm F1.4 Lens (Sony E): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 12799, Nova 12999
-FE-VLT-17033 Viltrox AF 35mm F1.2 LAB Lens (Sony E): 65519 -> 65519 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 52999, Ak Elektronik 62999, Klas 63649
-FE-VLT-17034 Viltrox AF 35mm F1.7 Air Lens (Sony E): 11439 -> 11439 (stok 5) | tek firma (Klas) + %4 | Klas 10999
-FE-VLT-17035 Viltrox AF 35mm F1.8 EVO Lens (Sony E): 23399 -> 23399 (stok 5) | tek firma (Klas) + %4 | Klas 22499
-FE-VLT-17036 Viltrox AF 35mm F1.8 II EVO Lens (Sony E): 28454 -> 28454 (stok 5) | 2. ucuz (Klas) + %4 | Fotografium 21999, Klas 27359
+FE-VLT-17033 Viltrox AF 35mm F1.2 LAB Lens (Sony E): 65519 -> 55119 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 52999, Fotografium 52999, Ak Elektronik 62999
+FE-VLT-17034 Viltrox AF 35mm F1.7 Air Lens (Sony E): 11439 -> 10702 (stok 5) | tek firma (Klas) + %4 | Klas 10290
+FE-VLT-17035 Viltrox AF 35mm F1.8 EVO Lens (Sony E): 23399 -> 22879 (stok 5) | tek firma (Klas) + %4 | Klas 21999
+FE-VLT-17036 Viltrox AF 35mm F1.8 II EVO Lens (Sony E): 28454 -> 22879 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 21999, Fotografium 21999
 FE-VLT-17037 Viltrox AF 35mm F1.8 Lens (Sony E): 20279 -> 20279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 19499
 FE-VLT-17038 Viltrox AF 40mm F2.5 Lens (Sony E): 10399 -> 10399 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 9799, Fotografium 9999
 FE-VLT-17039 Viltrox AF 50mm F1.4 Pro Lens (Sony E): 33279 -> 33279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 31999

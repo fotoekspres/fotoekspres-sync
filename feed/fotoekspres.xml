@@ -359,7 +359,7 @@
   <barcode><![CDATA[6931747312856]]></barcode>
   <price><![CDATA[24395]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA GİMBAL]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -530,7 +530,7 @@
   <barcode><![CDATA[6931747312863]]></barcode>
   <price><![CDATA[29895]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA GİMBAL]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -20953,7 +20953,7 @@
   <brand><![CDATA[Saramonic]]></brand>
   <sku><![CDATA[FE-SRM-13963]]></sku>
   <barcode><![CDATA[6974700659834]]></barcode>
-  <price><![CDATA[67839]]></price>
+  <price><![CDATA[79499]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -200139,7 +200139,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17033]]></sku>
   <barcode><![CDATA[FE-VLT-17033-F1]]></barcode>
-  <price><![CDATA[65519]]></price>
+  <price><![CDATA[55119]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -200238,7 +200238,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17034]]></sku>
   <barcode><![CDATA[FE-VLT-17034-F1]]></barcode>
-  <price><![CDATA[11439]]></price>
+  <price><![CDATA[10702]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -200320,7 +200320,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17035]]></sku>
   <barcode><![CDATA[FE-VLT-17035-F1]]></barcode>
-  <price><![CDATA[23399]]></price>
+  <price><![CDATA[22879]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -200408,7 +200408,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17036]]></sku>
   <barcode><![CDATA[FE-VLT-17036-F1]]></barcode>
-  <price><![CDATA[28454]]></price>
+  <price><![CDATA[22879]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219291,5 +219291,2042 @@
   <image6><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107489-27-B.jpg]]></image6>
   <image7><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107490-27-B.jpg]]></image7>
   <image8><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107491-27-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3791]]></id>
+  <name><![CDATA[Atomos Shinobi II 5.2" 4K HDMI HDR Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17278]]></sku>
+  <barcode><![CDATA[FE-ATM-17278-F1]]></barcode>
+  <price><![CDATA[27357]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Shinobi II 5.2" 4K HDMI HDR Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Shinobi II, ince ve hafif gövdesi, 5.2 inç dokunmatik ekranı ve yüksek parlaklığıyla aynasız fotoğraf makineleri ve sinema kameraları için tasarlanmış kompakt bir 4K HDMI HDR kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Öne Çıkan Özellikler</div>
+<div>İnce, Hafif, Alçak Profilli Tasarım</div>
+<div>5.2" 1920 x 1080 Kapasitif Dokunmatik Ekran</div>
+<div>Yüksek 1500 cd/m² Parlaklık</div>
+<div>4K HDMI Girişi, HDR/HLG/PQ Desteği</div>
+<div>USB PD Güç, USB-C/LANC Kamera Kontrolü</div>
+<div>10 Durağa Kadar AtomHDR Modu</div>
+<div>Dahili ve USB Kalibrasyon Desteği</div>
+<div>Tek Sony L-Serisi Pil Yuvası</div>
+<div>Kameranızda görüntü takibini daha da iyileştirin; Atomos Shinobi II 5.2" HDMI HDR Monitörü ile. Shinobi II, orijinal Shinobi’ye kıyasla birçok özellik iyileştirmesiyle vlog çekenler, fotoğrafçılar ve içerik üreticileri için tasarlanmıştır. Bunlar arasında daha ince bir gövde tasarımı, 1500 cd/m² ile %50 daha parlak bir ekran, Canon/Panasonic/Sony/Z CAM için durum göstergeleri ile USB-C kamera kontrolü, yeni bir AtomOS 11 arayüzü, USB-C PD güç girişi/çıkışı, kilitli HDMI ve USB-C adaptörü, güncellenmiş görüntü araçları ve monitörün tek bir pil ile tüm gün çalışabilmesini sağlayan ultra düşük pil tüketimi bulunmaktadır.</div>
+<div>&nbsp;</div>
+<div><strong>Kamera Kontrolü</strong></div>
+<div>En son Canon, Panasonic, Sony ve Z CAM'ın E2 serisi aynasız veya DSLR kameralarını kontrol etmek için USB-C portunu kullanın. Ayrıca yan tarafta ek kontrol uyumluluğu için 2.5 mm LANC portu bulunmaktadır.</div>
+<div>NOT: Bu özellik, gelecekteki yazılım güncellemeleri ile FUJIFILM, Nikon, OM System ve Sigma kameraları için destek sağlayacaktır.</div>
+<div>&nbsp;</div>
+<div><strong>Kamera Durumu</strong></div>
+<div>Kamera durum göstergesi, kameranın dahili kayıt ayarlarını, pil durumunu ve kalan kayıt süresini takip etmenize olanak tanır. Kırmızı kenar ekranı, Shinobi II veya kamera üzerinden tetiklenmiş olsun, kameranın dahili olarak kayıt yaptığını gösterir.</div>
+<div>&nbsp;</div>
+<div><strong>AtomOS 11 ve Gelişmiş Görüntü Araçları</strong></div>
+<div>Shinobi II, daha mantıklı bir yerleşim ve kolay gezinilebilir arayüz ile birçok yeni araç ve özellik sunan en son Atomos AtomOS 11’i içerir.</div>
+<div>Shinobi II arayüzünü kullanarak, kamera lenslerinizin diyaframını, enstantane hızını/açısını ve ISO'yu yerleşik pozlama araçları (yanlış renk, dalga formları, zebralar veya histogram) ile ayarlayarak her çekimde mükemmel pozlamayı elde edin.</div>
+<div>&nbsp;</div>
+<div><strong>Daha Parlak Ekran</strong></div>
+<div>5.2" dokunmatik ekran, Shinobi'den %50 daha parlaktır ve 1500 cd/m² tepe parlaklığına sahiptir, böylece ister kapalı alanda ister parlak güneş ışığında çekim yapıyor olun, ekranı kolayca okuyabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Giriş Sinyalleri</strong></div>
+<div>Shinobi II, DCI/UHD 4K30 ve 1080p60'a kadar çeşitli çözünürlüklerde ve kare hızlarında sinyalleri izlemenize olanak tanıyan bir HDMI 1.4 girişine sahiptir.</div>
+<div>&nbsp;</div>
+<div><strong>HDR ve LUT Desteği</strong></div>
+<div>HDR HLG ve HDR PQ izleme modları, kameranızın Log çıkışının HDR'de nasıl görünebileceğini önizlemenizi sağlar. Kullanıcılar ayrıca en sevdikleri görünümlerle çekimlerini önizlemek için monitörün yerleşik depolama alanına sekiz adede kadar özel LUT yükleyebilirler.</div>
+<div>&nbsp;</div>
+<div><strong>Çerçeve Kılavuzları</strong></div>
+<div>2.41, 2.35, 1.91, 1.9, 1.85, 16:9, 9:16, 4:5, 2:3, 1:1, 5:4, 4:3, 3:2 gibi yerleşik sinema tarzı ve sosyal medyaya odaklı çerçeve kılavuzları ile çekimlerinizi kompoze edin.</div>
+<div>&nbsp;</div>
+<div><strong>Hafif Tasarım</strong></div>
+<div>Monitör, sadece 7.4 oz ağırlığında ve daha ince bir form faktörü ile tasarlanmıştır. 1/4"-20 dişli bağlantı yerlerinin yanında ek sabitleme delikleri bulunmaktadır. Arka tarafa merkezi olarak yerleştirilmiş tek bir L-serisi pil yuvası, dengelenmeyi ve kullanım kolaylığını artırır. Dahil edilen HDMI/USB-C kilitleme adaptörü, bağlantı kesilmelerini veya çekilmelerini önlemek için Atomos’un yeni kilitli kablo serisini kullanmanıza olanak tanır.</div>
+<div>&nbsp;</div>
+<div><strong>Güç Seçenekleri</strong></div>
+<div>Shinobi II'yi güçlendirmek için birçok seçenek bulunmaktadır: L-serisi/NP-F tipi pil, DC barrel'den D-Tap kablo ile kombinlenen opsiyonel bir pil eleminatörü (sahte pil) veya 10W giriş ile USB-C PD şarj cihazı. Ayrıca, Shinobi II'nin kamera kontrol özelliklerini kullanırken USB-C PD 13W çıkışını kullanarak kameranızı şarj edebilir/güçlendirebilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-116999-28-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117000-28-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117001-28-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117002-28-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117003-28-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117004-28-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117005-28-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/atomos-shinobi-ii-kamera-ustu-kayitci-monitorler-atomos-117006-28-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3792]]></id>
+  <name><![CDATA[Atomos Shinobi 7" 4K HDMI/SDI HDR Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17279]]></sku>
+  <barcode><![CDATA[FE-ATM-17279-F1]]></barcode>
+  <price><![CDATA[43691]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Shinobi 7" 4K HDMI/SDI HDR Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Shinobi 7, 7 inç büyük ve parlak ekranı, HDMI ve SDI bağlantılarıyla sinema kameraları ve profesyonel video çekimleri için geniş bir izleme alanı sunan 4K HDR kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Shinobi 7' 4K HDR Kamera Monitörü</strong></div>
+<div>Büyük Ekran, Parlak Görüntü: Çok Yönlü 7 İnç Profesyonel Monitör</div>
+<div>Atomos'un Shinobi 7 modeli, daha büyük bir izleme alanına ihtiyaç duyan film yapımcıları, yönetmenler ve netlik asistanları (focus puller) için tasarlanmış, yüksek parlaklıkta bir saha monitörüdür. 7 inçlik geniş ekranı ve 2200 nit gibi olağanüstü bir parlaklık değeri sayesinde, en zorlu güneş ışığı altında bile çekimlerinizi tüm detaylarıyla görmenizi sağlar. Hem HDMI hem de SDI bağlantı noktalarına sahip olması, onu aynasız kameralardan profesyonel sinema kameralarına kadar çok geniş bir yelpazede kullanılabilen, son derece esnek bir izleme çözümüne dönüştürür. Çift batarya yuvası ve gelişmiş izleme araçlarıyla Shinobi 7, setteki en güvenilir yardımcınız olmaya adaydır.</div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Geniş ve Ultra Parlak 7 İnç Ekran: 7 inçlik geniş ekranı, kompozisyonu ve netliği değerlendirmek için daha fazla alan sunar. 2200 nitlik inanılmaz parlaklığı, en aydınlık dış mekanlarda bile parasoleye ihtiyaç duymadan net bir görüntü sağlar.</div>
+<div>Profesyonel HDMI ve SDI Bağlantısı: Hem 4K 60p'ye kadar destekleyen HDMI 2.0 hem de 2K 60p'ye kadar destekleyen 3G-SDI giriş ve çıkışlarına sahiptir. Bu, sinyaller arasında çapraz dönüştürme (cross-conversion) yapmanıza olanak tanır, yani HDMI girişini SDI çıkışına (veya tam tersi) yönlendirebilirsiniz.</div>
+<div>Sürekli Güç İçin Çift Batarya Yuvası: İki adet Sony NP-F tipi batarya yuvası, çekim sırasında pilleri birbiri ardına değiştirerek (hot-swap) monitörünüzü hiç kapatmadan gün boyu kesintisiz güç sağlamanıza olanak tanır.</div>
+<div>AtomOS Profesyonel İzleme Araçları: Gelişmiş AtomOS işletim sistemi; Waveform, RGB Parade, Vectorscope, Focus Peaking, Anamorphic De-squeeze, Kare Kılavuzları ve 3D LUT desteği gibi ihtiyacınız olan tüm profesyonel analiz araçlarını sunar.</div>
+<div>Kamera Fonksiyon Kontrolü: Opsiyonel bir kablo aracılığıyla Z CAM gibi uyumlu kameraların temel fonksiyonlarını (diyafram, ISO vb.) doğrudan dokunmatik ekran üzerinden kontrol etme imkanı sunar.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Alanları</strong></div>
+<div>Görüntü Yönetmenleri ve 1. Kamera Asistanları (Focus Puller): Geniş ekranı ve keskin detayları, kritik netlik ayarlarını yapmak ve kompozisyonu en doğru şekilde değerlendirmek için idealdir.</div>
+<div>-Yönetmen Monitörü (Director's Monitor):Yönetmenlerin veya müşterilerin çekimi setin herhangi bir yerinden büyük ve parlak bir ekranda takip etmelerini sağlar.</div>
+<div>Gimbal ve Steadicam Operatörleri: Daha büyük bir izleme yüzeyi sayesinde, hareketli çekimlerde kadrajı ve netliği daha kolay kontrol etmelerine yardımcı olur.</div>
+<div>Stüdyo ve Canlı Yayın Kurulumları: SDI bağlantısı ve sinyal dönüştürme yeteneği, onu video switcher'lar için bir program veya önizleme monitörü olarak son derece kullanışlı kılar.</div>
+<div>&nbsp;</div>
+<div><strong>Genişletilmiş Teknik Özellikler</strong></div>
+<div>Model: Atomos Shinobi 7</div>
+<div>SKU Kodu: ATOMSHB002</div>
+<div>Ekran Tipi: 7.2 inç Dokunmatik IPS Ekran</div>
+<div>Ekran Çözünürlüğü: 1920 x 1200</div>
+<div>Parlaklık: 2200 nits</div>
+<div>Renk Derinliği: 10-Bit (8-Bit + FRC)</div>
+<div>Video Girişi: 1 x HDMI (2.0), 1 x 3G-SDI</div>
+<div>Video Çıkışı: 1 x HDMI (2.0), 1 x 3G-SDI</div>
+<div>Maks. İzleme Kalitesi: HDMI: 4K/60p'ye kadar, SDI: 2K/60p'ye kadar</div>
+<div>Kamera Kontrolü: Var (Uyumlu kameralar için, opsiyonel kablo ile)</div>
+<div>Kayıt Özelliği: Yok (Sadece Monitör)</div>
+<div>Güç Kaynağı: 2 x Sony NP-F Serisi Batarya Yuvası, DC Güç Girişi</div>
+<div>Gövde Materyali: ABS Polikarbonat</div>
+<div>Ağırlık: ~577 g (Batarya Hariç)</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Atomos Shinobi 7 Monitör</div>
+<div>Uluslararası Güç Adaptörü</div>
+<div>Hızlı Başlangıç Kılavuzu</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Talimatları</strong></div>
+<div>Çift batarya yuvası sayesinde, bir pilin gücü azaldığında monitör otomatik olarak diğerine geçer. Çekimi durdurmadan biten pili yenisiyle değiştirebilirsiniz.</div>
+<div>-HDMI'dan SDI'ya (veya tersi) sinyal dönüştürmeözelliğini, farklı bağlantı tiplerine sahip ekipmanları bir arada kullanmanız gerektiğinde menüden aktive edebilirsiniz.</div>
+<div>SD kart yuvası, kayıt için değil, sadece 3D LUT yüklemek ve cihazın yazılımını (firmware) güncellemek için kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116992-28-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116993-28-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116994-28-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116995-28-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116996-28-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116997-28-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/atomos-shinobi-7-kamera-ustu-kayitci-monitorler-atomos-116998-28-B.jpg]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[3793]]></id>
+  <name><![CDATA[Atomos Shinobi GO HDMI Kamera Üstü Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17280]]></sku>
+  <barcode><![CDATA[FE-ATM-17280-F1]]></barcode>
+  <price><![CDATA[24033]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Shinobi GO HDMI Kamera Üstü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Shinobi GO, popüler Shinobi serisinin daha erişilebilir modeli olarak yüksek parlaklıklı HDR ekranı ve temel profesyonel izleme araçlarıyla içerik üreticileri ve video çekenler için ideal bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Shinobi Go 5.2' 4K HDR Kamera Monitörü</strong></div>
+<div>Profesyonel İzleme, Her Zamankinden Daha Erişilebilir</div>
+<div>Atomos, popüler Shinobi serisini Shinobi Go ile daha da erişilebilir kılıyor. Bu ultra parlak saha monitörü, kameranızın küçük ve genellikle düşük parlaklıktaki ekranının getirdiği sınırlamaları ortadan kaldırmak için tasarlanmıştır. 5.2 inçlik, 1500 nit parlaklığa sahip gün ışığında görülebilir HDR ekranı, çekimlerinizi en zorlu ışık koşullarında bile mükemmel detay ve renk doğruluğuyla izlemenizi sağlar. Waveform, Focus Peaking ve 3D LUT desteği gibi temel profesyonel izleme araçlarını barındıran Shinobi Go, sadece en iyi görüntüyü görmeye odaklanmak isteyen vlogger'lar, fotoğrafçılar ve içerik üreticileri için akıllı ve uygun maliyetli bir çözümdür.</div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Ultra Parlak 1500 Nit HDR Ekran: 5.2 inçlik, 1500 nit parlaklığındaki dokunmatik ekran, parlak güneş ışığı altında bile çekimlerinizi net bir şekilde görmenizi sağlar. 10-bit renk derinliği ve HDR yeteneği, Log formatında çektiğiniz videoların nihai görünümünü sahada önizlemenize olanak tanır.</div>
+<div>Temel Profesyonel İzleme Araçları: Çekimlerinize tam hakim olmanız için ihtiyacınız olan her şey. Focus Peaking ile netliğinizi, False Color ve Zebra ile pozlamanızı, Waveform ve Vectorscope ile de renk ve ışık seviyelerinizi hassas bir şekilde kontrol edin.</div>
+<div>3D LUT Desteği: SD kart aracılığıyla 8 adede kadar favori LUT'unuzu (.cube formatında) yükleyin ve Log formatında çektiğiniz görüntülerin renkli halini gerçek zamanlı olarak müşterilerinize veya kendinize gösterin.</div>
+<div>Hafif ve Dayanıklı Tasarım: Sadece 210 gram ağırlığındaki polikarbonat gövdesiyle, en kompakt kamera kurulumlarına bile yük olmaz. Gimbal ve elde çekimler için mükemmel bir denge sunar.</div>
+<div>Esnek Güç Seçenekleri: Yaygın olarak bulunan Sony NP-F serisi bataryalarla saatlerce çalışabilir veya USB-C PD girişi sayesinde powerbank veya bir şebeke adaptörü ile kesintisiz güç sağlayabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Alanları</strong></div>
+<div>Vlogger'lar ve Bağımsız İçerik Üreticileri: Kendilerini ve kadrajlarını, kameralarının küçük ve dönen ekranından çok daha büyük ve net bir şekilde görerek çekim kalitelerini artırırlar.</div>
+<div>Fotoğrafçılar: Özellikle manuel netleme yaparken veya kompozisyonu hassas bir şekilde ayarlarken, büyük ve net ekran sayesinde detaylara tam hakim olurlar.</div>
+<div>Gimbal ve Drone Operatörleri: Hafif yapısı, hareketli sistemlerde dengelemeyi kolaylaştırır ve parlak ekranı dış mekan çekimlerinde büyük avantaj sağlar.</div>
+<div>Kayıt Cihazına İhtiyaç Duymayanlar: Kamerası zaten yüksek kaliteli dahili kayda sahip olan ve sadece daha iyi bir izleme deneyimi isteyen kullanıcılar için idealdir.</div>
+<div>&nbsp;</div>
+<div><strong>Genişletilmiş Teknik Özellikler</strong></div>
+<div>Model: Atomos Shinobi Go</div>
+<div>SKU Kodu: ATOMSHB004</div>
+<div>Ekran Tipi: 5.2 inç Dokunmatik IPS Ekran</div>
+<div>Ekran Çözünürlüğü: 1920 x 1080</div>
+<div>Parlaklık: 1500 nits</div>
+<div>Renk Derinliği: 10-Bit (8-Bit + FRC)</div>
+<div>Video Girişi: 1 x HDMI 1.4</div>
+<div>Maks. İzleme Kalitesi (HDMI): 4K/30p'ye kadar (UHD)</div>
+<div>Kayıt Özelliği: Yok (Sadece Monitör)</div>
+<div>Güç Kaynağı: Sony NP-F Serisi Batarya Yuvası, USB-C PD Girişi</div>
+<div>Gövde Materyali: ABS Polikarbonat</div>
+<div>Ağırlık: ~210 g (Batarya Hariç)</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Atomos Shinobi Go Monitör</div>
+<div>USB-C 2.0 Kablosu</div>
+<div>HDMI ve USB-C Kilitli Kablo Adaptörü</div>
+<div>Hızlı Başlangıç Kılavuzu</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Talimatları</strong></div>
+<div>Kullanmadan önce, kameranızın menüsünden 'Temiz HDMI Çıkışı' (Clean HDMI Output) ayarını aktif hale getirerek, kamera arayüzü bilgilerinin monitöre yansıtılmasını engelleyin.</div>
+<div>SD kart yuvası, kayıt için değil, sadece LUT yüklemek ve cihazın yazılımını (firmware) güncellemek için kullanılır.</div>
+<div>Kutu içeriğindeki kilitli kablo adaptörünü, özellikle hareketli çekimlerde kabloların yanlışlıkla çıkmasını önlemek için kullanın.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-shinobi-go-kamera-ustu-referans-monitorler-atomos-117007-28-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-shinobi-go-kamera-ustu-referans-monitorler-atomos-117008-28-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-shinobi-go-kamera-ustu-referans-monitorler-atomos-117009-28-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-shinobi-go-kamera-ustu-referans-monitorler-atomos-117010-28-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-shinobi-go-kamera-ustu-referans-monitorler-atomos-117011-28-B.jpg]]></image5>
+ </product>
+ <product>
+  <id><![CDATA[3794]]></id>
+  <name><![CDATA[Atomos Ninja RAW 5" HDMI Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17281]]></sku>
+  <barcode><![CDATA[FE-ATM-17281-F1]]></barcode>
+  <price><![CDATA[44307]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Ninja RAW 5" HDMI Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Ninja RAW, yüksek parlaklıklı 5 inç HDR ekranı ve uyumlu kameralardan ProRes RAW kayıt desteğiyle aynasız fotoğraf makinelerinin video kalitesini sinema seviyesine taşıyan kompakt bir kayıtçı monitördür.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Ninja RAW HDMI 5'' Kayıtçı Monitör</strong></div>
+<div>Atomos Ninja RAW, profesyonel video prodüksiyonları için geliştirilmiş, 5,2 inç HDR dokunmatik ekrana sahip kamera üstü kayıtçı monitördür.</div>
+<div>1500 nit ekran parlaklığı, 6K 30p'ye kadar Apple ProRes RAW kayıt ve HDMI 2.0 bağlantısı sayesinde çekim sırasında görüntüyü hassas şekilde izleme ve yüksek kaliteli harici kayıt imkânı sunar.</div>
+<div>CFexpress Type B kartlara veya uyumlu USB-C harici depolama birimlerine kayıt yapabilen Ninja RAW, kompakt yapısıyla sinema, belgesel, reklam ve içerik üretimi çalışmalarına uyum sağlar.</div>
+<div>5,2" HDR Ekran</div>
+<div>1500 Nit Parlaklık</div>
+<div>6K30p ProRes RAW</div>
+<div>CFexpress Type B Kayıt</div>
+<div>&nbsp;</div>
+<div><strong>5,2 İnç Full HD HDR Dokunmatik Ekran</strong></div>
+<div>Atomos Ninja RAW, 1920 × 1080 çözünürlüklü 5,2 inç dokunmatik ekranıyla kamera görüntüsünü detaylı şekilde izleme imkânı sunar.</div>
+<div>1500 nit parlaklık, aydınlık stüdyo ortamlarında ve dış mekân çekimlerinde ekran görünürlüğünü artırmaya yardımcı olur.</div>
+<div>Dokunmatik AtomOS arayüzü, kayıt ve görüntüleme kontrollerine hızlı erişim sağlar.</div>
+<div>Profesyonel HDR İzleme 1500 nit parlaklık ve Full HD ekran.</div>
+<div>Esnek Kayıt Bağlantıları HDMI ve USB-C iş akışları.</div>
+<div>&nbsp;</div>
+<div><strong>6K 30p'ye Kadar Apple ProRes RAW Kayıt</strong></div>
+<div>Ninja RAW, uyumlu kameralardan gelen RAW görüntü sinyalini 6K 30p'ye kadar Apple ProRes RAW formatında kaydedebilir.</div>
+<div>ProRes RAW, post prodüksiyon aşamasında görüntü üzerinde esnek düzenleme ve renk işleme imkânları sunar.</div>
+<div>Uyumluluk notu: RAW kayıt çözünürlüğü ve kare hızı, bağlanan kameranın HDMI RAW çıkış özelliklerine bağlıdır. Her HDMI kamera 6K RAW çıkışı desteklemez.</div>
+<div>&nbsp;</div>
+<div><strong>Apple ProRes ve Profesyonel Kayıt Formatları</strong></div>
+<div>Cihaz, Apple ProRes RAW ve ProRes RAW HQ formatlarının yanında uyumlu video sinyalleri için ProRes kayıt seçenekleri sunar.</div>
+<div>ProRes LT, ProRes 422 ve ProRes 422 HQ formatları, kurgu süreçlerinde yaygın olarak kullanılan dosya seçenekleridir.</div>
+<div>Kayıt biçimi seçimi, kameranın çıkış formatına ve kullanılacak depolama ortamının performansına göre yapılmalıdır.</div>
+<div>&nbsp;</div>
+<div><strong>CFexpress Type B ve USB-C Harici Depolama</strong></div>
+<div>Atomos Ninja RAW, Atomos tarafından onaylanan CFexpress Type B kartlara ve uyumlu USB-C harici depolama birimlerine kayıt yapabilir.</div>
+<div>İki adet USB-C bağlantısı, harici depolama ve desteklenen bağlantı aksesuarları için esneklik sağlar.</div>
+<div>Depolama önerisi: Yüksek bit hızlı RAW kayıtlar için Atomos'un uyumluluk listesindeki yeterli sürekli yazma hızına sahip kart veya sürücüleri tercih edin.</div>
+<div>&nbsp;</div>
+<div><strong>HDMI 2.0 Giriş ve Çıkış</strong></div>
+<div>Cihazda 1 adet HDMI 2.0 giriş ve 1 adet HDMI 2.0 çıkış bulunur.</div>
+<div>Uyumlu kameradan gelen görüntü, Ninja RAW ekranında izlenirken desteklenen koşullarda harici bir monitöre de yönlendirilebilir.</div>
+<div>Kilitlenebilir HDMI kablo adaptörü desteği, çekim sırasında bağlantı güvenliğini artırmaya yardımcı olur.</div>
+<div>HDMI çıkış biçimi, kayıt modu ve bağlı kameranın özelliklerine göre değişebilir.</div>
+<div>&nbsp;</div>
+<div><strong>Profesyonel Pozlama ve Netleme Araçları</strong></div>
+<div>Atomos Ninja RAW, çekim sırasında görüntünün değerlendirilmesini kolaylaştıran profesyonel izleme araçları sunar.</div>
+<div>Focus Peaking ile netlik kontrolü</div>
+<div>Waveform ile pozlama analizi</div>
+<div>RGB Parade ile renk kanalı incelemesi</div>
+<div>Vectorscope ile renk değerlendirmesi</div>
+<div>False Color ile pozlama kontrolü</div>
+<div>Zebra ve kadraj yardımcıları</div>
+<div>Bu araçlar, özellikle Log ve HDR çekimlerde görüntü kalitesinin sahada değerlendirilmesini kolaylaştırır.</div>
+<div>&nbsp;</div>
+<div><strong>3D LUT, Log ve HDR Görüntüleme</strong></div>
+<div>Ninja RAW, desteklenen 3D LUT dosyalarıyla Log görüntülerin çekim sırasında farklı renk görünümleriyle izlenmesini sağlar.</div>
+<div>HLG ve PQ HDR görüntüleme modları, HDR iş akışlarında doğru pozlama ve görüntü değerlendirmesine yardımcı olur.</div>
+<div>LUT kullanımı, kamera dosyasının orijinal RAW kayıt verilerinin mutlaka değiştirildiği anlamına gelmez.</div>
+<div>&nbsp;</div>
+<div><strong>Onion Skin ile Kadraj Karşılaştırması</strong></div>
+<div>Onion Skin özelliği, önceki bir kareyi mevcut görüntü üzerine referans olarak yerleştirmeyi sağlar.</div>
+<div>Bu araç; stop-motion, görsel efekt, ürün çekimi ve devamlılık gerektiren sahnelerde kadrajların karşılaştırılmasını kolaylaştırır.</div>
+<div>&nbsp;</div>
+<div><strong>AtomOS 12 İşletim Sistemi</strong></div>
+<div>Ninja RAW, AtomOS 12 işletim sistemiyle profesyonel izleme ve kayıt işlevlerini dokunmatik bir arayüzde birleştirir.</div>
+<div>Kayıt ayarları, görüntüleme araçları ve medya yönetimi cihaz üzerinden kontrol edilebilir.</div>
+<div>&nbsp;</div>
+<div><strong>NP-F Batarya ve USB-C Güç Desteği</strong></div>
+<div>Atomos Ninja RAW, uyumlu Sony NP-F tipi bataryalar, USB-C PD güç kaynakları ve uygun DC güç adaptörleriyle çalıştırılabilir.</div>
+<div>Bu seçenekler, hem stüdyo kurulumlarında hem de mobil çekimlerde farklı güç çözümleri kullanılmasını sağlar.</div>
+<div>Güç notu: Batarya, harici güç adaptörü ve depolama kartı standart kutu içeriğinde listelenmemektedir. Gerekli aksesuarlar ayrıca temin edilmelidir.</div>
+<div>&nbsp;</div>
+<div><strong>Profesyonel Kamera Kontrolü</strong></div>
+<div>Ninja RAW, desteklenen kamera modellerinde USB-C bağlantısı üzerinden bazı kamera kontrol işlevleri sunabilir.</div>
+<div>Kamera uyumluluğuna bağlı olarak kayıt başlatma/durdurma, ISO, enstantane, diyafram, beyaz dengesi ve dokunarak netleme gibi kontroller kullanılabilir.</div>
+<div>Kamera kontrolü tüm modellerde desteklenmez. Kullanılabilir işlevler kamera ve yazılım sürümüne göre değişir.</div>
+<div>&nbsp;</div>
+<div><strong>Kompakt Kamera Üstü Tasarım</strong></div>
+<div>Atomos Ninja RAW, kamera kafesi ve uyumlu monitör bağlantı sistemleriyle kullanılabilecek kompakt bir gövdeye sahiptir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-1.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-3.webp]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-2.webp]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-6.webp]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-5.webp]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-8.webp]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-4.webp]]></image7>
+  <image8><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/138/atomos-ninja-raw-hdmi-5-kayitci-monitor-7.webp]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3795]]></id>
+  <name><![CDATA[Atomos Ninja Ultra 5.2" 4K HDMI Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17282]]></sku>
+  <barcode><![CDATA[FE-ATM-17282-F1]]></barcode>
+  <price><![CDATA[41707]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Ninja Ultra 5.2" 4K HDMI Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Ninja Ultra, 5.2 inç dokunmatik ekranı, ProRes ve ProRes RAW kayıt desteği ve geniş kamera uyumluluğuyla profesyonel video çekenlerin en çok tercih ettiği 4K HDMI kayıtçı monitörlerden biridir.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Atomos Ninja Ultra 5.2" 4K HDMI Kayıt Monitörü, güncellenmiş işletim sistemi, HDR izleme ve RAW kayıt özellikleri ile bir 5.2" kamera üstü monitör ve kayıt cihazıdır. DCI 4K HDMI görüntüleri destekler ve uyumlu kameralarla ProRes RAW'ı 8K'ya kadar kaydedebilir. Ninja Ultra, önceki modelleriyle aynı form faktörünü korur, bu da mevcut ekipmanınızla kolay entegrasyon için çoğu Atomos monitör aksesuarıyla uyumlu olmasını sağlar.</div>
+<div>AtomOS 11 İşletim Sistemi Yeni Ninja Ultra için tasarlanan AtomOS 11 işletim sistemi, monitörünüze yeni özellikler kazandırır ve daha sezgisel bir işlem için geliştirilmiş arayüzü sunar. Focus Peaking, Zoom, Atomos ve ARRI False Color, EL Zone renkli pozlama, Safe Areas, RecordAssist, PlayBackAssist, SegmentPro ve Cine Guides gibi birçok monitör yardımcı fonksiyonu mevcuttur. AtomHDR işleme motoru, gerçek zamanlı Log'dan PQ/HLG ön izleme imkanı sağlar.</div>
+<div>5.2" Dokunmatik Ekran</div>
+<div>Ninja Ultra'nın 5.2" IPS dokunmatik ekranı, 1920 x 1080 çözünürlük sunar ve 1000 cd/m² parlaklıkla geniş gün ışığında görüntüleme imkanı sağlar.</div>
+<div>Kapsamlı Renk</div>
+<div>Ninja Ultra, seçili Sony, ARRI, JVC, RED, FUJIFILM, Nikon, Panasonic ve Canon log formatlarını destekler. Özel 3D LUT'ları monitore yükleyebilir ve HDR dönüşümünü Log, HLG, PQ veya Dolby Vision formatlarına çıkarabilirsiniz. 10-bit renk işleme, Rec.709 renk gamı ve Calibrite ColorChecker Display Pro/Plus kalibrasyon desteği, çekimlerinizin renk doğruluğu ve yüksek kaliteli izlenmesini sağlar.</div>
+<div>HDMI Arayüzü, ProRes RAW Kaydı</div>
+<div>Ninja Ultra'nın HDMI giriş ve çıkış portları, izleme, kayıt ve oynatma modlarında DCI 4K videoyu 60 fps'e kadar destekler. Seçili kameralarla 3.5K RAW 60 fps çekimler desteklenir. Ninja Ultra ile 8K'ya kadar HDMI üzerinden RAW kaydını destekleyen 55'ten fazla farklı kamera bulunmaktadır.</div>
+<div>Opsiyonel Atomos CONNECT Modülü</div>
+<div>AtomX Cast</div>
+<div>AtomX CAST'i kullanarak Ninja Ultra'nızı kompakt, tam özellikli bir üretim stüdyosuna dönüştürün. Bu özellik, dört adet 1080p HDMI kaynaktan gelen gelişmiş çoklu giriş geçişini, grafik eklemelerini ve USB UVC web kamerası çıkışını kullanma yeteneğini içerir, bu da gelişmiş web konferansları ve canlı yayınlar için kullanışlıdır.</div>
+<div>SSD Kaydı</div>
+<div>Ninja Ultra, Atomos Master Caddy II ve Master Caddy III 2.5" sabit sürücü birimleri ile uyumludur ve doğrudan bu sürücülere kayıt yapmayı destekler. Ayrıca, ayrı olarak temin edilebilen bir adaptör kullanarak AtomX SSDmini sürücüleri ve CFAST II kartlarına da kayıt yapabilirsiniz.</div>
+<div>Güç Seçenekleri</div>
+<div>Ninja Ultra'nın arka kısmında bulunan L-serisi batarya yuvası, 5.8 ila 7.2V çıkış sağlayan NP-F L-serisi bataryaları destekler. Bir USB-C portu, dahil edilen kablo ile 30W PD güç iletimini destekler. Monitörü DC güç kaynakları aracılığıyla beslemek için dahil edilen takma adaptörü kullanabilirsiniz.</div>
+<div>Kontrol Seçenekleri</div>
+<div>Çoklu fonksiyon kontrol düğmeleri, sezgisel yerel kontrol için dokunmatik arayüzle birlikte çalışır. Canon ve Sony kameralar Atomos Open Standard kullanarak Otomatik HDMI kamera tetiklemesini destekler. Opsiyonel CONNECT modülü ile Bluetooth ve RF destekli uzaktan kumanda kilidi açılabilir. LANC kontrolü ve kalibrasyon, ayrı olarak temin edilebilen bir USB-C'den seri bağlantı kablosu kullanılarak erişilebilir.</div>
+<div>Ninja Ultra ve Ninja arasındaki farklar</div>
+<div>Ninja Ultra, 8K ProRes RAW desteği sunar, Ninja ise uyumlu cihazlarda en fazla 6K’ya kadar kayıt yapabilir.</div>
+<div>Ninja Ultra, çift kayıt işlevi ve zamanlanmış time-lapse kaydı gibi özelliklere sahiptir.</div>
+<div>Ninja Ultra, Ninja’ya kıyasla daha gelişmiş bir işlevsellik sunar.</div>
+<div>Shogun Ultra ve Ninja Ultra arasındaki farklar</div>
+<div>Shogun Ultra’nın ekranı, Ninja Ultra’ya göre daha büyük ve daha parlaktır (7 inç, 2000 nit karşı 5.2 inç, 1000 nit).</div>
+<div>Shogun Ultra, bulut bağlantısı için modüler olmayan, tamamen entegre bir yapıya sahiptir.</div>
+<div>Shogun Ultra, HDMI girişleri ve çıkışlarına ek olarak 12G-SDI girişleri ve çıkışlarına sahip olduğu için, Ninja Ultra ile Atomos Connect eklenmiş bir Ninja’nın aksine çapraz dönüşüm yapabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-66775-20-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67663-20-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67664-20-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67665-20-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67666-20-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67667-20-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/atomos-ninja-ultra-52-4k-hdmi-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67668-20-B.jpg]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[3796]]></id>
+  <name><![CDATA[Atomos Ninja TX GO 5.2" HDMI Wi-Fi Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17283]]></sku>
+  <barcode><![CDATA[FE-ATM-17283-F1]]></barcode>
+  <price><![CDATA[55356]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Ninja TX GO 5.2" HDMI Wi-Fi Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Ninja TX GO, 5.2 inç HDR ekranı, HDMI giriş/çıkışı, dahili Wi-Fi ve bulut iş akışı (Camera to Cloud) özellikleriyle çekimden kurguya hızlı geçiş isteyenler için tasarlanmış kayıtçı monitördür.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Ninja TX GO HDMI Wi-Fi 5.2'' Kayıtçı Monitör</strong></div>
+<div>Atomos Ninja TX GO HDMI Wi-Fi 5.2'' Kayıtçı Monitör; daha sessiz ve serin çalışan yeni tasarımı, geliştirilmiş işlem gücü, kapsamlı bağlantı seçenekleri ve profesyonel kayıt özellikleriyle Ninja ailesinin kompakt HDMI monitör-kayıtçı çözümlerinden biridir.</div>
+<div>&nbsp;</div>
+<div><strong>Genel Bakış</strong></div>
+<div>Atomos Ninja TX GO HDMI Wi-Fi 5.2'' Kayıtçı Monitör; HDMI giriş ve çıkışını, 6Kp30'a kadar Apple ProRes RAW kayıt desteğini, yüksek hızlı CFexpress Type B ve harici USB depolama seçeneklerini tek bir kompakt gövdede bir araya getirir. Uyumlu kameralarda kamera kontrolü sunarken profesyonel görüntüleme araçlarıyla çekim sırasında netlik, pozlama ve kadraj kontrolünü kolaylaştırır.</div>
+<div>Dahili Camera to Cloud özellikleri sayesinde ATOMOSphere, Adobe Frame.io ve Dropbox tabanlı iş akışlarına doğrudan dosya aktarımı yapılabilir. NDI 6 desteği ağ tabanlı prodüksiyonlara entegrasyon sağlarken cihaz hızlı ve kullanıcı dostu AtomOS Linux işletim sistemi üzerinde çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Kamera Kontrolü</strong></div>
+<div>Atomos Ninja TX GO ekranındaki sezgisel kontrol araçları kullanılarak uyumlu kameralarda beyaz dengesi, diyafram, enstantane ve ISO gibi temel çekim ayarları değiştirilebilir. Canon, Fujifilm, Nikon, Panasonic ve Sony'nin desteklenen aynasız kameralarında USB-C üzerinden kontrol sağlanabilir. Z CAM E2 serisi modellerde ise ayrıca uygun LANC kablosu gerekir.</div>
+<div>&nbsp;</div>
+<div><strong>Dokunarak Netleme</strong></div>
+<div>Uyumlu kameralarda Ninja TX GO dokunmatik ekranında istediğiniz noktaya dokunarak otomatik netleme yapabilirsiniz. Kameranın desteklediği focus tracking gibi otomatik netleme özellikleriyle birlikte çalışarak hareketli konuların daha kolay takip edilmesini sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Ön Yüklü Codec'ler</strong></div>
+<div>6Kp30'a kadar Apple ProRes RAW</div>
+<div>Apple ProRes</div>
+<div>Avid DNx</div>
+<div>H.265</div>
+<div>NDI 6 HX3 TX ve RX</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136199-32-B.webp]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136200-32-B.webp]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136201-32-B.webp]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136202-32-B.webp]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136203-32-B.webp]]></image5>
+  <image6><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136204-32-B.webp]]></image6>
+  <image7><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136205-32-B.webp]]></image7>
+  <image8><![CDATA[https://fotografium.com/atomos-ninja-tx-go-hdmi-wi-fi-52-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-136206-32-B.webp]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3797]]></id>
+  <name><![CDATA[Atomos Ninja TX 5.2" HDMI/12G-SDI Wi-Fi Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17284]]></sku>
+  <barcode><![CDATA[FE-ATM-17284-F1]]></barcode>
+  <price><![CDATA[68263]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Ninja TX 5.2" HDMI/12G-SDI Wi-Fi Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Ninja TX, 5.2 inç yüksek parlaklıklı HDR ekranı, HDMI ve 12G-SDI bağlantıları, Wi-Fi ve ağ özellikleriyle profesyonel prodüksiyonlar için geliştirilmiş üst seviye bir kayıtçı monitördür.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Ninja TX HDMI/12G-SDI Wi-Fi 5.2'' Kayıtçı Monitör</strong></div>
+<div>Atomos Ninja TX, profesyonel video prodüksiyonları için geliştirilmiş, 5,2 inç HDR dokunmatik ekrana sahip HDMI ve 12G-SDI bağlantılı kamera üstü kayıtçı monitördür.</div>
+<div>1500 nit ekran parlaklığı, 8K 30p'ye kadar ProRes RAW kayıt, Wi-Fi 6E ve CFexpress Type B desteği sayesinde yüksek kaliteli harici kayıt, gelişmiş görüntüleme ve bağlantılı prodüksiyon iş akışlarını tek cihazda birleştirir.</div>
+<div>NDI 6 canlı yayın, AirGlu zaman kodu senkronizasyonu, kamera kontrolü ve Camera to Cloud özellikleriyle sinema, belgesel, reklam, etkinlik ve canlı yayın çalışmalarına uygun bir çözüm sunar.</div>
+<div>5,2" HDR Ekran</div>
+<div>1500 Nit Parlaklık</div>
+<div>8K30p ProRes RAW</div>
+<div>Wi-Fi 6E Kablosuz Bağlantı</div>
+<div>&nbsp;</div>
+<div><strong>5,2 İnç Full HD HDR Dokunmatik Ekran</strong></div>
+<div>Atomos Ninja TX, 1920 × 1080 çözünürlüklü 5,2 inç IPS dokunmatik ekranıyla kamera görüntüsünü ayrıntılı şekilde izleme imkânı sunar.</div>
+<div>1500 nit parlaklık, aydınlık stüdyo ortamlarında ve dış mekân çekimlerinde ekran görünürlüğünü artırmaya yardımcı olur.</div>
+<div>HDR görüntüleme, Rec.709 renk alanı ve kalibrasyon desteği, profesyonel görüntü değerlendirme süreçlerini destekler.</div>
+<div>Profesyonel HDR Görüntüleme 1500 nit parlaklık ve Full HD ekran.</div>
+<div>HDMI, SDI ve Wi-Fi Bağlantıları Profesyonel çekim ve yayın iş akışları.</div>
+<div>&nbsp;</div>
+<div><strong>8K 30p'ye Kadar ProRes RAW Kayıt</strong></div>
+<div>Ninja TX, uyumlu kameralardan gelen görüntüyü 8K 30p'ye kadar Apple ProRes RAW formatında kaydedebilir.</div>
+<div>ProRes RAW, yüksek kaliteli görüntü verisini kurgu ve renk düzenleme aşamalarına taşımak isteyen profesyoneller için esnek bir iş akışı sunar.</div>
+<div>RAW uyumluluk notu: Desteklenen çözünürlük ve kare hızı, bağlanan kameranın RAW çıkış özelliklerine bağlıdır. Her HDMI veya SDI kamera 8K RAW çıkışı desteklemez.</div>
+<div>&nbsp;</div>
+<div><strong>Apple ProRes, Avid DNx ve H.265 Kayıt</strong></div>
+<div>Atomos Ninja TX, profesyonel prodüksiyonlarda kullanılan Apple ProRes / ProRes RAW, Avid DNx ve H.265 kayıt seçenekleri sunar.</div>
+<div>Farklı codec seçenekleri, kurgu sistemine ve proje gereksinimlerine göre uygun dosya biçiminin seçilmesine yardımcı olur.</div>
+<div>Kayıt formatlarının kullanılabilirliği, giriş sinyaline ve cihazın yazılım sürümüne göre değişebilir.</div>
+<div>&nbsp;</div>
+<div><strong>HDMI 2.0 ve 12G-SDI Giriş/Çıkış</strong></div>
+<div>Ninja TX, HDMI 2.0 giriş ve çıkış ile 12G-SDI giriş ve çıkış bağlantılarını bir arada sunar.</div>
+<div>Bu yapı, hem aynasız fotoğraf makineleri hem de SDI bağlantılı profesyonel video kameralarıyla kullanım esnekliği sağlar.</div>
+<div>HDMI ve SDI sinyallerinin desteklenen biçimlerde geçiş ve dönüşümü sayesinde monitör, kayıtçı ve yayın ekipmanları arasında daha esnek bağlantılar kurulabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Wi-Fi 6E ve Kablosuz Prodüksiyon</strong></div>
+<div>Dahili Wi-Fi 6E bağlantısı, Ninja TX'in uyumlu ağlara bağlanmasını ve desteklenen kablosuz iş akışlarında kullanılmasını sağlar.</div>
+<div>Cihaz, ağ üzerinden dosya aktarımı, bulut tabanlı çalışma ve NDI yayın senaryolarını destekler.</div>
+<div>Wi-Fi 6E frekanslarının kullanılabilirliği yerel düzenlemelere, ağ altyapısına ve cihaz yazılımına bağlıdır.</div>
+<div>&nbsp;</div>
+<div><strong>NDI 6 ile IP Tabanlı Canlı Yayın</strong></div>
+<div>Atomos Ninja TX, NDI 6 ve NDI HX3 desteğiyle uyumlu IP tabanlı video ağlarında görüntü gönderme ve alma işlevleri sunar.</div>
+<div>Bu özellik, desteklenen yayın yazılımları ve NDI ekipmanlarıyla canlı yayın kurulumlarını kolaylaştırır.</div>
+<div>NDI kullanımında uygun ağ bant genişliği ve bağlantı kararlılığı önemlidir.</div>
+<div>&nbsp;</div>
+<div><strong>Camera to Cloud ile Doğrudan Dosya Aktarımı</strong></div>
+<div>Ninja TX, desteklenen Camera to Cloud iş akışlarında kayıtların bulut ortamına aktarılmasını sağlar.</div>
+<div>ATOMOSphere, Adobe Frame.io ve Dropbox entegrasyonları sayesinde çekim dosyaları uzaktaki kurgu ekipleriyle paylaşılabilir.</div>
+<div>Bulut hizmetleri için internet bağlantısı, kullanıcı hesabı ve ilgili hizmete bağlı olarak ayrı abonelik gerekebilir.</div>
+<div>&nbsp;</div>
+<div><strong>AirGlu ile Kablosuz Timecode Senkronizasyonu</strong></div>
+<div>Dahili AirGlu teknolojisi, desteklenen cihazlar arasında RF veya Bluetooth üzerinden zaman kodu senkronizasyonu sağlamaya yardımcı olur.</div>
+<div>Birden fazla kamerayla gerçekleştirilen çekimlerde görüntü ve ses kayıtlarının kurgu aşamasında eşleştirilmesini kolaylaştırır.</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Kameralarda Dokunarak Netleme</strong></div>
+<div>Ninja TX, desteklenen kamera modellerinde dokunarak netleme ve kamera kontrolü sunar.</div>
+<div>Uyumlu bağlantılar üzerinden ISO, enstantane, diyafram, beyaz dengesi ve kayıt başlatma/durdurma gibi işlevler kontrol edilebilir.</div>
+<div>Kamera kontrol özellikleri tüm modellerde desteklenmez. Kamera ve yazılım uyumluluğu kontrol edilmelidir.</div>
+<div>&nbsp;</div>
+<div><strong>Profesyonel Pozlama ve Netleme Araçları</strong></div>
+<div>Atomos Ninja TX, çekim sırasında görüntüyü analiz etmeye yardımcı olan profesyonel araçlar sunar.</div>
+<div>Focus Peaking ile netlik kontrolü</div>
+<div>Waveform ile pozlama analizi</div>
+<div>RGB Parade ile renk kanalı incelemesi</div>
+<div>Vectorscope ile renk değerlendirmesi</div>
+<div>False Color, ARRI False Color ve EL Zone</div>
+<div>Zebra, kadraj kılavuzları ve güvenli alanlar</div>
+<div>1D/3D LUT desteği</div>
+<div>Anamorfik görüntü düzeltme</div>
+<div>Bu araçlar, Log ve HDR çekimlerde görüntünün sahada değerlendirilmesini kolaylaştırır.</div>
+<div>&nbsp;</div>
+<div><strong>CFexpress Type B ve USB-C Harici Depolama</strong></div>
+<div>Ninja TX, dahili CFexpress Type B kart yuvası ve iki USB-C bağlantısı üzerinden uyumlu harici depolama çözümlerini destekler.</div>
+<div>Yüksek veri hızlı kayıtlar için Atomos'un onayladığı kart veya harici sürücülerin kullanılması önerilir.</div>
+<div>Depolama notu: CFexpress Type B kart ve USB-C harici depolama birimleri standart paket içeriğinde bulunmaz.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-1.webp]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-7.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-8.webp]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-2.webp]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-4.webp]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-3.webp]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/140/atomos-ninja-tx-hdmi-12g-sdi-wi-fi-5-2-kayitci-monitor-5.webp]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[3798]]></id>
+  <name><![CDATA[Atomos Shogun Ultra 7" 8K ProRes RAW Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17285]]></sku>
+  <barcode><![CDATA[FE-ATM-17285-F1]]></barcode>
+  <price><![CDATA[83995]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Shogun Ultra 7" 8K ProRes RAW Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Shogun Ultra, Shogun serisinin en üst modeli olarak 7 inç büyük ekranı, 8K'ya kadar ProRes RAW kayıt desteği ve gelişmiş bağlantı seçenekleriyle sinema ve yayın prodüksiyonlarının merkezine yerleşen kayıtçı monitördür.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Shogun Ultra 7" 8K ProRes RAW Kayıtçı Monitör</strong></div>
+<div>Prodüksiyonunuzun Yeni Merkezi: Kayıt, İzleme, Bağlantı ve Bulut</div>
+<div>Atomos'un Shogun serisinin en üst düzey evrimi olan Shogun Ultra, film yapımcıları için tasarlanmış, hepsi bir arada bir prodüksiyon canavarıdır. Sadece 8K ProRes RAW'a kadar kayıt yapmakla ve 2000 nit parlaklığında bir HDR monitör sunmakla kalmaz, aynı zamanda tam entegre bulut iş akışları, çift kodekli (RAW + Proxy) kayıt ve en gelişmiş bağlantı seçeneklerini (12G-SDI, Wi-Fi 6E, Gigabit Ethernet) bir araya getirir. Shogun Ultra, kameranızın potansiyelini serbest bırakır, post prodüksiyonu hızlandırır ve setteki tüm ihtiyaçlarınıza cevap veren, geleceğe dönük bir yatırımdır.</div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>8K ProRes RAW ve Daha Fazlası: Uyumlu kameralarla HDMI üzerinden 8K 30p'ye veya SDI üzerinden 6K 60p'ye kadar inanılmaz detaylı ProRes RAW formatında kayıt yaparak, post prodüksiyonda en üst düzey esnekliğe ve kaliteye sahip olun.</div>
+<div>Çift Kodekli Kayıt (Dual Codec Recording): İş akışınızda devrim yaratın! Aynı anda hem yüksek kaliteli ProRes RAW (kurgu için ana dosya) hem de düşük boyutlu H.265 (ön izleme veya anında yükleme için proxy dosyası) kaydedin. İki dosya da aynı dosya adına ve zaman koduna sahip olur.</div>
+<div>Gelişmiş Ağ ve Bulut İş Akışları: Dahili Wi-Fi 6E, Gigabit Ethernet ve AirGlu™ kablosuz zaman kodu senkronizasyonu gibi özelliklerle donatılmıştır. Atomos Cloud Studio'ya bağlanarak "Kameradan Buluta" (Camera to Cloud) çalışın, canlı yayın yapın veya dosyalarınızı anında paylaşın.</div>
+<div>Profesyonel HDMI ve 12G-SDI Bağlantısı: Hem HDMI 2.0 hem de profesyonel 12G-SDI giriş ve çıkışlarına sahiptir. Sinyaller arasında çapraz dönüştürme (cross-conversion) yapabilir ve ARRI, Canon, RED, Sony gibi kameralardan gelen dosya adı/zaman kodu bilgilerini otomatik olarak eşleştirebilir.</div>
+<div>Ultra Parlak 2000 Nit Monitör: 7 inçlik, 2000 nit parlaklığındaki HDR ekran, en zorlu güneş ışığı altında bile çekimlerinizi mükemmel detaylarla görmenizi sağlar. AtomOS 11 işletim sistemi, EL ZONE™ gibi en gelişmiş izleme araçlarını sunar.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Alanları</strong></div>
+<div>Dijital Sinema Prodüksiyonları: 8K RAW yeteneği, profesyonel SDI bağlantısı ve lens veri entegrasyonu ile en yüksek kalitenin beklendiği setler için idealdir.</div>
+<div>Canlı Yayın ve Çoklu Kamera Etkinlikleri: NDI TX özelliği ve gelişmiş ağ yetenekleri, onu modern IP tabanlı canlı yayın sistemlerine kolayca entegre edilebilir bir hale getirir.</div>
+<div>VFX Ağırlıklı Projeler: En yüksek kalitede, işlenmemiş RAW verisi kaydederek görsel efekt sanatçılarına maksimum esneklik sunar.</div>
+<div>&nbsp;</div>
+<div><strong>Genişletilmiş Teknik Özellikler</strong></div>
+<div>Model: Atomos Shogun Ultra</div>
+<div>SKU Kodu: ATOMSHGU01</div>
+<div>Ekran Tipi: 7 inç Dokunmatik SuperAtom IPS Ekran</div>
+<div>Ekran Çözünürlüğü: 1920 x 1200</div>
+<div>Parlaklık: 2000 nits</div>
+<div>Video Girişi: 1 x HDMI (2.0), 1 x 12G-SDI</div>
+<div>Video Çıkışı: 1 x HDMI (2.0), 1 x 12G-SDI</div>
+<div>Desteklenen Kayıt Formatları: Apple ProRes RAW, ProRes, Avid DNxHD/HR, H.265 (HEVC). Eş zamanlı ProRes RAW + H.265 kaydı destekler.</div>
+<div>Maks. Kayıt Kalitesi: 8K/30p'ye kadar (ProRes RAW), 6K/60p'ye kadar (ProRes RAW)</div>
+<div>Ağ Bağlantısı: Wi-Fi 6E, Gigabit Ethernet (RJ45), AirGlu (RF)</div>
+<div>Kayıt Medyası: 2.5" SATA SSD (Master Caddy II/III ile) veya SSDmini</div>
+<div>Güç Kaynağı: Sony NP-F Serisi Batarya Yuvası, DC Güç Girişi</div>
+<div>Gövde Materyali: Alüminyum Alaşım ve Polikarbonat</div>
+<div>Ağırlık: ~730 g (Batarya ve Medya Hariç)</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Atomos Shogun Ultra Kayıtçı Monitör</div>
+<div>USB-C PD - DC Güç Kablosu</div>
+<div>Master Caddy III</div>
+<div>2 x Wi-Fi Anteni</div>
+<div>1 x AirGlu Anteni</div>
+<div>Anten Uçları ve Montaj Aparatları</div>
+<div>Hızlı Başlangıç Kılavuzu</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Talimatları</strong></div>
+<div>En iyi ağ performansı ve bulut özelliklerinden faydalanmak için kutu içeriğindeki Wi-Fi ve AirGlu antenlerini doğru şekilde taktığınızdan emin olun.</div>
+<div>8K RAW gibi yüksek veri oranlı formatlarda kayıt yaparken, Atomos tarafından onaylanmış en yüksek yazma hızına sahip SSD medya kartlarını kullandığınızdan emin olun.</div>
+<div>SDI Cine özelliği sayesinde, uyumlu sinema kameralarıyla kayıt yaptığınızda dosya adlarınız ve zaman kodlarınız otomatik olarak eşleşir, bu da kurgu sürecini çok hızlandırır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-shogun-ultra-7-8k-prores-raw-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-66777-20-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-shogun-ultra-7-8k-prores-raw-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-69410-20-B.webp]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-shogun-ultra-7-8k-prores-raw-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67673-20-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-shogun-ultra-7-8k-prores-raw-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-67674-20-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-shogun-ultra-7-8k-prores-raw-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-69411-20-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/atomos-shogun-ultra-7-8k-prores-raw-kayit-monitoru-kamera-ustu-kayitci-monitorler-atomos-69413-20-B.webp]]></image6>
+ </product>
+ <product>
+  <id><![CDATA[3799]]></id>
+  <name><![CDATA[Atomos Zato Connect 5.2" Kablosuz Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17286]]></sku>
+  <barcode><![CDATA[FE-ATM-17286-F1]]></barcode>
+  <price><![CDATA[19927]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos Zato Connect 5.2" Kablosuz Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos Zato Connect, 5.2 inç Full HD dokunmatik ekranı ve ağ bağlantısı sayesinde kayıt, izleme ve canlı yayın özelliklerini tek cihazda birleştiren, içerik üreticileri için tasarlanmış kayıtçı monitördür.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos Zato Connect 5,2'' Network Bağlantılı Kayıtçı Monitör</strong></div>
+<div>Kameranızın Gerçek Potansiyelini Ortaya Çıkarın: Profesyonel Kayıtçı ve Monitör</div>
+<div>Atomos Zato Connect 5,2'' Network Bağlantılı Kayıtçı Monitör, profesyonel canlı yayın, içerik üretimi, video konferans ve cloud tabanlı prodüksiyon iş akışları için geliştirilen kompakt bir monitör, kayıt cihazı ve streaming çözümüdür.</div>
+<div>5.2" SuperAtom IPS dokunmatik ekranı 1920 x 1080 Full HD çözünürlük ve 1000 nit parlaklık sunar. 178° geniş görüş açısı sayesinde stüdyo ortamlarının yanı sıra yüksek ortam ışığının bulunduğu çekimlerde de görüntünün rahat şekilde takip edilmesini sağlar.</div>
+<div>Kamera monitörü</div>
+<div>H.264 video kayıt cihazı</div>
+<div>Live streaming encoder</div>
+<div>USB webcam dönüştürücü</div>
+<div>Audio mixer</div>
+<div>Picture-in-Picture sistemi</div>
+<div>Grafik overlay sistemi</div>
+<div>Camera-to-Cloud gateway özelliklerini bir araya getirir.</div>
+<div>HDMI ve USB UVC kaynaklarını aynı sistem içerisinde kullanabilmesi sayesinde kamera, webcam ve diğer uyumlu video kaynakları arasında esnek bir çalışma ortamı oluşturulabilir.</div>
+<div>HDMI üzerinden 1080p60'a kadar video kaydı yapılabilir. Kayıtlar H.264 codec kullanılarak SD karta kaydedilebilir. Cihaz SD, SDHC ve SDXC UHS-I kartları destekler ve maksimum 128 GB kapasiteyle kullanılabilir.</div>
+<div>Wi-Fi 5 bağlantısı ve kutu içeriğindeki USB-C Gigabit Ethernet adaptörü sayesinde internete bağlanarak canlı yayın ve cloud tabanlı prodüksiyon iş akışlarında kullanılabilir. Mobil kullanımda Wi-Fi üzerinden telefonun cellular hotspot bağlantısından da yararlanılabilir.</div>
+<div>YouTube</div>
+<div>Twitch</div>
+<div>Facebook Live</div>
+<div>Custom RTMP üzerinden canlı yayın gerçekleştirilebilir.</div>
+<div>Capture to Cloud özelliği ise desteklenen cloud servisleri üzerinden çekilen içeriklerin uzaktaki kurgu veya prodüksiyon ekiplerine aktarılmasını kolaylaştırır. Böylece çekim ve post prodüksiyon ekipleri farklı lokasyonlarda çalışabilir.</div>
+<div>ZATO CONNECT'in önemli özelliklerinden biri HDMI ve USB UVC arasında video dönüşümü yapabilmesidir.</div>
+<div>HDMI to USB UVC</div>
+<div>USB UVC to HDMI dönüşümünü destekler. Böylece profesyonel kameralar webcam kaynağına dönüştürülebilir veya USB UVC kaynakları HDMI tabanlı video sistemlerine entegre edilebilir.</div>
+<div>Picture-in-Picture (PiP) özelliği sayesinde HDMI kamera, USB UVC webcam veya SD kartta bulunan kayıtlı görüntüler bir araya getirilebilir. PiP penceresinin konumu ve boyutu çekim veya yayın ihtiyacına göre ayarlanabilir.</div>
+<div>Logo</div>
+<div>İsim grafikleri</div>
+<div>Yayın çerçeveleri</div>
+<div>Kurumsal grafikler</div>
+<div>Watermark gibi öğeler canlı yayın veya kayıt görüntüsüne eklenebilir.</div>
+<div>Dahili audio mixer; HDMI ve USB üzerinden gelen seslerin yanı sıra 3.5 mm analog mikrofon/line girişinden gelen sesi de yönetebilir. Farklı ses kaynaklarının seviyeleri bağımsız olarak ayarlanabilir ve kulaklık çıkışı üzerinden takip edilebilir.</div>
+<div>AtomOS Lite arayüzü üzerinden video kaynakları arasında geçiş yapılabilir, kayıt ve playback kontrol edilebilir, ses miksajı gerçekleştirilebilir ve yayın grafiklerine erişilebilir.</div>
+<div>Tap to Zoom</div>
+<div>9 Grid</div>
+<div>Horizontal / Vertical Display Flip</div>
+<div>Social Media Frame Guides gibi görüntü izleme araçlarına sahiptir.</div>
+<div>Frame guide seçenekleri arasında 16:9, 1.91, 4:3, 1:1, 4:5 ve 9:16 formatları bulunur. Bu özellik özellikle YouTube, Instagram, TikTok ve diğer sosyal medya platformları için içerik hazırlayan kullanıcıların çekim sırasında kadrajlarını kontrol etmelerini kolaylaştırır.</div>
+<div>Atomos Zato Connect 5,2'' Network Bağlantılı Kayıtçı Monitör, NP-F / Sony L-Series tipi bataryalarla çalışabilir. Ayrıca USB-C Power Delivery üzerinden de beslenebilir. Bu yapı hem stüdyo hem de mobil prodüksiyonlarda esnek güç seçenekleri sunar.</div>
+<div>Yalnızca 245 gram ağırlığındaki kompakt gövdesi sayesinde doğrudan DSLR veya aynasız kamera rig sistemlerine monte edilebildiği gibi video switcher yanında bağımsız streaming encoder ve program monitörü olarak da kullanılabilir.</div>
+<div>YouTube canlı yayınları</div>
+<div>Twitch yayınları</div>
+<div>Facebook Live yayınları</div>
+<div>Podcast prodüksiyonları</div>
+<div>Webinar ve online eğitimler</div>
+<div>Profesyonel video konferanslar</div>
+<div>Camera-to-Cloud prodüksiyonları</div>
+<div>Mobil canlı yayın sistemleri</div>
+<div>Kurumsal etkinlikler</div>
+<div>İçerik üretimi için çok yönlü bir çözümdür.</div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>5.2" SuperAtom IPS dokunmatik ekran</div>
+<div>1920 x 1080 Full HD ekran çözünürlüğü</div>
+<div>1000 nit ekran parlaklığı</div>
+<div>178° geniş görüş açısı</div>
+<div>10-Bit (8+2 FRC) ekran paneli</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97558-25-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97560-25-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97559-25-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97569-25-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97562-25-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97563-25-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97564-25-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/atomos-zato-connect-52-wireless-kayitci-monitor-kamera-ustu-kayitci-monitorler-atomos-97565-25-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3800]]></id>
+  <name><![CDATA[Atomos CONNECT Kablosuz ve SDI Genişletme Modülü]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17287]]></sku>
+  <barcode><![CDATA[FE-ATM-17287-F1]]></barcode>
+  <price><![CDATA[18944]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos CONNECT Kablosuz ve SDI Genişletme Modülü Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos CONNECT, Ninja V ve Ninja V+ kayıtçı monitörlerine takılarak 12G-SDI girişi, kablosuz zaman kodu senkronizasyonu, Wi-Fi, Bluetooth ve Ethernet bağlantısı kazandıran bir genişletme modülüdür.</div>
+<div>&nbsp;</div>
+<div>Bu modül sayesinde mevcut Ninja monitörünüzü bulut tabanlı iş akışlarına ve çok kameralı senkron çekimlere hazır hale getirirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Ana Özellikler</div>
+<div>Ninja V/Ninja V+ Kayıt Monitörü için</div>
+<div>12G-SDI Girişi</div>
+<div>Atomos Sync Kablosuz Zaman Kodu</div>
+<div>Wi-Fi 6, Bluetooth LE, Ethernet</div>
+<div>L Serisi Pil Yuvası</div>
+<div>İki Vidayla Monitöre Monte Edilir</div>
+<div>&nbsp;</div>
+<div><strong>Atomos ATOMCON003 Genel Bakış</strong></div>
+<div>Ninja V veya Ninja V+ monitörünüzün video ve ağ özelliklerini Atomos CONNECT ile genişletin . Uyumlu monitörünüzün arkasına tam oturacak şekilde tasarlanan ve iki vidayla sabitlenen CONNECT, bir 12G-SDI girişine ve Wi-Fi 6 özellikleri için antenlere sahiptir. CONNECT, entegre LAN girişi ile Bluetooth LE ve Gigabit Ethernet'i destekler; böylece ağ bağlantılı video anahtarlarına, ek monitörlere veya YouTube, Facebook ve Twitch gibi hedeflere akış gerçekleştirebilirsiniz.</div>
+<div>Kameradan Buluta Arayüz</div>
+<div>Proxy dosyalarını yüklemek, tam çözünürlüklü görüntüler yakalamak ve Frame.io, Dropbox veya Sony Ci medya aracılığıyla gerçek zamanlı işbirliği yapmak için CONNECT Kameradan Buluta iş akışını kullanın. Atomos Cloud Studio, ağ özellikli cihazların popüler platformlara ve özel RTMP/S konumlarına canlı yayın yapmasına olanak tanır.</div>
+<div>Kablosuz kontrol</div>
+<div>AtomRemote uygulamasını iOS veya macOS cihazınızla kullanın ve CONNECT ünitenizi uzaktan kontrol edin. Cihazın Bluetooth LE teknolojisini kullanarak ayarları 49,2 inç'e kadar mesafeden yapılandırın. Kamera bağlantılarını tanımlayın, Gama/EOTF'yi seçin, Gamut ayarlarını yapın, oynatmayı kontrol edin ve diğer giriş izleme araçlarını kullanın. Çıkış kontrol seçenekleri arasında video çözünürlüğü, LUT önizlemesi ve HDR çıkışı bulunur.</div>
+<div>Kablosuz Zaman Kodu</div>
+<div>Çift Kayıt</div>
+<div>CONNECT'in ikili kayıt özelliğini kullanarak, ana Apple ProRes veya Avid DNxHR/HD kaydı ve eşleşen zaman kodu ve meta verilerle bir HEVC H.265 proxy kaydı oluşturun. Klipler daha sonra gerçek zamanlı işbirliği için buluta yüklenir. Proxy klipler uzak ekip üyeleri tarafından Frame.io kullanılarak incelenebilir ve editörler görüntüleri kesmeye başlayabilir.</div>
+<div>Uyumlu, Kompakt Form Faktörü</div>
+<div>CONNECT'in ince profili, Ninja V ve Ninja V+ monitörlerinin kompakt form faktörünü tamamlayarak, önceden var olan donanım konfigürasyonunuza hacim kazandırılmasını önler. L serisi pil yuvası aksesuara güç sağlayabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/560/1650746742-1702073.jpg]]></image1>
+  <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/560/1650746899-img-1736953.jpg]]></image2>
+  <image3><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/560/1650746899-img-1736952.jpg]]></image3>
+ </product>
+ <product>
+  <id><![CDATA[3801]]></id>
+  <name><![CDATA[Atomos UltraSync ONE Timecode Senkronizasyon Cihazı]]></name>
+  <brand><![CDATA[Atomos]]></brand>
+  <sku><![CDATA[FE-ATM-17288]]></sku>
+  <barcode><![CDATA[FE-ATM-17288-F1]]></barcode>
+  <price><![CDATA[19530]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Atomos UltraSync ONE Timecode Senkronizasyon Cihazı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Atomos UltraSync ONE, uzun menzilli RF ağı üzerinden kameraları ve ses kayıt cihazlarını aynı zaman koduna (timecode) senkronize eden kompakt ve hafif bir senkronizasyon cihazıdır.</div>
+<div>&nbsp;</div>
+<div>Çok kameralı çekimlerde ve ayrı ses kaydında tüm kayıtların aynı zaman koduyla etiketlenmesi, kurgu aşamasında saatler süren eşleştirme işini saniyelere indirir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Atomos UltraSync ONE RF Timecode &amp; Genlock Sync Solution</strong></div>
+<div>Prodüksiyonunuz İçin Kompakt, Hafif ve Uzun Menzilli Senkronizasyon</div>
+<div>Atomos'un bir parçası olan Timecode Systems tarafından geliştirilen UltraSync ONE, profesyonel film, televizyon ve çok kameralı prodüksiyonlar için bugüne kadarki en küçük ve en hafif senkronizasyon çözümüdür. Sadece bir zaman kodu (timecode) kutusu olmanın çok ötesinde, UltraSync ONE, tek bir cihazda Zaman Kodu, Genlock ve Word Clock sinyallerini üretebilir veya alabilir. Bluetooth yerine, 200 metreye varan menzile sahip, son derece güvenilir, uzun menzilli bir RF (Radyo Frekansı) ağı kullanan bu cihaz, setteki tüm kameralarınızın, ses kayıt cihazlarınızın ve diğer senkronizasyon ünitelerinizin mükemmel bir uyum içinde çalışmasını sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Uzun Menzilli RF Ağı: Bluetooth'tan çok daha uzun bir menzil (200m'ye kadar) ve daha fazla güvenilirlik sunan patentli RF teknolojisini kullanır. Bu, büyük setlerde veya engellerin olduğu ortamlarda bile kesintisiz senkronizasyon sağlar.</div>
+<div>Tüm Senkronizasyon Sinyalleri Bir Arada: İnanılmaz derecede kompakt bir gövdede, hem kare hassasiyetinde Zaman Kodu (LTC), hem kameraların sensörlerini senkronize etmek için Genlock, hem de dijital ses kayıt cihazları için Word Clock sinyallerini üretebilir veya dağıtabilir.</div>
+<div>Master veya Slave Modunda Çalışma: UltraSync ONE, setiniz için ana zaman kodu kaynağı (Master) olarak yapılandırılabilir veya daha büyük bir senkronizasyon ağından (örneğin bir Atomos Shogun Connect veya başka bir Master ünite) sinyal alan bir alıcı (Slave) olarak çalışabilir.</div>
+<div>Ultra Kompakt ve Hafif Tasarım: Sadece 55 gram ağırlığıyla, bir kameranın, ses mikserinin veya slate'in üzerine kolayca monte edilebilir. Dahili Li-Po bataryası, tek bir şarjla 25 saatten fazla çalışma süresi sunar.</div>
+<div>Profesyonel ve Esnek Bağlantı Seçenekleri: Üzerindeki iki adet port, menüden LTC Girişi, LTC Çıkışı, Genlock veya Word Clock olarak kolayca atanabilir. Bu portlar, opsiyonel kablolarla standart BNC veya Lemo konnektörlerine dönüştürülebilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Alanları</strong></div>
+<div>Profesyonel Sinema ve Dizi Setleri: Birden fazla sinema kamerasını ve profesyonel ses kayıt cihazını kare hassasiyetinde senkronize etmek için kullanılır.</div>
+<div>Çok Kameralı Canlı Yayınlar ve Spor Etkinlikleri: Tüm kameraların "genlock" ile senkronize edilmesi, canlı görüntü mikserinde (switcher) pürüzsüz ve hatasız geçişler yapılmasını sağlar.</div>
+<div>Belgesel Çekimleri: Farklı lokasyonlarda çalışan ve birbirini görmeyen birden fazla kamera ve ses ekibinin, gün boyunca aynı zaman kodunda kalmasını sağlar.</div>
+<div>VR (Sanal Gerçeklik) ve 360 Derece Prodüksiyonlar: Çok sayıda kameranın kullanıldığı VR "rig"lerinde, tüm sensörlerin mükemmel bir şekilde senkronize olması için kritik öneme sahiptir.</div>
+<div>&nbsp;</div>
+<div><strong>Genişletilmiş Teknik Özellikler</strong></div>
+<div>Model: Atomos UltraSync ONE</div>
+<div>SKU Kodu: US-ONE</div>
+<div>Fonksiyon: RF Zaman Kodu, Genlock &amp; Word Clock Senkronizasyon Cihazı</div>
+<div>Kablosuz Protokol: 865 MHz - 923 MHz RF Ağı</div>
+<div>Menzil: ~200 metreye kadar (Görüş hattında)</div>
+<div>Senkronize Edilebilen Cihaz Sayısı: RF ağındaki sınırsız sayıda UltraSync cihazı</div>
+<div>Portlar: 2 x DIN 1.0/2.3 (LTC In/Out, Genlock, Word Clock olarak atanabilir)</div>
+<div>Ekran: 128 x 32 OLED Ekran (Durum için)</div>
+<div>Desteklenen Sinyaller: Timecode (LTC), Genlock (HD Tri-Level), Word Clock (48kHz'e kadar)</div>
+<div>Güç: Dahili Li-Po Batarya (USB-C ile şarj edilir)</div>
+<div>Batarya Ömrü: ~25+ saat</div>
+<div>Gövde Materyali: Yüksek Kaliteli Plastik</div>
+<div>Ağırlık: ~55 g</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Atomos UltraSync ONE</div>
+<div>USB-C - USB-A Şarj Kablosu</div>
+<div>2 x DIN 1.0/2.3 - BNC (Dişi) Senkronizasyon Kablosu</div>
+<div>Montaj Klipsi</div>
+<div>Hızlı Başlangıç Kılavuzu</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım Talimatları</strong></div>
+<div>İlk kurulumda, bir ünitenizi OLED ekran menüsünden "Master" olarak ayarlayın ve diğer tüm UltraSync ONE ünitelerini "Slave" moduna alarak aynı RF kanalına bağlayın.</div>
+<div>Portların işlevini (örn: LTC Çıkışı veya Genlock) menüden ihtiyacınıza göre ayarlayabilirsiniz.</div>
+<div>Kutu içeriğindeki DIN - BNC kabloları, standart BNC zaman kodu veya genlock kablolarınızı cihaza bağlamanızı sağlar. Farklı konnektörler için (örn: Lemo) ayrıca kablo gerekebilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/250/1594989331-1569942.jpg]]></image1>
+  <image2><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/250/1594989028-img-1390058.jpg]]></image2>
+  <image3><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/250/1594989028-img-1390057.jpg]]></image3>
+  <image4><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/250/1594989028-img-1390056.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[3802]]></id>
+  <name><![CDATA[Viltrox DC-X3 6" HDMI/SDI 2000 nit Dokunmatik Kamera Üstü Monitör]]></name>
+  <brand><![CDATA[Viltrox]]></brand>
+  <sku><![CDATA[FE-VLT-17289]]></sku>
+  <barcode><![CDATA[FE-VLT-17289-F1]]></barcode>
+  <price><![CDATA[21835]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Viltrox DC-X3 6" HDMI/SDI 2000 nit Dokunmatik Kamera Üstü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Viltrox DC-X3, 6 inç Full HD dokunmatik ekranı, yüksek parlaklığı ve HDMI/3G-SDI giriş-çıkışlarıyla güneş altında bile net izleme sunan profesyonel bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Viltrox 6" Dokunmatik Ekran HDMI/SDI Kamera Üstü Monitör</div>
+<div>Viltrox'un hafif DC-X3 6" Dokunmatik Ekranlı HDMI/SDI Monitörü, kameranızın görüntüsünü parlak, keskin 6" ekranda görüntülemenizi sağlar. DC-X3, HDMI ve 3G-SDI video girişi üzerinden DCI/UHD 4K30'a kadar destekler ve sinyali HDMI ve SDI döngü çıkışları üzerinden diğer ekranlara gönderebilir. Bu model, histogram ve dalga formu gibi birden fazla görüntü aracına sahiptir ve 2000 cd/m² parlaklığı onu iç veya dış mekan kullanımı için uygun hale getirir.</div>
+<div>Genel Özellikler</div>
+<div>Sessiz Soğutma Fanı</div>
+<div>1920 x 1080 Dokunmatik Ekran</div>
+<div>HDMI ve 3G-SDI Giriş ve Çıkış</div>
+<div>Dahili Görüntü Yönetim Araçları</div>
+<div>Güneşlik, HDMI Kablosu dahildir</div>
+<div>Kompakt 6" Kamera Üstü Monitör</div>
+<div>Ayakkabı Montaj Adaptörü Dahildir</div>
+<div>2000 cd/m² Parlaklık, 3D LUT'lar</div>
+<div>L-Serisi Pil Plakası, USB-C DC Girişi</div>
+<div>DCI/UHD 4K30 Giriş ve Döngü Çıkışına Kadar</div>
+<div>DC-X3, kameranızdan canlı görüntüyü destekleyen 1920 x 1080 ekrana sahiptir ve sesi dahili hoparlörü veya 3,5 mm kulaklık portu aracılığıyla izleyebilirsiniz. SD kart yuvası veya USB portu, aygıt yazılımını yükseltmek veya görünümünüze uygulanacak özel 3D LUT dosyaları eklemek için kullanılabilir. Monitörün arkasında, dahili bir L serisi pil plakası, monitörü L serisi pille çalıştırmanızı sağlar veya ayrı olarak temin edilebilen bir DC namlusu veya USB-C adaptörüyle çalıştırabilirsiniz. Kamera, dahil edilen ayakkabı adaptörü yuvası kullanılarak bir kafese, kameraya veya teçhizata monte edilir ve monitörü parlamadan korumak için bir güneşlik mevcuttur.</div>
+<div>Ultra Parlak Ekran: 2000 Nit parlaklık, yoğun ışıkta bile net görüş sağlar.</div>
+<div>Full HD IPS Ekran: 6 inç FHD 1080P IPS ekran, gerçekçi renkler ve geniş görüş açıları sunar.</div>
+<div>En Yüksek Odak Doğruluğu: Keskin, yüksek kaliteli görüntüler için önemli noktaları hassasiyetle yakalayın.</div>
+<div>Kapsamlı İzleme Araçları: Hassas kontrol ve gerçek zamanlı renk derecelendirme için dalga formu ve 3D LUT gibi gelişmiş araçlar.</div>
+<div>Özelleştirilebilir Kullanıcı Deneyimi: Verimli kullanım için sezgisel dokunmatik ekran ve programlanabilir hızlı tuşlar</div>
+<div>.Çok Yönlü Bağlantı ve Dayanıklılık: Çeşitli cihazlarla kusursuz entegrasyon için HDMI ve SDI giriş/çıkışları; her türlü ortamda güvenilirlik için tasarlanmış hafif alüminyum alaşımlı gövde.</div>
+<div>Teknik Özellikleri</div>
+<div>Oran: 16:9</div>
+<div>Yenileme Hızı: 60Hz</div>
+<div>Renk Derinliği:8 bit</div>
+<div>Çözünürlük: 1920x1080</div>
+<div>Görüntüleme Açısı: 160°</div>
+<div>Piksel Yoğunluğu: 360PPI</div>
+<div>Depolama Sıcaklığı: 0℃~75℃</div>
+<div>Ekran Kontrast Oranı: 1000:1</div>
+<div>Ürün Ağırlığı : DC-X3 ≈ 350 gr</div>
+<div>Ekran: 6 inç IPS Dokunmatik Ekran</div>
+<div>Giriş Arayüzü: DC-X3: HDMI ve SDI</div>
+<div>Ses Çıkışı: 3,5 mm kulaklık girişi</div>
+<div>Çıkış Arayüzü : DC-X3: HDMI ve SDI</div>
+<div>Ürün Ölçüsü :DC-X3: 155,4x98,4x30 mm</div>
+<div>Ekran Renk Gamı: %100±3% SRGB/Rec.709</div>
+<div>Güç Arayüzü : DC 12-18V/2A、Tip-C&gt;9V/3A</div>
+<div>Pil : Li-pil NP-F550/F570/F750/F770/F960/F970</div>
+<div>USB Arayüzü : USB arayüz yükseltmesini, 3DLut dosya aktarımını destekler</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-115592-25-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96618-25-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96619-25-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96620-25-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96621-25-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96684-25-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96685-25-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/viltrox-dc-x3-6-hdmi-sdi-2000nit-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-viltrox-96682-25-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3803]]></id>
+  <name><![CDATA[Lilliput A11 10.1" 4K HDMI/3G-SDI Monitör]]></name>
+  <brand><![CDATA[Lilliput]]></brand>
+  <sku><![CDATA[FE-LLP-17290]]></sku>
+  <barcode><![CDATA[FE-LLP-17290-F1]]></barcode>
+  <price><![CDATA[41836]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Lilliput A11 10.1" 4K HDMI/3G-SDI Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Lilliput A11, 10.1 inç geniş ekranı, 4K HDMI ve 3G-SDI bağlantıları ve değiştirilebilir L serisi pil plakasıyla setlerde yönetmen monitörü veya kamera üstü monitör olarak kullanılabilen çok yönlü bir monitördür.</div>
+<div>&nbsp;</div>
+<div>Yönetmen ve prodüksiyon monitörleri, sette yönetmen, görüntü yönetmeni ve müşterinin görüntüyü büyük ve doğru renklerle izlemesini sağlar; çok kameralı çekimlerde, stüdyo ve canlı yayın kurulumlarında güvenilir bir izleme noktası oluşturur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Lilliput 10.1" A11 4K HDMI ve L-Serisi Pil Plakalı 3G-SDI Monitör</strong></div>
+<div>10.1" 1920 x 1200 HDMI ve 3G-SDI Monitör</div>
+<div>320 cd/m² Parlaklık</div>
+<div>4K HDMI Giriş/Çıkış</div>
+<div>Değiştirilebilir L-Serisi Pil Plakası</div>
+<div>Lilliput'un 10,1 inç A11 4K HDMI &amp; 3G-SDI Monitörü, video, DSLR ve aynasız kameralarla kamera üzerinde kullanım için tasarlanmış bir saha monitörüdür. Bu Full HD panel monitörde hem 4K HDMI giriş/çıkış, 3G/HD/SD-SDI giriş ve çıkış, VGA girişi, 1000:1 kontrast ve 320 cd/m² parlaklık bulunuyor.</div>
+<div>Entegre araçlar arasında odak tepeleme, histogram, seçilebilir en boy oranları, yanlış renk, yakınlaştırma, görüntü çevirme ve ses seviyesi ölçer bulunur. Bu ekran araçları, kullanıcıların post prodüksiyonda görüntüleri kaydederken veya oynatırken videolarını doğru bir şekilde izlemelerine yardımcı oluyor. Kullanıcı tarafından atanabilir iki düğme, en çok kullandığınız araçlara hızlı bir şekilde erişmenizi sağlar.</div>
+<div>Bir adet Sony L serisi pil ve birlikte verilen plakayı kullanarak A11 monitörünü şarj edin veya uyumlu pilinizle ayrı bir V montajlı veya Gold montajlı pil plakası kullanın. Montaj seçenekleri arasında destek kolu ve 75 x 75mm VESA deseni ile kullanılmak üzere 1/4"-20 diş bulunur.</div>
+<div>Net 10,1 inç Ekran</div>
+<div>10,1 inç LCD panel</div>
+<div>1000:1 kontrast</div>
+<div>Zengin 8 bit renk</div>
+<div>175° yatay ve dikey görüş açısı</div>
+<div>3G-SDI ve 4K HDMI Giriş/Çıkış</div>
+<div>4K30 HDMI giriş/çıkış</div>
+<div>3G-SDI giriş/çıkış</div>
+<div>VGA girişi</div>
+<div>Araçları</div>
+<div>Kullanıcı tarafından atanabilir iki düğme</div>
+<div>Odak pikleme</div>
+<div>Seçilebilir en boy oranları</div>
+<div>Pozlama kontrolü</div>
+<div>Yanlış renk işlevi</div>
+<div>Histogram</div>
+<div>Yakınlaştırma işlevi</div>
+<div>Ses ölçer</div>
+<div>Güç ve Montaj</div>
+<div>Bir adet Sony L serisi tip pil plakası içerir</div>
+<div>Ayrı V-mount veya Gold montaj plakaları ile kullanılabilir</div>
+<div>75 x 75mm VESA montaj deseni</div>
+<div>1/4"-20 montaj ipliği</div>
+<div>7 ila 24V DC giriş aralığı</div>
+<div>KUTU İÇERİĞİ</div>
+<div>Sony L-Serisi Tip Pil Plakası</div>
+<div>AC Adaptörü</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66121-20-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66122-20-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66123-20-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66124-20-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66131-20-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66126-20-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66129-20-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/lilliput-a11-full-hd-monitor-kamera-ustu-referans-monitorler-lilliput-66130-20-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3804]]></id>
+  <name><![CDATA[Lilliput HT7S 7" Dokunmatik Kamera Üstü Monitör]]></name>
+  <brand><![CDATA[Lilliput]]></brand>
+  <sku><![CDATA[FE-LLP-17291]]></sku>
+  <barcode><![CDATA[FE-LLP-17291-F1]]></barcode>
+  <price><![CDATA[33685]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Lilliput HT7S 7" Dokunmatik Kamera Üstü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Lilliput HT7S, 7 inç yüksek parlaklıklı dokunmatik ekranı, HDR desteği ve HDMI 2.0/3G-SDI bağlantılarıyla profesyonel çekimler için tasarlanmış bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Lilliput HT7S Dokunmatik Kamera Üstü Monitör</strong></div>
+<div>1920 x 1200 Yerel Dokunmatik Ekran</div>
+<div>DCI 4K Girişine kadar destekler</div>
+<div>2000 cd/m² Parlaklık, HDR Desteği</div>
+<div>1200:1 Kontrast Oranı, 16:10 En-Boy Oranı</div>
+<div>HDMI 2.0/3G-SDI Girişler/Çıkışlar</div>
+<div>Çalışırken Değiştirilebilir Çift L Serisi Pil Plakası</div>
+<div>HDR Desteği, 3D LUT'ları USB üzerinden yükleyin</div>
+<div>1 x Hoparlör, 1 x Kulaklık Jakı</div>
+<div>3 x 1/4"-20 Montaj Dişi</div>
+<div>180° Eğimli Pabuç Montajı</div>
+<div>Lilliput HT7S'ye Genel Bakış</div>
+<div>4K kamera görüntülerinizi Lilliput'un LANC Kamera Kontrollü HT7S 7" Kamera Üstü Kontrol Monitörüyle izleyin . HT7S, 3G-SDI ve HDMI 2.0 girişlerine sahiptir, bu da onu DCI 4K24 ve UHD film yapımı ve fotoğrafçılık için uygun hale getirir. Birlikte verilen LANC kablosunu kullanarak , çeşitli kamera işlevlerini ekranın dokunmatik ekranından kontrol edebilirsiniz. 16:10 en boy oranı, ultra parlak 2000 cd/m² ekran ve 1200:1 kontrast oranıyla LCD panel, Full HD görüntüleri doğal olarak 1920 x 1200 çözünürlükte görüntüler , daha yüksek çözünürlükleri ölçeklendirme.HDMI geçişli çıkış işlevi, 3G-SDI veya HDMI aracılığıyla başka herhangi bir uyumlu cihaza çıkış yapmanıza olanak tanır.</div>
+<div>Monitörde bir hoparlör, bir kulaklık girişi, bir uyarı sinyali girişi ve ekranın çevresinde çok sayıda kontrol ve işlev düğmesi bulunur. İki özelleştirilebilir işlev tuşunu kullanarak favori ve en çok kullandığınız monitör işlevlerine kısayollar oluşturabilirsiniz. Birlikte verilen ayakkabı montaj adaptörünü altta veya yanlarda dişler bulunan 1/4"-20'ye takarak monitörü kameranıza monte edebilirsiniz. Bir HDMI A tipinden C tipine kablo, uyarı sinyali kablosu, güç adaptörü, ve taşıma çantası da kutunun içerisinde yer alıyor.</div>
+<div>7" parlak 2000 cd/m² dokunmatik ekran; 1200:1 kontrast oranı</div>
+<div>Ürünle birlikte verilen LANC kablosu, LANC uyumlu kameralarla monitörün dokunmatik ekranından odaklama, yakınlaştırma, iris ve kaydetme/durdurma gibi seçili kamera işlevlerini kontrol etmenize olanak tanır</div>
+<div>Lütfen bazı kameraların tüm kontrol işlevlerini desteklemediğini unutmayın.</div>
+<div>DCI ve UHD 4K uyumlu; HDR desteği</div>
+<div>Monitörün altındaki USB bağlantı noktası aracılığıyla yüklenebilen 17 varsayılan günlük ve 6 kullanıcı günlüğü ile 3D LUT desteği</div>
+<div>HDMI ve 3G-SDI giriş ve çıkış</div>
+<div>Gelişmiş işlevler: piksel yakınlaştırma, seviye ölçer, zirve, sahte renk, histogram, Y/D gecikmesi, pozlama, alanı kontrol etme, görüntü çevirme, pikselden piksele, işaretleyiciler, en boy oranı, zaman kodu ve dondurma</div>
+<div>Arkada çift entegre L serisi/F-970 pil plakası; piller çalışırken değiştirilebilir</div>
+<div>İsteğe bağlı bir NP-F adaptörü, L serisi plakalardan birine harici bir cihaz monte etmenize ve bunu monitöre güç sağlamak için kullanmanıza olanak tanır</div>
+<div>Her biri altta ve yanlarda olmak üzere toplam üç adet 1/4"-20 montaj dişi</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53389-17-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53390-17-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53388-17-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53384-17-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53387-17-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53391-17-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53386-17-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/lilliput-ht7s-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-lilliput-53385-17-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3805]]></id>
+  <name><![CDATA[Lilliput HT10S 10.1" Dokunmatik Yönetmen Monitörü]]></name>
+  <brand><![CDATA[Lilliput]]></brand>
+  <sku><![CDATA[FE-LLP-17292]]></sku>
+  <barcode><![CDATA[FE-LLP-17292-F1]]></barcode>
+  <price><![CDATA[52020]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Lilliput HT10S 10.1" Dokunmatik Yönetmen Monitörü Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Lilliput HT10S, 10.1 inç dokunmatik ekranıyla sette yönetmenin ve ekibin görüntüyü büyük ve net izlemesini sağlayan bir yönetmen monitörüdür.</div>
+<div>&nbsp;</div>
+<div>Yönetmen ve prodüksiyon monitörleri, sette yönetmen, görüntü yönetmeni ve müşterinin görüntüyü büyük ve doğru renklerle izlemesini sağlar; çok kameralı çekimlerde, stüdyo ve canlı yayın kurulumlarında güvenilir bir izleme noktası oluşturur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Lilliput HT10S Özellikleri</strong></div>
+<div>Görüntülemek</div>
+<div>Pano Tipi: LCD</div>
+<div>Ekran Boyutu: 10,1 inç / 25,6 cm</div>
+<div>Çözünürlük: 1920x1200</div>
+<div>En Boy Oranı: 16:10</div>
+<div>Görüş açısı: Yatay: 170°Dikey: 170°</div>
+<div>Dokunmatik ekran: Evet</div>
+<div>Maksimum Parlaklık: 1500 nit / cd/m 2</div>
+<div>Kontrast Oranı: 1000:1</div>
+<div>HDR Uyumluluğu: Hibrit Log Gamma</div>
+<div>İnç Başına Piksel (ppi): 224 kişi</div>
+<div>Gerçek Zamanlı LUT İzleme: HDR</div>
+<div>Görüntü Kontrolleri: Yanlış Renk, Odak Zirvesi, Histogram, Piksel Yakınlaştırma, Pikselden Piksele Yakınlaştırma, Vektörskop, Dalga Formu, Zebra</div>
+<div>Girişler / Çıkışlar</div>
+<div>Görüntülü G/Ç: 1 x BNC (3G-SDI) Girişi1 x HDMI 2.0 Girişi1 x BNC (3G-SDI) Çıkışı1 x HDMI 2.0 Çıkışı</div>
+<div>Gömülü Ses: HDMI</div>
+<div>Ses G/Ç: 1 x 1/8" / 3,5 mm Kulaklık Çıkışı</div>
+<div>Dahili hoparlör: 1</div>
+<div>Güç G/Ç: 1 x Namlu Girişi</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/955/1682080213-1762442.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/955/1682080221-img-1979169.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/955/1682080221-img-1979170.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/955/1682080221-img-1979174.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/955/1682080221-img-1979175.jpg]]></image5>
+ </product>
+ <product>
+  <id><![CDATA[3806]]></id>
+  <name><![CDATA[Fortinge PRO173 UHD 17.3" Prodüksiyon Monitörü]]></name>
+  <brand><![CDATA[Fortinge]]></brand>
+  <sku><![CDATA[FE-FTG-17293]]></sku>
+  <barcode><![CDATA[FE-FTG-17293-F1]]></barcode>
+  <price><![CDATA[71528]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Fortinge PRO173 UHD 17.3" Prodüksiyon Monitörü Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Fortinge PRO173 UHD, 17.3 inç geniş ekranıyla iç ve dış mekan prodüksiyonlarında, stüdyolarda ve canlı yayın masalarında kullanılmak üzere tasarlanmış yayın kalitesinde bir prodüksiyon monitörüdür.</div>
+<div>&nbsp;</div>
+<div>Yönetmen ve prodüksiyon monitörleri, sette yönetmen, görüntü yönetmeni ve müşterinin görüntüyü büyük ve doğru renklerle izlemesini sağlar; çok kameralı çekimlerde, stüdyo ve canlı yayın kurulumlarında güvenilir bir izleme noktası oluşturur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Fortinge Pro 173UHD 17,3'' İç - Dış Mekan Prodüksiyon Monitörü</strong></div>
+<div>Broadcast kalitesinde video monitör</div>
+<div>Video Giriş: 2 HDMI, 1 x DP, 1 x YPbPr, 1 x Auido , 1 Vga</div>
+<div>Kontrast : 1000:1</div>
+<div>Ses: Stereo headset output, internal speaker</div>
+<div>Panel 17,3 inç</div>
+<div>Çözünürlük 3840x2160 (up to 60Hz)</div>
+<div>Parlaklık 400cd/m²</div>
+<div>12V DC (3A) &amp; V Mount Battery Plate</div>
+<div>Görüş açısı : 178/178</div>
+<div>Fortinge PRO173UHD'yi sunar: yayın, sinema ve CCTV için güçlü bir 4K izleme çözümü.</div>
+<div>'Paranızın karşılığını' 'en yüksek performans' ile dengeleyen PRO173UHD, doğru açıdan mükemmel 4K video kalitesi elde etmek için 17,3” panelini 3840×2160 çözünürlükle birleştirir. Tüm fonksiyonlar sezgisel kontrolleri ile kontrol edilebilir.</div>
+<div>Her yerde kullanmanıza izin vermek için masaüstü ve raf montaj kitleri dahildir!</div>
+<div>Panel Ebadı17.3" (16:9) Parlaklık 400cd/m²Kontrast1000:1 Çözünürlük3840x2160 (60Hz'e kadar)Ekran Renkleri16.7M renk (RGB 8-bit)Bakış Açısı178/178Giriş2 adet HDMI (HDMI 2.0 , 4K@60Hz )</div>
+<div>DP (DP 1.2 , 4K@60Hz )</div>
+<div>VGA (2048×1152@60Hz 'a kadar)</div>
+<div>Ses (VGA) Çıkış EarphoneEnerji12V DC (3A) &amp; V-Mount Battery PlateSaklama Isısı-10 ~ 60°CÇalışma Isısı0 ~ 40°CBağıl Nem≤ 80%Ebatlar44x35x7 cmAğırlık4.2 kg</div>
+<div>Benzer Ürünler</div>
+<div>Atomos ATOMBES001 – Battery Eliminator Stand</div>
+<div>2.575,78 TL</div>
+<div>Atomos ATOMDCA001 – AtomX Sony L-Serisi Tipi Batarya Eliminator</div>
+<div>1.903,78 TL</div>
+<div>Atomos ATOMXCAB06 – UltraSync ONE’dan RED Kameralara Zaman Kodu ve Genlock Senkronizasyon Kablosu</div>
+<div>6.664,22 TL</div>
+<div>Atomos ATOMXCAB04 – UltraSync ONE için 5-Pin LEMO’dan DIN’e Zaman Kodu Çıkış Kablosu (Kırmızı)</div>
+<div>8.008,22 TL</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/211/fortingeuhd1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/211/fortingeuhd2.jpg]]></image2>
+ </product>
+ <product>
+  <id><![CDATA[3807]]></id>
+  <name><![CDATA[Fortinge PRO173 17.3" Prodüksiyon Monitörü]]></name>
+  <brand><![CDATA[Fortinge]]></brand>
+  <sku><![CDATA[FE-FTG-17294]]></sku>
+  <barcode><![CDATA[FE-FTG-17294-F1]]></barcode>
+  <price><![CDATA[104961]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Fortinge PRO173 17.3" Prodüksiyon Monitörü Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Fortinge PRO173, 17.3 inç geniş ekranı, 3G-SDI ve HDMI dahil çok sayıda bağlantısı, tally ışığı, masa standı ve rack bağlantı seçenekleriyle yayın kalitesinde bir prodüksiyon monitörüdür.</div>
+<div>&nbsp;</div>
+<div>Yönetmen ve prodüksiyon monitörleri, sette yönetmen, görüntü yönetmeni ve müşterinin görüntüyü büyük ve doğru renklerle izlemesini sağlar; çok kameralı çekimlerde, stüdyo ve canlı yayın kurulumlarında güvenilir bir izleme noktası oluşturur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Fortinge Pro 173 17,3'' İç - Dış Mekan Prodüksiyon Monitörü</strong></div>
+<div>Broadcast kalitesinde video monitör, masa standı ve rack ünite bağlantı aparatı dahil</div>
+<div>Video Giriş: 3G-SDI X 1, HDMI X 1, YPbPr X 3, DVI X 1, Video X 1, Auido (L/R) X 2</div>
+<div>Video Çıkış: 3G-SDI X 1, HDMI X 1, YPbPr X 3, Video X 1</div>
+<div>Ses: Stereo headset outpu, internal speaker</div>
+<div>3 Renkte Tally Işığı</div>
+<div>17,3'' / 1920x1080 panel ebadı</div>
+<div>Parlaklık 400cd/m²</div>
+<div>16:9 En/Boy Oranı</div>
+<div>Tamamıyla alüminyum kasada dizayn edilmiş olan Pro173 ısınmadan doğabilecek problemleri baştan çözmüş. Ayrıca düşme, çarpma gibi durumlarda prodüksiyon sırasında sağlamlığı ile göz doldurmakta. Pro173 1920x1080 tam HD, 17.3 inç panel sayesinde gerçek görüntü kalitesi doğru açıdan görülebilir. Ayarlanabilen fonksiyonlu buton ve tuş takımı sayesinde Pro173’ün tüm fonksiyonları kontrol edilebilmektedir. Netleme asistanı, alan kontrolü, kamera özellik fonksiyonları, merkez işareti, alan işaretleme, resim döndürme gibi birçok işlem yapılabilmektedir. DB-9 arabirimi, 3 farklı renk seçeneğindeki tally ışığını kontrol etmektedir. Standart olarak rackmount kitleri ile birlikte satışa sunulan Pro173 , istenildiğinde opsiyon olarak masa üstü veya saha kullanım standı ile tercih edilebilmektedir. Özellikle dış mekan saha kullanımları için V Mount batarya adaptörü ile enerji ihtiyacı ortadan kalkmıştır. Böylelikle daha esnek kullanımın kolaylığı sağlamaktadır.</div>
+<div>17,3” paneli ve 1920×1080 full HD ekranı sayesinde, siz 'doğru yönü yakalarken' doğru video kalitesi sunar. Ayarlanabilir tuş takımı ile tüm fonksiyonlar kontrol edilebilir. Diğer özelliklerin yanı sıra odak yardımı, alan kontrolü, kamera işlevleri ve merkez işaretine de izin verir.</div>
+<div>DB-9 arayüzü, tally ışıklarını 3 renkte kontrol eder.</div>
+<div>Standart olarak rafa monte kitlerle birlikte gelir.</div>
+<div>Uzun ömürlü Vmount pil, dış mekan kullanımı için idealdir.</div>
+<div>Opsiyonel stant masaüstü ve saha kullanımı.</div>
+<div>İzleme Araçları</div>
+<div>Odak zirvesi</div>
+<div>Merkez işaretçisi</div>
+<div>Ekran işaretleri (%80, %85, %90, %93, %96, 2.35:1)</div>
+<div>görüntü donması</div>
+<div>Görüntü çevirme (yatay ve dikey)</div>
+<div>kamera ölçeklendirme</div>
+<div>Pikselden piksele eşleme</div>
+<div>Yalnızca kırmızı/yeşil/mavi/luma</div>
+<div>Görüntüleme</div>
+<div>Panel Tipi: TFT LCD</div>
+<div>Ekran Boyutu: 17,3" / 44,0 cm</div>
+<div>Ekran çözünürlüğü: 1920 x 1080</div>
+<div>En Boy Oranı: 16:09</div>
+<div>Görüş açısı: Yatay: 160°</div>
+<div>Dikey: 140° (60/80)</div>
+<div>Maksimum Parlaklık: 400 cd/ m2</div>
+<div>Kontrast Oranı: 600:01:00</div>
+<div>nokta aralığı: 0,1989 x 0,1989 mm</div>
+<div>Bit Derinliği / Renk Desteği: 8-Bit (16,7 Milyon Renk)</div>
+<div>Görüntü Kontrolleri: Yalnızca Mavi, Odak Zirvesi, Görüntü Çevirme, Pikselden Piksele Yakınlaştırma, Ekran İşaretleyiciler</div>
+<div>G/Ç</div>
+<div>Video: 1 x BNC (3G-SDI) Çıkış</div>
+<div>1 x HDMI Tip A Çıkış</div>
+<div>1 x 3BNC (Bileşen) Çıkış</div>
+<div>1 x BNC (Kompozit) Çıkış</div>
+<div>1 x BNC (3G-SDI) Giriş</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru.jpg]]></image1>
+  <image2><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-2.jpg]]></image2>
+  <image3><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-3.jpg]]></image3>
+  <image4><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-4.jpg]]></image4>
+  <image5><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-1.png]]></image5>
+  <image6><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-2.png]]></image6>
+  <image7><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-3.png]]></image7>
+  <image8><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/897/fortinge-pro-173-17-3-ic-dis-mekan-produksiyon-monitoru-4.png]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3808]]></id>
+  <name><![CDATA[Fortinge PROT156 15.6" Hepsi Bir Arada Dokunmatik Ekran]]></name>
+  <brand><![CDATA[Fortinge]]></brand>
+  <sku><![CDATA[FE-FTG-17295]]></sku>
+  <barcode><![CDATA[FE-FTG-17295-F1]]></barcode>
+  <price><![CDATA[163134]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Fortinge PROT156 15.6" Hepsi Bir Arada Dokunmatik Ekran Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Fortinge PROT156, 15.6 inç kapasitif dokunmatik ekranı ve dahili bilgisayar donanımıyla yayın ve prodüksiyon ortamlarında hepsi bir arada çözüm sunan güçlendirilmiş kasalı bir ekrandır.</div>
+<div>&nbsp;</div>
+<div>Yönetmen ve prodüksiyon monitörleri, sette yönetmen, görüntü yönetmeni ve müşterinin görüntüyü büyük ve doğru renklerle izlemesini sağlar; çok kameralı çekimlerde, stüdyo ve canlı yayın kurulumlarında güvenilir bir izleme noktası oluşturur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Fortinge PROT156 15,6" Hepsi Bir Arada Dokunmatik Ekran</strong></div>
+<div>PROT156, günümüzün yayın taleplerine 'hepsi bir arada' yanıt olarak geliştirildi. Son derece duyarlı olmasını sağlamak için 10 farklı kapasitif hassas dokunma noktasına sahiptir.</div>
+<div>PC Donanımı birçok farklı şekilde faydalıdır. Profesyonel Yayın kullanımı için özel olarak tasarlanmış olup, TV/kontrol odası ana kontrolörü, dokunmatik ekran ve dijital tabela çözümleri olarak da mükemmeldir.</div>
+<div>Güçlendirilmiş kasa ile birlikte gelir, böylece her koşulda kullanılabilir.</div>
+<div>15,6'' TFT - LCD Panel</div>
+<div>Kapasitif, 10 Noktaya Kadar Dokunmatik</div>
+<div>2 x USB 2.0 high-current/hızlı sarj edilebilir giriş</div>
+<div>1 x RJ45 (10/100/1000 Mb/s)</div>
+<div>8V-19V DC Güç Girişi</div>
+<div>INTEL® Quad Celeron 2.0GHz cpu</div>
+<div>Kingston 4GB DDR3 Ram</div>
+<div>60 GB mSATA SSD Harddisk Kapasitesi</div>
+<div>Windows 10 Pro Eng</div>
+<div>Fortinge PROT156 15,6" Hepsi Bir Arada Dokunmatik Ekran, bilgisayar yazılımıyla arabirim oluşturmak için hepsi bir arada bir monitör olarak tasarlanmıştır. 16:9 en boy oranına ve 1366 x 768 çözünürlüğe sahip 15,6" TFT dokunmatik ekrana sahiptir. 200 cd/m² parlaklık ve 600:1 kontrast oranı ile mekanda, stüdyoda ve bir TV/kontrol odası monitörü olarak profesyonel yayın uygulamalarında iç mekan çalışmaları için çok uygundur.</div>
+<div>8 ila 19 VDC arasında güç sağlayan monitör taşınabilirdir ve çeşitli pillerle çalıştırılabilir. Mobil cihazları şarj etmeye uygun USB 2.0 bağlantı noktalarına ve standart bir RJ45 konektörü kabul eden 10/100/1000 Ethernet bağlantı noktasına sahiptir. Metalden yapılmış kasa VESA montajını destekler.</div>
+<div>PDF DOSYASI</div>
+<div>Panel Boyutu: 15.6"</div>
+<div>Çözünürlük: 1366 x 768</div>
+<div>En Boy Oranı: 16:09</div>
+<div>Panel Tipi: TFT-LCD</div>
+<div>Dokunmatik Ekran Tipi: Kapasite, 10 temas noktası</div>
+<div>Parlaklık: 200 cd/m²</div>
+<div>Kontrast Oranı: 600:01:00</div>
+<div>Görüş açısı: 45/45/20/40° - Sol/Sağ/Yukarı/Aşağı</div>
+<div>Arayüz: Ağ: 1 x RJ45</div>
+<div>USB: 2 x Tip A</div>
+<div>Güç: 8 ila 19 VDC</div>
+<div>İşlemci: Intel Dörtlü Celeron 2.0 GHz</div>
+<div>İşletim sistemi: Windows 7</div>
+<div>Hard disk: 60 GB mSata SSD</div>
+<div>Veri deposu: 4 GB DDR3</div>
+<div>Montaj: VESA</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/899/fortinge-prot156-15-6-hepsi-bir-arada-dokunmatik-ekran.jpg]]></image1>
+  <image2><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/899/fortinge-prot156-15-6-hepsi-bir-arada-dokunmatik-ekran-fiyat.jpg]]></image2>
+  <image3><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/899/fortinge-prot156-15-6-hepsi-bir-arada-dokunmatik-ekran-fiyati.jpg]]></image3>
+  <image4><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/899/fortinge-prot156.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[3809]]></id>
+  <name><![CDATA[Portkeys HD7T 7" Dokunmatik Kamera Üstü Monitör]]></name>
+  <brand><![CDATA[Portkeys]]></brand>
+  <sku><![CDATA[FE-PKY-17296]]></sku>
+  <barcode><![CDATA[FE-PKY-17296-F1]]></barcode>
+  <price><![CDATA[10599]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Portkeys HD7T 7" Dokunmatik Kamera Üstü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Portkeys HD7T, 7 inç dokunmatik ekranı ve 4K HDMI girişiyle uygun bütçeli ama profesyonel ölçüm araçlarına sahip bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Portkeys HD7T 7" Dokunmatik Kamera Üstü Monitör</strong></div>
+<div>Portkeys HD7T, kamera çekimlerinde görüntüyü kameradan ayrı ve daha büyük bir ekranda takip etmek için tasarlanmış 7 inç IPS dokunmatik monitördür. 1280 × 800 doğal çözünürlüklü ekranı, 1000 nit parlaklığı ve 1000:1 kontrast oranı ile set ve saha kullanımında kadrajı, netliği ve pozlamayı kontrol etmeye yardımcı olur. Panel 8 bit renk derinliğine ve Rec.709 renk alanına sahiptir. 245 gram ağırlığındaki gövde, kamera üstünde ve çekim düzeneğinde taşınabilir bir izleme ekranı olarak kullanılabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Görüntü sinyali ve izleme araçları</strong></div>
+<div>HD7T, HDMI üzerinden DCI 4K 4096 × 2160p 24 Hz ve UHD 4K 3840 × 2160p en fazla 30 Hz sinyallerini destekler. Giriş sinyali 4K olsa da ekranın doğal çözünürlüğü 1280 × 800'dür. AV IN girişi NTSC ve PAL sinyallerini kabul eder. Monitör en fazla 20 adet değiştirilebilir 3D LUT dosyasını destekler. LUT'lar USB-A bağlantısı üzerinden bir USB sürücüsünden yüklenebilir.</div>
+<div>Çekimde pozlama ve kadrajı değerlendirmek için sahte renk, zebra, histogram, peaking, waveform, vectorscope, ses ölçer, çerçeve kılavuzları ve anamorfik sıkıştırmayı kaldırma araçları bulunur. Üst bölümdeki dokunmatik kısa yol kontrolleri sık kullanılan işlevlere erişim sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Bağlantılar, güç ve montaj</strong></div>
+<div>Monitörde HDMI girişi, AV IN girişi, USB-A bağlantısı ve kulaklık bağlantısı için 3,5 mm çıkış bulunur. Güç için Sony NP-F970, NP-F960, NP-F750 ve NP-F550 serisi bataryalarla uyumludur. Ayrıca DC güç girişi vardır. Gövde 245 gram ağırlığında ve plastiktir. Sağ yanda iki, alt kenarda bir adet 1/4 inç montaj noktası bulunur. Kutudaki 360 derece dönebilen bilye başlıklı montaj aparatı monitörü çekim düzeneğine sabitlemeye yardımcı olur. Batarya üreticinin aksesuar listesinde yer almadığından ayrıca temin edilir.</div>
+<div>&nbsp;</div>
+<div><strong>Portkeys HD7T Kutu İçeriği</strong></div>
+<div>Üreticinin aksesuar listesinde güneşlik, Tip A - Tip A HDMI kablosu, Tip A - Mikro Tip D HDMI kablosu, 360 derece dönebilen bilye başlıklı montaj aparatı, AV kablosu ve bir çift kauçuk koruyucu bulunur.</div>
+<div>&nbsp;</div>
+<div><strong>Güç uyumluluğu</strong></div>
+<div>Monitör Sony NP-F970, NP-F960, NP-F750 ve NP-F550 serisi bataryalarla kullanılabilir. Batarya ayrıca alınmalıdır.</div>
+<div>&nbsp;</div>
+<div><strong>HD7T 4K görüntü alabilir mi?</strong></div>
+<div>Evet. HDMI girişi DCI 4K 24 Hz ve UHD 4K 30 Hz sinyal desteği sunar. Ekranın doğal çözünürlüğü 1280 × 800'dür.</div>
+<div>&nbsp;</div>
+<div><strong>Batarya kutuya dahil mi?</strong></div>
+<div>Üreticinin yayımladığı aksesuar listesinde batarya bulunmuyor. Monitörle uyumlu NP-F serisi batarya ayrıca temin edilir.</div>
+<div>&nbsp;</div>
+<div><strong>Hangi bağlantılar bulunuyor?</strong></div>
+<div>HDMI ve AV IN görüntü girişleri, USB-A bağlantısı ve 3,5 mm kulaklık çıkışı bulunur.</div>
+<div>&nbsp;</div>
+<div><strong>3D LUT kullanılabilir mi?</strong></div>
+<div>Monitör en fazla 20 adet 3D LUT dosyasını destekler ve bu LUT dosyaları USB sürücüsünden yüklenebilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138759-33-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138758-33-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138757-33-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138756-33-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138755-33-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138754-33-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/portkeys-hd7t-7-dokunmatik-kamera-ustu-monitor-kamera-ustu-referans-monitorler-portkeys-portkeys-hd7t-138753-33-B.jpg]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[3810]]></id>
+  <name><![CDATA[Portkeys LS7P 7" SDI Kablosuz Kamera Kontrollü Monitör]]></name>
+  <brand><![CDATA[Portkeys]]></brand>
+  <sku><![CDATA[FE-PKY-17297]]></sku>
+  <barcode><![CDATA[FE-PKY-17297-F1]]></barcode>
+  <price><![CDATA[34979]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Portkeys LS7P 7" SDI Kablosuz Kamera Kontrollü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Portkeys LS7P, 7 inç Full HD dokunmatik ekranı, yüksek parlaklığı, HDMI ve 3G-SDI bağlantıları ve kablosuz kamera kontrol özelliğiyle profesyonel film ve video çekimleri için geliştirilmiş bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Portkeys LS7P - 7" SDI Kablosuz Kamera Monitörü</strong></div>
+<div>Portkeys LS7P - 7" SDI Kablosuz Kamera Monitörü, profesyonel film ve video prodüksiyonlarında yüksek kaliteli görüntü izleme, gelişmiş pozlama araçları ve kablosuz kamera kontrolünü bir araya getiren profesyonel kamera üstü monitördür. 7 inç Full HD dokunmatik ekranı, 1000 nit parlaklığı, HDMI ve 3G-SDI bağlantıları sayesinde hem saha çekimlerinde hem de profesyonel prodüksiyon setlerinde kullanılabilir.</div>
+<div>&nbsp;</div>
+<div><strong>7 İnç Full HD ve 1000 Nit Ekran</strong></div>
+<div>Portkeys LS7P, 1920 × 1080 çözünürlüğe sahip 7 inç dokunmatik ekran kullanır. 1000 nit maksimum parlaklık değeri sayesinde özellikle açık havada ve gün ışığında görüntüyü daha rahat takip etmeye yardımcı olur.</div>
+<div>Monitörde 10 bit (8+2 FRC) panel ve 1000:1 kontrast oranı bulunur. Her Portkeys LS7P, REC.709 standardına göre fabrika renk kalibrasyonundan geçirilir. Böylece çekim sırasında görüntünün renk ve pozlama değerlendirmesi için daha kontrollü bir izleme ortamı sunar.</div>
+<div>&nbsp;</div>
+<div><strong>HDMI ve 3G-SDI Bağlantıları</strong></div>
+<div>Portkeys LS7P - 7" SDI Kablosuz Kamera Monitörü, profesyonel video sistemleriyle uyumlu HDMI ve SDI bağlantılarını bir arada sunar.</div>
+<div>Monitörde;</div>
+<div>4K 30p HDMI giriş</div>
+<div>1080p60 HDMI çıkış</div>
+<div>3G-SDI 1080p60 giriş</div>
+<div>3G-SDI çıkış</div>
+<div>bulunur. Ayrıca SDI girişinden HDMI çıkışına sinyal dönüşümü yapılabilir. Bu özellik, farklı kamera ve video sistemlerini aynı prodüksiyon içerisinde kullanırken bağlantı esnekliği sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Kablosuz Kamera Kontrolü</strong></div>
+<div>Portkeys LS7P, yalnızca görüntü izlemek için değil, uyumlu kameraları kablosuz olarak kontrol etmek için de tasarlanmıştır. Sony, Canon, Panasonic, Nikon, RED, ARRI ve Blackmagic Design gibi markaların desteklenen kamera modelleriyle çeşitli kamera ayarlarına monitör üzerinden erişilebilir.</div>
+<div>Uyumlu kamera ve bağlantı yapılandırmasına bağlı olarak ISO, enstantane, diyafram, ND filtresi ve beyaz dengesi gibi ayarlar monitör üzerinden değiştirilebilir. Bazı desteklenen modellerde dokunmatik odaklama özelliği de kullanılabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Dokunmatik Odaklama ve Kamera Kontrolü</strong></div>
+<div>Dokunmatik ekran, desteklenen kamera modellerinde odak alanının doğrudan monitör üzerinden seçilmesine olanak tanır. Özellikle kamera operatörünün kameranın dahili ekranına erişmesinin zor olduğu çekimlerde bu özellik iş akışını kolaylaştırabilir.</div>
+<div>Portkeys'in desteklediği kamera modelleri arasında Sony FX3, FX30, FX6, A7C II, A7S III, A7R V ve A6700 gibi modellerin yanı sıra Canon, Nikon, Panasonic, RED, ARRI ve Blackmagic Design sistemleri de bulunur. Özelliklerin kapsamı kamera modeline göre değişebilir.</div>
+<div>&nbsp;</div>
+<div><strong>Profesyonel Monitör ve Pozlama Araçları</strong></div>
+<div>Portkeys LS7P - 7" SDI Kablosuz Kamera Monitörü, çekim sırasında görüntünün teknik olarak değerlendirilmesine yardımcı olan kapsamlı monitör araçlarına sahiptir.</div>
+<div>Waveform</div>
+<div>Histogram</div>
+<div>Zebra</div>
+<div>Vectorscope</div>
+<div>Peaking / Focus Assist</div>
+<div>ARRI False Color</div>
+<div>Log Stops</div>
+<div>Audio Meter</div>
+<div>Anamorphic De-Squeeze</div>
+<div>Frame Freeze</div>
+<div>Görüntü oranı ayarları</div>
+<div>Çeşitli kadraj ve kılavuz seçenekleri</div>
+<div>Log Stops özelliği, false color, zebra ve histogram verilerini kullanarak pozlama değerlendirmesine yardımcı olur.</div>
+<div>&nbsp;</div>
+<div><strong>3D LUT Desteği</strong></div>
+<div>Portkeys LS7P, 3D LUT izleme ve HDMI üzerinden 3D LUT çıkışı özelliklerini destekler. USB-A bağlantısı üzerinden özel LUT'lar yüklenebilir ve çekim sırasında görüntünün hedeflenen renk görünümüne göre ön izlemesi yapılabilir.</div>
+<div>Monitör üzerinde 20 adede kadar özel LUT yüklenebilmesi, farklı kamera ve prodüksiyon iş akışlarında kişiselleştirilmiş görüntü izleme imkânı sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Hafif ve Dayanıklı Alüminyum Gövde</strong></div>
+<div>Tamamen alüminyum gövdeye sahip Portkeys LS7P, yaklaşık 409 gram ağırlığındadır. 176,2 × 103,8 × 39,3 mm ölçüleri sayesinde kamera üzerine monte edildiğinde profesyonel çekim sistemlerine kolayca dahil edilebilir.</div>
+<div>Monitörde farklı kurulum seçenekleri için birden fazla 1/4"-20 montaj noktası bulunur. Bu sayede kamera kafesi, rig, tripod veya farklı kamera aksesuarlarıyla kullanılabilir.</div>
+<div>&nbsp;</div>
+<div><strong>NP-F ve Harici Güç Seçenekleri</strong></div>
+<div>Portkeys LS7P, Sony NP-F serisi bataryalarla çalışabilir. Ayrıca 7-24V DC güç girişi üzerinden harici güç kaynaklarından beslenebilir.</div>
+<div>Monitörün düşük güç tüketimi yaklaşık 13 W seviyesindedir. Portkeys'in verdiği bilgilere göre NP-F970 batarya ile uygun koşullarda 3,5 saate kadar kullanım mümkün olabilir.</div>
+<div>LS7P'nin arka bölümünde bulunan NP-F tipi güç çıkışı / dummy battery yapısı, uyumlu kablosuz video alıcılarının monitör üzerinden beslenmesine olanak tanır. Güç geçişi 8V/10W seviyesine kadar desteklenir.</div>
+<div>&nbsp;</div>
+<div><strong>Birden Fazla Monitör ve Kamera Kontrolü</strong></div>
+<div>Portkeys LS7P'nin öne çıkan özelliklerinden biri de çoklu kamera kontrol sistemidir. Uyumlu Portkeys monitörleriyle birlikte kullanıldığında tek bir ana monitör üzerinden birden fazla kamera sisteminin kontrol edilmesi mümkün olabilir.</div>
+<div>Portkeys, bu sistemin 50 metreye kadar kablosuz iletişim menzili sağlayabildiğini belirtmektedir. Çok kameralı prodüksiyonlarda bu yapı, farklı kameraların ayarlarına merkezi bir noktadan erişilmesini kolaylaştırabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Profesyonel Çekimler İçin Çok Yönlü Monitör</strong></div>
+<div>Portkeys LS7P - 7" SDI Kablosuz Kamera Monitörü;</div>
+<div>Sinema ve film prodüksiyonları</div>
+<div>Reklam çekimleri</div>
+<div>Belgesel çekimleri</div>
+<div>Çok kameralı prodüksiyonlar</div>
+<div>Profesyonel video çekimleri</div>
+<div>Stüdyo çekimleri</div>
+<div>Canlı yayın sistemleri</div>
+<div>Kamera rig sistemleri</div>
+<div>Dış mekân çekimleri</div>
+<div>Odak ve pozlama kontrolü</div>
+<div>gibi farklı profesyonel kullanım alanlarında değerlendirilebilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/0-kopya-1.webp]]></image1>
+  <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/1-1-1.webp]]></image2>
+  <image3><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/2-1.webp]]></image3>
+  <image4><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/3-1.webp]]></image4>
+  <image5><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/4-1.webp]]></image5>
+  <image6><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/5-1.webp]]></image6>
+  <image7><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/6-1.webp]]></image7>
+  <image8><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/148/71odoygow6l-1.webp]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3811]]></id>
+  <name><![CDATA[Portkeys BM7 II DS 7" Yüksek Parlaklıklı Kablosuz Kontrollü Monitör]]></name>
+  <brand><![CDATA[Portkeys]]></brand>
+  <sku><![CDATA[FE-PKY-17298]]></sku>
+  <barcode><![CDATA[FE-PKY-17298-F1]]></barcode>
+  <price><![CDATA[81281]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Portkeys BM7 II DS 7" Yüksek Parlaklıklı Kablosuz Kontrollü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Portkeys BM7 II DS, 7 inç yüksek parlaklıklı dokunmatik ekranı, 3D LUT desteği ve Wi-Fi/kablolu kamera kontrol seçenekleriyle kamera ayarlarını doğrudan monitörden yönetmenizi sağlayan profesyonel bir monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Portkeys BM7 II DS 7" High-Bright Monitor with Wireless Camera Control</div>
+<div>Ana Özellikler</div>
+<div>7" 1920 x 1080 Dokunmatik Ekranlı Monitör</div>
+<div>1080p Video / 3D LUT'a kadar destekler</div>
+<div>2200 cd/m² Parlaklık / 1000:1 Kontrast</div>
+<div>Wi-Fi ve Kablolu Kamera Kontrol Seçenekleri</div>
+<div>Çift L-Serisi Akü Plakaları</div>
+<div>1 HDMI ve 2 SDI Girişi, HDMI/SDI Çıkışı</div>
+<div>170° Görüş Açısı</div>
+<div>Odak Zirvesi, Yanlış Renk, Görüntü Çevirme</div>
+<div>Dalga Formu, Histogram, Zebra</div>
+<div>Dayanıklı Alüminyum Çerçeve</div>
+<div>Portkeys BM7 II DS, ünlü BM5 III WR monitörümüzün birçok özelliğini genişleten, 7 inçlik güçlü bir kamera üstü monitördür. Canlı, kristal netliğinde ve gün ışığında görülebilen dokunmatik ekrandan, kullanıcı tarafından atanabilen dört işlev düğmesinden, eksiksiz bir profesyonel izleme araçları paketinden, kameranızı kablolu veya kablosuz olarak daha büyük bir ekranla kontrol etme özelliğinden hâlâ yararlanacaksınız. gayrimenkul, daha fazla giriş/çıkış bağlantı noktası ve yeni video izleme özellikleri.</div>
+<div>BM7 II DS'nin gövdesi tamamen sağlam alüminyumdan yapılmıştır ve ekranın önünde sertleştirilmiş cam bulunmaktadır. Monitörün üstünde ve altında, yerleştirme delikli 1/4″-20 montaj noktaları bulacaksınız; bu, onu kamera donanımınızın herhangi bir konumuna/yerine monte etmek için çok yönlülük sağlar. Yalnızca 460 g/16,2 oz ağırlığıyla BM7 II DS, çoğu rakibin 7 inçlik monitörlerinden daha hafiftir ve hatta bazı 5 inçlik monitörlerden bile daha hafiftir!</div>
+<div>2.200 nitlik yüksek parlaklık, açık havada parlak güneş ışığı altında çekim yapmayı çocuk oyuncağı haline getiriyor. Portkeys BM7 II DS, FullHD 1920 x 1080 çözünürlüğe ve 1000:1 kontrast oranına sahiptir. Ayrıca 10 bit (8+2 FRC) panel, zengin renk ayrıntılarıyla ve renk bantlaması olmadan renk üretimini doğru hale getirir. Her BM7 II DS ekranı fabrikada renk kalibrasyonuna tabi tutulur ve en doğru renkleri sağlamak için sıkı donanım kontrollerinden geçer. Aslında Rec.709'un %100 kapsamından ve DCI-P3 renk alanlarının %85 kapsamından yararlanacaksınız.</div>
+<div>7 inçlik boyutuna ve 2.200 nit parlak ekranına rağmen BM7 II DS yalnızca 15W güç çekiyor. Monitörü tam güçte çalıştırmak için yalnızca bir pil gerektiğinden, çalışırken değiştirme özellikleri için monitörün arkasında yerleşik çift Sony NP-F tarzı pil plakası bulacaksınız.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/1-1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/3-1.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/6-1.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/7.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/portkeys-bm7-ii-ds-7-high-bright-monitor-with-wireless-camera-control-4.jpeg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/portkeys-bm7-ii-ds-7-high-bright-monitor-with-wireless-camera-control-1.jpeg]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/portkeys-bm7-ii-ds-7-high-bright-monitor-with-wireless-camera-control-3.jpeg]]></image7>
+  <image8><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/422/portkeys-bm7-ii-ds-7-high-bright-monitor-with-wireless-camera-control-2.jpeg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3812]]></id>
+  <name><![CDATA[Neewer F100 7" 4K HDMI Kamera Üstü Monitör]]></name>
+  <brand><![CDATA[Neewer]]></brand>
+  <sku><![CDATA[FE-NWR-17299]]></sku>
+  <barcode><![CDATA[FE-NWR-17299-F1]]></barcode>
+  <price><![CDATA[11356]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Neewer F100 7" 4K HDMI Kamera Üstü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Neewer F100, 7 inç IPS ekranı, 4K HDMI giriş desteği ve ince hafif gövdesiyle vlog, YouTube ve günlük video çekimleri için uygun fiyatlı bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Neewer F100 7 Inch Camera Field Monitor</strong></div>
+<div>7 inç HD IPS Panel | 4K HDMI Sinyal Girişi | Geniş Görüş Açısı ve Profesyonel Odak Yardımı</div>
+<div>&nbsp;</div>
+<div><strong>Neden Neewer F100 Tercih Edilmeli?</strong></div>
+<div>Geniş ve Net 7 İnç IPS Ekran: 1280x800 HD çözünürlüğe ve 178 derece geniş görüş açısına sahip olan Neewer F100, kameranızın küçük ekranına bağımlı kalmadan detayları, kadrajı ve netliği mükemmel şekilde kontrol etmenizi sağlar.</div>
+<div>Gelişmiş Yardımcı Çekim İşlevleri: Kusursuz sahneler yakalamanız için tasarlanan Neewer F100; Peaking Focus Assist (Odak Yardımcısı), Check Field, False Color, Zebra Pozlama ve Aspect Ratio ayarları gibi kritik yazılımsal analiz araçlarını sunar.</div>
+<div>Ultra İnce ve Hafif Ergonomik Gövde: Sadece 17 mm kalınlığındaki ince yapısı vehafif gövde tasarımıyla Neewer F100, kamera üzerindeki dengeyi bozmaz; gimbal, tripod ve kamera rig sistemleri üzerinde ağırlık yaratmadan rahatça kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Esnek Güç Seçenekleri ve Dış Mekan Kullanım Kolaylığı</strong></div>
+<div>Saha çekimlerinde kesintisiz performans sunan Neewer F100, arkasında yer alan dahili NP-F batarya plakası (Sony NP-F550/F750/F970 uyumlu) veya harici DC 12V güç adaptörü ile çalıştırılabilir. Paket içeriğinde gelen katlanabilir güneşlik kapağı (sunhood), doğrudan güneş ışığı alan dış mekan çekimlerinde parlamaları önleyerek ekrandaki görüntüyü her koşulda net bir şekilde görmenize olanak tanır.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler Tablosu</strong></div>
+<div>Özellik: Teknik Karşılığı ve Değerler</div>
+<div>Ekran Boyutu ve Tipi: 7 İnç IPS LCD Panel</div>
+<div>Çözünürlük ve Kontrast: 1280 x 800 HD / 1200:1 Kontrast Oranı</div>
+<div>Parlaklık Seviyesi: 450 cd/m² (Nits)</div>
+<div>Görüş Açısı: 178° Yatay ve Dikey Geniş Görüş Açısı</div>
+<div>Sinyal Girişi: 4K HDMI Giriş, AV Giriş</div>
+<div>Güç Seçenekleri: Sony NP-F Serisi Batarya Plakası / DC 12V Giriş</div>
+<div>Kulaklık Çıkışı: 3.5 mm Stereo Ses Dinleme Portu</div>
+<div>• Monitörün güç tüketimini optimize etmek için saha kullanımında NP-F750 veya NP-F970 serisi bataryaların tercih edilmesi önerilir.</div>
+<div>• Kutudan çıkan 360 derece dönebilen mini bilye başlık (ball head) ile monitörü kameranızın hot shoe yuvasına hızlıca monte edebilirsiniz.</div>
+<div>1 adet Neewer F100 7 Inç HD IPS Kamera Saha Monitoru</div>
+<div>1 adet Katlanabilir Güneslik Sunhood</div>
+<div>1 adet Micro HDMI - HDMI Kablosu</div>
+<div>1 adet Mini Ball Head Sıcak Ayakkabı Baglanti Aparati</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131786-31-B.webp]]></image1>
+  <image2><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131787-31-B.webp]]></image2>
+  <image3><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131788-31-B.webp]]></image3>
+  <image4><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131789-31-B.webp]]></image4>
+  <image5><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131790-31-B.webp]]></image5>
+  <image6><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131791-31-B.webp]]></image6>
+  <image7><![CDATA[https://fotografium.com/neewer-f100-7-hd-ips-4k-hdmi-kamera-saha-monitoru-kamera-ustu-referans-monitorler-neewer-131792-31-B.webp]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[3813]]></id>
+  <name><![CDATA[Shimbol Memory 7 Pro 7" 4K HDMI/3G-SDI Kayıtçı Monitör]]></name>
+  <brand><![CDATA[Shimbol]]></brand>
+  <sku><![CDATA[FE-SHB-17300]]></sku>
+  <barcode><![CDATA[FE-SHB-17300-F1]]></barcode>
+  <price><![CDATA[31799]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Shimbol Memory 7 Pro 7" 4K HDMI/3G-SDI Kayıtçı Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Shimbol Memory 7 Pro, 7 inç yüksek parlaklıklı dokunmatik ekranı, 4K HDMI ve 3G-SDI bağlantıları, 3D LUT desteği ve SD karta kayıt özelliğiyle uygun bütçeli bir kayıtçı monitördür.</div>
+<div>&nbsp;</div>
+<div>Kayıtçı monitörler, kameranın HDMI veya SDI çıkışından gelen görüntüyü hem büyük ve parlak bir ekranda gösterir hem de kameranın kendi kodeklerinden çok daha yüksek kalitede (ProRes, DNx gibi kurgu dostu formatlarda) doğrudan kayıt yapar; böylece kurgu sürecini hızlandırır ve görüntü kalitesini artırır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Shimbol Memory 7 Pro 7" 4K HDMI/3G-SDI 3D LUT Output Dokunmatik Kayıtçı Monitör</div>
+<div>Shimbol’un Memory 7 Pro 7" Dokunmatik 4K HDMI/3G-SDI Kayıt Monitörü ile profesyonel izleme araçları ekleyin ve kameranızın çıkışını kaydedin. Bu ultra parlak, 7" kamera üstü dokunmatik ekran 1920 x 1080 çözünürlük, 2200 cd/m² parlaklık sunar ve HDMI üzerinden UHD 4K30’a kadar ya da 3G-SDI üzerinden 1080p’ye kadar video giriş/çıkış yapabilme özelliğine sahiptir. Monitör, stüdyoda veya sahada her koşula dayanacak bir tam alüminyum şasi ile tasarlanmıştır. Ayrıca, video girişinizi MP4 formatında SD kart yuvasına kaydedebilirsiniz.</div>
+<div>Diğer özellikler arasında, SD kart üzerinden özel LUT yükleme ile 3D LUT desteği, 3.5 mm kulaklık jakı, çift L-serisi pil yuvası, 1800:1 kontrast oranı, HDR/HLG mod izleme, DCI-P3 ve Delta E1 renk gamı desteği, SDI’dan HDMI’ya çapraz dönüşüm ve RGB parade, yanlış renk, anamorfik oran, dalga formları, maskeleme ve daha birçok izleme aracı içeren kullanıcı dostu bir arayüz bulunur.</div>
+<div>Yüksek Parlaklığa Sahip 7" Dokunmatik Monitör</div>
+<div>Bu 7" LCD kamera üstü monitör, 2200 cd/m² parlaklık ve 1800:1 kontrast oranı ile gün ışığında görünürlük sağlar.</div>
+<div>4K Videoya Kadar Destek</div>
+<div>HDMI giriş/çıkış ile DCI 4K25 veya UHD 4K30 ve 3G-SDI giriş/çıkış ile 1080p'ye kadar destekler.</div>
+<div>Kayıt Özelliği</div>
+<div>MP4 formatında isteğe bağlı SD kart yuvası ile girişinizi kaydedin.</div>
+<div>Çift L-Serisi Pil Yuvası</div>
+<div>Dahili çift L-Serisi pil yuvası ile güç sağlayabilir veya ayrı bir güç adaptörü kullanarak kameranızı DC çıkışı üzerinden besleyebilirsiniz.</div>
+<div>3D LUT Desteği</div>
+<div>Monitör, 3D LUT desteğine sahiptir ve özel 3D LUT'ları USB ve SD kart yuvası üzerinden yükleyerek izleme ve çıkış için uygulayabilirsiniz.</div>
+<div>Çapraz Dönüşüm Özelliği</div>
+<div>Monitör, SDI’dan HDMI’ya sinyal çapraz dönüşümünü destekler.</div>
+<div>Alüminyum Şasi</div>
+<div>Şasi, sahada dayanıklılık sağlamak için alüminyumdan yapılmıştır.</div>
+<div>Görüntü Araçları</div>
+<div>3D LUT desteği (özel LUT'larla USB üzerinden)</div>
+<div>Peaking (netlik vurgulama)</div>
+<div>Yanlış renk</div>
+<div>Luma</div>
+<div>Dalga formu</div>
+<div>Anamorfik sıkıştırma</div>
+<div>Merkez işareti</div>
+<div>Güvenli alan</div>
+<div>Renk sıcaklığı</div>
+<div>Parlaklık</div>
+<div>Keskinlik</div>
+<div>Kırpma</div>
+<div>Alan kontrolü</div>
+<div>Zebra</div>
+<div>Yakınlaştırma</div>
+<div>Vektörskop</div>
+<div>Luma histogramı</div>
+<div>Özel RGB</div>
+<div>Ses seviyeleri</div>
+<div>HDR/HLG desteği</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93255-24-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93256-24-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93257-24-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93258-24-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93259-24-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93260-24-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93261-24-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/shimbol-memory-7-pro-7-4k-hdmi-3g-sdi-3d-lut-output-dokunmatik-kayitci-monitor-kamera-ustu-kayitci-monitorler-shimbol-93262-24-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3814]]></id>
+  <name><![CDATA[Aputure VS-2 FineHD 7" Kamera Üstü Monitör]]></name>
+  <brand><![CDATA[Aputure]]></brand>
+  <sku><![CDATA[FE-APT-17301]]></sku>
+  <barcode><![CDATA[FE-APT-17301-F1]]></barcode>
+  <price><![CDATA[18966]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Aputure VS-2 FineHD 7" Kamera Üstü Monitör Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Aputure VS-2 FineHD, 7 inç Full HD ekranı ve kullanımı kolay arayüzüyle aynasız ve DSLR fotoğraf makineleriyle video çekenler için tasarlanmış bir kamera üstü monitördür.</div>
+<div>&nbsp;</div>
+<div>Kamera üstü monitörler, odak, pozlama ve kadrajı kameranın küçük ekranına göre çok daha rahat ve doğru kontrol etmenizi sağlar; zebra, false color, focus peaking ve histogram gibi profesyonel ölçüm araçlarıyla her çekimde doğru sonuca ulaşırsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Aputure VS-2 FineHD 7" MonitorVS-2 FineHD, endüstri eleştirmenleri tarafından piyasadaki en iyi 7″ saha monitörlerinden biri olarak kabul edilmiştir. 7 inçlik ekran alanında 2,3 milyon pikseli barındırır ve 1280 x 800’ün iki katı piksel sağlar. VS-2 FineHD’nin piksel yoğunluğu, tek tek pikselleri çıplak gözün tek tek pikselleri tanımlayamayacağı noktaya kadar harmanlayan etkileyici bir 323 PPI (İnç Başına Piksel) paketler. 1920 x 1200 çözünürlük ile VS- 2 FineHD, çekim koşullarınız ne olursa olsun daha keskin görüntüler, daha iyi metin netliği ve renk reprodüksiyonları görüntüler. Focus Assist (Peaking / Highlight) VS-2 FineHD, kırmızı, sarı, mavi ve beyaz renklere sahip yerleşik tepe ve vurgu odak yardım işlevlerine sahiptir. Bu modlar, görüntüdeki odak noktalarının hızlı ve kolay bir şekilde odaklanmasını ve izlenmesini sağlar. Hareket halindeyken pozlama kontrolü (False Color, Zebra işaretleme ve Histogram) VS-2 FineHD, Sahte renk, Zebra işaretleme dahil gerekli tüm pozlama kontrol özellikleriyle donatılmıştır, böylece çekim koşullarınız ne olursa olsun poz seviyelerini her zaman izleyebilecek, kontrol edebilecek ve koruyabileceksiniz. Son derece parlak güneşli dış ortam koşullarında bile görüntünüzde gerçek pozlama verilerini yakalamak hızlı, doğru ve güvenilirdir. Mükemmel Pozlamayı Bulun VS-2 FineHD, False-color ve Histogram ile pozlamayı bulmanıza yardımcı olur, böylece çekim koşullarınız ne olursa olsun her zaman pozlama seviyelerini bulabilirsiniz. Dahili Ses Kontrolü Görüntüyü görüntülerken gerçek zamanlı olarak yerleşik ses kontrol seviye ölçerler monitörde görüntülenir. Ses göstergeleri, kırpma noktalarını ve düşük kayıt seviyelerini tanımlamaya yardımcı olmak için yeşil, sarı ve kırmızı renklerle işaretlenmiştir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/273/aputure-vs-2-finehd-7-monitor-1.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/273/aputure-vs-2-finehd-7-monitor-2.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/273/aputure-vs-2-finehd-7-monitor-3.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/273/aputure-vs-2-finehd-7-monitor-4.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[3815]]></id>
+  <name><![CDATA[YoloLiv YoloBox Pro Canlı Yayın Sistemi]]></name>
+  <brand><![CDATA[YoloLiv]]></brand>
+  <sku><![CDATA[FE-YLV-17302]]></sku>
+  <barcode><![CDATA[FE-YLV-17302-F1]]></barcode>
+  <price><![CDATA[65719]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>YoloLiv YoloBox Pro Canlı Yayın Sistemi Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>YoloLiv YoloBox Pro, birden fazla HDMI kamera girişi, dahili dokunmatik ekranı ve YouTube, Facebook ve RTMP platformlarına doğrudan yayın desteğiyle bilgisayarsız canlı yayın yapmanızı sağlayan hepsi bir arada bir cihazdır.</div>
+<div>&nbsp;</div>
+<div>Hepsi bir arada canlı yayın cihazları, ayrı bir bilgisayara ihtiyaç duymadan birden fazla kamerayı bağlayıp sahneler arasında geçiş yapmanızı, grafik ve logo eklemenizi ve YouTube, Facebook gibi platformlara doğrudan yayın yapmanızı sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>YoloLiv YoloBox Pro Canlı Yayın Cihazı</div>
+<div>•3 x HDMI, 1 x USB Girişi, 1 x SD kart, 1 x PDF; 1 x HDMI çıkışı; 1 x SIM kart; Mikrofon girişi ve Hat girişi; Tam Özellikli USBC</div>
+<div>•8 kaynağa kadar canlı geçiş</div>
+<div>•YouTube/Facebook/RTMP(ler) ile doğrudan entegrasyon</div>
+<div>•Dahili eşzamanlı akış</div>
+<div>•Ethernet, Wi-Fi, LTE 4G üzerinden akış</div>
+<div>•Fotoğrafları/videoları SD karttan içe aktarın</div>
+<div>•Akışa logolar/filigranlar/dönen altyazılar ekleyin</div>
+<div>•Dahili alt bantlar ve özelleştirilebilir skor tablosu ekleyin ve düzenleyin</div>
+<div>•PDF'yi yerel olarak ek kaynak olarak yükleyin</div>
+<div>•Dahili olarak SD karta kaydeder</div>
+<div>•4,5 saate kadar pil ömrü</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/027/whatsapp-image-2021-11-15-at-13-14-36.jpeg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/027/whatsapp-image-2021-07-07-at-14-42-25.jpeg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/027/whatsapp-image-2021-07-07-at-14-42-26.jpeg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/027/whatsapp-image-2021-11-15-at-13-15-05.jpeg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[3816]]></id>
+  <name><![CDATA[YoloLiv YoloBox Ultra Canlı Yayın Cihazı]]></name>
+  <brand><![CDATA[YoloLiv]]></brand>
+  <sku><![CDATA[FE-YLV-17303]]></sku>
+  <barcode><![CDATA[FE-YLV-17303-F1]]></barcode>
+  <price><![CDATA[97414]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>YoloLiv YoloBox Ultra Canlı Yayın Cihazı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>YoloLiv YoloBox Ultra, dokunmatik ekran kontrolü ve gelişmiş canlı yayın özellikleriyle konferans, konser, spor ve kurumsal etkinlik yayınları için hepsi bir arada profesyonel bir canlı yayın cihazıdır.</div>
+<div>&nbsp;</div>
+<div>Hepsi bir arada canlı yayın cihazları, ayrı bir bilgisayara ihtiyaç duymadan birden fazla kamerayı bağlayıp sahneler arasında geçiş yapmanızı, grafik ve logo eklemenizi ve YouTube, Facebook gibi platformlara doğrudan yayın yapmanızı sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Yolobox Ultra Profesyonel Canlı Yayın Cihazı</strong></div>
+<div>Yolobox Ultra, canlı yayın yapmak için ihtiyacınız olan her şeyi bir arada sunan devrim niteliğinde bir cihazdır. Yolobox Ultra, bir kodlayıcı, bir switcher, bir kaydedici, bir monitör ve bir yayın platformu özelliklerini birleştirir. Facebook, YouTube, Instagram, TikTok ve diğer RTMP (S) sitelerine aynı anda yayın yapmanıza olanak tanır. Ayrıca, 4 HDMI girişi, ISO kaydı, 20.000 mAh pil, 650 nit parlaklık ve ağ bağlantısı gibi yeni ve gelişmiş özelliklere sahiptir.</div>
+<div>Dokunmatik ekran kontrolü sayesinde kullanımı çok kolay ve rahattır. Ayrıca, SD karttan video kaynakları ve PDF dosyaları ekleyebilir, USB web kamerası olarak kullanabilir veya sadece monitör ve kaydedici olarak kullanabilirsiniz.</div>
+<div>Yolobox Ultra, her türlü canlı yayın senaryosu için uygun bir çözümdür. İster spor etkinlikleri, ister konferanslar, isterse eğitimler olsun, Yolobox Ultra ile sınırları aşan canlı yayınlar yapabilirsiniz. Yolobox Ultra ile canlı yayın yapmak hem eğlenceli hem de verimli bir deneyimdir. Yolobox Ultra’yı deneyin ve farkı görün!</div>
+<div>&nbsp;</div>
+<div><strong>Yolobox Ultra Profesyonel Canlı Yayın Cihazı Teknik Özellikleri</strong></div>
+<div>YoloBox Ultra</div>
+<div>Hepsi Bir arada Canlı Yayın Chazı</div>
+<div>Display</div>
+<div>650 nits</div>
+<div>Brightness</div>
+<div>HDMI Inputs</div>
+<div>YES</div>
+<div>ISO Recording</div>
+<div>Battery</div>
+<div>QualComm Snapdragon</div>
+<div>CPU</div>
+<div>8GB/256GB</div>
+<div>RAM/R</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/101/yololiv-yolobox-ultra-canli-yayi-resim-28971-1.webp]]></image1>
+  <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/101/yololiv-yolobox-ultra-canli-yayi-resim2-28971-1.webp]]></image2>
+  <image3><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/101/yololiv-yolobox-ultra-canli-yayi-resim3-28971-1.webp]]></image3>
+ </product>
+ <product>
+  <id><![CDATA[3817]]></id>
+  <name><![CDATA[YoloLiv YoloBox Extreme + Profesyonel Kafes (Stand) Seti]]></name>
+  <brand><![CDATA[YoloLiv]]></brand>
+  <sku><![CDATA[FE-YLV-17304]]></sku>
+  <barcode><![CDATA[FE-YLV-17304-F1]]></barcode>
+  <price><![CDATA[152534]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[MONİTÖR]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>YoloLiv YoloBox Extreme + Profesyonel Kafes (Stand) Seti Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Bu set, YoloLiv'in en güçlü hepsi bir arada canlı yayın cihazı YoloBox Extreme ile cihazı koruyan ve aksesuar takmayı kolaylaştıran özel tasarım kafesi (stand) bir arada sunar.</div>
+<div>&nbsp;</div>
+<div>Hepsi bir arada canlı yayın cihazları, ayrı bir bilgisayara ihtiyaç duymadan birden fazla kamerayı bağlayıp sahneler arasında geçiş yapmanızı, grafik ve logo eklemenizi ve YouTube, Facebook gibi platformlara doğrudan yayın yapmanızı sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>YoloBox Extreme &amp; Profesyonel Kafes (Stand) Avantajlı Set</strong></div>
+<div>&nbsp;</div>
+<div><strong>Canlı Yayın Dünyasının En Güçlü İkilisi Şimdi Bir Arada!</strong></div>
+<div>Profesyonel canlı yayın operasyonlarınızı bir üst seviyeye taşımak ve saha koşullarında maksimum güvenlik ile konforu yakalamak için tasarlanan bu özel bundle, YoloBox Extreme’in rakipsiz gücünü profesyonel koruma kafesiyle birleştiriyor.</div>
+<div>YoloBox Extreme: Hepsi bir arada canlı yayın cihazı, reji sistemi ve monitör.</div>
+<div>YoloBox Extreme Özel Tasarım Kafes (Stand): Cihazınızı koruyan ve aksesuar montajını kolaylaştıran ergonomik stand.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Ekranı mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>Monitörü kamera üzerine takarken uygun bir mafsal veya montaj aparatı kullanın, aşırı sıkmayın.</div>
+<div>Uzun süre kullanmayacaksanız bataryayı çıkarın ve cihazı kuru bir ortamda saklayın.</div>
+<div>Kayıtçı modellerde cihazın önerdiği hız sınıfında SSD/CFexpress medya kullanın.</div>
+<div>Yazılımı (firmware) güncel tutarak yeni kamera uyumluluklarından ve özelliklerden faydalanın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/100/yolobox-extreme-cage-3-1.png]]></image1>
+  <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/100/yolobox-extreme-cage-1.webp]]></image2>
+  <image3><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/100/yolobox-extreme-cage-2-1.webp]]></image3>
+  <image4><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/100/yolobox-extreme-cage-3-1-1.webp]]></image4>
+  <image5><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/100/extreme7-interface-1.png]]></image5>
+  <image6><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/100/extreme-cables-1.jpg]]></image6>
  </product>
 </products>
