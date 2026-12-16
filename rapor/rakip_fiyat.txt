@@ -1,4 +1,4 @@
-2026-12-16 11:26 UTC
+2026-12-16 13:16 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9591 -> 9591 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8619, Nova 9593 | Fotografium stokta yok
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12768 -> 12768 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 12045, Nova 12055 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17016 -> 17016 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 13872, Fotografium 17017, Nova 17032
@@ -27,7 +27,7 @@ FE-LXR-16345 Lexar Gold microSD 256GB: 8189 -> 7798 (stok 5) | 2. satıcı (Klas
 FE-LXR-16346 Lexar Silver Plus microSD 512GB: 8397 -> 8477 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 7997, Nova 8299, Ak Elektronik 9435 | Fotografium stokta yok
 FE-LXR-16349 Lexar Silver Plus microSD 1TB: 21417 -> 20395 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 18999, Klas 20397 | Fotografium stokta yok
 FE-LXR-16350 Lexar RW310: 1342 -> 1477 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 1278, Ak Elektronik 1479 | Fotografium stokta yok
-FE-LXR-16351 Lexar RW515: 2781 -> 2906 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 2649, Ak Elektronik 2907, Fotografium 3434
+FE-LXR-16351 Lexar RW515: 3096 -> 3082 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 2907, Klas 2949, Fotografium 3434
 FE-LXR-16352 Lexar 3-in-1 Multi-Card: 3359 -> 2039 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 1799, Ak Elektronik 2040, Klas 3199
 FE-LXR-16353 Lexar RW510: 3489 -> 3352 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 3162, Klas 3323, Fotografium 3831
 FE-LXR-16354 Lexar RW530: 5144 -> 4898 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 4599, Klas 4899, Fotografium 6202

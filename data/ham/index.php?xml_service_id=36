@@ -4390,7 +4390,7 @@
 <price1><![CDATA[38.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[46]]></stockAmount>
+<stockAmount><![CDATA[45]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f50/benro-bk15-mini-tripod-selfi-sti_9750_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f50/benro-bk15-mini-tripod-selfi-sti_9750_2.jpg]]></picture2Path>
@@ -14245,7 +14245,7 @@
 <price1><![CDATA[16.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[27]]></stockAmount>
+<stockAmount><![CDATA[22]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f61/Kiaser-Camera-Strap-neopren-blac_8561_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f61/Kiaser-Camera-Strap-neopren-blac_8561_2.jpg]]></picture2Path>
@@ -14299,7 +14299,7 @@
 <price1><![CDATA[14.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[1]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f67/Kaiser-Slide-Viewer-2012-_8567_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[]]></picture2Path>
@@ -20009,6 +20009,60 @@
 
 
 <item>
+<stockCode><![CDATA[109KAISER4478]]></stockCode>
+<label><![CDATA[Kaiser Column 1 m, with gear rack and 2 mounts for camera arms (4478)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER4478]]></rootProductStockCode>
+<marketPrice><![CDATA[1029.00]]></marketPrice>
+<price1><![CDATA[1029.00]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f67/kaiser-column-1-m-with-gear-rack_MTAyNjc0MjA0_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[]]></picture2Path>
+<picture3Path><![CDATA[]]></picture3Path>
+<picture4Path><![CDATA[]]></picture4Path>
+<picture5Path><![CDATA[]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[]]></barcode>
+</item>
+
+
+<item>
+<stockCode><![CDATA[109KAISER5269 ]]></stockCode>
+<label><![CDATA[Kaiser RB 5240D Copylizer Lighting Unit (5269)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER5269 ]]></rootProductStockCode>
+<marketPrice><![CDATA[960.00]]></marketPrice>
+<price1><![CDATA[960.00]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f68/kaiser-rb-5240d-copylizer-lighti_MTAyNjg0NzE4_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f68/kaiser-rb-5240d-copylizer-lighti_MTAyNjg0NzE4_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f68/kaiser-rb-5240d-copylizer-lighti_MTAyNjg0NzE5_3.jpg]]></picture3Path>
+<picture4Path><![CDATA[]]></picture4Path>
+<picture5Path><![CDATA[]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[]]></barcode>
+</item>
+
+
+<item>
 <stockCode><![CDATA[109KAISER5292]]></stockCode>
 <label><![CDATA[Kaiser Pressure Plate for Copylizer and Illumina (5292)]]></label>
 <status>1</status>
@@ -20032,6 +20086,87 @@
 <picture5Path><![CDATA[]]></picture5Path>
 <details><![CDATA[]]></details>
 <barcode><![CDATA[]]></barcode>
+</item>
+
+
+<item>
+<stockCode><![CDATA[109KAISER5294]]></stockCode>
+<label><![CDATA[Kaiser Metal Plate for Copylizer and Illumina (5294)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER5294]]></rootProductStockCode>
+<marketPrice><![CDATA[533.50]]></marketPrice>
+<price1><![CDATA[533.50]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f70/kaiser-metal-plate-for-copylizer_MTAyNzAxMzU3_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f70/kaiser-metal-plate-for-copylizer_MTAyNzAxMzU4_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[]]></picture3Path>
+<picture4Path><![CDATA[]]></picture4Path>
+<picture5Path><![CDATA[]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[]]></barcode>
+</item>
+
+
+<item>
+<stockCode><![CDATA[109KAISER5301]]></stockCode>
+<label><![CDATA[Kaiser RS 2 CP Copy Stand (5301)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER5301]]></rootProductStockCode>
+<marketPrice><![CDATA[637.00]]></marketPrice>
+<price1><![CDATA[637.00]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f71/kaiser-rs-2-cp-copy-stand-5301-_MTAyNzEzNjUx_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f71/kaiser-rs-2-cp-copy-stand-5301-_MTAyNzEzNjUx_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[]]></picture3Path>
+<picture4Path><![CDATA[]]></picture4Path>
+<picture5Path><![CDATA[]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[4001072053013]]></barcode>
+</item>
+
+
+<item>
+<stockCode><![CDATA[109KAISER5361]]></stockCode>
+<label><![CDATA[Kaiser Repro Kid Copy Stand (5361)]]></label>
+<status>1</status>
+<brand><![CDATA[Kaiser Fototechnik]]></brand>
+<mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
+<category><![CDATA[Stüdyo Işık]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[109KAISER5361]]></rootProductStockCode>
+<marketPrice><![CDATA[224.00]]></marketPrice>
+<price1><![CDATA[224.00]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[EUR]]></currencyAbbr>
+<stockAmount><![CDATA[0]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA1_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA1_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA2_3.jpg]]></picture3Path>
+<picture4Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA2_4.jpg]]></picture4Path>
+<picture5Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA2_5.jpg]]></picture5Path>
+<details><![CDATA[]]></details>
+<barcode><![CDATA[4001072053617]]></barcode>
 </item>
 
 
@@ -21238,7 +21373,7 @@
 <price1><![CDATA[141.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[21]]></stockAmount>
+<stockAmount><![CDATA[20]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f68/tenba-fulton-v2-10l-sirt-cantasi_MTAwNjgyNjQ3_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f68/tenba-fulton-v2-10l-sirt-cantasi_MTAwNjgyNjQ4_2.jpg]]></picture2Path>
@@ -21895,6 +22030,33 @@
 <picture5Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f61/tenba-byob-7-camera-insert-black_MTAyNjE0NjQ3_5.jpg]]></picture5Path>
 <details><![CDATA[<p><strong><u>Tenba BYOB 7 Siyah Kamera &Ccedil;antası (636-626)</u></strong></p><p>Tenba&#39;nın Siyah BYOB 7 Kamera &Ccedil;antası, b&uuml;y&uuml;k sırt &ccedil;antaları, valizler ve el &ccedil;antaları da dahil, kamera &ccedil;antaları dışındaki diğer &ccedil;antalar i&ccedil;inde kameranızı ve diğer ekipmanınızı g&uuml;venle taşımak ve korumak i&ccedil;in tasarlanmıştır.<br />Yumuşak dış y&uuml;zeyi, bir&ccedil;ok faklı &ccedil;antanın şekline uyum sağlar.&nbsp;<br />BYOB 7, 2-3 lens ve aynasız bir kamerayı alabilir.&nbsp; Dolgulu i&ccedil; b&ouml;lmeler, birden fazla konfig&uuml;rasyona uyacak şekilde ayarlanabilir. Yumuşak triko i&ccedil; kısım, ekipmanınızı &ccedil;izmez.<br />İ&ccedil; b&ouml;lme, ekipmanınıza kolay&nbsp;erişim sağlamak i&ccedil;in, geriye katlanıp saklanabilen fermuarlı bir &uuml;st kapağa, taşıma ve hızlı &ccedil;ıkarma i&ccedil;in bir tutamağa sahiptir.<br />Esnek file cepler, kamera ve lens aksesuarlarınızı, diğer eşyalarınızı taşımak i&ccedil;in alan sağlar.<br />Fermuarlı i&ccedil; cepler, daha k&uuml;&ccedil;&uuml;k ve değerli eşyalarınızı g&uuml;vende tutar. Ayrıca anahtarlar, karabina ve bağlı bir medya c&uuml;zdanı takmak i&ccedil;in bir D halkası bulunur.</p><p>* Yumuşak dış y&uuml;zey<br />* 2-3 lens ve 1 aynasız body<br />* Ayarlanabilir yumuşak triko i&ccedil; b&ouml;lmeler<br />* Taşıma sapı ve omuz askısı<br />* Polyester dış y&uuml;zey<br />* İ&ccedil; &ouml;l&ccedil;&uuml;ler&nbsp; 18 x 13 x 8 cm<br />* Dış &ouml;l&ccedil;&uuml;ler&nbsp; 19 x 14 x 9 cm<br />* Ağırlık&nbsp; 113 gr</p>]]></details>
 <barcode><![CDATA[816779022675]]></barcode>
+</item>
+
+
+<item>
+<stockCode><![CDATA[144TEN638-770]]></stockCode>
+<label><![CDATA[Tenba DNA v2 Mavi Omuz Çantası 14 (638-770)]]></label>
+<status>1</status>
+<brand><![CDATA[Tenba]]></brand>
+<mainCategory><![CDATA[Çantalar]]></mainCategory>	
+<category><![CDATA[]]></category>
+<subCategory></subCategory>
+<isOptionedProduct>0</isOptionedProduct>
+<isOptionOfAProduct>0</isOptionOfAProduct>
+<rootProductStockCode><![CDATA[144TEN638-770]]></rootProductStockCode>
+<marketPrice><![CDATA[245.00]]></marketPrice>
+<price1><![CDATA[245.00]]></price1>
+<tax><![CDATA[0.20]]></tax>	
+<currencyAbbr><![CDATA[USD]]></currencyAbbr>
+<stockAmount><![CDATA[18]]></stockAmount>
+<stockType><![CDATA[Adet]]></stockType>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f62/tenba-dna-v2-shoulder-bag-14-blu_MTAyNjI0OTMw_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f62/tenba-dna-v2-shoulder-bag-14-blu_MTAyNjI0NzUw_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f62/tenba-dna-v2-shoulder-bag-14-blu_MTAyNjI0NzUw_3.jpg]]></picture3Path>
+<picture4Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f62/tenba-dna-v2-shoulder-bag-14-blu_MTAyNjI0NzUw_4.jpg]]></picture4Path>
+<picture5Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f62/tenba-dna-v2-shoulder-bag-14-blu_MTAyNjI0NzUw_5.jpg]]></picture5Path>
+<details><![CDATA[<p><strong><u>Tenba DNA v2 Mavi Omuz &Ccedil;antası 14 (638-770)</u></strong></p><p>&Uuml;&ccedil; aşamalı, &ccedil;ift fermuarlı &uuml;st erişime sahip, vintage esintili kamera &ccedil;antası.<br />T&uuml;m ekipmanınıza anında ve engelsiz erişim sağlar. YKK su ge&ccedil;irmez fermuarlarla donatılmıştır. &Uuml;st kapak geriye doğru katlanabilir ve i&ccedil; yan duvara takılarak i&ccedil;eriye erişime engel olması &ouml;nlenebilir.&nbsp;<br />DNA zamansız stili profesyonel bir kamera &ccedil;antasının &ouml;zellikleri ve dayanıklılığı ile birleştirir.<br />Bir aynasız kamera, 3-5 objektif (70-200mm f:2.8&#39;e kadar) ve 14&quot; (35cm) e kadar bir diz&uuml;st&uuml; bilgisayar taşıyabilir.<br />G&uuml;n boyu rahat taşıma konforu i&ccedil;in, v&uuml;cut hatlarına uyum sağlayan omuz pedi, hafızalı k&ouml;p&uuml;k kullanılarak &uuml;retilmiştir. Silikon kaplı, kaymaz entegrte tutma yeri vardır.<br />&Ouml;zel neopren kılıflı, gizli Bluetooth Takip Cihazı cebi, takip cihazınızı g&uuml;venli bir şekilde saklayarak &ccedil;antanızı her zaman bulmanızı sağlar.<br />&Ccedil;ıkarılabilir, &ccedil;ift taraflı (g&uuml;m&uuml;ş - siyah) yağmurluğun, sıcak g&uuml;nlerde g&uuml;neşi yansıtmak i&ccedil;in g&uuml;m&uuml;ş, ortama uyum sağlamak i&ccedil;in ise siyah tarafı kullanılır.</p><p>* Vintage esintili kamera &ccedil;antası<br />* 1 Aynasız body ve 3-5 (70-200mm f:2.8&#39;e kadar)<br />* 14&quot; (35cm) Diz&uuml;st&uuml; bilgisayar<br />* YKK su ge&ccedil;irmez fermuarlar<br />* Katlanabilir &uuml;st kapak<br />* İ&ccedil; &ouml;l&ccedil;&uuml;ler&nbsp; 33G x 23.5Y x 12.7D cm<br />* Dış &ouml;l&ccedil;&uuml;ler&nbsp; 38G x 24.8Y x 17.8D cm<br />* Ağırlık 1.1 kg</p>]]></details>
+<barcode><![CDATA[810216677817]]></barcode>
 </item>
 
 
