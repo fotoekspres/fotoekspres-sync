@@ -1,1 +1,1 @@
-aksiyon.xml
+insta360_aksesuar.xml
