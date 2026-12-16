@@ -94,8 +94,14 @@ PROFILLER.append(("Monitor", os.path.join(KOK, "data", "coklu_kaynak_monitor.csv
     "ak": [("https://www.akelektronik.com/kategori/monitorler-2?stoktakiler=1", "ideasoft")],
     "fotografium": [("https://fotografium.com/kamera-ustu-ekipmanlar?stock=1", "tsoft")],
 }))
-EN_UCUZ = {"Monitor"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
-MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+# Aksiyon kameralar: EN UCUZ stoklu firma +%6, tek firma +%6 (kullanıcı kararı, Aralık 2026)
+PROFILLER.append(("Aksiyon", os.path.join(KOK, "data", "coklu_kaynak_aksiyon.csv"), {
+    "nova": [("https://www.novafotograf.com/kategori/aksiyon-kamera?stoktakiler=1", "ideasoft")],
+    "ak": [("https://www.akelektronik.com/kategori/aksiyon-kameralari?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/aksiyon-kameralari?stock=1", "tsoft")],
+}))
+EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
