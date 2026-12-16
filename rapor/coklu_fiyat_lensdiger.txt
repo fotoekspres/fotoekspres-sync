@@ -1,4 +1,4 @@
-2026-12-16 15:02 UTC
+2026-12-16 17:33 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69998, Nova 70024
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69998, Nova 70024
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69998, Nova 70024
@@ -16,9 +16,9 @@ FE-SRU-17115 Sirui 24mm F2.8 1.33x APS-C Anamorfik Lens (E Mount): 41491 -> 4149
 FE-SRU-17116 Sirui 24mm F2.8 1.33x APS-C Anamorfik Lens (MFT Mount): 41491 -> 41491 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39127, Nova 39142
 FE-SRU-17117 Sirui 24mm F2.8 1.33x APS-C Anamorfik Lens (X Mount): 41491 -> 41491 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39127, Nova 39142
 FE-SRU-17118 Sirui Sniper 33mm F1.2 APS-C Auto-Focus Lens (E Mount, Beyaz): 22785 -> 22785 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 21487, Nova 21495
-FE-SRU-17119 Sirui Sniper 33mm F1.2 APS-C Auto-Focus Lens (X Mount, Beyaz): 22765 -> 22777 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 18921, Fotografium 21487, Nova 21495
+FE-SRU-17119 Sirui Sniper 33mm F1.2 APS-C Auto-Focus Lens (X Mount, Beyaz): 22777 -> 22777 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 18921, Fotografium 21487, Nova 21495
 FE-SRU-17120 Sirui Nightwalker 35mm T1.2 S35 Cine Lens (E Mount, Siyah): 22785 -> 22785 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 21487, Nova 21495
-FE-SRU-17121 Sirui Aurora 35mm f/1.4 Lens (Sony E): 31024 -> 31038 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27499, Fotografium 29281, Nova 36885
+FE-SRU-17121 Sirui Aurora 35mm f/1.4 Lens (Sony E): 31038 -> 31038 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27499, Fotografium 29281, Nova 36885
 FE-SRU-17122 Sirui Aurora 35mm f/1.4 Lens (FUJIFILM X): 37782 -> 37782 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 35630, Nova 35643
 FE-SRU-17123 Sirui Aurora 35mm f/1.4 Lens (Nikon Z): 37782 -> 37782 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 35630, Nova 35643
 FE-SRU-17124 Sirui 35mm F1.8 1.33x APS-C Anamorfik Lens (MFT Mount): 37902 -> 37902 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 35742, Nova 35756
@@ -42,10 +42,10 @@ FE-SRU-17141 Sirui 75mm F1.8 1.33x APS-C Anamorfik Lens (E Mount): 40730 -> 4073
 FE-SRU-17142 Sirui 75mm F1.8 1.33x APS-C Anamorfik Lens (MFT Mount): 45482 -> 45482 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 42891, Nova 42907
 FE-SRU-17143 Sirui 75mm F1.8 1.33x APS-C Anamorfik Lens (X Mount): 37902 -> 37902 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 35742, Nova 35756
 FE-SRU-17144 Sirui VENUS 75mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 74226 -> 74226 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 69998, Nova 70024
-FE-SRU-17145 Sirui AURORA 85mm F1.4 AF Lens (E Mount Black): 29285 -> 29299 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27605, Fotografium 27640, Nova 33796
-FE-SRU-17146 Sirui AURORA 85mm F1.4 AF Lens (L Mount Black): 35805 -> 35822 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27605, Fotografium 33794, Nova 33807
+FE-SRU-17145 Sirui AURORA 85mm F1.4 AF Lens (E Mount Black): 29299 -> 29299 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27605, Fotografium 27640, Nova 33796
+FE-SRU-17146 Sirui AURORA 85mm F1.4 AF Lens (L Mount Black): 35822 -> 35822 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27605, Fotografium 33794, Nova 33807
 FE-SRU-17147 Sirui AURORA 85mm F1.4 AF Lens (X Mount, Black): 35836 -> 35836 (stok 5) | 2. ucuz (Nova) + %6 | Klas 25099, Nova 33807
-FE-SRU-17148 Sirui AURORA 85mm F1.4 AF Lens (Z Mount Black): 35794 -> 35812 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27605, Fotografium 33784, Nova 33796
+FE-SRU-17148 Sirui AURORA 85mm F1.4 AF Lens (Z Mount Black): 35812 -> 35812 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 27605, Fotografium 33784, Nova 33796
 FE-VGT-17149 Voigtländer Nokton 10.5mm f/0.95 Lens (Micro Four Thirds): 66287 -> 66287 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 62511, Nova 62534
 FE-VGT-17150 Voigtländer Macro APO-Lanthar 110mm f/2.5 Lens (Sony E): 65200 -> 65200 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 61486, Nova 61509
 FE-VGT-17151 Voigtländer Super Wide-Heliar 15mm f/4.5 Lens (Sony E): 52149 -> 52149 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 49178, Nova 49197
@@ -82,33 +82,33 @@ FE-VGT-17181 Voigtländer Ultron 75mm f/1.9 MC Lens (Leica M): 42361 -> 42361 (s
 FE-VGT-17182 Voigtländer APO-Ultron 90mm f/2 Lens (Leica M, Siyah): 58675 -> 58675 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 55332, Nova 55353
 FE-VGT-17183 Voigtländer APO-Skopar 90mm f/2.8 Lens (Leica M, Siyah): 48887 -> 48887 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 46101, Nova 46119
 FE-SMY-17184 Samyang V-AF 100mm T2.3 (Sony E Mount, Full-Frame): 41437 -> 41437 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39076, Nova 39091
-FE-SMY-17185 Samyang AF 12mm F2.0 (Sony E Mount, APS-C): 29611 -> 29625 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 24989, Fotografium 27948
-FE-SMY-17186 Samyang AF 12mm F2.0 (Canon RFs, APS-C): 28633 -> 28647 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 21866, Fotografium 27025, Nova 27035
+FE-SMY-17185 Samyang AF 12mm F2.0 (Sony E Mount, APS-C): 29625 -> 29625 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 24989, Fotografium 27948
+FE-SMY-17186 Samyang AF 12mm F2.0 (Canon RFs, APS-C): 28647 -> 28647 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 21866, Fotografium 27025, Nova 27035
 FE-SMY-17187 Samyang AF 12mm F2.0 (Fujifilm X Mount, APS-C): 28701 -> 28701 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 16499, Nova 27076, Fotografium 30717
-FE-SMY-17188 Samyang AF 135mm F1.8 (Sony E Mount, Full-Frame): 62426 -> 62457 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 56379, Fotografium 58921
-FE-SMY-17189 Samyang AF 14mm F2.8 (Sony E Mount, Full-Frame): 50202 -> 50226 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 44118, Fotografium 47383
+FE-SMY-17188 Samyang AF 135mm F1.8 (Sony E Mount, Full-Frame): 62457 -> 62457 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 56379, Fotografium 58921
+FE-SMY-17189 Samyang AF 14mm F2.8 (Sony E Mount, Full-Frame): 50226 -> 50226 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 44118, Fotografium 47383
 FE-SMY-17190 Samyang AF 14-24mm F2.8 Lens (Sony E): 80480 -> 80480 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 55770, Nova 75924
 FE-SMY-17191 Samyang AF 14-24mm F2.8 L (Leica L-Mount): 81513 -> 81513 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 76870, Nova 76899
 FE-SMY-17192 SAMYANG AF 16mm F2.8 P FE: 21264 -> 21264 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 20052, Nova 20059
 FE-SMY-17193 Samyang AF 18mm F2.8 (Sony E Mount, Full-Frame): 26591 -> 26591 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 19710, Nova 25086, Fotografium 26871
 FE-SMY-17194 Samyang V-AF 20mm T1.9 Cine Lens (Sony E): 41437 -> 41437 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39076, Nova 39091
 FE-SMY-17195 Samyang 20mm T1.9 ED AS UMC Cine Lens (MFT): 40314 -> 40314 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 20461, Nova 38032
-FE-SMY-17196 Samyang AF 24mm f / 1.8 FE Lens (Sony E): 33902 -> 33919 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 30206, Fotografium 31999
-FE-SMY-17197 Samyang Cine V-AF 24mm T1.9 FE Lens (Sony E-Mount): 43954 -> 43976 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 31008, Fotografium 41486, Nova 41502
-FE-SMY-17198 Samyang AF 24-60mm F2.8 FE Zoom Lens (Sony E Mount): 53516 -> 53542 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 41169, Fotografium 50511, Nova 50530
+FE-SMY-17196 Samyang AF 24mm f / 1.8 FE Lens (Sony E): 33919 -> 33919 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 30206, Fotografium 31999
+FE-SMY-17197 Samyang Cine V-AF 24mm T1.9 FE Lens (Sony E-Mount): 43976 -> 43976 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 31008, Fotografium 41486, Nova 41502
+FE-SMY-17198 Samyang AF 24-60mm F2.8 FE Zoom Lens (Sony E Mount): 53542 -> 53542 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 41169, Fotografium 50511, Nova 50530
 FE-SMY-17199 Samyang AF 24-70mm F2.8 (Sony E Mount, Full-Frame): 60849 -> 60849 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 34717, Nova 57405
-FE-SMY-17200 Samyang AF 35mm F1.4 FE II (Sony E Mount, Full-Frame): 50854 -> 50879 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 34116, Fotografium 47999
+FE-SMY-17200 Samyang AF 35mm F1.4 FE II (Sony E Mount, Full-Frame): 50879 -> 50879 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 34116, Fotografium 47999
 FE-SMY-17201 SAMYANG AF 35mm F1.4 P FE: 43448 -> 43448 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 31014, Nova 40988
-FE-SMY-17202 Samyang AF 35mm f/1.8 FE Lens (Sony E): 28470 -> 28484 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 25086, Fotografium 26871
+FE-SMY-17202 Samyang AF 35mm f/1.8 FE Lens (Sony E): 28484 -> 28484 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 25086, Fotografium 26871
 FE-SMY-17203 Samyang Cine V-AF 35mm T1.9 FE Lens (Sony E-Mount): 41437 -> 41437 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39076, Nova 39091
 FE-SMY-17204 Samyang AF 35-150mm F2-2.8 (Sony E Mount, Full-Frame): 90757 -> 90757 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 85587, Nova 85619
 FE-SMY-17205 Samyang AF 35-150mm F2-2.8 (L Mount): 96956 -> 96956 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 91433, Nova 91468
-FE-SMY-17206 Samyang V-AF 45mm T1.9 Cine Lens (Sony E): 27057 -> 27071 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 24999, Fotografium 25538, Nova 39091
+FE-SMY-17206 Samyang V-AF 45mm T1.9 Cine Lens (Sony E): 27071 -> 27071 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 24999, Fotografium 25538, Nova 39091
 FE-SMY-17207 Samyang AF 50mm f/1.4 FE II Lens (Sony E): 47799 -> 47799 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 32381, Nova 45093, Fotografium 47999
 FE-SMY-17208 Samyang AF 60-180mm F2.8 FE Zoom Lens (Sony E Mount): 67918 -> 67918 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 63698, Nova 64073
-FE-SMY-17209 Samyang AF 75mm F1.8 (Sony E Mount, Full-Frame): 28470 -> 28484 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 22542, Fotografium 26871, Nova 26881
-FE-SMY-17210 Samyang AF 75mm F/1.8 X Lens (Fujifilm X): 27709 -> 27723 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 25704, Fotografium 26153, Nova 29703
-FE-SMY-17211 Samyang V-AF 75mm T1.9 Lens ( Sony E Mount ): 41401 -> 41421 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 24999, Fotografium 39076, Nova 39091
+FE-SMY-17209 Samyang AF 75mm F1.8 (Sony E Mount, Full-Frame): 28484 -> 28484 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 22542, Fotografium 26871, Nova 26881
+FE-SMY-17210 Samyang AF 75mm F/1.8 X Lens (Fujifilm X): 27723 -> 27723 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 25704, Fotografium 26153, Nova 29703
+FE-SMY-17211 Samyang V-AF 75mm T1.9 Lens ( Sony E Mount ): 41421 -> 41421 (stok 5) | 2. ucuz (Fotografium) + %6 | Ak Elektronik 24999, Fotografium 39076, Nova 39091
 FE-SMY-17212 Samyang AF 85mm f/1.4 FE II Lens (Sony E): 50898 -> 50898 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 36922, Nova 48017
 FE-SMY-17213 Samyang AF 85mm F1.4 (Canon EF Mount): 50898 -> 50898 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 24307, Nova 48017
 FE-TTA-17214 TTArtisan 100mm F2.8 Macro Lens (Sony E-Mount): 24471 -> 24471 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 22950, Nova 23085
@@ -134,19 +134,19 @@ FE-TTA-17233 TTArtisan 50mm F2 Lens (Sony E-Mount): 6200 -> 6200 (stok 5) | 2. u
 FE-TTA-17234 TTArtisan AF 56mm F1.8 Lens (Sony E-Mount): 10812 -> 10812 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 9234, Ak Elektronik 10200
 FE-TTA-17235 TTArtisan AF 75mm F2 Lens (Sony E, Siyah): 14683 -> 14683 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 13770, Nova 13851
 FE-TKN-17236 Tokina FiRIN 100mm f/2.8 FE Macro Lens (Sony E): 41365 -> 41365 (stok 5) | 2. ucuz (Nova) + %6 | Klas 34250, Nova 39023
-FE-TKN-17237 Tokina ATX-i 100mm f/2.8 FF Macro Plus Lens (Nikon F): 31024 -> 31038 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28883, Fotografium 29281
-FE-TKN-17238 Tokina ATX-i 11-16mm f/2.8 CF Lens (Nikon F /Beyaz): 34881 -> 34898 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28627, Fotografium 32922
-FE-TKN-17239 Tokina ATX-M 11-18mm f/2.8 Lens (Sony E / Beyaz): 41944 -> 41965 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 38340, Fotografium 39589, Nova 43564
-FE-TKN-17240 Tokina AT-X 14-20mm f/2 PRO DX Lens (Nikon F): 55200 -> 55228 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 51120, Fotografium 52101, Nova 58304
+FE-TKN-17237 Tokina ATX-i 100mm f/2.8 FF Macro Plus Lens (Nikon F): 31038 -> 31038 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28883, Fotografium 29281
+FE-TKN-17238 Tokina ATX-i 11-16mm f/2.8 CF Lens (Nikon F /Beyaz): 34898 -> 34898 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 28627, Fotografium 32922
+FE-TKN-17239 Tokina ATX-M 11-18mm f/2.8 Lens (Sony E / Beyaz): 41965 -> 41965 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 38340, Fotografium 39589, Nova 43564
+FE-TKN-17240 Tokina AT-X 14-20mm f/2 PRO DX Lens (Nikon F): 55228 -> 55228 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 51120, Fotografium 52101, Nova 58304
 FE-TKN-17241 Tokina Opera 16-28mm F2.8 FF Lens (Canon EF): 53165 -> 53165 (stok 5) | 2. ucuz (Nova) + %6 | Klas 43452, Nova 50156
 FE-TKN-17242 Tokina Firın 20mm F2 FE AF Lens (Sony E): 65270 -> 65270 (stok 5) | 2. ucuz (Nova) + %6 | Klas 54698, Nova 61575
 FE-TKN-17243 Tokina Firın 20mm f/2 FE MF (Sony E): 49455 -> 49455 (stok 5) | 2. ucuz (Nova) + %6 | Klas 41407, Nova 46655
 FE-TKN-17244 Tokina ATX-M 23mm F/1.4 X Lens (Fujifilm): 38931 -> 38931 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 32820, Nova 36727
 FE-TKN-17245 Tokina ATX-M 33mm F/1.4 E Lens (Sony E): 25558 -> 25558 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 23743, Nova 24111
 FE-TKN-17246 Tokina ATX-M 33mm f/1.4 X Lens (Fujifilm): 34552 -> 34552 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 29127, Nova 32596
-FE-TKN-17247 Tokina Opera 50mm f/1.4 FF Lens (Nikon F): 66229 -> 66262 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 60833, Fotografium 62511, Nova 69954
+FE-TKN-17247 Tokina Opera 50mm f/1.4 FF Lens (Nikon F): 66262 -> 66262 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 60833, Fotografium 62511, Nova 69954
 FE-TKN-17248 Tokina ATX-M 56mm F/1.4 E Lens (Sony E): 28549 -> 28549 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 26615, Nova 26932
-FE-TKN-17249 Tokina ATX-M 56mm F/1.4 E Lens (FujiFilm X): 29937 -> 29952 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 26932, Fotografium 28256
+FE-TKN-17249 Tokina ATX-M 56mm F/1.4 E Lens (FujiFilm X): 29952 -> 29952 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 26932, Fotografium 28256
 FE-TKN-17250 Tokina SZ 8mm f/2.8 Balıkgözü Lens (Sony E): 20379 -> 20379 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 17179, Nova 19225
 FE-TKN-17251 Tokina ATX-M 85mm f/1.8 FE Lens (Sony E): 42398 -> 42398 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 35743, Nova 39998
 FE-TKN-17252 Tokina SZ 900mm f/11 Pro Reflex MF CF Lens (Sony E): 46178 -> 46178 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 39589, Nova 43564
@@ -163,5 +163,5 @@ FE-LAW-17262 Laowa 10mm f/2.8 Zero-D FF Autofocus Lens (Sony E): 59147 -> 59147 
 FE-LAW-17263 Laowa 10mm F/2.8 Zero-D FF - Nikon Z Geniş Açı Lens: 59147 -> 59147 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 55799, Ak Elektronik 55799, Fotografium 55799
 FE-PAN-17264 Panasonic Lumix G X Vario 12-35mm f/2.8 II ASPH. POWER O.I.S. Lens: 55974 -> 55974 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 49486, Ak Elektronik 52805, Klas 55520
 FE-PAN-17265 Panasonic Lumix G X Vario 35-100mm f/2.8 II POWER O.I.S. Lens: 60219 -> 60219 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Klas 55520, Ak Elektronik 56810
-FE-OMS-17266 OM SYSTEM M.Zuiko Digital ED 50-200mm f/2.8 IS PRO Lens: 271600 -> 271733 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 224877, Fotografium 256351
+FE-OMS-17266 OM SYSTEM M.Zuiko Digital ED 50-200mm f/2.8 IS PRO Lens: 271733 -> 271733 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 224877, Fotografium 256351
 FE-THY-17267 Thypoch Voyager AF 24–50mm f/2.8 Sony E Otofokus Zoom Lensi: 42399 -> 42399 (stok 5) | 2. ucuz (Klas) + %6 | Fotografium 38973, Klas 39999
