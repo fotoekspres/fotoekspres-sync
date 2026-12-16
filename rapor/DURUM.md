@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **16.12.2026 01:17** (Türkiye saati)
+Son çalışma: **16.12.2026 09:16** (Türkiye saati)
 
 ## 🔴 Dikkat: 5 grup sorunlu
 
@@ -46,5 +46,5 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 9 ürün, değişen 0 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1313 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1311 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
