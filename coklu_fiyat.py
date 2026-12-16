@@ -87,7 +87,15 @@ PROFILLER.append(("Video", os.path.join(KOK, "data", "coklu_kaynak_video.csv"), 
     "fotografium": [("https://fotografium.com/profesyonel-video-kameralar?stock=1", "tsoft"),
                     ("https://fotografium.com/handycam-video-kameralar?stock=1", "tsoft")],
 }))
-MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+# Kamera üstü monitörler: EN UCUZ stoklu firma +%6, tek firma +%6 (kullanıcı kararı, Aralık 2026)
+PROFILLER.append(("Monitor", os.path.join(KOK, "data", "coklu_kaynak_monitor.csv"), {
+    "klas": [("https://www.klasfoto.com.tr/kategori/monitor-ve-kayit-sistemleri-1?stoktakiler=1", "ideasoft")],
+    "nova": [("https://www.novafotograf.com/kategori/video-monitorleri?stoktakiler=1", "ideasoft")],
+    "ak": [("https://www.akelektronik.com/kategori/monitorler-2?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/kamera-ustu-ekipmanlar?stock=1", "tsoft")],
+}))
+EN_UCUZ = {"Monitor"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
@@ -174,8 +182,12 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
             ad, f = saticilar[0]
             yeni, kural = (str(int(math.ceil(f * tek_marj))), STOK_VAR), f"tek firma ({ad}) + %{(tek_marj - 1) * 100:g}"
         else:
-            ad, f = saticilar[1]
-            yeni, kural = (str(int(math.ceil(f * ikinci_marj))), STOK_VAR), f"2. ucuz ({ad}) + %{(ikinci_marj - 1) * 100:g}"
+            if profil in EN_UCUZ:
+                ad, f = saticilar[0]
+                yeni, kural = (str(int(math.ceil(f * ikinci_marj))), STOK_VAR), f"en ucuz ({ad}) + %{(ikinci_marj - 1) * 100:g}"
+            else:
+                ad, f = saticilar[1]
+                yeni, kural = (str(int(math.ceil(f * ikinci_marj))), STOK_VAR), f"2. ucuz ({ad}) + %{(ikinci_marj - 1) * 100:g}"
         if yeni != eski:
             degisen += 1
             u["price"], u["stock"] = yeni
