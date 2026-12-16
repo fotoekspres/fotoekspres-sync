@@ -82,8 +82,10 @@ PROFILLER.append(("LensDiger", os.path.join(KOK, "data", "coklu_kaynak_lens_dige
 PROFILLER.append(("Video", os.path.join(KOK, "data", "coklu_kaynak_video.csv"), {
     "klas": [("https://www.klasfoto.com.tr/kategori/video-kameralar?stoktakiler=1", "ideasoft")],
     "nova": [("https://www.novafotograf.com/kategori/profesyonel-video-kameralar?stoktakiler=1", "ideasoft")],
-    "ak": [("https://www.akelektronik.com/kategori/profesyonel-video-kameralar?stoktakiler=1", "ideasoft")],
-    "fotografium": [("https://fotografium.com/profesyonel-video-kameralar?stock=1", "tsoft")],
+    "ak": [("https://www.akelektronik.com/kategori/profesyonel-video-kameralar?stoktakiler=1", "ideasoft"),
+           ("https://www.akelektronik.com/kategori/handycam-video-kameralar?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/profesyonel-video-kameralar?stock=1", "tsoft"),
+                    ("https://fotografium.com/handycam-video-kameralar?stock=1", "tsoft")],
 }))
 MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
