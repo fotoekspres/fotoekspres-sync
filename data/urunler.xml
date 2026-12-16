@@ -62835,7 +62835,7 @@
   <barcode/>
   <price><![CDATA[13999]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[EKİNCİ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -99577,7 +99577,7 @@
   <barcode/>
   <price><![CDATA[5999]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[EKİNCİ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -99901,7 +99901,7 @@
   <barcode/>
   <price><![CDATA[6399]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[EKİNCİ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -100743,7 +100743,7 @@
   <barcode/>
   <price><![CDATA[5699]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[EKİNCİ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -222546,5 +222546,91 @@
   <image6><![CDATA[https://fotografium.com/sony-pxw-z300-3-cmos-xdcam-profesyonel-video-kamera-profesyonel-video-kameralar-sony-112568-27-B.jpg]]></image6>
   <image7><![CDATA[https://fotografium.com/sony-pxw-z300-3-cmos-xdcam-profesyonel-video-kamera-profesyonel-video-kameralar-sony-112569-27-B.jpg]]></image7>
   <image8><![CDATA[https://fotografium.com/sony-pxw-z300-3-cmos-xdcam-profesyonel-video-kamera-profesyonel-video-kameralar-sony-112570-27-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[3790]]></id>
+  <name><![CDATA[Panasonic HC-VX3 4K Video Kamera]]></name>
+  <brand><![CDATA[Panasonic]]></brand>
+  <sku><![CDATA[FE-PAN-17277]]></sku>
+  <barcode><![CDATA[FE-PAN-17277-F1]]></barcode>
+  <price><![CDATA[46005]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[HANDYCAM VİDEO KAMERA FOTO]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Panasonic HC-VX3 4K Video Kamera Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Panasonic HC-VX3, aile anılarından seyahat videolarına, okul gösterilerinden etkinlik ve vlog çekimlerine kadar her anı 4K netliğinde kaydetmek isteyenler için tasarlanmış, hafif ve kullanımı kolay bir el kamerasıdır. Parlak f/1.8 diyaframlı 24x optik zoom lensi, 1/2.5 inç arkadan aydınlatmalı sensörü ve 5 eksenli hibrit görüntü sabitlemesi sayesinde uzaktaki konuları bile titremeden, düşük ışıkta dahi canlı renklerle yakalar.</div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>UHD 4K30 MP4 Video ve 25,9MP Fotoğraf Çekimi</div>
+<div>1/2.5" 8.57MP BSI MOS Sensör</div>
+<div>24x Optik, 48x Dijital iZoom, f/1.8 Diyafram</div>
+<div>5 Eksenli Görüntü Sabitleme, 3.0" Dokunmatik LCD</div>
+<div>Kamera İçi Düzenleme ile 2K'ya Kayıt</div>
+<div>2.4 GHz Wi-Fi, Otomatik/Manuel Odak</div>
+<div>USB-C 2.0 ve Micro-HDMI Bağlantı Noktaları, Zaman Damgası</div>
+<div>MP4, AVCHD Video Kaydı ve Dolby Ses</div>
+<div>Geniş 25mm Lens, 32x Akıllı 4K Zoom</div>
+<div>3.5mm Ses Girişi, 2.5mm Kablolu Uzaktan Kumanda Girişleri</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>Panasonic HC-VX3 UHD 4K Video Kamera, düşük ışık koşullarında bile net ve canlı görüntüler elde etmenizi sağlayan parlak f/1.8 24x optik zoom lens ve arka aydınlatmalı 1/2.5" MOS sensöre sahiptir. Bu kamera, 30 fps'e kadar 4K video, 1080p60'a kadar Full HD video ve 25.9MP'ye kadar fotoğraf çekimi yapabilir. HC-VX3; maceraperest gezginler, spor etkinlikleri ve çocuklarını ölümsüzleştirmek isteyen ebeveynler için idealdir. Net odaklama, 5 eksenli sabitleme, kamera içi düzenleme, 4K görüntülerden HD kırpma, konforlu bir tutuş ve 4K25/24 ve 1080p24 modlarında geniş 25-600mm aralığı sunar.</div>
+<div>&nbsp;</div>
+<div><strong>Net 4K Görüntü Kalitesi</strong></div>
+<div>HC-VX3; UHD 4K videoları 24 ve 30 fps hızında, Full HD videoları 1080p60'a kadar ve 25.9MP'ye kadar fotoğraflarla yakalar.</div>
+<div>HDR (yüksek dinamik aralık) ve HD kayıt için zaman atlamalı, sessiz film, 8mm film ve minyatür efektleri gibi yaratıcı modlar da mevcuttur.</div>
+<div>Dahili 2.4 GHz Wi-Fi ile içeriklerinizi kolayca paylaşabilirsiniz.</div>
+<div>3.0" dokunmatik LCD ekran ve SDXC/SDHC/SD kartlara kayıt özelliğiyle birlikte gelir.</div>
+<div>&nbsp;</div>
+<div><strong>24x Optik Zoom ve 1/2.5" BSI MOS Sensör</strong></div>
+<div>24x optik zoom lens (35mm karşılığıyla 25 ila 600mm) ve büyük 1/2.5" BSI MOS sensör, düşük ışıkta bile etkileyici görüntü yakalama sağlar.</div>
+<div>Akıllı Zoom özelliğiyle, 4K modunda 32x ve Full HD modunda 48x zoom sunar.</div>
+<div>&nbsp;</div>
+<div><strong>Görüntü Sabitleme Sistemleri</strong></div>
+<div>HC-VX3; 5 Eksenli Hibrit OIS+, Bilyalı OIS ve Aktif mod gibi sabitleme işlevleriyle hareket halindeyken bile net videolar elde etmenizi sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Kamera İçi Düzenleme</strong></div>
+<div>4K çekim yaptıktan sonra, yakınlaştırma, titreme azaltma gibi düzenlemeleri doğrudan kamera üzerinden yapabilir ve düzenlenmiş videoyu 2K çözünürlükte kaydedebilirsiniz. Bilgisayar taşımanıza gerek kalmaz.</div>
+<div>&nbsp;</div>
+<div><strong>UHD 4K Kırpma Özelliği</strong></div>
+<div>HC-VX3 ile 4K çekimlerden HD videolar kırparak yaratıcılığınızı artırabilirsiniz.</div>
+<div>Kırpma seçenekleri; otomatik yüz takibi, manuel konu takibi, sabit yakın planlar, 20 ve 40 saniyelik pan/zoom hareketleri ve çekim sonrası sabitlemeyi içerir.</div>
+<div>&nbsp;</div>
+<div><strong>Ses Seçenekleri</strong></div>
+<div>HC-VX3, stereo mikrofon ile çevresel, zoom ve odak modlarıyla birlikte MP4 AAC (2 kanal) veya Dolby (2/5.1 kanal) ses kaydı yapar.</div>
+<div>3.5mm mikrofon/hat girişi sayesinde harici kaynaklardan (örneğin mikser) ses ekleyebilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanımı Kolay Tasarım</strong></div>
+<div>Hafif ve kompakt yapısıyla HC-VX3, ayarlanabilir kayışa sahip ergonomik bir tutuş sunar.</div>
+<div>USB-C bağlantısı ile kolay şarj edilebilir.</div>
+<div>3.0" dokunmatik ekran, açılır yapısıyla rahat görüntüleme sağlar.</div>
+<div>&nbsp;</div>
+<div><strong>Opsiyonel Uzaktan Kumanda Fonksiyonları</strong></div>
+<div>2.5mm mini jak bağlantısıyla ayrı satılan kablolu bir kumanda üzerinden odaklama, zoom, kayıt başlat/durdur gibi kontroller yapılabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kamerayı kullanmadığınız zamanlarda lens kapağını kapalı tutun ve toz geçirmez bir çantada saklayın.</div>
+<div>Lens ve ekran yüzeylerini mikrofiber bez ile temizleyin; alkol veya sert kimyasallar kullanmayın.</div>
+<div>4K kayıt için en az UHS Hız Sınıfı 3 (U3) SD kart kullanmanızı öneririz.</div>
+<div>Bataryayı uzun süre kullanmayacaksanız yarı dolu şekilde, serin ve kuru bir ortamda saklayın.</div>
+<div>Soğuk ortamdan sıcak bir ortama geçerken yoğuşmayı önlemek için kamerayı çantasında bir süre bekletin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107484-27-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107485-27-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107486-27-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107487-27-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107488-27-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107489-27-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107490-27-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/panasonic-hc-vx3-uhd-4k-video-kamera-24x-zoom-handycam-video-kameralar-panasonic-107491-27-B.jpg]]></image8>
  </product>
 </products>
