@@ -1,9 +1,9 @@
-2026-12-16 17:34 UTC
+2026-12-17 00:22 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483, FE-BNR-13484, FE-BNR-13487
-FOTOKOLİK TELESİN: kaynakta 294 ürün, bizde 233, eşleşen 213, değişen 221, stoğu sıfırlanan 17
+FOTOKOLİK TELESİN: kaynakta 294 ürün, bizde 233, eşleşen 213, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TLS-13687, FE-TLS-13704, FE-TLS-13705, FE-TLS-13729, FE-TLS-13760, FE-TLS-13764, FE-TLS-13788, FE-TLS-13790, FE-TLS-13807, FE-TLS-13813, FE-TLS-13822, FE-TLS-13824, FE-TLS-13830, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16729, FE-TLS-16733, FE-TLS-16734, FE-TLS-16735, FE-TLS-16736, FE-TLS-16745, FE-TLS-16754, FE-TLS-16761, FE-TLS-16762, FE-TLS-16763
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13929, FE-RDE-13934
@@ -36,9 +36,9 @@ NOVA MAKİNE: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıf�
 FOTOGRAFIUM MAKİNE: UYARI eşleşme oranı düşük (%25, kaynakta 4 kart), grup güncellenmedi
 AK DSLR: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
 AK AYNASIZ: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK K&F: kaynakta 161 ürün, bizde 132, eşleşen 126, değişen 129, stoğu sıfırlanan 5
+FOTOKOLİK K&F: kaynakta 161 ürün, bizde 132, eşleşen 126, değişen 1, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-KAF-16768, FE-KAF-16775, FE-KAF-16814, FE-KAF-16821, FE-KAF-16859, FE-KAF-16866, FE-KAF-16871, FE-KAF-16881
-FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 45, stoğu sıfırlanan 0
+FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0
 RAKİBE GÖRE FİYAT: 205 ürün, değişen 72
 ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
