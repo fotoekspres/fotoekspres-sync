@@ -1,9 +1,9 @@
 durum,urunkartiid,stok_kodu,barkod,onceki_stok,stok,fiyat,yeni_xml_kodu,eslesme,urun
-GÜNCELLENDİ,354470,S5-BGD-01,176370799010,0,0,1499.00,S5-BGD-01,stok kodu,Telesın C03 Magnetic Selfie Light
+STOK 0 (yeni XML'de yok),354470,S5-BGD-01,176370799010,0,0,1499.00,,,Telesın C03 Magnetic Selfie Light
 GÜNCELLENDİ,354471,OA-WTP-003,6974944460807,4,4,1999.00,OA-WTP-003,stok kodu,Telesin DJI Osmo Action 3/4/5 Su Geçirmez Kılıf
 GÜNCELLENDİ,354473,GP-HBM-001-D,6974944461668,2,2,1999.00,GP-HBM-001-D,stok kodu,Telesin Çift Başlı Yengeç Kelepçesi
 GÜNCELLENDİ,354474,GP-HBM-001,6974944460005,7,7,1699.00,GP-HBM-001,stok kodu,Telesin Motosiklet Gidon Montajı
-GÜNCELLENDİ,354475,TE-SUC-010,6972860176758,2,2,1699.00,TE-SUC-010,stok kodu,Telesin Aluminum Suction Cup
+GÜNCELLENDİ,354475,TE-SUC-010,6972860176758,1,1,1699.00,TE-SUC-010,stok kodu,Telesin Aluminum Suction Cup
 GÜNCELLENDİ,354478,TE-HBM-004,6974944461514,0,0,999.00,TE-HBM-004,stok kodu,Telesin Lightweight Tube Clamp
 GÜNCELLENDİ,354479,P3-DS-02,6974944463341,3,3,1999.00,P3-DS-02,stok kodu,Telesin Masaüstü Telefon Tutucu (Magsafe Özellikli)
 GÜNCELLENDİ,354480,S2-HNB-01,6974944462665,0,0,1499.00,S2-HNB-01,stok kodu,Telesin U Shape Neck Holder 2.0
@@ -22,7 +22,7 @@ GÜNCELLENDİ,354502,S1-TSS-02,6974944463457,10,10,1499.00,S1-TSS-02,stok kodu,T
 GÜNCELLENDİ,354503,S4-FHG-07-TGP,6974944463969,5,5,899.00,S4-FHG-07-TGP,stok kodu,Telesin GoPro HERO13 Şamandıra Çerçeve
 GÜNCELLENDİ,354505,S1-MNP-09/10/11,176370799410,5,5,999.00,S1-MNP-09/10/11,stok kodu,TELESIN Selfie Stick (Aluminium Alloy)
 GÜNCELLENDİ,354506,GP-DMP-T09,6972860171005,3,3,2499.00,GP-DMP-T09,stok kodu,Telesin GoPro HERO13 Dome Port (HERO12/11/10/9 Uyumlu)
-GÜNCELLENDİ,354507,S3-EAK-03,6974944464683,12,12,1199.00,S3-EAK-03,stok kodu,"Telesin Aksiyon Kameralar Için Motosiklet Rüzgarlık Camı Kamera Montajı Klipsi (Gopro, Osmo Action, INSTA360 Uyumlu)"
+GÜNCELLENDİ,354507,S3-EAK-03,6974944464683,11,11,1199.00,S3-EAK-03,stok kodu,"Telesin Aksiyon Kameralar Için Motosiklet Rüzgarlık Camı Kamera Montajı Klipsi (Gopro, Osmo Action, INSTA360 Uyumlu)"
 GÜNCELLENDİ,354508,TE-TSB-001,6972860177335,5,5,4999.00,TE-TSB-001,stok kodu,TELESIN 3 Kollu Suction Cup
 GÜNCELLENDİ,354512,GP-AAT-003-DZ,6972860179957,2,2,999.00,GP-AAT-003-DZ,stok kodu,Telesin Alüminyum Tripod Standı
 GÜNCELLENDİ,354513,S5-FLT-03,176370799414,0,0,2999.00,S5-FLT-03,stok kodu,Telesin Osmo Pocket 3 ND Filtre Seti (CPL+ ND16/64/256)
@@ -101,9 +101,9 @@ GÜNCELLENDİ,354624,GP-UCS-001,6974944461422,3,3,1250.00,GP-UCS-001,stok kodu,T
 GÜNCELLENDİ,354713,P5-MCS-13-TIP,6974944466236,4,4,7999.00,P5-MCS-13-TIP,stok kodu,Telesin Master Grip for iPhone 17 Pro Max Creator Combo
 GÜNCELLENDİ,354715,P5-MCS-12-TIP,6974944466229,4,4,7999.00,P5-MCS-12-TIP,stok kodu,Telesin Master Grip for iPhone 17 Pro Creator Combo
 GÜNCELLENDİ,354716,S7-JBK-06-TIS,6974944463631,1,1,799.00,S7-JBK-06-TIS,stok kodu,TELESIN Manyetik Adaptör Insta360 X5 / Ace Pro / Ace Pro 2
-GÜNCELLENDİ,354805,S6-FLM-26,6974944466793,9,9,799.00,S6-FLM-26,stok kodu,Telesin Osmo Action 6 Screen Protector
+GÜNCELLENDİ,354805,S6-FLM-26,6974944466793,8,8,799.00,S6-FLM-26,stok kodu,Telesin Osmo Action 6 Screen Protector
 GÜNCELLENDİ,354806,S7-JBK-25-TDJ,6974944466243,5,5,899.00,S7-JBK-25-TDJ,stok kodu,Telesin Osmo Action 6 Manyetik Adaptör
-GÜNCELLENDİ,354810,S6-FMS-35-TDJ,6974944466540,3,3,2499.00,S6-FMS-35-TDJ,stok kodu,Telesin Osmo Action 6 Alüminyum Kafes
+GÜNCELLENDİ,354810,S6-FMS-35-TDJ,6974944466540,2,2,2499.00,S6-FMS-35-TDJ,stok kodu,Telesin Osmo Action 6 Alüminyum Kafes
 GÜNCELLENDİ,354811,S6-FMS-36-TDJ,6974944466557,2,2,5999.00,S6-FMS-36-TDJ,stok kodu,Telesin Osmo Action 6 StreetGrip Kit
 GÜNCELLENDİ,354821,S4-WTP-12,6974944466861,4,4,1699.00,S4-WTP-12,stok kodu,Telesin Osmo Action 6 Su Geçirmez Kılıf (60M)
 GÜNCELLENDİ,354822,S6-FLM-23-TDJ,6974944466274,3,3,599.00,S6-FLM-23-TDJ,stok kodu,Telesin Osmo Nano Scren Protector
