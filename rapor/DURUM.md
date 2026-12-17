@@ -1,13 +1,14 @@
 # Sistem durumu
 
-Son çalışma: **17.12.2026 03:22** (Türkiye saati)
+Son çalışma: **17.12.2026 09:12** (Türkiye saati)
 
-## 🔴 Dikkat: 1 grup sorunlu
+## 🔴 Dikkat: 2 grup sorunlu
 
 Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 
 | Grup | Durum |
 |---|---|
+| HOBİFOTO INSTAX | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün) |
 | FOTOGRAFIUM MAKİNE | UYARI eşleşme oranı düşük (%25, kaynakta 4 kart), grup güncellenmedi |
 
 ## Gruplar
@@ -28,7 +29,6 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | GDX | kaynakta 405 ürün, bizde 401, eşleşen 397, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1092 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
-| HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 125 ürün, bizde 127, eşleşen 116, değişen 72, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 185 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 156 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0 |
@@ -36,7 +36,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | NOVA MAKİNE | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 161 ürün, bizde 132, eşleşen 126, değişen 1, stoğu sıfırlanan 0 |
+| FOTOKOLİK K&F | kaynakta 161 ürün, bizde 132, eşleşen 126, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 72 |
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
@@ -48,5 +48,5 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1374 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1367 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
