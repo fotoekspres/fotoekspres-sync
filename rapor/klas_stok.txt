@@ -1,3 +1,69 @@
-2026-12-17 00:39 UTC
-HATA: DJI XML'i alınamadı veya eksik geldi (https://flymileturkiye.xyz/site-sync-feed/3.xml).
-feed/klas_stok.xls DEĞİŞTİRİLMEDİ, dünkü dosya geçerli. Bugün Excel-Platinium'u çekmenize gerek yok.
+2026-12-17 06:38 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (301 stokta, 82 stok 0)
+Marjlar: DJI %8, CNN %4.5, SNY %4.5
+Dünden bu yana değişen: 62 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+
+Değişenler:
+FE-DJI-13043 DJI OM Fill Light Phone Clamp: fiyat 5075 -> 3995, stok 5 -> 5
+FE-CNN-13051 Canon RF 100mm f/2.8L Macro IS USM Lens: fiyat 69387 -> 69387, stok 5 -> 0
+FE-CNN-13055 Canon EOS RP + RF 24-240mm f/4-6.3 IS USM Lens: fiyat 83599 -> 83599, stok 5 -> 0
+FE-CNN-13059 Canon EOS R100 18-45mm + 75-300mm Lens Kit: fiyat 44934 -> 44934, stok 5 -> 0
+FE-CNN-13082 Canon imagePROGRAF PRO-310 Fotoğraf Yazıcısı: fiyat 38141 -> 38141, stok 5 -> 0
+FE-CNN-13098 Canon EOS R6 Mark III + Canon RF 100mm f/2.8L IS U: fiyat 206909 -> 206909, stok 5 -> 0
+FE-CNN-13102 Canon EOS R6 Mark III + Canon RF 70-200mm f/4L IS : fiyat 277969 -> 277969, stok 5 -> 0
+FE-CNN-13107 Canon EOS R6 Mark III + Canon RF 15-35mm 2.8L IS U: fiyat 260204 -> 260204, stok 5 -> 0
+FE-CNN-13129 Canon EOS C50 Body + RF 24-70mm f/2.8L IS USM Lens: fiyat 282149 -> 282149, stok 5 -> 0
+FE-CNN-13133 Canon EOS C50 Body + RF 24-105mm F4L IS USM Lens: fiyat 229899 -> 229899, stok 5 -> 0
+FE-CNN-13146 Canon RF 75-300mm f/4-5.6 Lens: fiyat 15622 -> 15622, stok 5 -> 0
+FE-CNN-13153 Canon EOS R50 V 14-30mm f/4-6.3 Lensli Fotoğraf Ma: fiyat 48069 -> 48069, stok 5 -> 0
+FE-CNN-13159 Canon RF 16-28mm f/2.8 IS STM Lens: fiyat 63744 -> 63744, stok 5 -> 0
+FE-CNN-13176 Canon XA70 4K Profesyonel Video Kamera: fiyat 117666 -> 117666, stok 5 -> 0
+FE-CNN-13191 Canon EOS R50 RF 18-150mm IS STM Lens: fiyat 58519 -> 58519, stok 5 -> 0
+FE-CNN-13255 Canon EOS R100 Aynasız Fotoğraf Makinesi (Body): fiyat 33439 -> 33439, stok 5 -> 0
+FE-CNN-13275 Canon RF 24-50mm f/4.5-6.3 IS STM Lens: fiyat 16196 -> 16196, stok 5 -> 0
+FE-CNN-13309 Canon EOS R5 RF 24-70mm F/2.8L IS USM Lens: fiyat 271699 -> 271699, stok 5 -> 0
+FE-CNN-13336 Canon EOS R7 + RF 50mm f/1.8 STM Lens: fiyat 93944 -> 93944, stok 5 -> 0
+FE-CNN-13380 Canon EOS R7 + RF-S 18-150mm F3.5-6.3 IS STM Lens: fiyat 92481 -> 98751, stok 5 -> 5
+FE-CNN-13393 Canon EOS R5 Body + Canon Mount Adaptör: fiyat 165109 -> 165109, stok 5 -> 0
+FE-CNN-13430 Canon RF 50mm f/1.8 STM Lens: fiyat 12727 -> 12727, stok 5 -> 0
+FE-CNN-13437 Canon RF 85mm f/1.2L USM DS Lens (Defocus Smoothin: fiyat 198549 -> 198549, stok 5 -> 0
+FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: fiyat 119129 -> 119129, stok 5 -> 0
+FE-CNN-13470 Canon RF 85mm f/1.2L USM Lens: fiyat 146194 -> 146194, stok 5 -> 0
+FE-SNY-13056 Sony FE 50mm f/2.5 G Lens: fiyat 39291 -> 39291, stok 5 -> 0
+FE-SNY-13067 Sony NP-SA100 Batarya: fiyat 10031 -> 10031, stok 5 -> 0
+FE-SNY-13073 Sony FE 100-400mm f/4.5 GM OSS Lens: fiyat 271072 -> 271072, stok 5 -> 0
+FE-SNY-13081 Sony A7 V Body + Sony FE 24-70mm f/2.8 GM II Lens: fiyat 226764 -> 226764, stok 5 -> 0
+FE-SNY-13085 Sony GP-VPT3 Kablosuz Uzaktan Kumandalı Çekim Kolu: fiyat 7314 -> 7314, stok 5 -> 0
+FE-SNY-13090 Sony A7 V Body Full Frame Fotoğraf Makinesi (Body): fiyat 131555 -> 131555, stok 5 -> 0
+FE-SNY-13095 Sony FX2 Body + Sony FE 16-35mm f/2.8 GM II Lensli: fiyat 334399 -> 334399, stok 5 -> 0
+FE-SNY-13099 Sony FX2 Body + Sigma 24-70mm f/2.8 DG DN II Art L: fiyat 194369 -> 194369, stok 5 -> 0
+FE-SNY-13103 Sony FX2 Body + Sony FE 24-50mm f/2,8 G Lensli Kit: fiyat 212134 -> 212134, stok 5 -> 0
+FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: fiyat 80464 -> 78792, stok 5 -> 5
+FE-SNY-13126 Sony FE 50-150mm f/2 GM Lens: fiyat 206804 -> 206804, stok 5 -> 0
+FE-SNY-13128 Sony A7R V Body + Sony FE 50mm F1.2 GM Lens: fiyat 263339 -> 263339, stok 5 -> 0
+FE-SNY-13135 Sony FE 16mm f/1.8 G Lens (Sony E): fiyat 51204 -> 51204, stok 5 -> 0
+FE-SNY-13139 Sony FX30 Body + Sony E 10-20mm f/4 PZ G Lens: fiyat 133341 -> 133341, stok 5 -> 0
+FE-SNY-13180 Sony VG-C5 Battery Grip: fiyat 22989 -> 22989, stok 5 -> 0
+FE-SNY-13225 Sony ZV-1 II Dijital Fotoğraf Makinesi: fiyat 55384 -> 55384, stok 5 -> 0
+FE-SNY-13247 Sony A7R V Body + 24mm f/1.4 GM Lens: fiyat 226764 -> 226764, stok 5 -> 0
+FE-SNY-13250 Sony A7R V Body + 16-35mm F/2.8 GM Lens: fiyat 258114 -> 258114, stok 5 -> 0
+FE-SNY-13253 Sony A7R V Body + 24-70mm F/2.8 GM II Lens: fiyat 250381 -> 250381, stok 5 -> 0
+FE-SNY-13257 Sony A7R V Body + 70-200mm f/2.8 GM OSS II Lens: fiyat 270654 -> 270654, stok 5 -> 0
+FE-SNY-13260 Sony A7R V Body + SEL 100-400mm GM Lens: fiyat 296779 -> 296779, stok 5 -> 0
+FE-SNY-13263 Sony A7R V Body: fiyat 135326 -> 135326, stok 5 -> 0
+FE-SNY-13266 Sony FX30 Dijital Sinema Kamerası: fiyat 82502 -> 82502, stok 5 -> 0
+FE-SNY-13271 Sony E 10-20mm f/4 PZ G Lens: fiyat 42844 -> 42844, stok 5 -> 0
+FE-SNY-13332 Sony 160GB CFexpress Tough Hafıza Kartı: fiyat 25079 -> 25079, stok 5 -> 0
+FE-SNY-13341 Sony A7C 28-60mm Lens (Silver): fiyat 80046 -> 80046, stok 5 -> 0
+FE-SNY-13387 Sony A6400 Body: fiyat 43262 -> 43262, stok 5 -> 0
+FE-SNY-13391 Sony FE 24mm f/1.4 GM Lens: fiyat 67924 -> 67924, stok 5 -> 0
+FE-SNY-13397 Sony NP-FV100A Batarya (3410 mAh): fiyat 7314 -> 7314, stok 5 -> 0
+FE-SNY-13408 Sony FE 85mm f/1.8 Lens: fiyat 25497 -> 25497, stok 5 -> 0
+FE-SNY-13420 Sony FE 12-24mm f/4 G Lens: fiyat 87414 -> 87414, stok 5 -> 0
+FE-SNY-13425 Sony FE 2.0x Teleconverter: fiyat 39082 -> 39082, stok 5 -> 0
+FE-SNY-13432 Sony FE 50mm F/1.8 Full Frame Lens: fiyat 12111 -> 12111, stok 5 -> 0
+FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: fiyat 84121 -> 84121, stok 5 -> 0
+FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: fiyat 76702 -> 76702, stok 5 -> 0
+FE-SNY-13451 Sony NP-BX1 Batarya: fiyat 3552 -> 3552, stok 5 -> 0
+FE-SNY-13457 Sony FE PZ 28-135mm F4 G OSS Lens: fiyat 130519 -> 130519, stok 5 -> 0
