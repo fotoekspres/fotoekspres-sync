@@ -608,6 +608,15 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"coklu_fiyat hata: {e}")
         ozet.append(f"ÇOK KAYNAKLI FİYAT: HATA ({e}), bu turda uygulanmadı")
+    # data/stok_sifir.csv: kullanıcının elle sıfırlattığı ürünler; kaynakta stok olsa da stok 0 gönderilir
+    sifir_yol = os.path.join(KOK, "data", "stok_sifir.csv")
+    if os.path.exists(sifir_yol):
+        sifir = {x.strip().split(",")[0] for x in open(sifir_yol, encoding="utf-8") if x.strip() and not x.startswith(("sku", "#"))}
+        n_ = 0
+        for u in urunler:
+            if u["sku"] in sifir and u["stock"] != "0":
+                u["stock"] = "0"; n_ += 1
+        ozet.append(f"STOK SIFIR LİSTESİ: {len(sifir)} ürün, bu turda sıfırlanan {n_}")
     eski = {}
     if os.path.exists(KAYNAK):
         eski = {r["sku"]: r["url"] for r in csv.DictReader(open(KAYNAK, encoding="utf-8"))}
