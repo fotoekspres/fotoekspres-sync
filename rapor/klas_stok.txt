@@ -1,13 +1,15 @@
-2026-12-17 13:47 UTC
+2026-12-17 20:11 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (301 stokta, 82 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
 Dünden bu yana değişen: 2 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 4 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-DJI-13011 DJI Mini 5 Pro Fly More Combo Plus (DJI RC2): XML 65999 < Klas 67999 -> Klas fiyatı esas alındı
+FE-CNN-13051 Canon RF 100mm f/2.8L Macro IS USM Lens: XML 66399 < Klas 66999 -> Klas fiyatı esas alındı
 FE-CNN-13182 Canon RF 50mm f/1.4 L VCM Lens: XML 69449 < Klas 71999 -> Klas fiyatı esas alındı
 FE-SNY-13290 Sony FE 70-200mm f/2.8 GM OSS II Lens: XML 119999 < Klas 122599 -> Klas fiyatı esas alındı
 
 Değişenler:
-FE-CNN-13182 Canon RF 50mm f/1.4 L VCM Lens: fiyat 72574 -> 75239, stok 5 -> 5
-FE-SNY-13290 Sony FE 70-200mm f/2.8 GM OSS II Lens: fiyat 125399 -> 128116, stok 5 -> 5
+FE-DJI-13011 DJI Mini 5 Pro Fly More Combo Plus (DJI RC2): fiyat 71279 -> 73439, stok 5 -> 5
+FE-CNN-13051 Canon RF 100mm f/2.8L Macro IS USM Lens: fiyat 69387 -> 70014, stok 0 -> 0
