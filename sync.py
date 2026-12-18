@@ -608,6 +608,12 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"coklu_fiyat hata: {e}")
         ozet.append(f"ÇOK KAYNAKLI FİYAT: HATA ({e}), bu turda uygulanmadı")
+    try:
+        import insta360_fiyat  # data/insta360_kaynak.csv: resmi Insta360 Türkiye sitesinden fiyat/stok
+        insta360_fiyat.uygula(sys.modules[__name__], urunler, ozet)
+    except Exception as e:  # noqa: BLE001
+        print(f"insta360_fiyat hata: {e}")
+        ozet.append(f"INSTA360 RESMİ SİTE: HATA ({e}), bu turda uygulanmadı")
     # data/stok_sifir.csv: kullanıcının elle sıfırlattığı ürünler; kaynakta stok olsa da stok 0 gönderilir
     sifir_yol = os.path.join(KOK, "data", "stok_sifir.csv")
     if os.path.exists(sifir_yol):
