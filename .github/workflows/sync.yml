@@ -1,7 +1,6 @@
 name: Gunluk fiyat-stok
 on:
-  schedule:
-    - cron: "17 */3 * * *"   # 3 saatte bir: 03:17, 06:17, 09:17 ... (Türkiye saati)
+  # Zamanlama dışarıdan: cron-job.org her gün 02:20, 05:20, 08:20, 10:20, 14:20, 17:20, 20:20, 23:20 (İstanbul) workflow_dispatch ile tetikler.
   workflow_dispatch:
 permissions:
   contents: write
