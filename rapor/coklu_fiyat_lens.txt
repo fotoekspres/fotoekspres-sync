@@ -1,4 +1,4 @@
-2026-12-18 00:46 UTC
+2026-12-18 09:46 UTC
 FE-VLT-16989 Viltrox AF 13mm F1.4 Lens (Fujifilm X): 33279 -> 33279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 31999
 FE-VLT-16990 Viltrox AF 15mm F1.7 Air Lens (Fujifilm X): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 13599, Ak Elektronik 15499
 FE-VLT-16991 Viltrox AF 25mm F1.7 Air Lens (Fujifilm X): 12479 -> 12479 (stok 5) | tek firma (Nova) + %4 | Nova 11999
@@ -34,7 +34,7 @@ FE-VLT-17020 Viltrox AF 90mm F2.2 EVO Lens (Nikon Z): 19239 -> 19239 (stok 5) | 
 FE-VLT-17021 Viltrox AF 9mm F2.8 Air Lens (Nikon Z): 12479 -> 12479 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Klas 11899, Ak Elektronik 11999, Fotografium 11999
 FE-VLT-17022 Viltrox AF 135mm F1.8 LAB Lens (Sony E): 51999 -> 51999 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 49999, Fotografium 49999
 FE-VLT-17023 Viltrox AF 13mm F1.4 Lens (Sony E): 25999 -> 25999 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 24499, Nova 24999
-FE-VLT-17024 Viltrox AF 14mm F4 Air Lens (Sony E): 12999 -> 12999 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Klas 11489, Ak Elektronik 12499, Fotografium 12999
+FE-VLT-17024 Viltrox AF 14mm F4 Air Lens (Sony E): 12999 -> 12999 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Klas 11999, Ak Elektronik 12499, Fotografium 12999
 FE-VLT-17025 Viltrox AF 15mm F1.7 Air Lens (Sony E): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 13299, Ak Elektronik 15499, Nova 15999
 FE-VLT-17026 Viltrox AF 16mm F1.8 Lens (Sony E): 37959 -> 37959 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 36490, Fotografium 36499
 FE-VLT-17027 Viltrox AF 20mm F2.8 Air Lens (Sony E): 12479 -> 12479 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 11999, Fotografium 11999
@@ -65,7 +65,7 @@ FE-VLT-17051 Viltrox AF 90mm F2.2 EVO Lens (Sony E): 19239 -> 19239 (stok 5) | 2
 FE-VLT-17052 Viltrox AF 9mm F2.8 Air Lens (Sony E): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Klas 12999, Nova 12999, Ak Elektronik 12999, Fotografium 12999
 FE-TMR-17053 Tamron SP 70-200mm F/2.8 Di VC USD G2 Lens (Canon EF): 90999 -> 90999 (stok 5) | 2. ucuz (Nova) + %4 | Ak Elektronik 68499, Nova 87499
 FE-TMR-17054 Tamron 11-20mm F/2.8 Di III-A RXD Lens (Canon RF): 39519 -> 39519 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 37999
-FE-TMR-17055 Tamron 16-50mm F/2.8 Di III-A VXD Lens (Canon RF): 29119 -> 29119 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 27999, Fotografium 27999
+FE-TMR-17055 Tamron 16-50mm F/2.8 Di III-A VXD Lens (Canon RF): 29119 -> 29119 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 26999, Fotografium 27999
 FE-TMR-17056 Tamron 17-70mm F/2.8 Di III-A VC RXD Lens (Canon RF): 41599 -> 41599 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 39999, Fotografium 39999, Nova 41999
 FE-TMR-17057 Tamron 18-300mm F/3.5-6.3 Di III-A VC VXD Lens (Canon RF): 36399 -> 36399 (stok 5) | tek firma (Klas) + %4 | Klas 34999
 FE-TMR-17058 Tamron 17-70mm F/2.8 Di III-A VC RXD Lens (Fujifilm X): 43679 -> 43679 (stok 5) | 2. ucuz (Klas) + %4 | Nova 39799, Klas 41999, Fotografium 41999
@@ -85,7 +85,7 @@ FE-TMR-17071 Tamron 11-20mm F/2.8 Di III-A RXD Lens (Sony E): 44719 -> 44719 (st
 FE-TMR-17072 Tamron 12-20mm F/2.8 VXD Lens (Sony E): 98799 -> 98799 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 94999
 FE-TMR-17073 Tamron 150-500mm F/5-6.7 Di III VC VXD Lens (Sony E): 72799 -> 72799 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 67499, Fotografium 69999
 FE-TMR-17074 Tamron 16-30mm F/2.8 Di III VXD G2 Lens (Sony E): 54079 -> 54079 (stok 5) | 2. ucuz (Nova) + %4 | Klas 51999, Nova 51999, Ak Elektronik 51999, Fotografium 51999
-FE-TMR-17075 Tamron 16-50mm F/2.8 Di III-A VXD Lens (Sony E): 29119 -> 29119 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 27999, Fotografium 27999
+FE-TMR-17075 Tamron 16-50mm F/2.8 Di III-A VXD Lens (Sony E): 29119 -> 29119 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 26999, Fotografium 27999
 FE-TMR-17076 Tamron 17-28mm F/2.8 Di III RXD Lens (Sony E): 46799 -> 46799 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 43299, Ak Elektronik 44999
 FE-TMR-17077 Tamron 17-70mm F/2.8 Di III-A VC RXD Lens (Sony E): 40871 -> 40871 (stok 5) | 2. ucuz (Klas) + %4 | Nova 38999, Klas 39299, Ak Elektronik 40999
 FE-TMR-17078 Tamron 18-300mm F/3.5-6.3 Di III-A VC VXD Lens (Sony E): 36399 -> 36399 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Klas 34299, Ak Elektronik 34999, Fotografium 34999

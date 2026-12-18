@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **18.12.2026 03:50** (Türkiye saati)
+Son çalışma: **18.12.2026 12:51** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -42,12 +42,12 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 2 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 52 |
+| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1373 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1372 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`

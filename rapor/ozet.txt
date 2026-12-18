@@ -1,4 +1,4 @@
-2026-12-18 00:50 UTC
+2026-12-18 09:51 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
@@ -43,8 +43,8 @@ RAKİBE GÖRE FİYAT: 205 ürün, değişen 74
 ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Lens): 101 ürün, değişen 0
-ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 2
-ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 52
+ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 0
+ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Video): 10 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Monitor): 27 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Aksiyon): 18 ürün, değişen 0, okunamayan firma: Klas
