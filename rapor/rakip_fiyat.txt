@@ -1,4 +1,4 @@
-2026-12-18 09:43 UTC
+2026-12-18 10:29 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9591 -> 9591 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8619, Nova 9593 | Fotografium stokta yok
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12779 -> 12779 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 12055, Fotografium 12057 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17030 -> 17030 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 13872, Nova 17032, Fotografium 17034
@@ -41,7 +41,7 @@ FE-LXR-16362 Lexar 1800x Gold SD 128GB: 7515 -> 6598 (stok 5) | 2. satıcı (Nov
 FE-LXR-16363 Lexar Silver Plus SD 512GB: 10490 -> 13274 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 9990, Fotografium 13275
 FE-LXR-16364 Lexar Armor Gold SD 256GB: 11549 -> 11549 (stok 5) | tek satıcı (Klas) | Klas 10999 | Fotografium stokta yok
 FE-LXR-16365 Lexar Armor Gold SD 128GB: 12077 -> 11501 (stok 5) | 2. satıcı (Klas) - 1 TL | Ak Elektronik 9180, Klas 11502
-FE-LXR-16366 Lexar 1800x Gold SD 256GB: 13419 -> 13419 (stok 5) | tek satıcı (Klas) | Klas 12780 | Nova stokta yok
+FE-LXR-16366 Lexar 1800x Gold SD 256GB: 15566 -> 15566 (stok 5) | tek satıcı (Klas) | Klas 14825 | Nova stokta yok
 FE-LXR-16367 Lexar 1800x Gold SD 512GB: 15539 -> 15539 (stok 5) | tek satıcı (Klas) | Klas 14799 | Fotografium stokta yok
 FE-LXR-16368 Lexar 2000x SD V90 128GB: 16589 -> 11447 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 10799, Ak Elektronik 11322, Klas 15799 | Fotografium stokta yok
 FE-LXR-16369 Lexar 2000x SD V90 256GB: 20934 -> 16408 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 15479, Ak Elektronik 15708, Klas 19937, Fotografium 20266

@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **18.12.2026 12:51** (Türkiye saati)
+Son çalışma: **18.12.2026 13:46** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -29,7 +29,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1092 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
-| KLAS KART | kaynakta 125 ürün, bizde 127, eşleşen 116, değişen 73, stoğu sıfırlanan 11 |
+| KLAS KART | kaynakta 125 ürün, bizde 127, eşleşen 116, değişen 74, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 185 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 156 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0 |
 | KLAS DJI | kaynakta 70 ürün, bizde 3, eşleşen 3, değişen 0, stoğu sıfırlanan 0 |
@@ -45,8 +45,9 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 2, okunamayan firma: Nova, Ak Elektronik |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
+| INSTA360 RESMİ SİTE | 122 ürün, stokta 120, değişen 46 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
 Yeni ürün adayı (kaynakta olup sitede olmayan): 1372 — liste: `rapor/yeni-urunler.csv`
