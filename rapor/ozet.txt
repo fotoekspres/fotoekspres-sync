@@ -1,4 +1,4 @@
-2026-12-18 10:46 UTC
+2026-12-18 12:27 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
@@ -27,7 +27,7 @@ KAMER: kaynakta 1092 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıf�
   stokta olmayan/bulunamayan: FE-BNR-15602, FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15897, FE-KSR-15908, FE-KSR-15912, FE-KSR-15928, FE-KTA-15993, FE-KTA-16006
 HOBİFOTO INSTAX: kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
-KLAS KART: kaynakta 125 ürün, bizde 127, eşleşen 116, değişen 74, stoğu sıfırlanan 11
+KLAS KART: kaynakta 125 ürün, bizde 127, eşleşen 116, değişen 73, stoğu sıfırlanan 11
   stokta olmayan/bulunamayan: FE-EXS-16306, FE-EXS-16307, FE-EXS-16308, FE-EXS-16309, FE-EXS-16310, FE-EXS-16311, FE-PGY-16388, FE-PGD-16389, FE-PGD-16390, FE-PGD-16391, FE-PGD-16392
 KLAS CANON: kaynakta 185 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0
 KLAS SONY: kaynakta 156 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0
@@ -46,7 +46,7 @@ RAKİBE GÖRE FİYAT: 205 ürün, değişen 74
 ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Video): 10 ürün, değişen 0
-ÇOK KAYNAKLI FİYAT (Monitor): 27 ürün, değişen 2, okunamayan firma: Nova, Ak Elektronik
+ÇOK KAYNAKLI FİYAT (Monitor): 27 ürün, değişen 2
 ÇOK KAYNAKLI FİYAT (Aksiyon): 18 ürün, değişen 0, okunamayan firma: Klas
-INSTA360 RESMİ SİTE: 122 ürün, stokta 120, değişen 46
+INSTA360 RESMİ SİTE: 122 ürün, stokta 120, değişen 0
 STOK SIFIR LİSTESİ: 16 ürün, bu turda sıfırlanan 3
