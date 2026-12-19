@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **19.12.2026 08:48** (Türkiye saati)
+Son çalışma: **19.12.2026 10:41** (Türkiye saati)
 
 ## 🔴 Dikkat: 2 grup sorunlu
 
@@ -50,5 +50,5 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 120, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1366 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1365 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
