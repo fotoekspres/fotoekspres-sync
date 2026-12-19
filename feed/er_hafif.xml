@@ -1181,7 +1181,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/236/kf31-228-1-1200x1200.jpg?revision=1797416004]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/236/kf31-228-tr-1-850.jpg?revision=1797416004]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/236/kf31-228-tr-2-850.jpg?revision=1797416004]]></picture3Path>
@@ -1519,11 +1519,11 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>8</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-siyah-silikon-kilif-seti-4.png?revision=1795980593]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-silikon-kilif-reklami-5.png?revision=1795980593]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-silikon-koruyucu-kilif-1.png?revision=1795980593]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-kilif-koruma-rehberi-2.png?revision=1795980593]]></picture4Path>
+  <stockAmount>7</stockAmount>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-siyah-silikon-kilif-seti-4.png?revision=1797679357]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-silikon-kilif-reklami-5.png?revision=1797679357]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-silikon-koruyucu-kilif-1.png?revision=1797679357]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/223/insta360-x5-kilif-koruma-rehberi-2.png?revision=1797679357]]></picture4Path>
   <picture5Path><![CDATA[]]></picture5Path>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
@@ -11119,9 +11119,9 @@ SJ6 kamera sabitleme aparatı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>7</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/674/zc2503-ball-jointhandlebar-mount-1.png?revision=1790199589]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/674/zc2503-ball-jointhandlebar-mount-2.png?revision=1790199589]]></picture2Path>
+  <stockAmount>5</stockAmount>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/674/zc2503-ball-jointhandlebar-mount-1.png?revision=1797687613]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/674/zc2503-ball-jointhandlebar-mount-2.png?revision=1797687613]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
   <picture4Path><![CDATA[]]></picture4Path>
   <picture5Path><![CDATA[]]></picture5Path>
@@ -27949,11 +27949,11 @@ LA300R K1 300W RGB LED Video Işığı,]]></keywords>
   <barcode><![CDATA[6975482326792]]></barcode>
   <mainCategory><![CDATA[FİLTRE]]></mainCategory>
   <category><![CDATA[UV Filtre]]></category>
-  <price1>106.7</price1>
+  <price1>5440.8</price1>
   <tax>20</tax>
-  <currencyAbbr>USD</currencyAbbr>
+  <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>0</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/556/k-f-concept-77mm-nano-x-mc-uv-28-cok-katmanli-kaplamaya-sahip-koruma-filtresi-hd-1.jpg?revision=1794854105]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/556/k-f-concept-77mm-nano-x-mc-uv-28-cok-katmanli-kaplamaya-sahip-koruma-filtresi-hd-2.jpg?revision=1794854105]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/556/k-f-concept-77mm-nano-x-mc-uv-28-cok-katmanli-kaplamaya-sahip-koruma-filtresi-hd-3.jpg?revision=1794854105]]></picture3Path>
@@ -27962,8 +27962,8 @@ LA300R K1 300W RGB LED Video Işığı,]]></keywords>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
-  <priceWithTax>128.0</priceWithTax>
-  <priceTaxWithCur>6528.0</priceTaxWithCur>
+  <priceWithTax>6529.0</priceWithTax>
+  <priceTaxWithCur>6529.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[K&F Concept 82mm NANO-X MC-UV Filtre
 K&F Concept 82mm NANO-X Filtre,
@@ -34696,7 +34696,7 @@ Ayak Taşıma Çantası]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>19</stockAmount>
+  <stockAmount>18</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/598/comica-hr-wm-microfone.jpg?revision=1793097348]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/598/comica-hr-wm-microfone-1.jpg?revision=1793097348]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/598/comica-hr-wm-microfone-3.jpg?revision=1793097348]]></picture3Path>
@@ -45248,7 +45248,7 @@ Smallrig online satış]]></keywords>
   <tax>20</tax>
   <currencyAbbr>USD</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>14</stockAmount>
+  <stockAmount>13</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/119/tilta-ta-paa-b-pro-eklemli-kol.jpg?revision=1787842606]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/119/tilta-ta-paa-b-pro-eklemli-kol-1.jpg?revision=1787842606]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/119/tilta-ta-paa-b-pro-eklemli-kol-1-1.jpg?revision=1787842606]]></picture3Path>
@@ -48200,7 +48200,7 @@ Backpacker Sony A7 V / A7C II,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/383/godox-cb-04-paraflas-tasima-cantasi-erdijital-com.jpg?revision=1787602155]]></picture1Path>
   <picture2Path><![CDATA[]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
@@ -55142,7 +55142,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/294/mf12-36.jpg?revision=1797505594]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/294/mf12-12.jpg?revision=1797505594]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/294/mf12-14.jpg?revision=1797505594]]></picture3Path>
