@@ -1,4 +1,4 @@
-2026-12-19 14:41 UTC
+2026-12-19 17:40 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 74261 -> 74261 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70024, Fotografium 70057
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 74261 -> 74261 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70024, Fotografium 70057
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 74261 -> 74261 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70024, Fotografium 70057
@@ -103,7 +103,7 @@ FE-SMY-17202 Samyang AF 35mm f/1.8 FE Lens (Sony E): 28508 -> 28508 (stok 5) | 2
 FE-SMY-17203 Samyang Cine V-AF 35mm T1.9 FE Lens (Sony E-Mount): 41456 -> 41456 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 39091, Fotografium 39109
 FE-SMY-17204 Samyang AF 35-150mm F2-2.8 (Sony E Mount, Full-Frame): 90800 -> 90800 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 85619, Fotografium 85660
 FE-SMY-17205 Samyang AF 35-150mm F2-2.8 (L Mount): 97002 -> 97002 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 91468, Fotografium 91511
-FE-SMY-17206 Samyang V-AF 45mm T1.9 Cine Lens (Sony E): 27093 -> 41437 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 25559, Nova 39091
+FE-SMY-17206 Samyang V-AF 45mm T1.9 Cine Lens (Sony E): 41437 -> 41437 (stok 5) | 2. ucuz (Nova) + %6 | Fotografium 25559, Nova 39091
 FE-SMY-17207 Samyang AF 50mm f/1.4 FE II Lens (Sony E): 47799 -> 47799 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 32699, Nova 45093, Fotografium 48039
 FE-SMY-17208 Samyang AF 60-180mm F2.8 FE Zoom Lens (Sony E Mount): 68183 -> 68183 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 64073, Ak Elektronik 64323
 FE-SMY-17209 Samyang AF 75mm F1.8 (Sony E Mount, Full-Frame): 28495 -> 28495 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 22763, Nova 26881, Fotografium 26894
