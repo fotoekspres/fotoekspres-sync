@@ -1,4 +1,4 @@
-2026-12-18 23:40 UTC
+2026-12-19 02:44 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 74261 -> 74261 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70024, Fotografium 70057
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 74261 -> 74261 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70024, Fotografium 70057
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 74261 -> 74261 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70024, Fotografium 70057
@@ -156,9 +156,9 @@ FE-7AR-17255 7Artisans AF 35mm F1.8 Sony (E Mount) APS-C Lens: 8480 -> 8480 (sto
 FE-7AR-17256 7Artisans AF 35mm F1.8 Fuji (FX Mount) APS-C Lens: 8480 -> 8480 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 7699, Ak Elektronik 8000
 FE-7AR-17257 7Artisans AF 40mm F2.5 Sony (E Mount) Full Frame Lens: 9805 -> 9805 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 8129, Ak Elektronik 9250
 FE-7AR-17258 7Artisans AF 50mm F1.8 Sony (E Mount) APS-C Lens: 8480 -> 8480 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 7648, Ak Elektronik 8000
-FE-7AR-17259 7Artisans AF50mm F1.8 Lens (Sony E): 16430 -> 12720 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 12000, Fotografium 12000
+FE-7AR-17259 7Artisans AF50mm F1.8 Lens (Sony E): 12720 -> 12720 (stok 5) | 2. ucuz (Fotografium) + %6 | Klas 12000, Fotografium 12000
 FE-7AR-17260 7Artisans AF 50mm F1.8 Fuji (FX Mount) APS-C Lens: 8480 -> 8480 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 7649, Ak Elektronik 8000
-FE-7AR-17261 7Artisans AF 85mm F1.8 Lens (Nikon Z): 20935 -> 17914 (stok 5) | 2. ucuz (Klas) + %6 | Fotografium 15399, Klas 16900
+FE-7AR-17261 7Artisans AF 85mm F1.8 Lens (Nikon Z): 17914 -> 17914 (stok 5) | 2. ucuz (Klas) + %6 | Fotografium 15399, Klas 16900
 FE-LAW-17262 Laowa 10mm f/2.8 Zero-D FF Autofocus Lens (Sony E): 59147 -> 59147 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 55699, Ak Elektronik 55799, Fotografium 55799
 FE-LAW-17263 Laowa 10mm F/2.8 Zero-D FF - Nikon Z Geniş Açı Lens: 59147 -> 59147 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 55799, Ak Elektronik 55799, Fotografium 55799
 FE-PAN-17264 Panasonic Lumix G X Vario 12-35mm f/2.8 II ASPH. POWER O.I.S. Lens: 55974 -> 55974 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Fotografium 49529, Ak Elektronik 52805, Klas 55520

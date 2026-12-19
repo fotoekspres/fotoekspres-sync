@@ -1509,9 +1509,9 @@ Kullanımı Kolay: Basit kurulum ve sökme, kurulumlar arasında hızlıca geçi
           <VaryasyonID>22721</VaryasyonID>
           <StokKodu>S3-EAK-03</StokKodu>
           <Barkod>6974944464683</Barkod>
-          <StokAdedi>11</StokAdedi>
+          <StokAdedi>0</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1192.00</SatisFiyati>
+          <SatisFiyati>1199.00</SatisFiyati>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
