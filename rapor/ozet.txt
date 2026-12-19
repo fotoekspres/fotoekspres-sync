@@ -1,9 +1,9 @@
-2026-12-19 02:46 UTC
+2026-12-19 05:48 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483, FE-BNR-13484, FE-BNR-13487
-FOTOKOLİK TELESİN: kaynakta 289 ürün, bizde 233, eşleşen 209, değişen 1, stoğu sıfırlanan 1
+FOTOKOLİK TELESİN: kaynakta 289 ürün, bizde 233, eşleşen 209, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TLS-13661, FE-TLS-13687, FE-TLS-13704, FE-TLS-13705, FE-TLS-13715, FE-TLS-13719, FE-TLS-13729, FE-TLS-13760, FE-TLS-13764, FE-TLS-13788, FE-TLS-13790, FE-TLS-13807, FE-TLS-13813, FE-TLS-13822, FE-TLS-13824, FE-TLS-13830, FE-TLS-13836, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16729, FE-TLS-16733, FE-TLS-16734, FE-TLS-16735, FE-TLS-16736, FE-TLS-16745, FE-TLS-16754, FE-TLS-16761, FE-TLS-16762, FE-TLS-16763
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13929, FE-RDE-13934
@@ -25,8 +25,7 @@ EKİNCİ: kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu s�
   stokta olmayan/bulunamayan: FE-KNK-14703, FE-KNK-14768, FE-KNK-14775, FE-KNK-14889, FE-VNG-14947, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15301, FE-VNG-15338, FE-VNG-15343, FE-VNG-15356, FE-VNG-15401, FE-VNG-15427, FE-VNG-15430
 KAMER: kaynakta 1092 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BNR-15602, FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15897, FE-KSR-15908, FE-KSR-15912, FE-KSR-15928, FE-KTA-15993, FE-KTA-16006
-HOBİFOTO INSTAX: kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
+HOBİFOTO INSTAX: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün)
 KLAS KART: kaynakta 124 ürün, bizde 127, eşleşen 115, değişen 73, stoğu sıfırlanan 12
   stokta olmayan/bulunamayan: FE-EXS-16306, FE-EXS-16307, FE-EXS-16308, FE-EXS-16309, FE-EXS-16310, FE-EXS-16311, FE-LXR-16350, FE-PGY-16388, FE-PGD-16389, FE-PGD-16390, FE-PGD-16391, FE-PGD-16392
 KLAS CANON: kaynakta 185 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0
