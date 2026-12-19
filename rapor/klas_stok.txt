@@ -1,12 +1,9 @@
-2026-12-19 17:20 UTC
+2026-12-19 21:42 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (352 stokta, 31 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 1 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
 FE-CNN-13467 Canon PowerShot G7X Mark III - Black: XML 71899 < Klas 74999 -> Klas fiyatı esas alındı
 FE-SNY-13091 Sony A7 IV Body + Tamron 28-75mm F/2.8 DI III VXD : XML 126999 < Klas 128599 -> Klas fiyatı esas alındı
-
-Değişenler:
-FE-CNN-13467 Canon PowerShot G7X Mark III - Black: fiyat 75134 -> 78374, stok 5 -> 5
