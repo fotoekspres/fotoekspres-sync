@@ -1,4 +1,4 @@
-2026-12-20 02:41 UTC
+2026-12-20 05:45 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
@@ -40,11 +40,11 @@ FOTOKOLİK K&F: kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 0, sto�
   stokta olmayan/bulunamayan: FE-KAF-16766, FE-KAF-16767, FE-KAF-16768, FE-KAF-16775, FE-KAF-16784, FE-KAF-16789, FE-KAF-16802, FE-KAF-16810, FE-KAF-16814, FE-KAF-16821, FE-KAF-16823, FE-KAF-16826, FE-KAF-16829, FE-KAF-16844, FE-KAF-16854, FE-KAF-16864, FE-KAF-16866, FE-KAF-16871, FE-KAF-16881, FE-KAF-16886
 FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0
 RAKİBE GÖRE FİYAT: 205 ürün, değişen 74
-ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 29, okunamayan firma: Ak Elektronik
+ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 29
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Lens): 101 ürün, değişen 0
-ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 5
-ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 41
+ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 0
+ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Video): 10 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Monitor): 27 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Aksiyon): 18 ürün, değişen 0, okunamayan firma: Klas
