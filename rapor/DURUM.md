@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **20.12.2026 08:45** (Türkiye saati)
+Son çalışma: **20.12.2026 10:39** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -39,7 +39,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 74 |
-| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 29 |
+| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
