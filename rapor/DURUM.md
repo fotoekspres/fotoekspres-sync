@@ -1,13 +1,14 @@
 # Sistem durumu
 
-Son çalışma: **20.12.2026 23:46** (Türkiye saati)
+Son çalışma: **21.12.2026 02:42** (Türkiye saati)
 
-## 🔴 Dikkat: 1 grup sorunlu
+## 🔴 Dikkat: 2 grup sorunlu
 
 Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 
 | Grup | Durum |
 |---|---|
+| HOBİFOTO INSTAX | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün) |
 | FOTOGRAFIUM MAKİNE | UYARI eşleşme oranı düşük (%25, kaynakta 4 kart), grup güncellenmedi |
 
 ## Gruplar
@@ -28,7 +29,6 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | GDX | kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1092 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
-| HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 124 ürün, bizde 127, eşleşen 115, değişen 73, stoğu sıfırlanan 12 |
 | KLAS CANON | kaynakta 185 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 156 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0 |
@@ -50,5 +50,5 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 119, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1368 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1361 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
