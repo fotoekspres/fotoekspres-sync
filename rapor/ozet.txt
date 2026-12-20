@@ -1,10 +1,10 @@
-2026-12-20 11:40 UTC
+2026-12-20 14:41 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483, FE-BNR-13484, FE-BNR-13487
-FOTOKOLİK TELESİN: kaynakta 289 ürün, bizde 233, eşleşen 210, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-TLS-13625, FE-TLS-13628, FE-TLS-13630, FE-TLS-13631, FE-TLS-13638, FE-TLS-13647, FE-TLS-13648, FE-TLS-13649, FE-TLS-13650, FE-TLS-13651, FE-TLS-13652, FE-TLS-13660, FE-TLS-13661, FE-TLS-13666, FE-TLS-13668, FE-TLS-13670, FE-TLS-13672, FE-TLS-13673, FE-TLS-13675, FE-TLS-13681, FE-TLS-13683, FE-TLS-13684, FE-TLS-13687, FE-TLS-13688, FE-TLS-13693, FE-TLS-13704, FE-TLS-13705, FE-TLS-13708, FE-TLS-13709, FE-TLS-13710, FE-TLS-13714, FE-TLS-13715, FE-TLS-13719, FE-TLS-13724, FE-TLS-13725, FE-TLS-13727, FE-TLS-13736, FE-TLS-13755, FE-TLS-13760, FE-TLS-13764, FE-TLS-13770, FE-TLS-13790, FE-TLS-13796, FE-TLS-13798, FE-TLS-13807, FE-TLS-13819, FE-TLS-13820, FE-TLS-13821, FE-TLS-13822, FE-TLS-13824, FE-TLS-13829, FE-TLS-13830, FE-TLS-13831, FE-TLS-13835, FE-TLS-13836, FE-TLS-13837, FE-TLS-13838, FE-TLS-13844, FE-TLS-16718, FE-TLS-16719, FE-TLS-16720, FE-TLS-16723, FE-TLS-16726, FE-TLS-16727, FE-TLS-16728, FE-TLS-16733, FE-TLS-16735, FE-TLS-16736, FE-TLS-16745, FE-TLS-16754, FE-TLS-16757, FE-TLS-16758, FE-TLS-16761, FE-TLS-16762, FE-TLS-16763
+FOTOKOLİK TELESİN: kaynakta 289 ürün, bizde 233, eşleşen 210, değişen 147, stoğu sıfırlanan 0
+  stokta olmayan/bulunamayan: FE-TLS-13661, FE-TLS-13687, FE-TLS-13704, FE-TLS-13705, FE-TLS-13715, FE-TLS-13719, FE-TLS-13724, FE-TLS-13760, FE-TLS-13764, FE-TLS-13790, FE-TLS-13807, FE-TLS-13830, FE-TLS-13836, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16733, FE-TLS-16735, FE-TLS-16736, FE-TLS-16745, FE-TLS-16754, FE-TLS-16761, FE-TLS-16762, FE-TLS-16763
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13929, FE-RDE-13934
 FOTOGRAFIUM SARAMONİC: kaynakta 41 ürün, bizde 35, eşleşen 32, değişen 0, stoğu sıfırlanan 0
@@ -36,9 +36,9 @@ NOVA MAKİNE: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıf�
 FOTOGRAFIUM MAKİNE: UYARI eşleşme oranı düşük (%25, kaynakta 4 kart), grup güncellenmedi
 AK DSLR: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
 AK AYNASIZ: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK K&F: kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-KAF-16766, FE-KAF-16767, FE-KAF-16768, FE-KAF-16775, FE-KAF-16784, FE-KAF-16789, FE-KAF-16802, FE-KAF-16810, FE-KAF-16814, FE-KAF-16821, FE-KAF-16823, FE-KAF-16826, FE-KAF-16829, FE-KAF-16844, FE-KAF-16854, FE-KAF-16864, FE-KAF-16866, FE-KAF-16871, FE-KAF-16881, FE-KAF-16886
-FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0
+FOTOKOLİK K&F: kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 63, stoğu sıfırlanan 0
+  stokta olmayan/bulunamayan: FE-KAF-16768, FE-KAF-16789, FE-KAF-16814, FE-KAF-16821, FE-KAF-16866, FE-KAF-16871, FE-KAF-16881
+FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 11, stoğu sıfırlanan 0
 RAKİBE GÖRE FİYAT: 205 ürün, değişen 74
 ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
