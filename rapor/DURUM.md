@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **20.12.2026 17:41** (Türkiye saati)
+Son çalışma: **20.12.2026 20:41** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -16,7 +16,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 |---|---|
 | KLAS NİKON | kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK TELESİN | kaynakta 289 ürün, bizde 233, eşleşen 210, değişen 147, stoğu sıfırlanan 0 |
+| FOTOKOLİK TELESİN | kaynakta 289 ürün, bizde 233, eşleşen 210, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 41 ürün, bizde 35, eşleşen 32, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
@@ -36,8 +36,8 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | NOVA MAKİNE | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 63, stoğu sıfırlanan 0 |
-| FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 11, stoğu sıfırlanan 0 |
+| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 74 |
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
