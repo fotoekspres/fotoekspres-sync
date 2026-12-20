@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **20.12.2026 02:47** (Türkiye saati)
+Son çalışma: **20.12.2026 05:41** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -36,14 +36,14 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | NOVA MAKİNE | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 2, stoğu sıfırlanan 0 |
+| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 126, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 74 |
-| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 29, okunamayan firma: Ak Elektronik |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 5, okunamayan firma: Ak Elektronik |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 41, okunamayan firma: Ak Elektronik |
+| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 5 |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 41 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
