@@ -34,7 +34,7 @@ RAW = "https://raw.githubusercontent.com/fotoekspres/fotoekspres-sync/main/feed/
 ILK_NO = 16151
 ONEK = "INX"
 GRUP = "HOBİFOTO INSTAX"
-MARJ = 18.0
+MARJ = 12.0
 MARKA = "Fujifilm"
 # Son kullanma tarihi geçmiş filmler (Skt 2021/2022/2025) alınmaz
 HARIC_ID = {5185, 5179, 3353, 3319}
