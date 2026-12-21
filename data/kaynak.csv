@@ -1330,7 +1330,7 @@ FE-KAF-16764,https://www.fotokolik.com/xml/KF31.053
 FE-KAF-16765,https://www.fotokolik.com/xml/KF12.0016
 FE-KAF-16766,https://www.fotokolik.com/xml/KF12.0002V1
 FE-KAF-16767,https://www.fotokolik.com/xml/KF31.050
-FE-KAF-16768,https://www.fotokolik.com/xml/KF09.101V1
+FE-KAF-16768,https://www.fotokolik.com/xml/KF09.101
 FE-KAF-16769,https://www.fotokolik.com/xml/KF09.158
 FE-KAF-16770,https://www.fotokolik.com/xml/KF09.093V2
 FE-KAF-16771,https://www.fotokolik.com/xml/KF09.117
@@ -1443,7 +1443,7 @@ FE-KAF-16877,https://www.fotokolik.com/xml/KF15.0007
 FE-KAF-16878,https://www.fotokolik.com/xml/KF01.2438V1
 FE-KAF-16879,https://www.fotokolik.com/xml/KF12.0010
 FE-KAF-16880,https://www.fotokolik.com/xml/KF12.0027
-FE-KAF-16881,https://www.fotokolik.com/xml/KF12.0038V1
+FE-KAF-16881,https://www.fotokolik.com/xml/KF12.0038
 FE-KAF-16882,https://www.fotokolik.com/xml/SKU.2750
 FE-KAF-16883,https://www.fotokolik.com/xml/KF12.0041
 FE-KAF-16884,https://www.fotokolik.com/xml/KF09.181
@@ -2246,6 +2246,7 @@ FE-NWR-16084,https://www.kamerithalat.com/outputxml/176CB200B
 FE-NWR-16085,https://www.kamerithalat.com/outputxml/176MS60C
 FE-NWR-16086,https://www.kamerithalat.com/outputxml/176RGB1
 FE-NWR-16087,https://www.kamerithalat.com/outputxml/176TL60
+FE-NWR-17445,https://www.fotokolik.com/xml/NWE-ACPF-49
 FE-OPT-14936,https://xml1.xmlbankasi.com/p1/ekincifotograf/image/data/xml/OPT-00014
 FE-OPT-14937,https://xml1.xmlbankasi.com/p1/ekincifotograf/image/data/xml/OPT-00040
 FE-OPT-14938,https://xml1.xmlbankasi.com/p1/ekincifotograf/image/data/xml/OPT-00024
@@ -2587,7 +2588,7 @@ FE-TLS-13700,https://www.fotokolik.com/xml/S5-FLT-50-TDJ
 FE-TLS-13701,https://www.fotokolik.com/xml/S1-MNP-16
 FE-TLS-13702,https://www.fotokolik.com/xml/WSS-001
 FE-TLS-13703,https://www.fotokolik.com/xml/P1-TSS-001
-FE-TLS-13704,https://www.fotokolik.com/xml/S6-PTC
+FE-TLS-13704,https://www.fotokolik.com/xml/S6-PTC-11
 FE-TLS-13705,https://www.fotokolik.com/xml/S6-PRC-24BK
 FE-TLS-13706,https://www.fotokolik.com/xml/S3-JFM-03-TDJ
 FE-TLS-13707,https://www.fotokolik.com/telesin-osmo-action-6-osmo-nano-icin-dolgu-isigi
@@ -2643,7 +2644,7 @@ FE-TLS-13756,https://www.fotokolik.com/xml/GP-HPB-012
 FE-TLS-13757,https://www.fotokolik.com/neewer-insta360-ace-pro-12-uyumlu-49mm-filtre-adaptor-ve-lens-kapagi
 FE-TLS-13758,https://www.fotokolik.com/xml/P2-HNB-02-GY
 FE-TLS-13759,https://www.fotokolik.com/xml/S2-HNB-004
-FE-TLS-13760,https://www.fotokolik.com/xml/S4-WTP-13-TDJ
+FE-TLS-13760,https://www.fotokolik.com/xml/HBCV0000DKM41I
 FE-TLS-13761,https://www.fotokolik.com/xml/S5-FLT-87-TDJ
 FE-TLS-13762,https://www.fotokolik.com/xml/S5-FLT-89-TDJ
 FE-TLS-13763,https://www.fotokolik.com/xml/S5-FLT-86-TDJ
@@ -2690,7 +2691,7 @@ FE-TLS-13803,https://www.fotokolik.com/xml/S3-EAK-12-TDJ
 FE-TLS-13804,https://www.fotokolik.com/xml/S5-FLT-79-TDJ
 FE-TLS-13805,https://www.fotokolik.com/xml/S5-FLT-80-TDJ
 FE-TLS-13806,https://www.fotokolik.com/xml/P5-FLT-015-TIP-18PROMAX
-FE-TLS-13807,https://www.fotokolik.com/xml/P5-FLT-022
+FE-TLS-13807,https://www.fotokolik.com/xml/P5-FLT-014-TIP-18PRO
 FE-TLS-13808,https://www.fotokolik.com/xml/P5-FLT-015-TIP-17PROMAX
 FE-TLS-13809,https://www.fotokolik.com/xml/P5-FLT-022
 FE-TLS-13810,https://www.fotokolik.com/xml/S6-PRC-37-TDJ
@@ -2777,6 +2778,22 @@ FE-TLS-16760,https://www.fotokolik.com/xml/S2-WFS-011
 FE-TLS-16761,https://www.fotokolik.com/xml/S2-WFS-011BK
 FE-TLS-16762,https://www.fotokolik.com/xml/S2-WFS-011BW
 FE-TLS-16763,https://www.fotokolik.com/xml/S2-WFS-011OG
+FE-TLS-17446,https://www.fotokolik.com/xml/S5-FLT-31-TDJ
+FE-TLS-17447,https://www.fotokolik.com/xml/GP-MTB-T02-BK
+FE-TLS-17448,https://www.fotokolik.com/xml/OA-DMP-001
+FE-TLS-17449,https://www.fotokolik.com/xml/S7-JBK-33-TDJ
+FE-TLS-17450,https://www.fotokolik.com/xml/S5-FLT-13-TGP
+FE-TLS-17451,https://www.fotokolik.com/xml/S5-FLT-42
+FE-TLS-17452,https://www.fotokolik.com/xml/S5-FLT-39-TIS
+FE-TLS-17453,https://www.fotokolik.com/xml/CQM-001
+FE-TLS-17454,https://www.fotokolik.com/xml/P3-DS-02
+FE-TLS-17455,https://www.fotokolik.com/xml/S6-FMS-30-TDJ
+FE-TLS-17456,https://www.fotokolik.com/xml/S6-FMS-22-TDJ
+FE-TLS-17457,https://www.fotokolik.com/xml/S6-FLM-26
+FE-TLS-17458,https://www.fotokolik.com/xml/S6-FLM-23-TDJ
+FE-TLS-17459,https://www.fotokolik.com/xml/S5-FLT-03
+FE-TLS-17460,https://www.fotokolik.com/xml/HBCV00009J01B1
+FE-TLS-17461,https://www.fotokolik.com/xml/S5-BGD-17-TDJ
 FE-TNB-16090,https://www.kamerithalat.com/outputxml/144TEN637-790
 FE-TNB-16091,https://www.kamerithalat.com/outputxml/144TEN637-761
 FE-TNB-16092,https://www.kamerithalat.com/outputxml/144TEN637-763
