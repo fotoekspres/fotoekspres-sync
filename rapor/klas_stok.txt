@@ -1,5 +1,13 @@
-2026-12-21 06:22 UTC
+2026-12-21 16:14 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (352 stokta, 31 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Dünden bu yana değişen: 2 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+
+Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-CNN-13399 Canon RF 100-400mm f/5.6-8 IS USM Lens: XML 39199 < Klas 39449 -> Klas fiyatı esas alındı
+FE-SNY-13329 Sony A7 IV Body: XML 87479 < Klas 88799 -> Klas fiyatı esas alındı
+
+Değişenler:
+FE-CNN-13399 Canon RF 100-400mm f/5.6-8 IS USM Lens: fiyat 40963 -> 41224, stok 5 -> 5
+FE-SNY-13329 Sony A7 IV Body: fiyat 91416 -> 92795, stok 5 -> 5
