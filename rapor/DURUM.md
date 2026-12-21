@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **21.12.2026 08:41** (Türkiye saati)
+Son çalışma: **21.12.2026 10:42** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -24,7 +24,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | FOTOKOLİK BOYA | kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 441 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 170 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
-| NOVA SES | kaynakta 322 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
+| NOVA SES | kaynakta 322 ürün, bizde 22, eşleşen 21, değişen 1, stoğu sıfırlanan 0 |
 | GDX | kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1092 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
