@@ -1,9 +1,13 @@
-2026-12-22 01:00 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (352 stokta, 31 stok 0)
+2026-12-22 10:48 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (353 stokta, 30 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+Dünden bu yana değişen: 3 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 1 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13399 Canon RF 100-400mm f/5.6-8 IS USM Lens: XML 39199 < Klas 39449 -> Klas fiyatı esas alındı
-FE-SNY-13329 Sony A7 IV Body: XML 87479 < Klas 88799 -> Klas fiyatı esas alındı
+FE-DJI-13036 DJI Osmo Action 5 Pro Adventure Combo: XML 26499 < Klas 28599 -> Klas fiyatı esas alındı
+
+Değişenler:
+FE-DJI-13019 DJI RS 4 Mini: fiyat 19547 -> 19547, stok 0 -> 5
+FE-DJI-13036 DJI Osmo Action 5 Pro Adventure Combo: fiyat 28619 -> 30887, stok 5 -> 5
+FE-CNN-13061 Canon imagePROGRAF PRO-1100 Fotoğraf Yazıcısı: fiyat 73149 -> 62699, stok 5 -> 5
