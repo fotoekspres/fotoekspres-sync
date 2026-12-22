@@ -1098,7 +1098,7 @@ Bu Kit sayesinde Cep Telefonunuzu Aksiyon Kamera aksesuarlarınızda kullanabili
           <VaryasyonID>22714</VaryasyonID>
           <StokKodu>P7-MB-01</StokKodu>
           <Barkod>6974944464218</Barkod>
-          <StokAdedi>11</StokAdedi>
+          <StokAdedi>10</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>909.00</SatisFiyati>
           <IndirimliFiyat>909.00</IndirimliFiyat>
@@ -2341,61 +2341,6 @@ ND32 Fitre * 1</span><br />
       <TeknikDetaylar />
     </Urun>
     <Urun>
-      <UrunKartiID>354547</UrunKartiID>
-      <UrunAdi>Telesin Osmo Pocket 3 için Multi-Functional Frame</UrunAdi>
-      <OnYazi><![CDATA[<p><span style="font-size:16px;">Türkiye Resmi Distribütör Garantili</span></p>
-]]></OnYazi>
-      <Aciklama><![CDATA[<h2 style="text-align: center;"><strong>Ürün Adı:</strong>&nbsp;Telesin Osmo Pocket 3 için Multi-Functional Frame</h2>
-
-<p style="text-align: center;">&nbsp;</p>
-
-<p style="text-align: center;">&nbsp;</p>
-
-<p style="text-align: center;"><span style="font-size:16px;"><strong>Ürün Açıklaması:</strong><br />
-TELESIN Multi-functional Frame For Osmo Pocket 3. Telesin Osmo Pocket 3 için Multi-Functional Frame en iyi fiyatla <span style="color:#f1c40f;">Fotokolik.com</span>'da.<br />
-<br />
-Osmo Pocket 3 için Multi-Functional Frame<br />
-Osmo Pocket 3 için Expansion Adapter</span></p>
-
-<p style="text-align: center;"><span style="font-size:16px;"></span><br />
-<img alt="" src="https://static.ticimax.cloud/43515/uploads/editoruploads/000%20telesin%20osmo%203%20multi-functional%20fram.png" /><img alt="" src="https://static.ticimax.cloud/43515/uploads/editoruploads/000-telesin-functional-frame-2.png" /><img alt="" src="https://static.ticimax.cloud/43515/uploads/editoruploads/000-telesin-functional-frame-3.png" /></p>
-]]></Aciklama>
-      <Marka>TELESIN</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>13</KategoriID>
-      <Kategori>Aksiyon Kamera Aksesuarları</Kategori>
-      <KategoriTree>VİDEO KAMERALAR/Aksiyon Kamera Aksesuarları</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-osmo-pocket-3-icin-multi-functional-frame</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-bff9c2.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-c7-a2d.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-4bcf-8.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-2f07-4.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-72c-19.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-607-0f.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct-1-2631.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-osmo-pocket-3-icin-multi-funct--b4b2-.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>22761</VaryasyonID>
-          <StokKodu>S7-CFR-01-TDJ</StokKodu>
-          <Barkod>176370799613</Barkod>
-          <StokAdedi>10</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>1004.00</SatisFiyati>
-          <IndirimliFiyat>1004.00</IndirimliFiyat>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>1</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
       <UrunKartiID>354548</UrunKartiID>
       <UrunAdi>Telesin Insta360 X4 Dual Mount Adapter</UrunAdi>
       <OnYazi><![CDATA[<p><span style="font-size:16px;">Türkiye Resmi Distribütör Garantili</span></p>
@@ -2887,7 +2832,7 @@ Aksiyon Kameranızı Sırt çantasnıza veya metal alaşımlı yüzeylere kolayc
           <VaryasyonID>22774</VaryasyonID>
           <StokKodu>S2-JFM-01</StokKodu>
           <Barkod>6974944462542</Barkod>
-          <StokAdedi>0</StokAdedi>
+          <StokAdedi>3</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1004.00</SatisFiyati>
           <IndirimliFiyat>1004.00</IndirimliFiyat>
@@ -4154,7 +4099,7 @@ Elastik bant: akrilik yüksek elastik iplik + Tay lateks ipliği</span><br />
           <VaryasyonID>22798</VaryasyonID>
           <StokKodu>QHM-001</StokKodu>
           <Barkod>6974944461484</Barkod>
-          <StokAdedi>13</StokAdedi>
+          <StokAdedi>12</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>792.00</SatisFiyati>
           <IndirimliFiyat>792.00</IndirimliFiyat>
@@ -9965,7 +9910,7 @@ Son derece pürüzsüz. Tripod tamamen açıldıktan sonra, şaft kontrol kolunu
           <VaryasyonID>24633</VaryasyonID>
           <StokKodu>KF09.157</StokKodu>
           <Barkod>6942052581462</Barkod>
-          <StokAdedi>3</StokAdedi>
+          <StokAdedi>2</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>3999.00</SatisFiyati>
           <IndirimliFiyat>3784.05</IndirimliFiyat>
@@ -11450,7 +11395,7 @@ Insta360 X4</span><br />
           <VaryasyonID>24906</VaryasyonID>
           <StokKodu>S6-PRC-19-TIS</StokKodu>
           <Barkod>6974944466106</Barkod>
-          <StokAdedi>10</StokAdedi>
+          <StokAdedi>4</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1399.00</SatisFiyati>
           <IndirimliFiyat>794.10</IndirimliFiyat>
@@ -14848,123 +14793,6 @@ Optik Cam<br />
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>6479.00</SatisFiyati>
           <IndirimliFiyat>5834.10</IndirimliFiyat>
-          <KDVDahil>true</KDVDahil>
-          <KdvOrani>20</KdvOrani>
-          <ParaBirimi>TL</ParaBirimi>
-          <ParaBirimiKodu>TRY</ParaBirimiKodu>
-          <Desi>1</Desi>
-          <EkSecenekOzellik />
-        </Secenek>
-      </UrunSecenek>
-      <TeknikDetaylar />
-    </Urun>
-    <Urun>
-      <UrunKartiID>357176</UrunKartiID>
-      <UrunAdi>Telesin iPhone 17 Pro ve Pro Max için Master Lens iPhone 17 Pro Max - P5-FLT-015-TIP</UrunAdi>
-      <OnYazi><![CDATA[<span style="font-size:16px;">Türkiye Resmi Distribütör Garantili</span>]]></OnYazi>
-      <Aciklama><![CDATA[<p style="text-align: center;"><span style="font-size:16px;"><strong>ÜRÜN ADI:</strong></span></p>
-
-<p style="text-align: center;"><span style="font-size:16px;"><strong></strong></span></p>
-
-<p style="text-align: center;"><strong><span style="font-size:16px;">Telesin iPhone 17 Pro ve Pro Max için Master Lens iPhone 17 Pro Max - P5-FLT-015-TIP</span></strong></p>
-<strong>
-<p style="text-align: center;">&nbsp;</p>
-
-<p style="text-align: center;"><span style="font-size:16px;"></span></p>
-</strong><span style="font-size:16px;">
-<p style="text-align: center;">&nbsp;</p>
-</span><strong><span style="font-size:16px;">
-<p style="text-align: center;">&nbsp;</p>
-</span></strong>
-
-<p style="text-align: center;"><span style="font-size:16px;"><strong>AÇIKLAMALAR:</strong></span></p>
-
-<p style="text-align: center;"><strong><span style="font-size:16px;">Telesin iPhone 17 Pro ve Pro Max için Master Lens | Master Optics Lens for 17 Pro and 17 Pro Max&nbsp;</span></strong></p>
-<strong>
-<p style="text-align: center;"><span style="font-size:16px;"></span></p>
-
-<p style="text-align: center;"><span style="font-size:16px;"></span></p>
-</strong><span style="font-size:16px;">
-<p style="text-align: center;">Önemli Not: Bu ürün yalnızca Telesin MasterGrip Telefon Kılıfı ile uyumludur ve kılıf olmadan kullanılamaz. MasterGrip aparatı ve MasterGrip telefon kılıfı ayrı satılmaktadır.</p>
-
-<p style="text-align: center;">iPhone 17 Pro / Pro Max için En İyi Telefoto Lens – Gerçek Optik Portre ve Tele Çekim için 2X Telefoto Lens Eklentisi</p>
-
-<p style="text-align: center;">iPhone Pro'nun hesaplamalı fotoğrafçılığı harika gündelik sonuçlar veriyor, ancak yapay zeka simülasyonu gerçek optik performansa hala ulaşamıyor. Yapay portre bokeh efekti, bulanık uzun mesafeli çekimler ve yalnızca ekran üzerinden yapılan katı kontroller yaratıcı potansiyelinizi sınırlıyor.</p>
-
-<p style="text-align: center;">Telesin Master Lens, iPhone 17 Pro ve Pro Max için en üst düzey yükseltmedir. iPhone için birinci sınıf 2x telefoto lens ve profesyonel telefoto lens eklentisi olarak, gerçek DSLR seviyesinde optik performans ve fiziksel kamera kontrolleri sunar. Portre severler, konser fotoğrafçıları, vahşi yaşam fotoğrafçıları ve günlük içerik üreticileri için tartışmasız en iyi iPhone telefoto lensidir. Telesin iPhone 17 Pro ve Pro Max için Master Lens iPhone 17 Pro Max - P5-FLT-015-TIP en uygun fiyatlarla <span style="color:#f1c40f;">Fotokolik.com'da.</span></p>
-</span><span style="font-size:16px;">
-<p style="text-align: center;"><strong>Kutu İçeriği:<span style="color:#f1c40f;"></span> </strong></p>
-
-<p style="text-align: center;">Telesin Master Lens x1</p>
-
-<p style="text-align: center;">Lens Adaptör Plakası x1</p>
-
-<p style="text-align: center;">Klasik Lens Hood x1</p>
-
-<p style="text-align: center;">Lens Kapağı x1</p>
-</span>
-
-<p style="text-align: center;"><span style="font-size:16px;"> Lens Saklama Çantası x1</span></p>
-
-<p style="text-align: center;"><img alt="elesin iPhone 17 Pro &amp; Pro Max için Master Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/elesiniPhone17ProProMaxicinMasterLens.png" /></p>
-
-<p style="text-align: center;"><img alt="iPhone Fotoğrafçılığı" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/iPhoneFotografciligi.png" /></p>
-
-<p style="text-align: center;"><img alt="elesin iPhone 17 Proi çin Master Optics Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/elesiniPhone17ProicinMasterOpticsLens.png" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro MAX için Master Optics Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProMAXicinMasterOpticsLens.png" /></p>
-
-<p style="text-align: center;"><img alt="iphone 17 pro telefoto lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/iphone17protelefotolens.png" /></p>
-
-<p style="text-align: center;"><img alt="iphone 17 pro max telefoto lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/iphone17promaxtelefotolens.png" /><img alt="Telesin iPhone 17 Pro Max Optics Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProMaxOpticsLens.jpg" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro Optics Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProOpticsLens.png" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro &amp; Pro Max için Master Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProProMaxicinMasterLens2.png" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro &amp; Pro Max için Master Lens (2)" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProProMaxicinMasterLens3.jpg" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro &amp; Pro Max için Master Lens (3)" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProProMaxicinMasterLens4.jpg" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro Master Lens Kurulumu" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProMasterLensKurulumu5.png" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro Master Lens Kurulumu (5)" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProMasterLensKurulumu6.png" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro Master Lens Kurulumu (5)" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProMasterLensKurulumu6.png" /></p>
-
-<p style="text-align: center;"><img alt="Telesin iPhone 17 Pro Max Master Lens" src="https://www.syd.com.tr/class/INNOVAEditor/assets/Telesin-2/TelesiniPhone17ProMaxMasterLens21.png" /></p>
-
-<p style="text-align: center;">&nbsp;</p>
-
-<p style="text-align: center;"><span style="font-size:16px;"><strong>Cep Telefonu Uyumlu : </strong>iPhone 17 Pro Uyumlu, iPhone 17 Pro Max Uyumlu</span></p>
-
-<p style="text-align: center;"><span style="font-size:16px;"> <strong>Ürün Grubu : </strong>Filtre &amp; Lens Setleri</span></p>
-]]></Aciklama>
-      <Marka>TELESIN</Marka>
-      <SatisBirimi>ADET</SatisBirimi>
-      <KategoriID>135</KategoriID>
-      <Kategori>Mobil Telefon Lensleri</Kategori>
-      <KategoriTree>MOBİL FOTOĞRAFÇILIK /Mobil Telefon Lensleri</KategoriTree>
-      <UrunUrl>https://www.fotokolik.com/telesin-iphone-17-pro-ve-pro-max-icin-master-lens-iphone-17-pro-max-p5-flt-015-tip</UrunUrl>
-      <Resimler>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin--3a369.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin--0646c.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin--62751.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin---161c.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin--da7ba.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin---f87b.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin--15059.png</Resim>
-        <Resim>https://static.ticimax.cloud/43515/Uploads/UrunResimleri/buyuk/telesin-iphone-17-pro-ve-pro-max-icin--92a63.png</Resim>
-      </Resimler>
-      <UrunSecenek>
-        <Secenek>
-          <VaryasyonID>25404</VaryasyonID>
-          <StokKodu>P5-FLT-015-TIP-17PROMAX</StokKodu>
-          <Barkod></Barkod>
-          <StokAdedi>7</StokAdedi>
-          <AlisFiyati>0.00</AlisFiyati>
-          <SatisFiyati>6173.00</SatisFiyati>
-          <IndirimliFiyat>6173.00</IndirimliFiyat>
           <KDVDahil>true</KDVDahil>
           <KdvOrani>20</KdvOrani>
           <ParaBirimi>TL</ParaBirimi>
@@ -18458,7 +18286,7 @@ Yüksek kaliteli ithal AGC optik camdan üretilmiştir, renk kayması olmaz, yü
           <VaryasyonID>25914</VaryasyonID>
           <StokKodu>S7-JBK-35</StokKodu>
           <Barkod>6974944460227</Barkod>
-          <StokAdedi>15</StokAdedi>
+          <StokAdedi>14</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>219.00</SatisFiyati>
           <IndirimliFiyat>219.00</IndirimliFiyat>
@@ -22665,7 +22493,7 @@ Hayır. Açık çerçeve tasarımı sayesinde uygulama bağlantısında sinyal k
           <VaryasyonID>26869</VaryasyonID>
           <StokKodu>KF1204.0405.0010</StokKodu>
           <Barkod>6942052563222</Barkod>
-          <StokAdedi>12</StokAdedi>
+          <StokAdedi>10</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>2904.00</SatisFiyati>
           <IndirimliFiyat>2904.00</IndirimliFiyat>
@@ -33748,7 +33576,7 @@ Yol Gezisi Vlog'ları</span><br />
           <VaryasyonID>27346</VaryasyonID>
           <StokKodu>S2-HNB-27</StokKodu>
           <Barkod>6974944468902</Barkod>
-          <StokAdedi>10</StokAdedi>
+          <StokAdedi>9</StokAdedi>
           <AlisFiyati>0.00</AlisFiyati>
           <SatisFiyati>1954.00</SatisFiyati>
           <IndirimliFiyat>1954.00</IndirimliFiyat>
