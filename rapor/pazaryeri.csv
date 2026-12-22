@@ -1,5 +1,5 @@
 durum,urunkartiid,stok_kodu,barkod,onceki_stok,stok,fiyat,yeni_xml_kodu,eslesme,urun
-STOK 0 (yeni XML'de yok),354470,S5-BGD-01,176370799010,0,0,1499.00,,,Telesın C03 Magnetic Selfie Light
+STOK 0 (yeni XML'de yok),354470,S5-BGD-01,176370799010,10,0,1499.00,,,Telesın C03 Magnetic Selfie Light
 GÜNCELLENDİ,354471,OA-WTP-003,6974944460807,10,10,1574.00,OA-WTP-003,stok kodu,Telesin DJI Osmo Action 3/4/5 Su Geçirmez Kılıf
 GÜNCELLENDİ,354473,GP-HBM-001-D,6974944461668,10,10,1526.00,GP-HBM-001-D,stok kodu,Telesin Çift Başlı Yengeç Kelepçesi
 GÜNCELLENDİ,354474,GP-HBM-001,6974944460005,10,10,1384.00,GP-HBM-001,stok kodu,Telesin Motosiklet Gidon Montajı
@@ -22,7 +22,7 @@ GÜNCELLENDİ,354502,S1-TSS-02,6974944463457,10,10,1522.00,S1-TSS-02,stok kodu,T
 GÜNCELLENDİ,354503,S4-FHG-07-TGP,6974944463969,10,10,899.00,S4-FHG-07-TGP,stok kodu,Telesin GoPro HERO13 Şamandıra Çerçeve
 GÜNCELLENDİ,354505,S1-MNP-09/10/11,176370799410,10,10,1004.00,S1-MNP-09/10/11,stok kodu,TELESIN Selfie Stick (Aluminium Alloy)
 GÜNCELLENDİ,354506,GP-DMP-T09,6972860171005,6,6,2499.00,GP-DMP-T09,stok kodu,Telesin GoPro HERO13 Dome Port (HERO12/11/10/9 Uyumlu)
-STOK 0 (yeni XML'de yok),354507,S3-EAK-03,6974944464683,11,0,1199.00,,,"Telesin Aksiyon Kameralar Için Motosiklet Rüzgarlık Camı Kamera Montajı Klipsi (Gopro, Osmo Action, INSTA360 Uyumlu)"
+STOK 0 (yeni XML'de yok),354507,S3-EAK-03,6974944464683,10,0,1199.00,,,"Telesin Aksiyon Kameralar Için Motosiklet Rüzgarlık Camı Kamera Montajı Klipsi (Gopro, Osmo Action, INSTA360 Uyumlu)"
 GÜNCELLENDİ,354508,TE-TSB-001,6972860177335,8,8,4604.00,TE-TSB-001,stok kodu,TELESIN 3 Kollu Suction Cup
 GÜNCELLENDİ,354512,GP-AAT-003-DZ,6972860179957,10,10,999.00,GP-AAT-003-DZ,stok kodu,Telesin Alüminyum Tripod Standı
 GÜNCELLENDİ,354513,S5-FLT-03,176370799414,10,10,2999.00,S5-FLT-03,stok kodu,Telesin Osmo Pocket 3 ND Filtre Seti (CPL+ ND16/64/256)
@@ -48,7 +48,7 @@ GÜNCELLENDİ,354553,S5-FLT-13-TGP,6974944463860,3,3,2110.00,S5-FLT-13-TGP,stok 
 GÜNCELLENDİ,354555,PM-001,176370799712,0,0,484.00,PM-001,stok kodu,Telesin Çok Fonksiyonlu Cep Telefonu Tutucu
 GÜNCELLENDİ,354560,S2-JFM-01,6974944462542,0,0,1004.00,S2-JFM-01,stok kodu,Telesin Manyetik Sırt Çantası Klipsi
 GÜNCELLENDİ,354561,S6-MCR-01,176370799810,0,0,1499.00,S6-MCR-01,stok kodu,Telesin 2in1 Kart Okuyucu ve Saklama
-GÜNCELLENDİ,354562,OA-TPM-T04,6974944460982,5,5,719.00,OA-TPM-T04,stok kodu,Telesin Osmo Action 5/4/3 için Manyetik Adaptör
+GÜNCELLENDİ,354562,OA-TPM-T04,6974944460982,10,10,719.00,OA-TPM-T04,stok kodu,Telesin Osmo Action 5/4/3 için Manyetik Adaptör
 GÜNCELLENDİ,354564,TE-FM-001,176370799812,0,0,999.00,TE-FM-001,stok kodu,Telesin Aksiyon Kamera ve Telefonlar için Çit Montajı
 GÜNCELLENDİ,354565,S1-TSS-01,6975311980126,10,10,1479.00,S1-TSS-01,stok kodu,Telesin Tripod Selfie Çubuğu (1.5M)
 GÜNCELLENDİ,354567,GP-CLC-902,6972860173634,7,7,554.00,GP-CLC-902,stok kodu,Telesin GoPro HERO12 Uyumlu Alüminyum Yan Kapak
@@ -144,8 +144,8 @@ GÜNCELLENDİ,356173,S5-FLT-50-TDJ,6974944467127,10,10,999.00,S5-FLT-50-TDJ,stok
 GÜNCELLENDİ,356174,S1-MNP-16,6974944466304,10,10,1199.00,S1-MNP-16,stok kodu,Telesin Mini Seflie Stick 3.0
 GÜNCELLENDİ,356175,WSS-001,6974944461705,10,10,1004.00,WSS-001,stok kodu,Telesin Alüminyum Su Altı için Selfie Stick
 GÜNCELLENDİ,356176,P1-TSS-001,6974944464874,10,10,1499.00,P1-TSS-001,stok kodu,Telesin Tripod & Selfie Stick (1.3M)
-GÜNCELLENDİ,356284,S6-PTC-11,763759818325,0,0,814.00,S6-PTC-11,stok kodu,Telesin Osmo Action 6 için Silikon Koruyucu Kılıf
-STOK 0 (yeni XML'de yok),356285,S6-PRC-24BK,6974944466489,5,0,985.00,,,Telesin Aksiyon Kameralar Için Mini Taşıma Çantası Black
+GÜNCELLENDİ,356284,S6-PTC-11,763759818325,10,10,814.00,S6-PTC-11,stok kodu,Telesin Osmo Action 6 için Silikon Koruyucu Kılıf
+STOK 0 (yeni XML'de yok),356285,S6-PRC-24BK,6974944466489,10,0,985.00,,,Telesin Aksiyon Kameralar Için Mini Taşıma Çantası Black
 GÜNCELLENDİ,356286,S3-JFM-03-TDJ,6974944464614,10,10,1322.00,S3-JFM-03-TDJ,stok kodu,"Telesin Sırt Çantası Montaj Kiti (DJI, Insta360, GoPro Uyumlu)"
 GÜNCELLENDİ,356287,S7-JBK-18-TIS,,0,0,899.00,S7-JBK-18-TIS,stok kodu,Telesin Insta360 Manyetik Hızlı Çıkarma Montaj Seti
 GÜNCELLENDİ,356288,S5-BGD-17-TDJ,6974944467080,3,3,999.00,S5-BGD-17-TDJ,stok kodu,Telesın Osmo Nano ve Osmo Action 6 Için Dolgu Işığı
@@ -155,9 +155,9 @@ GÜNCELLENDİ,356367,S7-BAG-02BK,6974944466526,10,10,1499.00,S7-BAG-02BK,stok ko
 GÜNCELLENDİ,356669,S7-CFR-01-TDJ,6974944463440,10,10,1004.00,S7-CFR-01-TDJ,stok kodu,Telesin Osmo Pocket 4 için Çok Fonksiyonlu Genişleme Çerçevesi
 GÜNCELLENDİ,356679,S5-FLT-42,6974944466571,3,3,2429.00,S5-FLT-42,stok kodu,Telesin Insta360 Go Ultra ND Filtre Seti (CPL+ND8/16/32)
 GÜNCELLENDİ,356680,S0-BCG-34-TDJ,6974944464478,10,10,1764.00,S0-BCG-34-TDJ,stok kodu,TELESIN Osmo Action 6 Şarj Kutusu
-GÜNCELLENDİ,356681,S6-PRC-19-TIS,6974944466106,0,0,1399.00,S6-PRC-19-TIS,stok kodu,TELESIN Insta360 X5/X4 Koruma Çantası
+GÜNCELLENDİ,356681,S6-PRC-19-TIS,6974944466106,10,10,1399.00,S6-PRC-19-TIS,stok kodu,TELESIN Insta360 X5/X4 Koruma Çantası
 GÜNCELLENDİ,356682,P5-RMT-07,6974944465086,10,10,3999.00,P5-RMT-07,stok kodu,TELESIN MagSafe Selfie Ekranı
-STOK 0 (yeni XML'de yok),356684,S3-HMH-05-TDJ,6974944466854,8,0,1004.00,,,Telesin Osmo Nano Magnetic Pivot Clip
+STOK 0 (yeni XML'de yok),356684,S3-HMH-05-TDJ,6974944466854,10,0,1004.00,,,Telesin Osmo Nano Magnetic Pivot Clip
 GÜNCELLENDİ,356685,S1-MNP-15-TIS,6974944465703,10,10,1479.00,S1-MNP-15-TIS,stok kodu,TELESIN Insta360 X5 Foldable Utility Handle
 GÜNCELLENDİ,356686,S6-PRC-23-TDJ,6974944466595,3,3,2429.00,S6-PRC-23-TDJ,stok kodu,TELESIN Osmo Pocket 4 için Taşıma Çantası
 GÜNCELLENDİ,356687,S6-PRC-07,6974944463952,10,10,899.00,S6-PRC-07,stok kodu,TELESIN Aksiyon Kamera Mini Taşıma Çantası
@@ -168,7 +168,7 @@ GÜNCELLENDİ,356712,S6-FMS-15-TGP,6974944464027,10,10,3053.00,S6-FMS-15-TGP,sto
 GÜNCELLENDİ,356720,TE-FM-002,6974944461286,10,10,999.00,TE-FM-002,stok kodu,"Telesın Gopro, Osmo Action, INSTA360 ile Uyumlu Aksiyon Kameralar Için Esnek Montaj Aparatı"
 GÜNCELLENDİ,356897,S7-JBK-15-TDJ,6974944465437,10,10,1004.00,S7-JBK-15-TDJ,stok kodu,TELESIN Osmo Action 3/4/5 Quick-Detach Mount
 GÜNCELLENDİ,356899,S0-BCG-42-TIS,002696677566,0,0,1599.00,S0-BCG-42-TIS,stok kodu,Telesin Insta360 X5 Charging Case
-GÜNCELLENDİ,356900,P5-MCS-15-TSX,6974944466427,0,0,6999.00,P5-MCS-15-TSX,stok kodu,TELESIN Samsung S26 Ultra MasterGrip
+GÜNCELLENDİ,356900,P5-MCS-15-TSX,6974944466427,10,10,6999.00,P5-MCS-15-TSX,stok kodu,TELESIN Samsung S26 Ultra MasterGrip
 GÜNCELLENDİ,356918,S5-RMT-03-TDJ,6974944467103,10,10,1999.00,S5-RMT-03-TDJ,stok kodu,Telesin T13 Aksiyon Kamerası Uzaktan Kumanda Su Geçirmez ve Dayanıklı DJI Osmo 4/5/6 OSMO360 Uyumlu
 GÜNCELLENDİ,356919,P1-CSS-02,6974944465673,10,10,3999.00,P1-CSS-02,stok kodu,Telesin Selfie Monitör Stick & Tripod (1.7m)
 GÜNCELLENDİ,356920,S5-FLT-04,,0,0,899.00,S5-FLT-04,stok kodu,Telesin Osmo Action 5 Pro UV Filtresi
@@ -178,7 +178,7 @@ GÜNCELLENDİ,356944,S6-PRC-24OG,6974944466519,10,10,1004.00,S6-PRC-24OG,stok ko
 GÜNCELLENDİ,356945,S6-PRC-24GY,6974944466496,10,10,999.00,S6-PRC-24GY,stok kodu,Telesin Aksiyon Kameralar için Mini Taşıma Çantası Grey
 GÜNCELLENDİ,356946,S1-TSS-07-TDJ,6974944467226,10,10,2714.00,S1-TSS-07-TDJ,stok kodu,Telesin Osmo Action 6 Floating Remote Selfie Stick
 GÜNCELLENDİ,356947,S6-CFR-04-TDJ,6974944465482,10,10,1222.00,S6-CFR-04-TDJ,stok kodu,Telesin Osmo Pocket 4 için Manyetik Montaj Standı
-GÜNCELLENDİ,356948,S5-BGD-23-TDJ,6974944467943,0,0,1299.00,S5-BGD-23-TDJ,stok kodu,Telesin Osmo Pocket 4 için Dolgu Işığı (2'li Set)
+GÜNCELLENDİ,356948,S5-BGD-23-TDJ,6974944467943,10,10,1299.00,S5-BGD-23-TDJ,stok kodu,Telesin Osmo Pocket 4 için Dolgu Işığı (2'li Set)
 GÜNCELLENDİ,356949,S7-JBK-36YE-TDJ,6974944467721,10,10,1859.00,S7-JBK-36YE-TDJ,stok kodu,Telesin Osmo Pocket 4 için Manyetik Genişletme Aparatı
 GÜNCELLENDİ,356950,S6-PRC-22-TDJ,6974944466151,10,10,909.00,S6-PRC-22-TDJ,stok kodu,Telesin Osmo 360 için Mini Saklama Çantası
 GÜNCELLENDİ,356951,S6-FLM-29-TDJ,6974944466953,0,0,999.00,S6-FLM-29-TDJ,stok kodu,Telesin Osmo Action 6 için Yansıma Önleyici Ekran Koruyucu
@@ -248,15 +248,15 @@ GÜNCELLENDİ,358576,S0-BCG-43-TDJ,6974944466366,10,10,3999.00,S0-BCG-43-TDJ,sto
 GÜNCELLENDİ,358653,S5-FLT-103-TB,6974944469138,11,11,3179.00,S5-FLT-103-TB,stok kodu,Telesin Insta360 X6 ND16 Filtre Kiti (Ön ve Arka Lens Seti)
 GÜNCELLENDİ,358654,S5-FLT-104-TB,6974944469145,9,9,3179.00,S5-FLT-104-TB,stok kodu,Telesin Insta360 X6 ND32 Filtre Kiti (Ön ve Arka Lens Seti)
 GÜNCELLENDİ,358655,S5-FLT-105-TB,6974944469152,11,11,3499.00,S5-FLT-105-TB,stok kodu,Telesin Insta360 X6 ND64 Filtre Kiti (Ön ve Arka Lens Seti)
-GÜNCELLENDİ,358656,P5-MCS-34-TIP-LEN3.5X,,0,0,15499.00,P5-MCS-34-TIP-LEN3.5X,stok kodu,Telesin iPhone 18 Pro Max Master Grip Kit + 3.5X Telefoto Lens
-GÜNCELLENDİ,358657,P5-MCS-33-TIP-LEN3.5X,,0,0,15499.00,P5-MCS-33-TIP-LEN3.5X,stok kodu,Telesin iPhone 18 Pro Master Grip Kit + 3.5X Telefoto Lens
+GÜNCELLENDİ,358656,P5-MCS-34-TIP-LEN3.5X,,10,10,15499.00,P5-MCS-34-TIP-LEN3.5X,stok kodu,Telesin iPhone 18 Pro Max Master Grip Kit + 3.5X Telefoto Lens
+GÜNCELLENDİ,358657,P5-MCS-33-TIP-LEN3.5X,,10,10,15499.00,P5-MCS-33-TIP-LEN3.5X,stok kodu,Telesin iPhone 18 Pro Master Grip Kit + 3.5X Telefoto Lens
 GÜNCELLENDİ,358658,S3-EAK-11-TDJ,6974944468674,10,10,1954.00,S3-EAK-11-TDJ,stok kodu,"Telesin Osmo Pocket Mini Tripod (Manyetik, 4P/4/3 Uyumlu)"
-GÜNCELLENDİ,358659,P5-FLT-024,,0,0,9499.00,P5-FLT-024,stok kodu,"Telesin iPhone Telefoto Lens 3.5X (Master Grip, 17 Pro / 18 Pro)"
+GÜNCELLENDİ,358659,P5-FLT-024,,10,10,9499.00,P5-FLT-024,stok kodu,"Telesin iPhone Telefoto Lens 3.5X (Master Grip, 17 Pro / 18 Pro)"
 GÜNCELLENDİ,358660,S5-FLT-99-TB,6974944469176,11,11,2904.00,S5-FLT-99-TB,stok kodu,Telesin Insta360 Luna Ultra Manyetik Filtre Kiti (3'lü)
 GÜNCELLENDİ,358661,S3-EAK-12-TDJ,6974944468742,7,7,2053.00,S3-EAK-12-TDJ,stok kodu,Telesin Osmo Pocket Manyetik Mini Tripod 4'ü 1 Arada (3 / 4 / 4P)
 GÜNCELLENDİ,358662,S5-FLT-79-TDJ,6974944468865,8,8,999.00,S5-FLT-79-TDJ,stok kodu,Telesin Osmo Nano ND8-32 Ayarlanabilir Filtre
 GÜNCELLENDİ,358663,S5-FLT-80-TDJ,6974944468872,11,11,999.00,S5-FLT-80-TDJ,stok kodu,Telesin Osmo Nano 10X Macro Lens
-GÜNCELLENDİ,358664,S5-FLT-106-TB,6974944469169,0,0,1499.00,S5-FLT-106-TB,stok kodu,Telesin Insta360 X6 UV Filtre Kiti (Ön ve Arka Lens Seti)
+GÜNCELLENDİ,358664,S5-FLT-106-TB,6974944469169,10,10,1499.00,S5-FLT-106-TB,stok kodu,Telesin Insta360 X6 UV Filtre Kiti (Ön ve Arka Lens Seti)
 GÜNCELLENDİ,358749,P5-FLT-015-TIP-18PROMAX,,6,6,6499.00,P5-FLT-015-TIP-18PROMAX,stok kodu,"Telesin iPhone Telefoto Lens 2X (Master Grip, 17 / 18 Pro ve Pro Max) iPhone 18 Pro Max için"
 GÜNCELLENDİ,358752,P5-FLT-014-TIP-18PRO,,5,5,6499.00,P5-FLT-014-TIP-18PRO,stok kodu,"Telesin iPhone Telefoto Lens 2X (Master Grip, 17 / 18 Pro ve Pro Max) iPhone 18 Pro için"
 GÜNCELLENDİ,358753,P5-FLT-015-TIP-17PROMAX,6974944467981,7,7,6173.00,P5-FLT-015-TIP-17PROMAX,stok kodu,"Telesin iPhone Telefoto Lens 2X (Master Grip, 17 / 18 Pro ve Pro Max) iPhone 17 Pro Max için"
@@ -266,7 +266,7 @@ GÜNCELLENDİ,358756,S3-HMH-05-TIS,6974944466847,10,10,999.00,S3-HMH-05-TIS,stok
 GÜNCELLENDİ,358757,S3-EAK-10-TDJ,6974944468667,10,10,2239.00,S3-EAK-10-TDJ,stok kodu,Telesin Osmo Pocket Manyetik Stand ve Genişletme Çerçevesi (4P/4/3)
 GÜNCELLENDİ,358761,S5-FLT-59-TDJ,6974944467370,9,9,2429.00,S5-FLT-59-TDJ,stok kodu,Telesin Osmo Action 5 Pro için Filtre Seti (CPL + VND + UV)
 GÜNCELLENDİ,358762,P5-MCS-34-TIP-LEN2X,,10,10,12204.00,P5-MCS-34-TIP-LEN2X,stok kodu,Telesin iPhone 18 Pro Max Master Grip Kit + 2X Telefoto Lens
-GÜNCELLENDİ,358763,P5-MCS-33-TIP-LEN2X,,5,5,14999.00,P5-MCS-33-TIP-LEN2X,stok kodu,Telesin iPhone 18 Pro Master Grip Kit + 2X Telefoto Lens
+GÜNCELLENDİ,358763,P5-MCS-33-TIP-LEN2X,,10,10,14999.00,P5-MCS-33-TIP-LEN2X,stok kodu,Telesin iPhone 18 Pro Master Grip Kit + 2X Telefoto Lens
 GÜNCELLENDİ,358764,S5-FLT-98-TA,6974944468988,10,10,1954.00,S5-FLT-98-TA,stok kodu,Telesin Osmo Pocket 4P Geniş Açı Lens (0.75X)
 GÜNCELLENDİ,358832,S0-BCG-11-TGP,6974944463709,10,10,1499.00,S0-BCG-11-TGP,stok kodu,Telesin GoPro HERO13 Uyumlu Batarya Şarj Ünitesi
 GÜNCELLENDİ,359094,CMM-001,6974944461842,10,10,1574.00,CMM-001,stok kodu,Telesin Manyetik Suction Cup
