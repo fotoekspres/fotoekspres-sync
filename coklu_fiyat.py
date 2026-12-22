@@ -100,8 +100,14 @@ PROFILLER.append(("Aksiyon", os.path.join(KOK, "data", "coklu_kaynak_aksiyon.csv
     "ak": [("https://www.akelektronik.com/kategori/aksiyon-kameralari?stoktakiler=1", "ideasoft")],
     "fotografium": [("https://fotografium.com/aksiyon-kameralari?stock=1", "tsoft")],
 }))
+# Drone (DJI Lito): 2. ucuz +%4,5, tek firma +%4,5 (kullanıcı kararı, Aralık 2026)
+PROFILLER.append(("Drone", os.path.join(KOK, "data", "coklu_kaynak_drone.csv"), {
+    "nova": [("https://www.novafotograf.com/kategori/drone?stoktakiler=1", "ideasoft")],
+    "ak": [("https://www.akelektronik.com/kategori/drone-aksiyon?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/drone?stock=1", "tsoft")],
+}))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
-MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
