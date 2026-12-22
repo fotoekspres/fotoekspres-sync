@@ -136,6 +136,22 @@ def xml_oku(veri):
     return sonuc
 
 
+def coklu_takip(onceki):
+    """data/coklu_kaynak_excel.csv'deki ürünler: fiyat/stok dört firmadan (coklu_fiyat kuralı), arkadaşın XML'i kullanılmaz.
+    Dönüş: ({sku: (fiyat, stok)}, rapor satırları). Firmalar okunamazsa önceki değer korunur."""
+    import coklu_fiyat as cf
+    import sync
+    if not os.path.exists(cf.EXCEL_LISTE):
+        return {}, []
+    skular = [r["sku"].strip() for r in csv.DictReader(open(cf.EXCEL_LISTE, encoding="utf-8"))]
+    liste = [{"sku": s, "price": str(onceki[s][0]), "stock": str(onceki[s][1])} for s in skular if s in onceki]
+    cf._uygula(sync, liste, [], "Excel", cf.EXCEL_LISTE, cf.EXCEL_SAYFA)
+    yol_ = cf.RAPOR.replace(".txt", "_excel.txt")
+    satir = open(yol_, encoding="utf-8").read().splitlines()[1:]
+    os.remove(yol_)  # ayrıntı rapor/klas_stok.txt'ye yazılır
+    return {u["sku"]: (int(u["price"]), int(u["stock"])) for u in liste}, satir
+
+
 def tl(x):
     return int(Decimal(str(x)).quantize(Decimal("1"), rounding=ROUND_HALF_UP))
 
@@ -185,13 +201,21 @@ def calistir():
         print(f"klas_stok: Klas sitesi okunamadı ({e}), sadece XML kullanılıyor")
         klas = {}
 
+    try:
+        coklu, coklu_rapor = coklu_takip(onceki)
+    except Exception as e:  # noqa: BLE001
+        print(f"klas_stok: dört firma takibi yapılamadı ({e}), XML kullanılıyor")
+        coklu, coklu_rapor = {}, [f"HATA: {e}"]
+
     satirlar, yeni, degisen, uyari, kayip, klasa_gore = [], [], [], [], [], []
     for u in urunler:
         sku = u["sku"]
         onek, no = sku.split("-")[1], sku.split("-")[-1]
         _, marj = KAYNAK[onek]
         x = veriler[onek].get(no)
-        if x is None:  # XML'den kaybolmuş: stok 0, eski fiyat korunur
+        if sku in coklu:
+            fiyat, stok = coklu[sku]
+        elif x is None:  # XML'den kaybolmuş: stok 0, eski fiyat korunur
             fiyat = onceki.get(sku, (0, 0))[0]
             stok = 0
             kayip.append(f"{sku} {u['ad']}")
@@ -241,6 +265,8 @@ def calistir():
         rapor += ["", "DİKKAT:"] + uyari
     if klasa_gore:
         rapor += ["", "Klas fiyatı esas alınanlar (XML eski kalmış):"] + klasa_gore
+    if coklu_rapor:
+        rapor += ["", "Dört firmadan takip edilenler:"] + coklu_rapor
     if kayip:
         rapor += ["", "XML'de bulunamayan (stok 0 yazıldı):"] + kayip
     if degisen:
