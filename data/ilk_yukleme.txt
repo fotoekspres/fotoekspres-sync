@@ -1,1 +1,1 @@
-lito_drone.xml
+gimbal.xml
