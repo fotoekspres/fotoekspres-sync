@@ -14,10 +14,11 @@ Foto Ekspres (fotoekspres.com, İdeaSoft) ürünlerinin fiyat ve stoklarını ba
 | ERDİJİTAL | `feed/er_hafif.xml` | Erdijital ürünleri (sadece **Stok** adımıyla kullanılır) |
 | Excel-Platinium | `feed/klas_stok.xls` | DJI / Sony / Canon (sadece **Stok + Fiyat** adımı) |
 | XML BANKASI, ANADOLUİRFAN, ANADOLUİRFA1 | `feed/bos.xml` | Boş dosya. Eski entegrasyonlar yanlışlıkla çekilirse ürün açılmasın diye. **Silinmemeli.** |
-
 | 3E Commerce paneli (pazaryerleri), "fotokolik" XML kaynağı | `feed/pazaryeri_telesin.xml` | Telesin + K&F Concept + PULUZ, eski Fotokolik XML yapısında (`pazaryeri_uret.py`) |
 
 Linkler `https://raw.githubusercontent.com/fotoekspres/fotoekspres-sync/main/feed/<dosya>` biçimindedir. Bu dosyaların adı değişirse İdeaSoft'taki link de değiştirilmelidir.
+
+Geçici dosyalar (sadece yeni ürün yüklerken elle çekilir): `feed/ilk_yukleme.xml` (`data/ilk_yukleme.txt`'de adı yazan ürünler), `feed/er_yeni.xml` ve `feed/er_duzelt.xml` (Erdijital).
 
 Site fiyatları ancak İdeaSoft'ta ilgili entegrasyon güncellendiğinde ("Dosyayı Çek") değişir.
 
@@ -25,16 +26,17 @@ Site fiyatları ancak İdeaSoft'ta ilgili entegrasyon güncellendiğinde ("Dosya
 
 | İş | Ne zaman | Ne yapar |
 |---|---|---|
-| Gunluk fiyat-stok (`sync.yml` → `sync.py`) | 3 saatte bir (:17) | Bütün grupları tarar, `feed/fotoekspres.xml`, Erdijital dosyaları ve raporları üretir |
-| Klas DJI-Sony-Canon Excel (`klas_stok.yml` → `klas_stok.py`) | 3 saatte bir (:47) | `feed/klas_stok.xls` |
+| Gunluk fiyat-stok (`sync.yml` → `sync.py`) | Günde 8 kez: 02:20, 05:20, 08:20, 10:20, 14:20, 17:20, 20:20, 23:20 (dışarıdan tetiklenir) | Bütün grupları ve dört firmalı takip listelerini tarar, `feed/fotoekspres.xml`, Erdijital dosyaları ve raporları üretir |
+| Klas DJI-Sony-Canon Excel (`klas_stok.yml` → `klas_stok.py`) | 3 saatte bir (00:47, 03:47, 06:47 ... Türkiye saati) | `feed/klas_stok.xls` |
 | Klas hafiza karti urunleri (`klas_kart.yml`) | Elle | Klas hafıza kartı ürünlerini ilk kez üretir (yapıldı) |
+| Fiyat analizi (`analiz.yml` → `analiz_topla.py`) | Elle | Makine ve lens fiyatlarını `data/analiz/` klasörüne toplar |
 | Erdijital yeni urunler eklendi (`er_eklendi.yml`) | Elle | Erdijital'den yeni ürünler siteye yüklendikten sonra çalıştırılır |
 
 Elle çalıştırmak için: **Actions** → işi seç → **Run workflow**.
 
 ## Pazaryeri dosyası (`pazaryeri_uret.py`)
 
-Pazaryerlerine ürün gönderen 3E Commerce panelinin "fotokolik" kaynağı için `feed/pazaryeri_telesin.xml` üretilir (sync işiyle birlikte, 3 saatte bir).
+Pazaryerlerine ürün gönderen 3E Commerce panelinin "fotokolik" kaynağı için `feed/pazaryeri_telesin.xml` üretilir (sync işiyle birlikte).
 
 - Eski Fotokolik XML'indeki ürünler (pazaryerinde görünürlük almış ilanlar) **aynen** kopyalanır: UrunKartiID, ad, açıklama, görsel, kategori, VaryasyonID, stok kodu, barkod değişmez. Sadece stok ve fiyat yeni XML'den gelir.
 - Yeni XML'de olmayan eski ürünler: stok 0 (silinmez).
@@ -46,28 +48,34 @@ Pazaryerlerine ürün gönderen 3E Commerce panelinin "fotokolik" kaynağı içi
 
 Her ürünün `category` alanı hangi gruba (kaynağa) bağlı olduğunu söyler. Fiyat = kaynak fiyatı × (1 + marj), tam TL.
 
-| Grup | Kaynak | Marj |
-|---|---|---|
-| KLAS NİKON | Klas / Nikon | %4,5 |
-| NOVA GİMBAL | Nova / gimbal | %4,5 |
-| FOTOKOLİK TELESİN | Fotokolik / Telesin | %4,5 |
-| FOTOKOLİK RODE | Fotokolik / Rode | %4,5 |
-| FOTOGRAFIUM SARAMONİC | Fotografium / Saramonic | %6 |
-| FOTOKOLİK SARAMONİC | Fotokolik / Saramonic WiTalk | %6 |
-| FOTOKOLİK SES | Fotokolik / ses (Rode, Saramonic, Boya hariç) | %7 |
-| FOTOKOLİK BOYA | Fotokolik / Boya | %5 |
-| FOTOGRAFIUM SES | Fotografium / pro audio | %7 |
-| KLAS SES | Klas / pro audio | %7 |
-| NOVA SES | Nova / ses | %7 |
-| GDX | gdx.com.tr | %6 |
-| EKİNCİ | Ekinci XML | %0 |
-| KAMER | Kamer İthalat XML | %2,5 |
-| HOBİFOTO INSTAX | Hobifoto / Instax | %18 |
-| KLAS KART | Klas / hafıza kartları | %5 (83 üründe rakibe göre fiyat, aşağıda) |
+Güncel grup listesi, kaynak adresleri ve marjlar yalnızca `gruplar.csv` dosyasındadır (burada tekrar yazılmaz, eskimesin diye).
 
-Ayrıca: **Erdijital** (`er_uret.py`, sadece stok) ve **DJI / Sony / Canon** (`klas_stok.py`, Excel; marjlar dosyanın içinde: DJI %8, Canon %4,5, Sony %4,5).
+Ayrıca: **Erdijital** (`er_uret.py`, sadece stok) ve **DJI / Sony / Canon** (`klas_stok.py`, Excel; marjlar dosyanın içindeki `KAYNAK` bölümünde).
 
 Marj değiştirmek için `gruplar.csv`'de `marj` sütununu değiştirmek yeterli.
+
+## Dört firmadan takip (`coklu_fiyat.py`)
+
+Bu listelerdeki ürünlerin fiyatı ve stoğu tek kaynağa değil dört firmaya birden bakılarak belirlenir. Bir firmada ürün biterse diğerlerine bakılır; hiçbirinde yoksa stok 0 olur.
+
+| Liste (`data/`) | Ürünler |
+|---|---|
+| `coklu_kaynak.csv` | Sigma |
+| `coklu_kaynak_batarya.csv` | Batarya ve şarj |
+| `coklu_kaynak_lens.csv` | Tamron, Viltrox |
+| `coklu_kaynak_lens_csn.csv` | Canon, Sony, Nikon lens |
+| `coklu_kaynak_lens_diger.csv` | Diğer lens markaları |
+| `coklu_kaynak_video.csv` | Video kameralar |
+| `coklu_kaynak_monitor.csv` | Monitörler |
+| `coklu_kaynak_aksiyon.csv` | Aksiyon kameralar |
+| `coklu_kaynak_drone.csv` | Drone |
+| `coklu_kaynak_gimbal.csv` | Gimbal |
+| `coklu_kaynak_excel.csv` | Excel ile güncellenen DJI ürünlerinden dört firmaya bağlananlar (`klas_stok.py` kullanır) |
+
+- Sütunlar: stok kodu, ad ve her firmadaki ürün sayfasının yolu. Firma satmıyorsa boş bırakılır.
+- Okunan sayfalar ve marjlar `coklu_fiyat.py` içindedir (`PROFILLER`, `MARJLAR`, `EN_UCUZ`).
+- Ayrıntı: `rapor/coklu_fiyat*.txt`.
+- Insta360 ürünleri ayrıdır: `insta360_fiyat.py` + `data/insta360_kaynak.csv` (resmî site).
 
 ## Rakibe göre fiyat (KLAS KART)
 
@@ -91,14 +99,17 @@ Bir ürünü bu kuraldan çıkarmak için satırını `rakip_fiyat.csv`'den silm
 | Ürünü başka gruba taşımak / feed'den çıkarmak | `data/tasima.csv` (sku, grup; grup `SİLİNDİ` ise feed'e yazılmaz) |
 | Bir kaynak ürünü "yeni ürün adayı" listesinde görmemek | `haric.csv` |
 | Görselleri düzeltmek | `data/gorsel.csv` (sku, görseller `|` ile) |
+| Bir ürünün stoğunu zorla 0 yapmak | `data/stok_sifir.csv` |
+| Barkod vermek | `data/barkod.csv` (sku, barkod) |
+| Ürünü dört firmaya bağlamak | İlgili `data/coklu_kaynak_*.csv` dosyasına satır |
 | Yeni grup eklemek | `gruplar.csv`'ye satır + ürünleri `data/yeni/<ad>.xml` ve `<ad>_kaynak.csv` olarak eklemek |
 
 ## Dosya haritası
 
-- `sync.py` – ana program (gruplar, feed, raporlar). `rakip_fiyat.py` – rakibe göre fiyat.
-- `*_uret.py` – bir kaynaktan ilk ürün dosyalarını üreten programlar: `klas_kart_uret.py`, `ekinci_uret.py`, `kamer_uret.py`, `gdx_uret.py`, `hobi_uret.py`, `er_uret.py` (+ `er_aciklama.py`).
+- `sync.py` – ana program (gruplar, feed, raporlar). `rakip_fiyat.py` – rakibe göre fiyat. `coklu_fiyat.py` – dört firmadan takip. `insta360_fiyat.py` – Insta360. `klas_stok.py` – DJI/Sony/Canon Excel. `pazaryeri_uret.py` – pazaryeri dosyası.
+- `*_uret.py` – bir kaynaktan ilk ürün dosyalarını üreten programlar: `klas_kart_uret.py`, `ekinci_uret.py`, `kamer_uret.py`, `gdx_uret.py`, `hobi_uret.py`, `rakip_kart_uret.py`, `er_uret.py` (+ `er_aciklama.py`).
 - `data/urunler.xml` – sitedeki tüm sync ürünlerinin ana listesi (stok kodları ve id sırası buradan gelir, elle değiştirilmemeli).
 - `data/kaynak.csv` – her ürünün kaynak sitedeki linki (sistem öğrenir ve günceller).
 - `data/yeni/` – yeni eklenen ürün dosyaları (bir kez ana listeye eklenir). `data/taslak/` – onay bekleyen önizlemeler.
 - `data/ham/` – kaynaklardan indirilen ham veriler. `feed/er_img/` – Erdijital ürün açıklamalarındaki görseller (sitede kullanılıyor, silinmemeli).
-- `rapor/` – `DURUM.md` (genel durum), `ozet.txt`, `rakip_fiyat.txt`, `klas_stok.txt`, `yeni-urunler.csv`, `er_bekleyen.txt`.
+- `rapor/` – sadece sistemin her çalışmada yazdığı raporlar; analiz verisi buraya konmaz. `DURUM.md` (genel durum), `ozet.txt`, `rakip_fiyat.txt`, `klas_stok.txt`, `yeni-urunler.csv`, `er_bekleyen.txt`.
