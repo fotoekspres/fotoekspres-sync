@@ -350,7 +350,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/391/kf13-164v1-tr-01.jpg?revision=1797277884]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/391/kf13-164v1-tr-02.jpg?revision=1797277884]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/391/kf13-164v1-tr-05.jpg?revision=1797277884]]></picture3Path>
@@ -1209,7 +1209,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/358/kf15-0006-1-tr-850.jpg?revision=1797175765]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/358/kf15-0006-2-tr-850.jpg?revision=1797175766]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/358/kf15-0006-4-tr-850.jpg?revision=1797175766]]></picture3Path>
@@ -1443,7 +1443,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/349/kf15-0044s1-1-tr-850x850.jpg?revision=1797158678]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/349/kf15-0044s1-2-tr-850x850.jpg?revision=1797158679]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/349/kf15-0044s1-3-tr-850x850.jpg?revision=1797158679]]></picture3Path>
@@ -1547,12 +1547,12 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-1-850x850.jpg?revision=1797015676]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-4-850x850.jpg?revision=1797015676]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-5-850x850.jpg?revision=1797015676]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-3-850x850.jpg?revision=1797015676]]></picture4Path>
-  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-2-850x850.jpg?revision=1797015677]]></picture5Path>
+  <stockAmount>4</stockAmount>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-1-850x850.jpg?revision=1797925443]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-4-850x850.jpg?revision=1797925443]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-5-850x850.jpg?revision=1797925443]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-3-850x850.jpg?revision=1797925443]]></picture4Path>
+  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/345/kf09-154-turkce-2-850x850.jpg?revision=1797925443]]></picture5Path>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
@@ -2564,7 +2564,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>7</stockAmount>
+  <stockAmount>6</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/304/kf31-201-1-tr.jpg?revision=1796675329]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/304/kf31-201-3-tr.jpg?revision=1796675329]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/304/kf31-201-4-tr.jpg?revision=1796675330]]></picture3Path>
@@ -2694,7 +2694,7 @@
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>10</stockAmount>
+  <stockAmount>9</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/299/kf31-137-1-tr-850x850.jpg?revision=1796591142]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/299/kf31-137-2-tr-850x850.jpg?revision=1796591142]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/299/kf31-137-3-tr-850x850.jpg?revision=1796591143]]></picture3Path>
@@ -2986,7 +2986,7 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
  </item>
 <item>
   <stockCode><![CDATA[KF31.219S4]]></stockCode>
-  <label><![CDATA[K&F Concept KF31.219S4 MS74 DJI Osmo Action 6 / Osmo Nano Uyumlu Manyetik Gidon Montaj Aparatı]]></label>
+  <label><![CDATA[K&F Concept KF31.219S4 MS74 Insta360 X5 / 360 Ace Pro / 360 Ace Pro 2 Uyumlu Manyetik Gidon Montaj Aparatı]]></label>
   <brand><![CDATA[K&F Concept]]></brand>
   <barcode><![CDATA[6942052567114]]></barcode>
   <mainCategory><![CDATA[EKİPMAN]]></mainCategory>
@@ -2996,11 +2996,11 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
   <stockAmount>10</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-1-tr-850.jpg?revision=1796586013]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-6-tr-850.jpg?revision=1796586013]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-2-tr-850.jpg?revision=1796586014]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-4-tr-850.jpg?revision=1796586014]]></picture4Path>
-  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-3-tr-850.jpg?revision=1796586014]]></picture5Path>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-1-tr-850.jpg?revision=1797935022]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-6-tr-850.jpg?revision=1797935022]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-2-tr-850.jpg?revision=1797935022]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-4-tr-850.jpg?revision=1797935022]]></picture4Path>
+  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/288/kf31-219s4-3-tr-850.jpg?revision=1797935022]]></picture5Path>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
@@ -3389,7 +3389,7 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/273/kf09-087v2-1-850x850-tr.jpg?revision=1796239387]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/273/kf09-087v2-5-850x850-tr.jpg?revision=1796239387]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/273/kf09-087v2-6-850x850-tr.jpg?revision=1796239387]]></picture3Path>
@@ -3597,7 +3597,7 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/265/kf09-170s1-1-tr-850.jpg?revision=1796233462]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/265/kf09-170s1-4-tr-850.jpg?revision=1796233462]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/265/kf09-170s1-2-tr-850.jpg?revision=1796233462]]></picture3Path>
@@ -3831,7 +3831,7 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/256/kf13-179v2-tr-1.jpg?revision=1796147304]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/256/kf13-179v2-tr-2.jpg?revision=1796147304]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/256/kf13-179v2-tr-3.jpg?revision=1796147304]]></picture3Path>
@@ -4247,7 +4247,7 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/236/kf31-228-1-1200x1200.jpg?revision=1797416004]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/236/kf31-228-tr-1-850.jpg?revision=1797416004]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/236/kf31-228-tr-2-850.jpg?revision=1797416004]]></picture3Path>
@@ -4403,7 +4403,7 @@ Bu konuşma şu ana kadar sana yardımcı oldu mu?]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/230/kf31-169-1-1200x1200.jpg?revision=1795988875]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/230/kf31-169-2-tr-850.jpg?revision=1795988875]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/230/kf31-169-3-tr-850.jpg?revision=1795988875]]></picture3Path>
@@ -6075,7 +6075,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>18</stockAmount>
+  <stockAmount>17</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/166/6003-1-1.jpg?revision=1795860802]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/166/6003-2-1.jpg?revision=1795860802]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/166/6003-7-1.jpg?revision=1795860803]]></picture3Path>
@@ -6705,7 +6705,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/141/kf12-0049-tr-1-850x850.jpg?revision=1795967299]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/141/kf12-0049-tr-2-850x850.jpg?revision=1795967299]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/141/kf12-0049-tr-3-850x850.jpg?revision=1795967299]]></picture3Path>
@@ -6915,7 +6915,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/133/kf09-127v1-1-tr-850x850.jpg?revision=1795643177]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/133/kf09-127v1-2-tr-850x850.jpg?revision=1795643177]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/133/kf09-127v1-3-tr-850x850.jpg?revision=1795643177]]></picture3Path>
@@ -7436,7 +7436,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>9</stockAmount>
+  <stockAmount>8</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/113/01-urun-gorseli.jpg?revision=1795552260]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/113/02-yukseklik-ayari.jpg?revision=1795552260]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/113/03-kullanim-talimatlari.jpg?revision=1795552261]]></picture3Path>
@@ -7618,7 +7618,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>10</stockAmount>
+  <stockAmount>9</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/106/kf31-109-tr-1-850x850.jpg?revision=1795542695]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/106/kf31-109-tr-2-850x850.jpg?revision=1795542695]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/106/kf31-109-tr-4-850x850.jpg?revision=1795542695]]></picture3Path>
@@ -7670,7 +7670,7 @@ SmallRig 5117]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>19</stockAmount>
+  <stockAmount>18</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/104/kf31-107-1-1200x1200.jpg?revision=1795529506]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/104/kf31-107-2-1200x1200.jpg?revision=1795529507]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/104/kf31-107-3-1200x1200.jpg?revision=1795529507]]></picture3Path>
@@ -9315,7 +9315,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>8</stockAmount>
+  <stockAmount>7</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/045/71zpklxltdl-ac-sl1500.jpg?revision=1795279978]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/045/71f4m2xenal-ac-sl1500.jpg?revision=1795279979]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/045/71sgos3s-hl-ac-sl1500.jpg?revision=1795279979]]></picture3Path>
@@ -9913,7 +9913,7 @@ Web'de aranıyor: PATONA Fujifilm NP-W235 AC adapter dummy battery compatible ca
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/020/kf06-435-1-1200x1200.jpg?revision=1795523696]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/020/kf06-435-2-1200x1200.jpg?revision=1795523696]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/020/kf06-435-3-1200x1200.jpg?revision=1795523696]]></picture3Path>
@@ -10749,7 +10749,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/988/kf13-176-1-1200x1200.jpg?revision=1796137222]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/988/kf13-176-2-1200x1200.jpg?revision=1796137222]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/988/kf13-176-3-1200x1200.jpg?revision=1796137222]]></picture3Path>
@@ -11555,7 +11555,7 @@ kompakt fotoğraf flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>7</stockAmount>
+  <stockAmount>6</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-1-tr-850.jpg?revision=1797162697]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-2-tr-850.jpg?revision=1797162697]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/956/kf15-0038-3-tr-850.jpg?revision=1797162697]]></picture3Path>
@@ -12667,7 +12667,7 @@ DJI Osmo Action 6 aksesuarları]]></keywords>
   <category><![CDATA[Tripod Plate]]></category>
   <price1>1957.5</price1>
   <tax>20</tax>
-  <currencyAbbr>USD</currencyAbbr>
+  <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
   <stockAmount>5</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/904/whatsapp-image-2026-10-23-at-16-02-37.jpeg?revision=1797362345]]></picture1Path>
@@ -12679,7 +12679,7 @@ DJI Osmo Action 6 aksesuarları]]></keywords>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
   <priceWithTax>2349.0</priceWithTax>
-  <priceTaxWithCur>119799.0</priceTaxWithCur>
+  <priceTaxWithCur>2349.0</priceTaxWithCur>
   <title><![CDATA[]]></title>
   <keywords><![CDATA[]]></keywords>
   <eans/>
@@ -15770,7 +15770,7 @@ LA300R K1 300W RGB LED Video Işığı,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>7</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/868/4268b-1.jpg?revision=1796308947]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/868/4268b-2.jpg?revision=1796308947]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/868/4268b-3.jpg?revision=1796308947]]></picture3Path>
@@ -19029,7 +19029,7 @@ AA-20 Pro Masa Üstü Mikrofon Standı,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/925/camten-aa-17-pro-mikrofon-standi-048f-9.jpg?revision=1793438199]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/925/camten-aa-17-pro-mikrofon-standi-e9-a67.jpg?revision=1793438199]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/925/camten-aa-17-pro-mikrofon-standi-048f-9-1.jpg?revision=1793438199]]></picture3Path>
@@ -25280,7 +25280,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>25</stockAmount>
+  <stockAmount>23</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/988/r1000.png?revision=1787153659]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/988/ekran-goruntusu-2026-03-24-213420.png?revision=1787153659]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/988/ekran-goruntusu-2026-03-24-213436.png?revision=1787153659]]></picture3Path>
@@ -28483,7 +28483,7 @@ SmallRig Orta yayıcı kilidi]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>3</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/121/5290-1.jpg?revision=1786368553]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/121/5290-4-1.jpg?revision=1786368553]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/121/5290-2.jpg?revision=1786368553]]></picture3Path>
@@ -40933,7 +40933,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>0</stockAmount>
+  <stockAmount>5</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/834/sl60iibi-1.jpg?revision=1792511167]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/834/sl60iibi-01.jpg?revision=1792511167]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/834/sl60iibi-02.jpg?revision=1792511167]]></picture3Path>
@@ -44413,7 +44413,7 @@ LED Video Işığı,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>USD</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/868/rs-02-ammain-legacy2.jpg?revision=1775240522]]></picture1Path>
   <picture2Path><![CDATA[]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
@@ -44643,11 +44643,11 @@ patona video çekim ışıgı]]></keywords>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
   <stockAmount>10</stockAmount>
-  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-8.jpg?revision=1773908174]]></picture1Path>
-  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-4.jpg?revision=1773908174]]></picture2Path>
-  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-5.jpg?revision=1773908174]]></picture3Path>
-  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-7.jpg?revision=1773908174]]></picture4Path>
-  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-1.jpg?revision=1773908174]]></picture5Path>
+  <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-8.jpg?revision=1797935201]]></picture1Path>
+  <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-4.jpg?revision=1797935201]]></picture2Path>
+  <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-5.jpg?revision=1797935201]]></picture3Path>
+  <picture4Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-7.jpg?revision=1797935201]]></picture4Path>
+  <picture5Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/025/4289-1.jpg?revision=1797935201]]></picture5Path>
   <picture6Path><![CDATA[]]></picture6Path>
   <picture7Path><![CDATA[]]></picture7Path>
   <picture8Path><![CDATA[]]></picture8Path>
@@ -50226,7 +50226,7 @@ Backpacker Sony A7 V / A7C II,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>USD</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>4</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/021/resim8.jpg?revision=1789031794]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/021/pt01-insta360-ve-aksiyon-kameralar-icin-motosiklet-montaj-kiti-erdijital.png?revision=1789031794]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/021/pt01-insta360-ve-aksiyon-kameralar-icin-motosiklet-montaj-kiti-erdijital-1.png?revision=1789031794]]></picture3Path>
@@ -51500,7 +51500,7 @@ Backpacker Sony A7 V / A7C II,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>3</stockAmount>
+  <stockAmount>2</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/806/1687934633602.jpg?revision=1770045740]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/806/1669817546016.jpeg?revision=1770045740]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/806/1669817546034.jpeg?revision=1770045740]]></picture3Path>
@@ -54220,7 +54220,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>0</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/253/1676960885189.jpg?revision=1783515400]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/253/1.jpg?revision=1783515400]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/253/1676960885027.jpg?revision=1783515400]]></picture3Path>
@@ -54324,7 +54324,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>USD</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>15</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/631/110000391531712.jpg?revision=1789040311]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/631/110000387301523.jpg?revision=1789040311]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/631/110000387301521.jpg?revision=1789040311]]></picture3Path>
@@ -54480,7 +54480,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>20</stockAmount>
+  <stockAmount>19</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/216/1687934683688.jpg?revision=1787229688]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/216/1676709453813.jpeg?revision=1787229688]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/216/1676709456767.jpeg?revision=1787229688]]></picture3Path>
@@ -54517,7 +54517,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>2</stockAmount>
+  <stockAmount>1</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/208/cb-06-1.jpg?revision=1787602107]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/208/cb-06-2.jpg?revision=1787602107]]></picture2Path>
   <picture3Path><![CDATA[]]></picture3Path>
@@ -58646,7 +58646,7 @@ SmallRig Nikon  için Kamera Kafesi,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>23</stockAmount>
+  <stockAmount>22</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/463/3667-sony-a7-iv-r-7siii-a1-kafes-kiti-2.jpg?revision=1797232214]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/463/3667-sony-a7-iv-r-7siii-a1-kafes-kiti-1.jpg?revision=1797232214]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/463/3667-sony-a7-iv-r-7siii-a1-kafes-kiti-3.jpg?revision=1797232214]]></picture3Path>
@@ -58829,7 +58829,7 @@ Godox tepe flaşı]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>1</stockAmount>
+  <stockAmount>5</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/441/v860iii-04.jpg?revision=1789220443]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/441/v860iii-01.jpg?revision=1789220443]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/441/v860iii-03.jpg?revision=1789220443]]></picture3Path>
@@ -61289,7 +61289,7 @@ Metal Monitör Ayağı,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>5</stockAmount>
+  <stockAmount>4</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/697/fdca68086-1.jpg?revision=1787314385]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/697/fdca68086-2.jpg?revision=1787314385]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/697/fdca68086-3.jpg?revision=1787314385]]></picture3Path>
@@ -66468,7 +66468,7 @@ Smallrig online satış,]]></keywords>
   <tax>20</tax>
   <currencyAbbr>TL</currencyAbbr>
   <systemCurrency><![CDATA[TL]]></systemCurrency>
-  <stockAmount>15</stockAmount>
+  <stockAmount>14</stockAmount>
   <picture1Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/338/resim9.jpg?revision=1769778755]]></picture1Path>
   <picture2Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/338/resim12.jpg?revision=1769778755]]></picture2Path>
   <picture3Path><![CDATA[https://www.erdijital.com/idea/cs/85/myassets/products/338/resim13.jpg?revision=1769778755]]></picture3Path>

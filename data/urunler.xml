@@ -20174,7 +20174,7 @@
   <barcode/>
   <price><![CDATA[10016]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK RODE]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -161379,7 +161379,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16384]]></sku>
   <barcode/>
-  <price><![CDATA[29998]]></price>
+  <price><![CDATA[31499]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -172767,7 +172767,7 @@
   <brand><![CDATA[Canon]]></brand>
   <sku><![CDATA[FE-CNN-16562]]></sku>
   <barcode/>
-  <price><![CDATA[37807]]></price>
+  <price><![CDATA[41799]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -172850,7 +172850,7 @@
   <brand><![CDATA[Canon]]></brand>
   <sku><![CDATA[FE-CNN-16563]]></sku>
   <barcode/>
-  <price><![CDATA[37807]]></price>
+  <price><![CDATA[41799]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -178876,7 +178876,7 @@
   <barcode/>
   <price><![CDATA[355412]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[SİGMA]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -203282,7 +203282,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17030]]></sku>
   <barcode><![CDATA[FE-VLT-17030-F1]]></barcode>
-  <price><![CDATA[30159]]></price>
+  <price><![CDATA[35359]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219334,7 +219334,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17254]]></sku>
   <barcode><![CDATA[FE-7AR-17254-F1]]></barcode>
-  <price><![CDATA[8480]]></price>
+  <price><![CDATA[9010]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219425,7 +219425,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17255]]></sku>
   <barcode><![CDATA[FE-7AR-17255-F1]]></barcode>
-  <price><![CDATA[8480]]></price>
+  <price><![CDATA[9010]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219517,7 +219517,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17256]]></sku>
   <barcode><![CDATA[FE-7AR-17256-F1]]></barcode>
-  <price><![CDATA[8480]]></price>
+  <price><![CDATA[9010]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219609,7 +219609,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17257]]></sku>
   <barcode><![CDATA[FE-7AR-17257-F1]]></barcode>
-  <price><![CDATA[9805]]></price>
+  <price><![CDATA[10494]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219700,7 +219700,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17258]]></sku>
   <barcode><![CDATA[FE-7AR-17258-F1]]></barcode>
-  <price><![CDATA[8480]]></price>
+  <price><![CDATA[9010]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219845,7 +219845,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17260]]></sku>
   <barcode><![CDATA[FE-7AR-17260-F1]]></barcode>
-  <price><![CDATA[8480]]></price>
+  <price><![CDATA[9010]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>

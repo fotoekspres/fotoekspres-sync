@@ -1,4 +1,4 @@
-2026-12-22 07:35 UTC
+2026-12-22 11:29 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9629 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9630 | Fotografium stokta yok
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12814 -> 12814 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 12088, Nova 12102 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17077 -> 17077 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 14008, Fotografium 17078, Nova 17098
@@ -51,7 +51,7 @@ FE-LXR-16379 Lexar Armor 700 1TB: 13649 -> 13169 (stok 5) | taban: en ucuz (Foto
 FE-LXR-16380 Lexar Professional Go + Hub 1TB: 16103 -> 16257 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 15336, Ak Elektronik 16120
 FE-LXR-16381 Lexar Armor 700 2TB: 23624 -> 23849 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 22499, Ak Elektronik 22506
 FE-LXR-16383 Lexar Professional Go + Hub 2TB: 29522 -> 25141 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 19570, Fotografium 25142, Klas 28116
-FE-LXR-16384 Lexar SL600 2TB: 31499 -> 29998 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 24434, Klas 29999
+FE-LXR-16384 Lexar SL600 2TB: 31499 -> 31499 (stok 5) | tek satıcı (Klas) | Klas 29999 | Fotografium stokta yok
 FE-LXR-16387 Lexar Armor 700 4TB: 69299 -> 55618 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 52469, Ak Elektronik 53302, Klas 65999
 FE-PGD-16389 ProGrade COBALT CFexpress B 325GB: 21236 -> 21236 (stok 5) | tek satıcı (Nova) | Nova 20034 | Fotografium stokta yok
 FE-PGD-16390 ProGrade CFexpress B + SD USB 3.1 (PG-05.5): 7043 -> 7043 (stok 5) | tek satıcı (Nova) | Nova 6644 | Fotografium stokta yok

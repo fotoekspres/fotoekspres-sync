@@ -1,4 +1,4 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 18
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 19
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
 KF08.082	K&F Concept	K&F Concept KF08.082  3 Kademeli 110.000 RPM Elektrikli Hava Üfleyici Taşınabilir Toz Temizleme Cihazı
@@ -7,6 +7,7 @@ KF08.074	K&F Concept	K&F Concept KF08.074 2'si 1 Arada 300.000 RPM Manyetik Hava
 KF08.050	K&F Concept	K&F Concept KF08.050 12'si 1 Arada Şarj Edilebilir Hava Üfleyici Fırçasız Motor 3 Kademeli Güç Ayarlı Toz Temizleme Cihazı
 KF31.037	K&F Concept	K&F Concept  KF31.010 360° Döner Çok Açılı Tripod Orta Kolu Magnezyum Alaşımlı Kilitleme Sistemli
 KF31.033	K&F Concept	K&F Concept KF31.033 Profesyonel 360° Panoramik  Tripod Kafası Alüminyum Alaşım 1/4'' Quick Release Plakalı
+KF13.164V1	K&F Concept	K&F Concept KF13.164V1 25L Profesyonel Kamera Sırt Çantası DSLR ve Aynasız Kamera Uyumlu 15.6 İnç Laptop Bölmeli Siyah
 KF31.221	K&F Concept	K&F Concept KF31.221 BH-36 Profesyonel 360° Bilyalı Tripod Başlığı – 1/4'' ve 3/8'' Bağlantılı
 EDK-9429	PATONA	PATONA 9429 Panasonic DMW-BLK22 için Güç Adaptörü Kiti Kukla Pil İle
 EDK-9432	PATONA	PATONA 9132 Sony NP-FZ100 için Güç Adaptörü Seti Kukla Pil İle
