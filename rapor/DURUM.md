@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **22.12.2026 05:46** (Türkiye saati)
+Son çalışma: **22.12.2026 08:45** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -42,8 +42,8 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 5, okunamayan firma: Ak Elektronik |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 20, okunamayan firma: Ak Elektronik |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
