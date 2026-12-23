@@ -1,4 +1,4 @@
-2026-12-23 07:33 UTC
+2026-12-23 13:21 UTC
 FE-SGM-16606 Sigma MC-11 Mount Converter (Canon EF - Sony E): 13690 -> 13690 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 12352, Klas 13291, Nova 14935
 FE-SGM-16607 Sigma 100-400mm f/5-6.3 DG DN OS Contemporary Lens (Sony E): 62316 -> 62316 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16608 Sigma 105mm f/2.8 DG DN Macro Art Lens (Sony E): 40686 -> 40686 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 38574, Ak Elektronik 39500, Klas 40640
@@ -75,7 +75,7 @@ FE-SGM-16678 Sigma 18-50mm f/2.8 DC DN Contemporary Lens (Canon RF): 30501 -> 30
 FE-SGM-16679 Sigma 10-18mm f/2.8 DC DN Contemporary Lens (Canon RF): 35015 -> 35015 (stok 5) | 2. ucuz (Klas) + %3 | Nova 33199, Klas 33995, Ak Elektronik 36565
 FE-SGM-16680 Sigma 18-50mm f/2.8 DC DN Contemporary Lens (Fujifilm X): 31350 -> 31350 (stok 5) | 2. ucuz (Nova) + %3 | Ak Elektronik 28325, Nova 30436, Klas 31183
 FE-SGM-16681 Sigma 56mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 26327 -> 26327 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 24102, Klas 25560, Nova 25698
-FE-SGM-16682 Sigma 30mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 20272 -> 20272 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 19570, Klas 19681
+FE-SGM-16682 Sigma 30mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 20272 -> 20158 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 17510, Ak Elektronik 19570, Klas 19681
 FE-SGM-16683 Sigma 16mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 21841 -> 21841 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 19999, Fotografium 21204, Ak Elektronik 24617, Klas 25560
 FE-SGM-16684 Sigma 52mm WR Koruyucu Filtre: 1897 -> 1897 (stok 5) | tek firma (Klas) + %6 | Klas 1789
 FE-SGM-16685 Sigma 55mm Koruyucu Filtre: 3512 -> 3512 (stok 5) | tek firma (Klas) + %6 | Klas 3313

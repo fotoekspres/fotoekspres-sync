@@ -1,8 +1,9 @@
-2026-12-23 07:50 UTC
+2026-12-23 13:36 UTC
 FE-DJI-17465 DJI Osmo Mobile 8P Standard Combo Telefon Gimbal: 10867 -> 10867 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Nova 10249, Ak Elektronik 10399, Fotografium 10399
 FE-DJI-17466 DJI Osmo Mobile 8P Advanced Tracking Combo Telefon Gimbal: 12330 -> 12330 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Nova 11799, Ak Elektronik 11799, Fotografium 11799
-FE-ZHY-17467 Zhiyun Weebill 5 Combo Kamera Gimbalı: 31349 -> 31349 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Klas 29999, Ak Elektronik 29999, Fotografium 29999
+FE-ZHY-17467 Zhiyun Weebill 5 Combo Kamera Gimbalı: 31349 -> 31349 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 29999, Fotografium 29999
 FE-ZHY-17468 Zhiyun Weebill 3S Combo Kamera Gimbalı: 17764 -> 17764 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Klas 16999, Ak Elektronik 16999, Fotografium 16999
 FE-ZHY-17469 Zhiyun Smooth 5S AI Combo Telefon Gimbal: 10449 -> 10449 (stok 5) | 2. ucuz (Klas) + %4.5 | Fotografium 9699, Klas 9999, Ak Elektronik 9999
 FE-ZHY-17470 Zhiyun Cinepeer Smooth 5E Combo Telefon Gimbal: 6269 -> 6269 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Nova 5799, Fotografium 5999
-FE-ZHY-13483 Zhiyun Weebill 3S Gimbal: 13584 -> 13584 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Klas 12999, Ak Elektronik 12999, Fotografium 12999
+FE-ZHY-13483 Zhiyun Weebill 3S Gimbal: 13584 -> 13584 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Klas 12399, Ak Elektronik 12999, Fotografium 12999
+FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999

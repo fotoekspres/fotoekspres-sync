@@ -1,4 +1,4 @@
-2026-12-23 07:36 UTC
+2026-12-23 13:24 UTC
 FE-CNN-16941 Canon NB-13L Batarya: 4424 -> 4424 (stok 5) | 2. ucuz (Fotografium) + %3 | Ak Elektronik 4129, Fotografium 4295, Nova 4299, Klas 4990
 FE-CNN-16942 Canon LP-E19 Batarya: 11329 -> 11329 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 10775, Klas 10999
 FE-CNN-16943 Canon LP-E17 Batarya: 2977 -> 2977 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 2869, Klas 2890, Nova 2949, Ak Elektronik 3099
@@ -38,7 +38,7 @@ FE-NKN-16976 Nikon MH-26A Şarj Cihazı: 22494 -> 22494 (stok 5) | tek firma (No
 FE-GPR-16977 GoPro Enduro Batarya 2'li Paket (HERO13 Black): 3244 -> 3244 (stok 5) | 2. ucuz (Nova) + %3 | Klas 2949, Nova 3149, Ak Elektronik 3399, Fotografium 3799
 FE-GPR-16978 GoPro İkili Şarj Cihazı + 2 Enduro Batarya (HERO13 Black): 7715 -> 7715 (stok 5) | 2. ucuz (Nova) + %3 | Klas 6999, Nova 7490, Ak Elektronik 7490, Fotografium 7499
 FE-GPR-16979 GoPro Contacto Manyetik Kapak ve Güç Kablosu Kiti: 6149 -> 6149 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 5749, Klas 5969, Ak Elektronik 6335, Nova 6929
-FE-GPR-16980 GoPro Enduro İkili Şarj Cihazı + 2 Batarya (HERO12/11/10/9): 6581 -> 6581 (stok 5) | 2. ucuz (Nova) + %3 | Fotografium 6299, Nova 6389, Klas 6499
+FE-GPR-16980 GoPro Enduro İkili Şarj Cihazı + 2 Batarya (HERO12/11/10/9): 6581 -> 6488 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 6289, Fotografium 6299, Klas 6499
 FE-GPR-16981 GoPro MAX 2 Enduro İkili Şarj Cihazı + 2 Batarya: 7406 -> 7406 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 7190, Fotografium 7190, Klas 7899
 FE-GPR-16982 GoPro Volta Batarya Grip / Tripod / Kumanda: 8013 -> 8013 (stok 5) | 2. ucuz (Nova) + %3 | Klas 7749, Nova 7779, Fotografium 8299
 FE-GPR-16983 GoPro MAX İkili Şarj Cihazı + Batarya: 6694 -> 6694 (stok 5) | 2. ucuz (Klas) + %3 | Nova 5999, Klas 6499

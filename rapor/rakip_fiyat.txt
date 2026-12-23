@@ -1,4 +1,4 @@
-2026-12-23 07:32 UTC
+2026-12-23 13:20 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9629 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9630 | Fotografium stokta yok
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12821 -> 12821 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 12095, Nova 12102 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17086 -> 17086 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 14008, Fotografium 17087, Nova 17098
@@ -12,7 +12,7 @@ FE-KDK-16324 Kodak CRB200 Okuyucu: 2834 -> 2898 (stok 5) | 2. satıcı (Fotograf
 FE-KDK-16327 Kodak SD V30 PRO 256GB: 4514 -> 5146 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 4299, Fotografium 5147
 FE-LXR-16329 Lexar Workflow Go Dock (WF600): 5249 -> 5406 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 4999, Ak Elektronik 5408
 FE-LXR-16330 Lexar CFexpress A Gold 160GB: 8399 -> 8479 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 7999, Nova 8199, Ak Elektronik 9321, Fotografium 10654
-FE-LXR-16331 Lexar CFexpress A Gold 320GB: 17849 -> 16998 (stok 5) | 2. satıcı (Klas) - 1 TL | Ak Elektronik 15192, Klas 16999, Fotografium 18013 | Nova stokta yok
+FE-LXR-16331 Lexar CFexpress A Gold 320GB: 17849 -> 18019 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 16999, Ak Elektronik 17252, Fotografium 18013 | Nova stokta yok
 FE-LXR-16334 Lexar CFexpress 4.0 A Gold 640GB: 42941 -> 36998 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 29406, Nova 36999, Fotografium 37880, Klas 40896
 FE-LXR-16335 Lexar CFexpress 4.0 A Gold 1TB: 50992 -> 51478 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 48564, Fotografium 50180
 FE-LXR-16336 Lexar CFexpress B Gold 1750 128GB: 10682 -> 10171 (stok 5) | 2. satıcı (Klas) - 1 TL | Ak Elektronik 8188, Klas 10173, Fotografium 10358
