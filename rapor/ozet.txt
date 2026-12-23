@@ -1,4 +1,4 @@
-2026-12-23 05:48 UTC
+2026-12-23 07:50 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1
@@ -10,7 +10,7 @@ FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğ
 FOTOGRAFIUM SARAMONİC: kaynakta 40 ürün, bizde 35, eşleşen 32, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-SRM-13950, FE-SRM-13957, FE-SRM-13971
 FOTOKOLİK SARAMONİC: kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0
-FOTOKOLİK SES: kaynakta 547 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
+FOTOKOLİK SES: kaynakta 551 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-ULZ-14065, FE-ULZ-14072, FE-HLL-14278
 FOTOKOLİK BOYA: kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BOY-14157, FE-BOY-14159, FE-BOY-14160, FE-BOY-14161, FE-BOY-14216, FE-BOY-14221
@@ -25,11 +25,10 @@ EKİNCİ: kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu s�
   stokta olmayan/bulunamayan: FE-KNK-14768, FE-KNK-14775, FE-KNK-14889, FE-VNG-14947, FE-VNG-14960, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15301, FE-VNG-15343, FE-VNG-15358, FE-VNG-15401, FE-VNG-15427, FE-VNG-15430
 KAMER: kaynakta 1099 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BNR-15602, FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15897, FE-KSR-15908, FE-KSR-15912, FE-KSR-15928, FE-KTA-15993, FE-KTA-16006, FE-TNB-16103
-HOBİFOTO INSTAX: kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16255
+HOBİFOTO INSTAX: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün)
 KLAS KART: kaynakta 124 ürün, bizde 127, eşleşen 115, değişen 71, stoğu sıfırlanan 12
   stokta olmayan/bulunamayan: FE-EXS-16306, FE-EXS-16307, FE-EXS-16308, FE-EXS-16309, FE-EXS-16310, FE-EXS-16311, FE-LXR-16350, FE-PGY-16388, FE-PGD-16389, FE-PGD-16390, FE-PGD-16391, FE-PGD-16392
-KLAS CANON: kaynakta 186 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0
+KLAS CANON: kaynakta 186 ürün, bizde 9, eşleşen 9, değişen 1, stoğu sıfırlanan 0
 KLAS SONY: kaynakta 155 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0
 KLAS DJI: kaynakta 72 ürün, bizde 3, eşleşen 3, değişen 0, stoğu sıfırlanan 0
 NOVA MAKİNE: kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0

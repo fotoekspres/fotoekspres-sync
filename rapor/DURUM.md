@@ -1,10 +1,14 @@
 # Sistem durumu
 
-Son çalışma: **23.12.2026 08:48** (Türkiye saati)
+Son çalışma: **23.12.2026 10:50** (Türkiye saati)
 
-## 🟢 Her şey yolunda
+## 🔴 Dikkat: 1 grup sorunlu
 
-Bütün kaynaklar okundu.
+Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
+
+| Grup | Durum |
+|---|---|
+| HOBİFOTO INSTAX | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün) |
 
 ## Gruplar
 
@@ -16,7 +20,7 @@ Bütün kaynaklar okundu.
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 40 ürün, bizde 35, eşleşen 32, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK SES | kaynakta 547 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK SES | kaynakta 551 ürün, bizde 95, eşleşen 95, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK BOYA | kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 443 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 169 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
@@ -24,9 +28,8 @@ Bütün kaynaklar okundu.
 | GDX | kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1099 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
-| HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 124 ürün, bizde 127, eşleşen 115, değişen 71, stoğu sıfırlanan 12 |
-| KLAS CANON | kaynakta 186 ürün, bizde 9, eşleşen 9, değişen 0, stoğu sıfırlanan 0 |
+| KLAS CANON | kaynakta 186 ürün, bizde 9, eşleşen 9, değişen 1, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 155 ürün, bizde 6, eşleşen 6, değişen 0, stoğu sıfırlanan 0 |
 | KLAS DJI | kaynakta 72 ürün, bizde 3, eşleşen 3, değişen 0, stoğu sıfırlanan 0 |
 | NOVA MAKİNE | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
@@ -49,5 +52,5 @@ Bütün kaynaklar okundu.
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 119, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1351 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1348 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
