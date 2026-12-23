@@ -1,4 +1,4 @@
-2026-12-23 20:40 UTC
+2026-12-23 23:32 UTC
 FE-SGM-16606 Sigma MC-11 Mount Converter (Canon EF - Sony E): 13690 -> 13690 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 12358, Klas 13291, Nova 14935
 FE-SGM-16607 Sigma 100-400mm f/5-6.3 DG DN OS Contemporary Lens (Sony E): 62316 -> 62316 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16608 Sigma 105mm f/2.8 DG DN Macro Art Lens (Sony E): 40686 -> 40686 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 38574, Ak Elektronik 39500, Klas 40640
@@ -8,7 +8,7 @@ FE-SGM-16611 Sigma 14-24mm f/2.8 DG DN Art Lens (Sony E): 73189 -> 73189 (stok 5
 FE-SGM-16612 Sigma 14mm f/1.4 DG DN Art Lens (Sony E): 82930 -> 82930 (stok 5) | 2. ucuz (Klas) + %3 | Nova 74675, Klas 80514
 FE-SGM-16613 Sigma 14mm f/1.8 DG HSM Art Lens (Sony E): 83991 -> 83991 (stok 5) | tek firma (Klas) + %6 | Klas 79236
 FE-SGM-16614 Sigma 150-600mm f/5-6.3 DG DN OS Sports Lens (Sony E): 78280 -> 78280 (stok 5) | 2. ucuz (Klas) + %3 | Nova 75190, Klas 76000, Ak Elektronik 77190
-FE-SGM-16615 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Sony E): 25710 -> 25724 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24589, Fotografium 24974, Klas 25560, Ak Elektronik 28325
+FE-SGM-16615 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Sony E): 25724 -> 25724 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24589, Fotografium 24974, Klas 25560, Ak Elektronik 28325
 FE-SGM-16616 Sigma 16-28mm f/2.8 DG DN Contemporary Lens (Sony E): 50021 -> 50021 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 46916, Klas 48564, Nova 50367
 FE-SGM-16617 Sigma 16-300mm f/3.5-6.7 DC OS Contemporary Lens (Sony E): 40845 -> 40845 (stok 5) | 2. ucuz (Nova) + %3 | Ak Elektronik 37131, Nova 39655, Klas 40385
 FE-SGM-16618 Sigma 16mm f/1.4 DC DN Contemporary Lens (Sony E): 22226 -> 22226 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Fotografium 21472, Ak Elektronik 21578, Nova 22999, Klas 26071
@@ -16,7 +16,7 @@ FE-SGM-16619 Sigma 17-40mm f/1.8 DC Art Lens (Sony E): 45089 -> 45089 (stok 5) |
 FE-SGM-16620 Sigma 17mm f/4 DG DN Contemporary Lens (Sony E): 39286 -> 39286 (stok 5) | tek firma (Klas) + %6 | Klas 37062
 FE-SGM-16621 Sigma 18-50mm f/2.8 DC DN Contemporary Lens (Sony E): 28891 -> 28891 (stok 5) | 2. ucuz (Nova) + %3 | Klas 27399, Nova 28049, Ak Elektronik 28325
 FE-SGM-16622 Sigma 20-200mm f/3.5-6.3 DG Contemporary Lens (Sony E): 48537 -> 48537 (stok 5) | 2. ucuz (Nova) + %3 | Klas 44219, Nova 47122, Ak Elektronik 49028
-FE-SGM-16623 Sigma 20-60mm f/2.8-4 DG Contemporary Lens (Sony E): 44211 -> 44233 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 42499, Fotografium 42944, Klas 43452, Ak Elektronik 44290
+FE-SGM-16623 Sigma 20-60mm f/2.8-4 DG Contemporary Lens (Sony E): 44233 -> 44233 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 42499, Fotografium 42944, Klas 43452, Ak Elektronik 44290
 FE-SGM-16624 Sigma 200mm f/2 DG OS Sports Lens (Sony E): 180831 -> 180831 (stok 5) | 2. ucuz (Nova) + %3 | Klas 161028, Nova 175564
 FE-SGM-16625 Sigma 20mm f/1.4 DG DN Art Lens (Sony E): 48165 -> 48165 (stok 5) | 2. ucuz (Nova) + %3 | Ak Elektronik 46659, Nova 46762
 FE-SGM-16626 Sigma 20mm f/1.4 DG HSM Art Lens (Sony E): 54188 -> 54188 (stok 5) | tek firma (Klas) + %6 | Klas 51120
@@ -48,15 +48,15 @@ FE-SGM-16651 Sigma 65mm f/2 DG DN Contemporary Lens (Sony E): 43350 -> 43350 (st
 FE-SGM-16652 Sigma 70-200mm f/2.8 DG DN OS Sports Lens (Sony E): 80034 -> 80034 (stok 5) | 2. ucuz (Klas) + %3 | Nova 74520, Klas 77702, Ak Elektronik 79825
 FE-SGM-16653 Sigma 85mm f/1.2 DG Art Lens (Sony E): 82930 -> 82930 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 80070, Klas 80514, Nova 87499
 FE-SGM-16654 Sigma 85mm f/1.4 DG DN Art Lens (Sony E): 54760 -> 54760 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 51191, Klas 53165, Nova 56392
-FE-SGM-16655 Sigma 28-105mm T3 FF AF Cine Zoom Lens (Sony E): 190944 -> 191035 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 180221
+FE-SGM-16655 Sigma 28-105mm T3 FF AF Cine Zoom Lens (Sony E): 191035 -> 191035 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 180221
 FE-SGM-16656 Sigma 28-45mm T2 FF AF Cine Zoom Lens (Sony E): 180672 -> 180672 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Fotografium 164774, Ak Elektronik 175409
 FE-SGM-16657 Sigma 10-18mm f/2.8 DC DN Contemporary Lens (Fujifilm X): 35753 -> 35753 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 33699, Ak Elektronik 34711, Klas 35784
-FE-SGM-16658 Sigma 50-120mm f/2.8 DC OS Contemporary Lens (Canon RF): 42038 -> 42058 (stok 5) | 2. ucuz (Fotografium) + %3 | Klas 40640, Fotografium 40833, Ak Elektronik 44444, Nova 44548
+FE-SGM-16658 Sigma 50-120mm f/2.8 DC OS Contemporary Lens (Canon RF): 42058 -> 42058 (stok 5) | 2. ucuz (Fotografium) + %3 | Klas 40640, Fotografium 40833, Ak Elektronik 44444, Nova 44548
 FE-SGM-16659 Sigma 50-120mm f/2.8 DC OS Contemporary Lens (Fujifilm X): 45789 -> 45789 (stok 5) | tek firma (Klas) + %6 | Klas 43196
-FE-SGM-16660 Sigma 85mm f/1.2 DG Art Lens (L-Mount): 86408 -> 86450 (stok 5) | 2. ucuz (Fotografium) + %3 | Klas 83837, Fotografium 83932, Nova 87550
+FE-SGM-16660 Sigma 85mm f/1.2 DG Art Lens (L-Mount): 86450 -> 86450 (stok 5) | 2. ucuz (Fotografium) + %3 | Klas 83837, Fotografium 83932, Nova 87550
 FE-SGM-16661 Sigma 20-60mm f/2.8-4 DG Contemporary Lens (L-Mount): 46862 -> 46862 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 44540, Klas 45497, Ak Elektronik 45835, Nova 46608
-FE-SGM-16662 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Canon RF): 25710 -> 25724 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24599, Fotografium 24974, Klas 25560, Ak Elektronik 28325
-FE-SGM-16663 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Fujifilm X): 25710 -> 25724 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24720, Fotografium 24974, Klas 25560, Ak Elektronik 28325
+FE-SGM-16662 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Canon RF): 25724 -> 25724 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24599, Fotografium 24974, Klas 25560, Ak Elektronik 28325
+FE-SGM-16663 Sigma 15mm f/1.4 DC DN Diagonal Fisheye Contemporary Lens (Fujifilm X): 25724 -> 25724 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 24720, Fotografium 24974, Klas 25560, Ak Elektronik 28325
 FE-SGM-16664 Sigma 12mm f/1.4 DC Contemporary Lens (Fujifilm X): 29706 -> 29706 (stok 5) | 2. ucuz (Nova) + %3 | Klas 28116, Nova 28840, Ak Elektronik 32857
 FE-SGM-16665 Sigma 12mm f/1.4 DC Contemporary Lens (Canon RF): 30436 -> 30436 (stok 5) | 2. ucuz (Nova) + %3 | Klas 28116, Nova 29549, Ak Elektronik 32857
 FE-SGM-16666 Sigma 17-40mm f/1.8 DC Art Lens (Canon RF): 46150 -> 46150 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 43260, Ak Elektronik 44805, Klas 45497
@@ -76,7 +76,7 @@ FE-SGM-16679 Sigma 10-18mm f/2.8 DC DN Contemporary Lens (Canon RF): 35015 -> 35
 FE-SGM-16680 Sigma 18-50mm f/2.8 DC DN Contemporary Lens (Fujifilm X): 31350 -> 31350 (stok 5) | 2. ucuz (Nova) + %3 | Ak Elektronik 28325, Nova 30436, Klas 31183
 FE-SGM-16681 Sigma 56mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 26327 -> 26327 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 24102, Klas 25560, Nova 25698
 FE-SGM-16682 Sigma 30mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 20158 -> 20158 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 17510, Ak Elektronik 19570, Klas 19681
-FE-SGM-16683 Sigma 16mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 21841 -> 21852 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 19999, Fotografium 21215, Ak Elektronik 24617, Klas 25560
+FE-SGM-16683 Sigma 16mm f/1.4 DC DN Contemporary Lens (Fujifilm X): 21852 -> 21852 (stok 5) | 2. ucuz (Fotografium) + %3 | Nova 19999, Fotografium 21215, Ak Elektronik 24617, Klas 25560
 FE-SGM-16684 Sigma 52mm WR Koruyucu Filtre: 1897 -> 1897 (stok 5) | tek firma (Klas) + %6 | Klas 1789
 FE-SGM-16685 Sigma 55mm Koruyucu Filtre: 3512 -> 3512 (stok 5) | tek firma (Klas) + %6 | Klas 3313
 FE-SGM-16686 Sigma 72mm WR Circular Polarize Filtre: 10242 -> 10242 (stok 5) | tek firma (Klas) + %6 | Klas 9662
@@ -89,7 +89,7 @@ FE-SGM-16692 Sigma 60-600mm f/4.5-6.3 DG DN OS Sports Lens (L-Mount): 109180 -> 
 FE-SGM-16693 Sigma UD-01 USB Dock Lens Kalibrasyon Cihazı (Nikon F): 8217 -> 8217 (stok 5) | tek firma (Nova) + %6 | Nova 7751
 FE-SGM-16694 Sigma 24-70mm f/2.8 DG OS HSM Art Lens (Canon EF): 68878 -> 68878 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 64979
 FE-SGM-16695 Sigma 135mm f/1.8 DG HSM Art Lens (Canon EF): 76208 -> 76208 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 71894
-FE-SGM-16696 Sigma 24-70mm f/2.8 DG OS HSM Art Lens (Nikon F): 67875 -> 67908 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 64064
+FE-SGM-16696 Sigma 24-70mm f/2.8 DG OS HSM Art Lens (Nikon F): 67908 -> 67908 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 64064
 FE-SGM-16697 Sigma 50mm f/1.4 DG HSM Art Lens (Nikon F): 56815 -> 56815 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16698 Sigma 18-50mm f/2.8 DC DN Contemporary Lens (L-Mount): 31384 -> 31384 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16699 Sigma 70-200mm f/2.8 DG DN OS Sports Lens (L-Mount): 82517 -> 82517 (stok 0) | hiçbir firmada stok yok | -
@@ -104,10 +104,10 @@ FE-SGM-16707 Sigma 24mm f/2 DG DN Contemporary Lens (L-Mount): 40312 -> 40312 (s
 FE-SGM-16708 Sigma 50mm f/2 DG DN Contemporary Lens (L-Mount): 41395 -> 41395 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16709 Sigma 28-105mm f/2.8 DG DN Art Lens (L-Mount): 82247 -> 82247 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16710 Sigma 24mm f/1.4 DG DN Art Lens (L-Mount): 46534 -> 46534 (stok 0) | hiçbir firmada stok yok | -
-FE-SGM-16711 Sigma fp L Full Frame Aynasız Fotoğraf Makinesi (Body): 129241 -> 129304 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 121984
-FE-SGM-16712 Sigma 20mm f/2 DG Contemporary Lens (L-Mount, Gümüş): 43590 -> 43611 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 41142
-FE-SGM-16713 Sigma 45mm f/2.8 DG Contemporary Lens (L-Mount, Siyah): 43590 -> 43611 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 41142
-FE-SGM-16714 Sigma 50mm f/1.4 DG DN Art Lens (L-Mount): 49046 -> 49069 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 46291
-FE-SGM-16715 Sigma 28-105mm T3 FF AF Cine Zoom Lens (L-Mount): 187615 -> 187705 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 177080
-FE-SGM-16716 Sigma 35mm f/1.4 DG II Art Lens (L-Mount): 53465 -> 53490 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 50462
-FE-SGM-16717 Sigma 28-45mm T2 FF AF Cine Zoom Lens (L-Mount): 179486 -> 179573 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 169408
+FE-SGM-16711 Sigma fp L Full Frame Aynasız Fotoğraf Makinesi (Body): 129304 -> 129304 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 121984
+FE-SGM-16712 Sigma 20mm f/2 DG Contemporary Lens (L-Mount, Gümüş): 43611 -> 43611 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 41142
+FE-SGM-16713 Sigma 45mm f/2.8 DG Contemporary Lens (L-Mount, Siyah): 43611 -> 43611 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 41142
+FE-SGM-16714 Sigma 50mm f/1.4 DG DN Art Lens (L-Mount): 49069 -> 49069 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 46291
+FE-SGM-16715 Sigma 28-105mm T3 FF AF Cine Zoom Lens (L-Mount): 187705 -> 187705 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 177080
+FE-SGM-16716 Sigma 35mm f/1.4 DG II Art Lens (L-Mount): 53490 -> 53490 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 50462
+FE-SGM-16717 Sigma 28-45mm T2 FF AF Cine Zoom Lens (L-Mount): 179573 -> 179573 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 169408

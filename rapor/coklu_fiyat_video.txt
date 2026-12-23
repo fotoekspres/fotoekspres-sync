@@ -1,4 +1,4 @@
-2026-12-23 20:58 UTC
+2026-12-23 23:44 UTC
 FE-BMD-17268 Blackmagic Design Pocket Cinema Camera 6K G2: 172306 -> 172306 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 160345, Nova 164885
 FE-CNN-17269 Canon EOS C70 Sinema Kamerası (Canon RF): 177649 -> 177649 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 168999, Nova 169999, Ak Elektronik 183799
 FE-CNN-17270 Canon XA60B 4K Profesyonel Video Kamera: 61550 -> 61550 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 58499, Nova 58899, Klas 58999, Ak Elektronik 59799
@@ -8,4 +8,4 @@ FE-PAN-17273 Panasonic HC-X1600 4K Profesyonel Video Kamera: 109724 -> 109724 (s
 FE-PAN-17274 Panasonic HC-X2 4K Profesyonel Video Kamera: 182456 -> 182456 (stok 5) | 2. ucuz (Nova) + %4.5 | Klas 169799, Nova 174599, Fotografium 174999
 FE-PAN-17275 Panasonic HC-X20 4K Profesyonel Video Kamera: 141074 -> 141074 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Nova 115999, Fotografium 134999
 FE-SNY-17276 Sony PXW-Z300 3-CMOS XDCAM Profesyonel Video Kamera: 514333 -> 514333 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 462081, Nova 492184
-FE-PAN-17277 Panasonic HC-VX3 4K Video Kamera: 46033 -> 45989 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 43449, Fotografium 44008
+FE-PAN-17277 Panasonic HC-VX3 4K Video Kamera: 45989 -> 45989 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 43449, Fotografium 44008
