@@ -1,1 +1,1 @@
-bikamera_tripod.xml
+bikamera_tripod_2.xml
