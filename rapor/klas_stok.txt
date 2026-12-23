@@ -1,7 +1,7 @@
-2026-12-22 19:40 UTC
+2026-12-23 01:49 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (354 stokta, 29 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 2 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 3 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
@@ -10,8 +10,4 @@ FE-DJI-13036 DJI Osmo Action 5 Pro Adventure Combo: XML 26499 < Klas 28599 -> Kl
 FE-CNN-13068 Canon IXUS 285 HS Dijital Fotoğraf Makinesi: XML 25999 < Klas 27999 -> Klas fiyatı esas alındı
 
 Dört firmadan takip edilenler:
-FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
-
-Değişenler:
-FE-DJI-13000 DJI RS 5 Gimbal Stabilizer Combo Kit: fiyat 39955 -> 41039, stok 5 -> 5
-FE-CNN-13068 Canon IXUS 285 HS Dijital Fotoğraf Makinesi: fiyat 27169 -> 29259, stok 5 -> 5
+FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | tek firma (Fotografium) + %4.5 | Fotografium 7599
