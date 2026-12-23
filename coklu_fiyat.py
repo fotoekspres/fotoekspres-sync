@@ -228,7 +228,7 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
         return
     okunan = {}
     for kod, ad in FIRMALAR.items():
-        if kod == "bikamera" and kod not in SAYFALAR:
+        if kod not in SAYFALAR and "bikamera" in (kod, profil.lower()):
             continue
         try:
             k = _oku(sync, SAYFALAR.get(kod, []))
