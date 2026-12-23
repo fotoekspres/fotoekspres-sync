@@ -108,7 +108,8 @@ PROFILLER.append(("Drone", os.path.join(KOK, "data", "coklu_kaynak_drone.csv"), 
 }))
 # Gimbal: 2. ucuz +%4,5, tek firma +%4,5 (kullanıcı kararı, Aralık 2026)
 PROFILLER.append(("Gimbal", os.path.join(KOK, "data", "coklu_kaynak_gimbal.csv"), {
-    "klas": [("https://www.klasfoto.com.tr/marka/zhiyun?stoktakiler=1", "ideasoft")],
+    "klas": [("https://www.klasfoto.com.tr/marka/zhiyun?stoktakiler=1", "ideasoft"),
+             ("https://www.klasfoto.com.tr/marka/dji?stoktakiler=1", "ideasoft")],
     "nova": [("https://www.novafotograf.com/kategori/gimbal-ve-aksesuarlari?stoktakiler=1", "ideasoft")],
     "ak": [("https://www.akelektronik.com/kategori/gimbal?stoktakiler=1", "ideasoft")],
     "fotografium": [("https://fotografium.com/gimbal-ve-sabitleyiciler?stock=1", "tsoft")],
