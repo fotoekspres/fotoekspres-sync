@@ -72,11 +72,13 @@ Bu listelerdeki ürünlerin fiyatı ve stoğu tek kaynağa değil dört firmaya 
 | `coklu_kaynak_gimbal.csv` | Gimbal |
 | `coklu_kaynak_yazici.csv` | Yazıcı, kağıt, mürekkep (tek firma +%7) |
 | `coklu_kaynak_bikamera.csv` | Bikamera ürünleri: fiyat ve stok yalnız Bikamera'dan, +%4,5. `grup` sütunu, ileride pazaryeri dosyasına toplanacak ürünleri gösterir |
+| `bikamera_haric.csv` | Bikamera'da olup bilerek almadığımız ürünler (yeni ürün raporunda çıkmaz) |
 | `coklu_kaynak_excel.csv` | Excel ile güncellenen DJI ürünlerinden dört firmaya bağlananlar (`klas_stok.py` kullanır) |
 
 - Sütunlar: stok kodu, ad ve her firmadaki ürün sayfasının yolu. Firma satmıyorsa boş bırakılır.
 - Okunan sayfalar ve marjlar `coklu_fiyat.py` içindedir (`PROFILLER`, `MARJLAR`, `EN_UCUZ`).
 - Ayrıntı: `rapor/coklu_fiyat*.txt`.
+- Bikamera kategorilerine sonradan eklenen veya stoğa giren, bizde olmayan ürünler: `rapor/bikamera_yeni.csv`.
 - Insta360 ürünleri ayrıdır: `insta360_fiyat.py` + `data/insta360_kaynak.csv` (resmî site).
 
 ## Rakibe göre fiyat (KLAS KART)

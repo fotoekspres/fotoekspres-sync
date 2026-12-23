@@ -1,1 +1,1 @@
-yazici.xml
+bikamera_isik.xml

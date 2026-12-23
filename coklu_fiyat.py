@@ -133,7 +133,8 @@ PROFILLER.append(("Yazici", os.path.join(KOK, "data", "coklu_kaynak_yazici.csv")
 # Bikamera: fiyat ve stok yalnız Bikamera'dan, +%4,5 (kullanıcı kararı, 23 Aralık 2026).
 # Liste: sku, model, bikamera, grup. Yeni kategori gelince sayfası buraya eklenir.
 PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.csv"), {
-    "bikamera": [("https://www.bikamera.com/kategori/tripod?stoktakiler=1", "bikamera")],
+    "bikamera": [("https://www.bikamera.com/kategori/tripod?stoktakiler=1", "bikamera"),
+                 ("https://www.bikamera.com/kategori/pro-isik?stoktakiler=1", "bikamera")],
 }))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
 MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045), "Yazici": (1.045, 1.07)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
@@ -149,6 +150,7 @@ def uygula(sync, urunler, ozet):
             ozet.append(f"ÇOK KAYNAKLI FİYAT ({ad}): HATA ({e}), bu turda uygulanmadı")
 
 
+_BIKAMERA_AD = {}  # ürün yolu -> (ad, kategori); yeni ürün raporu için
 _ONBELLEK = {}  # aynı sayfa bir çalışmada birden fazla profilde okunmasın
 
 
@@ -167,6 +169,8 @@ def _bikamera(sync, url):
             if not m or fiyat <= 0 or rf.yol(m.group(1)) in kartlar:
                 continue
             yeni += 1
+            a = re.search(r'showcase-title.*?<a[^>]*>(.*?)</a>', p, re.S)
+            _BIKAMERA_AD.setdefault(rf.yol(m.group(1)), (sync.temiz(a.group(1)).strip() if a else "", re.search(r"/kategori/([^?/]+)", url).group(1)))
             kartlar[rf.yol(m.group(1))] = (fiyat, not re.search(r"stokta yok|tükendi|gelince haber", sync.temiz(p), re.I))
         if yeni == 0:
             break
@@ -193,6 +197,29 @@ def _oku(sync, sayfalar):
     return birlesik
 
 
+def _bikamera_yeni(okunan, satirlar, ozet):
+    """Takip edilen Bikamera kategorilerinde stokta olup bizde olmayanlar: rapor/bikamera_yeni.csv. Ürün yüklemez, yalnız bildirir."""
+    haric_yol, rapor_yol = os.path.join(KOK, "data", "bikamera_haric.csv"), os.path.join(KOK, "rapor", "bikamera_yeni.csv")
+    bilinen = {rf.yol(r["bikamera"]) for r in satirlar if (r.get("bikamera") or "").strip()}
+    if os.path.exists(haric_yol):
+        bilinen |= {rf.yol(r["bikamera"]) for r in csv.DictReader(open(haric_yol, encoding="utf-8"))}
+    eski = {r["link"]: r["ilk_gorulme"] for r in csv.DictReader(open(rapor_yol, encoding="utf-8"))} if os.path.exists(rapor_yol) else {}
+    bugun = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 3 * 3600))
+    yeni = []
+    for y, (fiyat, stok) in okunan.items():
+        if stok and y not in bilinen:
+            link = "https://www.bikamera.com" + y
+            ad, kategori = _BIKAMERA_AD.get(y, ("", ""))
+            yeni.append([eski.get(link, bugun), kategori, ad, f"{fiyat:g}", int(math.ceil(fiyat * MARJLAR["Bikamera"][1])), link])
+    yeni.sort(key=lambda x: (x[0], x[2]), reverse=True)
+    os.makedirs(os.path.dirname(rapor_yol), exist_ok=True)
+    with open(rapor_yol, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["ilk_gorulme", "kategori", "ad", "bikamera_fiyat", "satis_fiyati", "link"])
+        w.writerows(yeni)
+    ozet.append(f"BİKAMERA YENİ ÜRÜN: {len(yeni)} ürün bizde yok, liste: `rapor/bikamera_yeni.csv`")
+
+
 def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
     if not os.path.exists(LISTE):
         return
@@ -210,6 +237,8 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
             k = None
         okunan[kod] = k or None
         print(f"coklu_fiyat {profil}: {ad} " + (f"{len(k)} ürün" if k else "okunamadı, bu turda hesaba katılmıyor"))
+    if profil == "Bikamera" and okunan.get("bikamera"):
+        _bikamera_yeni(okunan["bikamera"], satirlar, ozet)
     ikinci_marj, tek_marj = MARJLAR.get(profil, (IKINCI_MARJ, TEK_MARJ))
     sku_urun = {u["sku"]: u for u in urunler}
     rapor, degisen = [], 0
