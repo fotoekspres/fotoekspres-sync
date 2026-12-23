@@ -1,1 +1,1 @@
-bikamera_tripod_2.xml
+yazici.xml
