@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <products source_id="1" source_name="fotoekspres-sync">
  <product>
-  <id><![CDATA[4384]]></id>
+  <id><![CDATA[4437]]></id>
   <name><![CDATA[Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17488]]></sku>
-  <barcode><![CDATA[FE-CNN-17488-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17541]]></sku>
+  <barcode><![CDATA[FE-CNN-17541-F1]]></barcode>
   <price><![CDATA[20377]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -87,11 +87,11 @@
   <image8><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-8.jpeg]]></image8>
  </product>
  <product>
-  <id><![CDATA[4385]]></id>
+  <id><![CDATA[4438]]></id>
   <name><![CDATA[DNP DS620 Termal Fotoğraf Yazıcısı]]></name>
   <brand><![CDATA[DNP]]></brand>
-  <sku><![CDATA[FE-DNP-17489]]></sku>
-  <barcode><![CDATA[FE-DNP-17489-F1]]></barcode>
+  <sku><![CDATA[FE-DNP-17542]]></sku>
+  <barcode><![CDATA[FE-DNP-17542-F1]]></barcode>
   <price><![CDATA[67545]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -163,11 +163,11 @@
   <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/853/1234.jpg]]></image2>
  </product>
  <product>
-  <id><![CDATA[4386]]></id>
+  <id><![CDATA[4439]]></id>
   <name><![CDATA[Citizen CX-02 Termal Fotoğraf Yazıcısı]]></name>
   <brand><![CDATA[Citizen]]></brand>
-  <sku><![CDATA[FE-CTZ-17490]]></sku>
-  <barcode><![CDATA[FE-CTZ-17490-F1]]></barcode>
+  <sku><![CDATA[FE-CTZ-17543]]></sku>
+  <barcode><![CDATA[FE-CTZ-17543-F1]]></barcode>
   <price><![CDATA[56335]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -248,11 +248,11 @@
   <image7><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87445-23-B.jpg]]></image7>
  </product>
  <product>
-  <id><![CDATA[4387]]></id>
+  <id><![CDATA[4440]]></id>
   <name><![CDATA[Citizen CY-02 Termal Fotoğraf Yazıcısı]]></name>
   <brand><![CDATA[Citizen]]></brand>
-  <sku><![CDATA[FE-CTZ-17491]]></sku>
-  <barcode><![CDATA[FE-CTZ-17491-F1]]></barcode>
+  <sku><![CDATA[FE-CTZ-17544]]></sku>
+  <barcode><![CDATA[FE-CTZ-17544-F1]]></barcode>
   <price><![CDATA[37671]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -327,11 +327,11 @@
   <image4><![CDATA[https://fotografium.com/citizen-cy-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87509-23-B.jpg]]></image4>
  </product>
  <product>
-  <id><![CDATA[4388]]></id>
+  <id><![CDATA[4441]]></id>
   <name><![CDATA[Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı (Beyaz)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17492]]></sku>
-  <barcode><![CDATA[FE-CNN-17492-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17545]]></sku>
+  <barcode><![CDATA[FE-CNN-17545-F1]]></barcode>
   <price><![CDATA[11341]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -409,11 +409,11 @@
   <image8><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100622-25-B.jpg]]></image8>
  </product>
  <product>
-  <id><![CDATA[4389]]></id>
+  <id><![CDATA[4442]]></id>
   <name><![CDATA[Canon SELPHY CP1500 Fotoğraf Yazıcısı + KP-36IP Kağıt Seti]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17493]]></sku>
-  <barcode><![CDATA[FE-CNN-17493-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17546]]></sku>
+  <barcode><![CDATA[FE-CNN-17546-F1]]></barcode>
   <price><![CDATA[12786]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -490,11 +490,11 @@
   <image7><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57266-18-B.jpg]]></image7>
  </product>
  <product>
-  <id><![CDATA[4390]]></id>
+  <id><![CDATA[4443]]></id>
   <name><![CDATA[Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Siyah)]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17494]]></sku>
-  <barcode><![CDATA[FE-PLD-17494-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17547]]></sku>
+  <barcode><![CDATA[FE-PLD-17547-F1]]></barcode>
   <price><![CDATA[9629]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -566,11 +566,11 @@
   <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil-3.jpg]]></image6>
  </product>
  <product>
-  <id><![CDATA[4391]]></id>
+  <id><![CDATA[4444]]></id>
   <name><![CDATA[Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Beyaz)]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17495]]></sku>
-  <barcode><![CDATA[FE-PLD-17495-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17548]]></sku>
+  <barcode><![CDATA[FE-PLD-17548-F1]]></barcode>
   <price><![CDATA[8024]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -642,11 +642,11 @@
   <image6><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/polaroid-36-2048x2048-fotograf-yazdirma-seti-7.jpg]]></image6>
  </product>
  <product>
-  <id><![CDATA[4392]]></id>
+  <id><![CDATA[4445]]></id>
   <name><![CDATA[Polaroid Hi-Print 4x6 Fotoğraf Yazıcısı]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17496]]></sku>
-  <barcode><![CDATA[FE-PLD-17496-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17549]]></sku>
+  <barcode><![CDATA[FE-PLD-17549-F1]]></barcode>
   <price><![CDATA[9201]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -713,11 +713,11 @@
   <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer-5.png]]></image6>
  </product>
  <product>
-  <id><![CDATA[4393]]></id>
+  <id><![CDATA[4446]]></id>
   <name><![CDATA[Canon KP-108IN Fotoğraf Kağıdı ve Kartuş Seti (108 Yaprak)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17497]]></sku>
-  <barcode><![CDATA[FE-CNN-17497-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17550]]></sku>
+  <barcode><![CDATA[FE-CNN-17550-F1]]></barcode>
   <price><![CDATA[3068]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -786,11 +786,11 @@
   <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/218/canon-kp-108in-renkli-murekkep-ve-kagit-seti-resim2-12429.jpg]]></image2>
  </product>
  <product>
-  <id><![CDATA[4394]]></id>
+  <id><![CDATA[4447]]></id>
   <name><![CDATA[Canon KP-36IP Fotoğraf Kağıdı ve Kartuş Seti (36 Yaprak)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17498]]></sku>
-  <barcode><![CDATA[FE-CNN-17498-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17551]]></sku>
+  <barcode><![CDATA[FE-CNN-17551-F1]]></barcode>
   <price><![CDATA[1880]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -859,11 +859,11 @@
   <image3><![CDATA[https://fotografium.com/canon-kp-36ip-color-ink-kagit-seti-fotograf-kagitlari-canon-39462-13-B.jpg]]></image3>
  </product>
  <product>
-  <id><![CDATA[4395]]></id>
+  <id><![CDATA[4448]]></id>
   <name><![CDATA[Canon RP-54 Fotoğraf Kağıdı ve Kartuş Seti (54 Yaprak)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17499]]></sku>
-  <barcode><![CDATA[FE-CNN-17499-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17552]]></sku>
+  <barcode><![CDATA[FE-CNN-17552-F1]]></barcode>
   <price><![CDATA[1637]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -931,11 +931,11 @@
   <image1><![CDATA[https://fotografium.com/canon-rp-54-fotograf-kagidi-ve-kartus-seti-54-yaprak-10x15-cm-kartus-ve-murekkep-canon-canon-rp-54-135177-32-B.jpg]]></image1>
  </product>
  <product>
-  <id><![CDATA[4396]]></id>
+  <id><![CDATA[4449]]></id>
   <name><![CDATA[Canon VP-101 Fotoğraf Kağıdı Deneme Paketi (A4 + 10x15 cm, 20 Yaprak)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17500]]></sku>
-  <barcode><![CDATA[FE-CNN-17500-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17553]]></sku>
+  <barcode><![CDATA[FE-CNN-17553-F1]]></barcode>
   <price><![CDATA[267]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -993,11 +993,11 @@
   <image1><![CDATA[https://fotografium.com/canon-vp-101-a4-10x15-fotograf-kagidi-kartus-ve-murekkep-canon-canon-vp-101-52923-17-B.jpg]]></image1>
  </product>
  <product>
-  <id><![CDATA[4397]]></id>
+  <id><![CDATA[4450]]></id>
   <name><![CDATA[Canon PFI-4100 12 Renk Mürekkep Seti (imagePROGRAF PRO-1100)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17501]]></sku>
-  <barcode><![CDATA[FE-CNN-17501-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17554]]></sku>
+  <barcode><![CDATA[FE-CNN-17554-F1]]></barcode>
   <price><![CDATA[51204]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1069,11 +1069,11 @@
   <image1><![CDATA[https://fotografium.com/canon-ink-pfi-4100-12-renk-murekkep-paketi-pro-1100-icin-kartus-ve-murekkep-canon-95939-25-B.jpg]]></image1>
  </product>
  <product>
-  <id><![CDATA[4398]]></id>
+  <id><![CDATA[4451]]></id>
   <name><![CDATA[Canon PFI-1000 12 Renk Mürekkep Seti (imagePROGRAF PRO-1000)]]></name>
   <brand><![CDATA[Canon]]></brand>
-  <sku><![CDATA[FE-CNN-17502]]></sku>
-  <barcode><![CDATA[FE-CNN-17502-F1]]></barcode>
+  <sku><![CDATA[FE-CNN-17555]]></sku>
+  <barcode><![CDATA[FE-CNN-17555-F1]]></barcode>
   <price><![CDATA[49798]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1146,11 +1146,11 @@
   <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/307/canon-pfi-1000-12-renk-murekkep-paketi-imageprograf-pro-1000-resim2-13063.jpg]]></image2>
  </product>
  <product>
-  <id><![CDATA[4399]]></id>
+  <id><![CDATA[4452]]></id>
   <name><![CDATA[Citizen CX-02 10x15 / 15x20 cm Kağıt ve Ribbon Seti (CX2-MS68-2PC)]]></name>
   <brand><![CDATA[Citizen]]></brand>
-  <sku><![CDATA[FE-CTZ-17503]]></sku>
-  <barcode><![CDATA[FE-CTZ-17503-F1]]></barcode>
+  <sku><![CDATA[FE-CTZ-17556]]></sku>
+  <barcode><![CDATA[FE-CTZ-17556-F1]]></barcode>
   <price><![CDATA[8048]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1217,11 +1217,11 @@
   <image3><![CDATA[https://fotografium.com/citizen-cx-02-10x15-15x20cm-kagit-ribbon-cx2-68-2pc-fotograf-kagitlari-citizen-116400-28-B.jpg]]></image3>
  </product>
  <product>
-  <id><![CDATA[4400]]></id>
+  <id><![CDATA[4453]]></id>
   <name><![CDATA[Citizen CY-02 10x15 cm Kağıt ve Ribbon Seti 2x700 (CY-MS46-PC)]]></name>
   <brand><![CDATA[Citizen]]></brand>
-  <sku><![CDATA[FE-CTZ-17504]]></sku>
-  <barcode><![CDATA[FE-CTZ-17504-F1]]></barcode>
+  <sku><![CDATA[FE-CTZ-17557]]></sku>
+  <barcode><![CDATA[FE-CTZ-17557-F1]]></barcode>
   <price><![CDATA[11478]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1289,11 +1289,11 @@
   <image4><![CDATA[https://fotografium.com/citizen-cy-02-10x15cm-kagit-ribbon-2x700-yaprak-orijinal-fotograf-kagitlari-citizen-89674-24-B.jpg]]></image4>
  </product>
  <product>
-  <id><![CDATA[4401]]></id>
+  <id><![CDATA[4454]]></id>
   <name><![CDATA[Citizen CY-02 15x20 cm Kağıt ve Ribbon Seti 2x350 (CY-MS68-A5)]]></name>
   <brand><![CDATA[Citizen]]></brand>
-  <sku><![CDATA[FE-CTZ-17505]]></sku>
-  <barcode><![CDATA[FE-CTZ-17505-F1]]></barcode>
+  <sku><![CDATA[FE-CTZ-17558]]></sku>
+  <barcode><![CDATA[FE-CTZ-17558-F1]]></barcode>
   <price><![CDATA[12067]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1361,11 +1361,11 @@
   <image4><![CDATA[https://fotografium.com/citizen-cy-ms-68-68-15x21cm-termal-kagit-2li-paket-350-adet-fotograf-kagitlari-citizen-105970-26-B.jpg]]></image4>
  </product>
  <product>
-  <id><![CDATA[4402]]></id>
+  <id><![CDATA[4455]]></id>
   <name><![CDATA[DNP DS620 15x20 cm Kağıt ve Ribbon Seti (2x200)]]></name>
   <brand><![CDATA[DNP]]></brand>
-  <sku><![CDATA[FE-DNP-17506]]></sku>
-  <barcode><![CDATA[FE-DNP-17506-F1]]></barcode>
+  <sku><![CDATA[FE-DNP-17559]]></sku>
+  <barcode><![CDATA[FE-DNP-17559-F1]]></barcode>
   <price><![CDATA[8535]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1430,11 +1430,11 @@
   <image2><![CDATA[https://fotografium.com/dnp-ds620-15x20cm-baski-kagit-fotograf-kagitlari-dnp-39488-13-B.jpg]]></image2>
  </product>
  <product>
-  <id><![CDATA[4403]]></id>
+  <id><![CDATA[4456]]></id>
   <name><![CDATA[Polaroid Color i-Type Film (8 Fotoğraf)]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17507]]></sku>
-  <barcode><![CDATA[FE-PLD-17507-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17560]]></sku>
+  <barcode><![CDATA[FE-PLD-17560-F1]]></barcode>
   <price><![CDATA[2460]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1499,11 +1499,11 @@
   <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/749/polaroid-color-film-for-i-type-2.jpeg]]></image2>
  </product>
  <product>
-  <id><![CDATA[4404]]></id>
+  <id><![CDATA[4457]]></id>
   <name><![CDATA[Polaroid Color i-Type Film İkili Paket (16 Fotoğraf)]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17508]]></sku>
-  <barcode><![CDATA[FE-PLD-17508-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17561]]></sku>
+  <barcode><![CDATA[FE-PLD-17561-F1]]></barcode>
   <price><![CDATA[4600]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1570,11 +1570,11 @@
   <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/646/81mt3t-f5vl-ac-sl1500.jpg]]></image4>
  </product>
  <product>
-  <id><![CDATA[4405]]></id>
+  <id><![CDATA[4458]]></id>
   <name><![CDATA[Polaroid Color i-Type Film X40 Paket (40 Fotoğraf)]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17509]]></sku>
-  <barcode><![CDATA[FE-PLD-17509-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17562]]></sku>
+  <barcode><![CDATA[FE-PLD-17562-F1]]></barcode>
   <price><![CDATA[11234]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
@@ -1641,11 +1641,11 @@
   <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/763/polaroid-color-i-type-instant-film-x40-film-pack-4.png]]></image4>
  </product>
  <product>
-  <id><![CDATA[4406]]></id>
+  <id><![CDATA[4459]]></id>
   <name><![CDATA[Polaroid Color 600 Film X40 Paket (40 Fotoğraf)]]></name>
   <brand><![CDATA[Polaroid]]></brand>
-  <sku><![CDATA[FE-PLD-17510]]></sku>
-  <barcode><![CDATA[FE-PLD-17510-F1]]></barcode>
+  <sku><![CDATA[FE-PLD-17563]]></sku>
+  <barcode><![CDATA[FE-PLD-17563-F1]]></barcode>
   <price><![CDATA[9201]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
