@@ -1,0 +1,25 @@
+name: Bikamera erisim testi
+on:
+  push:
+    branches: [test-bikamera]
+    paths: [".github/workflows/test_bikamera.yml"]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python - > bikamera_test.txt 2>&1 <<'P' || true
+          import sync, rakip_fiyat as rf
+          k = rf._ideasoft(sync, "https://www.bikamera.com/kategori/tripod?stoktakiler=1")
+          print("SONUC", None if k is None else len(k), list((k or {}).items())[:3])
+          P
+          git config user.name "fotoekspres-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add bikamera_test.txt && git commit -qm "test sonucu" && git push -q
