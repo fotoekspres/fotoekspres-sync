@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products source_id="1" source_name="fotoekspres-sync">
+ <product>
+  <id><![CDATA[1]]></id>
+  <name><![CDATA[Canon SELPHY CP1500 Compact Photo Printer (Black)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-13293]]></sku>
+  <barcode/>
+  <price><![CDATA[11389]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[0]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS CANON]]></category>
+  <description/>
+  <status><![CDATA[active]]></status>
+ </product>
+ <product>
+  <id><![CDATA[2]]></id>
+  <name><![CDATA[Canon PIXMA G640 Fotoğraf Yazıcısı]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-13406]]></sku>
+  <barcode/>
+  <price><![CDATA[17764]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[0]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS CANON]]></category>
+  <description/>
+  <status><![CDATA[active]]></status>
+ </product>
+ <product>
+  <id><![CDATA[3]]></id>
+  <name><![CDATA[Canon RF 24-70mm f/2.8L IS USM Lens]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-13458]]></sku>
+  <barcode/>
+  <price><![CDATA[117561]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS CANON]]></category>
+  <description/>
+  <status><![CDATA[active]]></status>
+ </product>
+ <product>
+  <id><![CDATA[4]]></id>
+  <name><![CDATA[Sony FE 24-70mm f/2.8 GM II Lens]]></name>
+  <brand><![CDATA[Sony]]></brand>
+  <sku><![CDATA[FE-SNY-13281]]></sku>
+  <barcode/>
+  <price><![CDATA[103454]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS SONY]]></category>
+  <description/>
+  <status><![CDATA[active]]></status>
+ </product>
+ <product>
+  <id><![CDATA[5]]></id>
+  <name><![CDATA[DJI Avata 2 Fly Smart Combo Üç Bataryalı]]></name>
+  <brand><![CDATA[DJI]]></brand>
+  <sku><![CDATA[FE-DJI-12999]]></sku>
+  <barcode/>
+  <price><![CDATA[50759]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[KLAS DJI]]></category>
+  <description/>
+  <status><![CDATA[active]]></status>
+ </product>
+</products>
