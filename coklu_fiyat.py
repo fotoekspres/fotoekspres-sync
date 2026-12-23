@@ -20,6 +20,7 @@ Rapor: rapor/coklu_fiyat.txt
 import csv
 import math
 import os
+import re
 import time
 
 import rakip_fiyat as rf
@@ -30,7 +31,7 @@ IKINCI_MARJ = 1.03   # 2. en ucuz firma + %3
 TEK_MARJ = 1.06      # tek firma + %6
 ALT_SINIR = 0.5
 STOK_VAR = "5"
-FIRMALAR = {"klas": "Klas", "nova": "Nova", "ak": "Ak Elektronik", "fotografium": "Fotografium"}
+FIRMALAR = {"klas": "Klas", "nova": "Nova", "ak": "Ak Elektronik", "fotografium": "Fotografium", "bikamera": "Bikamera"}
 # Her liste dosyası için firmaların okunacak sayfaları (sadece stoktakiler). Bir firmanın sayfalarından biri
 # okunamazsa o firma o listede bu turda hiç hesaba katılmaz.
 PROFILLER = [
@@ -122,8 +123,13 @@ EXCEL_SAYFA = {
     "ak": [("https://www.akelektronik.com/kategori/gimbal?stoktakiler=1", "ideasoft")],
     "fotografium": [("https://fotografium.com/gimbal-ve-sabitleyiciler?stock=1", "tsoft")],
 }
+# Bikamera: fiyat ve stok yalnız Bikamera'dan, +%4,5 (kullanıcı kararı, 23 Aralık 2026).
+# Liste: sku, model, bikamera, grup. Yeni kategori gelince sayfası buraya eklenir.
+PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.csv"), {
+    "bikamera": [("https://www.bikamera.com/kategori/tripod?stoktakiler=1", "bikamera")],
+}))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
-MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
@@ -139,9 +145,32 @@ def uygula(sync, urunler, ozet):
 _ONBELLEK = {}  # aynı sayfa bir çalışmada birden fazla profilde okunmasın
 
 
+def _bikamera(sync, url):
+    """İdeaSoft liste sayfası; "önerilen ürünler" kutusundaki fiyatsız kartlar sayılmaz (yoksa ürün yanlışlıkla stoksuz görünür)."""
+    kartlar = {}
+    for sayfa in range(1, 60):
+        h = sync.getir(url + ("&" if "?" in url else "?") + f"tp={sayfa}")
+        if h is None:
+            return None
+        yeni = 0
+        for p in re.split(r'<div[^>]+class="[^"]*\bshowcase\b(?![-_])[^"]*"', h)[1:]:
+            m = re.search(r'showcase-title.*?<a[^>]+href="([^"]+)"', p, re.S)
+            f = re.search(r'showcase-price-new[^>]*>(.*?)</div>', p, re.S)
+            fiyat = sync.para(sync.temiz(f.group(1))) if f else 0.0
+            if not m or fiyat <= 0 or rf.yol(m.group(1)) in kartlar:
+                continue
+            yeni += 1
+            kartlar[rf.yol(m.group(1))] = (fiyat, not re.search(r"stokta yok|tükendi|gelince haber", sync.temiz(p), re.I))
+        if yeni == 0:
+            break
+        time.sleep(1)
+    return kartlar
+
+
 def _sayfa(sync, url, tip):
     if url not in _ONBELLEK:
-        _ONBELLEK[url] = rf._ideasoft(sync, url) if tip == "ideasoft" else rf._tsoft(sync, url)
+        _ONBELLEK[url] = (rf._ideasoft(sync, url) if tip == "ideasoft" else
+                          _bikamera(sync, url) if tip == "bikamera" else rf._tsoft(sync, url))
     return _ONBELLEK[url]
 
 
@@ -165,6 +194,8 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
         return
     okunan = {}
     for kod, ad in FIRMALAR.items():
+        if kod == "bikamera" and kod not in SAYFALAR:
+            continue
         try:
             k = _oku(sync, SAYFALAR.get(kod, []))
         except Exception as e:  # noqa: BLE001

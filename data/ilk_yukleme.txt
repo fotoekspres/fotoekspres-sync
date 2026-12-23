@@ -1,1 +1,1 @@
-gimbal.xml
+bikamera_tripod.xml
