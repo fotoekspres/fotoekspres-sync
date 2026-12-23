@@ -123,13 +123,20 @@ EXCEL_SAYFA = {
     "ak": [("https://www.akelektronik.com/kategori/gimbal?stoktakiler=1", "ideasoft")],
     "fotografium": [("https://fotografium.com/gimbal-ve-sabitleyiciler?stock=1", "tsoft")],
 }
+# Yazıcı, kağıt ve mürekkep: 2. ucuz +%4,5, tek firma +%7 (kullanıcı kararı, Aralık 2026)
+PROFILLER.append(("Yazici", os.path.join(KOK, "data", "coklu_kaynak_yazici.csv"), {
+    "klas": [("https://www.klasfoto.com.tr/kategori/fotograf-baski-yazicilari?stoktakiler=1", "ideasoft")],
+    "nova": [("https://www.novafotograf.com/kategori/yazici-printer?stoktakiler=1", "ideasoft")],
+    "ak": [("https://www.akelektronik.com/kategori/yazicilar?stoktakiler=1", "ideasoft")],
+    "fotografium": [("https://fotografium.com/yazicilar?stock=1", "tsoft")],
+}))
 # Bikamera: fiyat ve stok yalnız Bikamera'dan, +%4,5 (kullanıcı kararı, 23 Aralık 2026).
 # Liste: sku, model, bikamera, grup. Yeni kategori gelince sayfası buraya eklenir.
 PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.csv"), {
     "bikamera": [("https://www.bikamera.com/kategori/tripod?stoktakiler=1", "bikamera")],
 }))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
-MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
+MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045), "Yazici": (1.045, 1.07)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
 KAYNAKLAR = {k: (FIRMALAR[k],) for k in FIRMALAR}
 
 
