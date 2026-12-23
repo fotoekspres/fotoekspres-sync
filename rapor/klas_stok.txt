@@ -1,10 +1,11 @@
-2026-12-23 10:56 UTC
+2026-12-23 19:21 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (353 stokta, 30 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 8 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+Dünden bu yana değişen: 1 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 3 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-DJI-13018 DJI Osmo 360 Adventure Combo Aksiyon Kamerası: XML 31299 < Klas 32499 -> Klas fiyatı esas alındı
 FE-CNN-13082 Canon imagePROGRAF PRO-310 Fotoğraf Yazıcısı: XML 36499 < Klas 37999 -> Klas fiyatı esas alındı
 FE-CNN-13330 Canon RF 15-30mm f/4.5-6.3 IS STM Lens: XML 31999 < Klas 33499 -> Klas fiyatı esas alındı
 
@@ -12,11 +13,4 @@ Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
 
 Değişenler:
-FE-DJI-12999 DJI Avata 2 Fly Smart Combo Üç Bataryalı: fiyat 53027 -> 50759, stok 5 -> 5
-FE-DJI-13016 DJI Mic 3 Kompakt Kablosuz Mikrofon Sistemi/Kamera: fiyat 15119 -> 12959, stok 5 -> 5
-FE-DJI-13041 DJI Osmo Action 4 Camera Adventure Combo: fiyat 22679 -> 21275, stok 5 -> 5
-FE-CNN-13082 Canon imagePROGRAF PRO-310 Fotoğraf Yazıcısı: fiyat 38141 -> 39709, stok 5 -> 5
-FE-CNN-13118 Canon EOS R6 Mark III Aynasız Fotoğraf Makinesi (B: fiyat 138461 -> 132191, stok 5 -> 5
-FE-CNN-13325 Canon EOS R6 Mark II Body: fiyat 108156 -> 94049, stok 5 -> 5
-FE-CNN-13330 Canon RF 15-30mm f/4.5-6.3 IS STM Lens: fiyat 33439 -> 35006, stok 5 -> 5
-FE-SNY-13420 Sony FE 12-24mm f/4 G Lens: fiyat 87414 -> 87414, stok 5 -> 0
+FE-DJI-13018 DJI Osmo 360 Adventure Combo Aksiyon Kamerası: fiyat 33803 -> 35099, stok 5 -> 5
