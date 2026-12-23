@@ -7687,7 +7687,7 @@
   <barcode><![CDATA[701851290274]]></barcode>
   <price><![CDATA[1552]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[11]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9171,7 +9171,7 @@
   <barcode><![CDATA[FE-TLS-13675-F1]]></barcode>
   <price><![CDATA[1702]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[9]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9375,7 +9375,7 @@
   <barcode><![CDATA[FE-TLS-13683-F1]]></barcode>
   <price><![CDATA[3059]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[11]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9524,7 +9524,7 @@
   <barcode><![CDATA[602464138260]]></barcode>
   <price><![CDATA[733]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[8]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -11904,7 +11904,7 @@
   <barcode><![CDATA[FE-TLS-13766-F1]]></barcode>
   <price><![CDATA[223]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[14]]></stock>
+  <stock><![CDATA[13]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -21135,7 +21135,7 @@
   <brand><![CDATA[Saramonic]]></brand>
   <sku><![CDATA[FE-SRM-13966]]></sku>
   <barcode><![CDATA[6971008027860]]></barcode>
-  <price><![CDATA[10366]]></price>
+  <price><![CDATA[10370]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21245,7 +21245,7 @@
   <brand><![CDATA[Saramonic]]></brand>
   <sku><![CDATA[FE-SRM-13968]]></sku>
   <barcode/>
-  <price><![CDATA[84560]]></price>
+  <price><![CDATA[84601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21303,7 +21303,7 @@
   <brand><![CDATA[Saramonic]]></brand>
   <sku><![CDATA[FE-SRM-13969]]></sku>
   <barcode/>
-  <price><![CDATA[152754]]></price>
+  <price><![CDATA[152828]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21853,7 +21853,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13979]]></sku>
   <barcode/>
-  <price><![CDATA[40947]]></price>
+  <price><![CDATA[40908]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21908,7 +21908,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13980]]></sku>
   <barcode/>
-  <price><![CDATA[48901]]></price>
+  <price><![CDATA[48854]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21961,7 +21961,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13981]]></sku>
   <barcode/>
-  <price><![CDATA[48901]]></price>
+  <price><![CDATA[48854]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22197,7 +22197,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13986]]></sku>
   <barcode><![CDATA[0043774030941]]></barcode>
-  <price><![CDATA[24686]]></price>
+  <price><![CDATA[24662]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22384,7 +22384,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13990]]></sku>
   <barcode/>
-  <price><![CDATA[70406]]></price>
+  <price><![CDATA[70338]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22468,7 +22468,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13992]]></sku>
   <barcode><![CDATA[4907034132034]]></barcode>
-  <price><![CDATA[56796]]></price>
+  <price><![CDATA[56741]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22514,7 +22514,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13993]]></sku>
   <barcode><![CDATA[043774034079]]></barcode>
-  <price><![CDATA[72939]]></price>
+  <price><![CDATA[72869]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22608,7 +22608,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13995]]></sku>
   <barcode/>
-  <price><![CDATA[157720]]></price>
+  <price><![CDATA[157569]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22656,7 +22656,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13996]]></sku>
   <barcode/>
-  <price><![CDATA[27102]]></price>
+  <price><![CDATA[27075]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22915,7 +22915,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14002]]></sku>
   <barcode><![CDATA[4907034122509]]></barcode>
-  <price><![CDATA[11194]]></price>
+  <price><![CDATA[11184]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23040,7 +23040,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14005]]></sku>
   <barcode><![CDATA[043774034956]]></barcode>
-  <price><![CDATA[2887]]></price>
+  <price><![CDATA[2884]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23162,7 +23162,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14008]]></sku>
   <barcode><![CDATA[0043774031177]]></barcode>
-  <price><![CDATA[29105]]></price>
+  <price><![CDATA[29077]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23474,7 +23474,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14015]]></sku>
   <barcode/>
-  <price><![CDATA[3525]]></price>
+  <price><![CDATA[3526]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23749,7 +23749,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14021]]></sku>
   <barcode/>
-  <price><![CDATA[24230]]></price>
+  <price><![CDATA[24242]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23852,7 +23852,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14023]]></sku>
   <barcode/>
-  <price><![CDATA[88111]]></price>
+  <price><![CDATA[88154]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23904,7 +23904,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14024]]></sku>
   <barcode><![CDATA[4515260029891]]></barcode>
-  <price><![CDATA[12391]]></price>
+  <price><![CDATA[12397]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24006,7 +24006,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14026]]></sku>
   <barcode/>
-  <price><![CDATA[14318]]></price>
+  <price><![CDATA[14325]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24443,7 +24443,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14035]]></sku>
   <barcode/>
-  <price><![CDATA[7655]]></price>
+  <price><![CDATA[7658]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24485,7 +24485,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14036]]></sku>
   <barcode/>
-  <price><![CDATA[1873]]></price>
+  <price><![CDATA[1874]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24527,7 +24527,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14037]]></sku>
   <barcode><![CDATA[4515260014279]]></barcode>
-  <price><![CDATA[8206]]></price>
+  <price><![CDATA[8209]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24571,7 +24571,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14038]]></sku>
   <barcode/>
-  <price><![CDATA[1927]]></price>
+  <price><![CDATA[1928]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24614,7 +24614,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14039]]></sku>
   <barcode/>
-  <price><![CDATA[5452]]></price>
+  <price><![CDATA[5455]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -27973,7 +27973,7 @@
   <brand><![CDATA[Maono]]></brand>
   <sku><![CDATA[FE-MAO-14115]]></sku>
   <barcode/>
-  <price><![CDATA[4571]]></price>
+  <price><![CDATA[4573]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28020,7 +28020,7 @@
   <brand><![CDATA[Maono]]></brand>
   <sku><![CDATA[FE-MAO-14116]]></sku>
   <barcode/>
-  <price><![CDATA[4571]]></price>
+  <price><![CDATA[4573]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28067,7 +28067,7 @@
   <brand><![CDATA[Maono]]></brand>
   <sku><![CDATA[FE-MAO-14117]]></sku>
   <barcode/>
-  <price><![CDATA[4571]]></price>
+  <price><![CDATA[4573]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28111,7 +28111,7 @@
   <brand><![CDATA[Maono]]></brand>
   <sku><![CDATA[FE-MAO-14118]]></sku>
   <barcode/>
-  <price><![CDATA[11179]]></price>
+  <price><![CDATA[11185]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28157,7 +28157,7 @@
   <brand><![CDATA[Maono]]></brand>
   <sku><![CDATA[FE-MAO-14119]]></sku>
   <barcode/>
-  <price><![CDATA[4571]]></price>
+  <price><![CDATA[4573]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28294,7 +28294,7 @@
   <brand><![CDATA[Maono]]></brand>
   <sku><![CDATA[FE-MAO-14122]]></sku>
   <barcode/>
-  <price><![CDATA[8535]]></price>
+  <price><![CDATA[8540]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28428,7 +28428,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14125]]></sku>
   <barcode/>
-  <price><![CDATA[6554]]></price>
+  <price><![CDATA[6557]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28478,7 +28478,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14126]]></sku>
   <barcode/>
-  <price><![CDATA[13162]]></price>
+  <price><![CDATA[13168]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28525,7 +28525,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14127]]></sku>
   <barcode/>
-  <price><![CDATA[15805]]></price>
+  <price><![CDATA[15812]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28575,7 +28575,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14128]]></sku>
   <barcode/>
-  <price><![CDATA[12501]]></price>
+  <price><![CDATA[12507]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28674,7 +28674,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14130]]></sku>
   <barcode/>
-  <price><![CDATA[11840]]></price>
+  <price><![CDATA[11846]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28724,7 +28724,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14131]]></sku>
   <barcode/>
-  <price><![CDATA[9197]]></price>
+  <price><![CDATA[9201]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28773,7 +28773,7 @@
   <brand><![CDATA[Synco]]></brand>
   <sku><![CDATA[FE-SYN-14132]]></sku>
   <barcode/>
-  <price><![CDATA[2588]]></price>
+  <price><![CDATA[2589]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28818,7 +28818,7 @@
   <brand><![CDATA[Blackmagic]]></brand>
   <sku><![CDATA[FE-BMD-14133]]></sku>
   <barcode/>
-  <price><![CDATA[124567]]></price>
+  <price><![CDATA[124627]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28858,7 +28858,7 @@
   <brand><![CDATA[Blackmagic]]></brand>
   <sku><![CDATA[FE-BMD-14134]]></sku>
   <barcode/>
-  <price><![CDATA[392868]]></price>
+  <price><![CDATA[393057]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28901,7 +28901,7 @@
   <brand><![CDATA[Blackmagic]]></brand>
   <sku><![CDATA[FE-BMD-14135]]></sku>
   <barcode/>
-  <price><![CDATA[267573]]></price>
+  <price><![CDATA[267701]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28943,7 +28943,7 @@
   <brand><![CDATA[Blackmagic]]></brand>
   <sku><![CDATA[FE-BMD-14136]]></sku>
   <barcode/>
-  <price><![CDATA[174131]]></price>
+  <price><![CDATA[174214]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -28985,7 +28985,7 @@
   <brand><![CDATA[Blackmagic]]></brand>
   <sku><![CDATA[FE-BMD-14137]]></sku>
   <barcode/>
-  <price><![CDATA[277221]]></price>
+  <price><![CDATA[277355]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -29027,7 +29027,7 @@
   <brand><![CDATA[Blackmagic]]></brand>
   <sku><![CDATA[FE-BMD-14138]]></sku>
   <barcode/>
-  <price><![CDATA[594422]]></price>
+  <price><![CDATA[594708]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34850,7 +34850,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14267]]></sku>
   <barcode><![CDATA[6976068117544]]></barcode>
-  <price><![CDATA[8206]]></price>
+  <price><![CDATA[8209]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -36023,7 +36023,7 @@
   <brand><![CDATA[Sony]]></brand>
   <sku><![CDATA[FE-SNY-14293]]></sku>
   <barcode/>
-  <price><![CDATA[13374]]></price>
+  <price><![CDATA[13361]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -131457,7 +131457,7 @@
   <barcode><![CDATA[4001072040679]]></barcode>
   <price><![CDATA[22.55]]></price>
   <currency><![CDATA[EUR]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KAMER]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -154398,7 +154398,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16307]]></sku>
   <barcode/>
-  <price><![CDATA[12821]]></price>
+  <price><![CDATA[12826]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -154461,7 +154461,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16308]]></sku>
   <barcode/>
-  <price><![CDATA[17086]]></price>
+  <price><![CDATA[17094]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -155738,7 +155738,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16327]]></sku>
   <barcode/>
-  <price><![CDATA[5146]]></price>
+  <price><![CDATA[5148]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -156548,7 +156548,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16339]]></sku>
   <barcode/>
-  <price><![CDATA[20655]]></price>
+  <price><![CDATA[20665]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157769,7 +157769,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16357]]></sku>
   <barcode/>
-  <price><![CDATA[2212]]></price>
+  <price><![CDATA[2213]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -157980,7 +157980,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16360]]></sku>
   <barcode/>
-  <price><![CDATA[6148]]></price>
+  <price><![CDATA[6152]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158052,7 +158052,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16361]]></sku>
   <barcode/>
-  <price><![CDATA[7101]]></price>
+  <price><![CDATA[7105]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -158196,7 +158196,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16363]]></sku>
   <barcode/>
-  <price><![CDATA[13316]]></price>
+  <price><![CDATA[13323]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159318,7 +159318,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16379]]></sku>
   <barcode/>
-  <price><![CDATA[13175]]></price>
+  <price><![CDATA[13182]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159582,7 +159582,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16383]]></sku>
   <barcode/>
-  <price><![CDATA[25153]]></price>
+  <price><![CDATA[25166]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -159843,7 +159843,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16387]]></sku>
   <barcode/>
-  <price><![CDATA[55646]]></price>
+  <price><![CDATA[55674]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160164,7 +160164,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16392]]></sku>
   <barcode/>
-  <price><![CDATA[8130]]></price>
+  <price><![CDATA[8133]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -160497,7 +160497,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16397]]></sku>
   <barcode/>
-  <price><![CDATA[21100]]></price>
+  <price><![CDATA[21111]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162689,7 +162689,7 @@
   <brand><![CDATA[Angelbird]]></brand>
   <sku><![CDATA[FE-ANG-16429]]></sku>
   <barcode><![CDATA[812937025984]]></barcode>
-  <price><![CDATA[30006]]></price>
+  <price><![CDATA[30020]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162760,7 +162760,7 @@
   <brand><![CDATA[Angelbird]]></brand>
   <sku><![CDATA[FE-ANG-16430]]></sku>
   <barcode/>
-  <price><![CDATA[25368]]></price>
+  <price><![CDATA[25381]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162831,7 +162831,7 @@
   <brand><![CDATA[Angelbird]]></brand>
   <sku><![CDATA[FE-ANG-16431]]></sku>
   <barcode><![CDATA[9120056587254]]></barcode>
-  <price><![CDATA[21823]]></price>
+  <price><![CDATA[21833]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162904,7 +162904,7 @@
   <brand><![CDATA[Angelbird]]></brand>
   <sku><![CDATA[FE-ANG-16432]]></sku>
   <barcode/>
-  <price><![CDATA[9165]]></price>
+  <price><![CDATA[9171]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -162972,7 +162972,7 @@
   <brand><![CDATA[Angelbird]]></brand>
   <sku><![CDATA[FE-ANG-16433]]></sku>
   <barcode/>
-  <price><![CDATA[6819]]></price>
+  <price><![CDATA[8351]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163101,7 +163101,7 @@
   <brand><![CDATA[Delkin Devices]]></brand>
   <sku><![CDATA[FE-DLK-16435]]></sku>
   <barcode><![CDATA[814373022480]]></barcode>
-  <price><![CDATA[6275]]></price>
+  <price><![CDATA[6278]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163534,7 +163534,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16441]]></sku>
   <barcode/>
-  <price><![CDATA[14403]]></price>
+  <price><![CDATA[14410]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163674,7 +163674,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16443]]></sku>
   <barcode/>
-  <price><![CDATA[23187]]></price>
+  <price><![CDATA[23198]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163741,7 +163741,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16444]]></sku>
   <barcode><![CDATA[0810109923182]]></barcode>
-  <price><![CDATA[37251]]></price>
+  <price><![CDATA[37269]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163809,7 +163809,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16445]]></sku>
   <barcode><![CDATA[6972904953222]]></barcode>
-  <price><![CDATA[22979]]></price>
+  <price><![CDATA[22990]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163874,7 +163874,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16446]]></sku>
   <barcode><![CDATA[6972904954762]]></barcode>
-  <price><![CDATA[45117]]></price>
+  <price><![CDATA[45140]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -163946,7 +163946,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16447]]></sku>
   <barcode/>
-  <price><![CDATA[58865]]></price>
+  <price><![CDATA[58894]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -164165,7 +164165,7 @@
   <brand><![CDATA[Exascend]]></brand>
   <sku><![CDATA[FE-EXS-16450]]></sku>
   <barcode><![CDATA[6972904954960]]></barcode>
-  <price><![CDATA[102018]]></price>
+  <price><![CDATA[102067]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -164356,7 +164356,7 @@
   <brand><![CDATA[Freewell]]></brand>
   <sku><![CDATA[FE-FRW-16453]]></sku>
   <barcode><![CDATA[4897143171645]]></barcode>
-  <price><![CDATA[6821]]></price>
+  <price><![CDATA[6824]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -166151,7 +166151,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16482]]></sku>
   <barcode><![CDATA[6944903816969]]></barcode>
-  <price><![CDATA[5401]]></price>
+  <price><![CDATA[5404]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -166438,7 +166438,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16486]]></sku>
   <barcode><![CDATA[6944903817843]]></barcode>
-  <price><![CDATA[15276]]></price>
+  <price><![CDATA[15284]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -166576,7 +166576,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16489]]></sku>
   <barcode><![CDATA[843367127610]]></barcode>
-  <price><![CDATA[12861]]></price>
+  <price><![CDATA[12868]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -166641,7 +166641,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16490]]></sku>
   <barcode><![CDATA[843367133987]]></barcode>
-  <price><![CDATA[43208]]></price>
+  <price><![CDATA[43229]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -166789,7 +166789,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16492]]></sku>
   <barcode><![CDATA[843367134168]]></barcode>
-  <price><![CDATA[17253]]></price>
+  <price><![CDATA[17262]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -166995,7 +166995,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16495]]></sku>
   <barcode><![CDATA[843367127634]]></barcode>
-  <price><![CDATA[31620]]></price>
+  <price><![CDATA[31636]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167064,7 +167064,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16496]]></sku>
   <barcode><![CDATA[843367116836]]></barcode>
-  <price><![CDATA[1757]]></price>
+  <price><![CDATA[1758]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167312,7 +167312,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16500]]></sku>
   <barcode><![CDATA[843367131617]]></barcode>
-  <price><![CDATA[13640]]></price>
+  <price><![CDATA[13646]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167578,7 +167578,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16504]]></sku>
   <barcode><![CDATA[843367123889]]></barcode>
-  <price><![CDATA[6400]]></price>
+  <price><![CDATA[6403]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167645,7 +167645,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16505]]></sku>
   <barcode><![CDATA[843367137978]]></barcode>
-  <price><![CDATA[14117]]></price>
+  <price><![CDATA[14124]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167716,7 +167716,7 @@
   <brand><![CDATA[Lexar]]></brand>
   <sku><![CDATA[FE-LXR-16506]]></sku>
   <barcode><![CDATA[843367137985]]></barcode>
-  <price><![CDATA[25096]]></price>
+  <price><![CDATA[25108]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167787,7 +167787,7 @@
   <brand><![CDATA[NEEWER]]></brand>
   <sku><![CDATA[FE-NWR-16507]]></sku>
   <barcode/>
-  <price><![CDATA[2674]]></price>
+  <price><![CDATA[2675]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -167984,7 +167984,7 @@
   <brand><![CDATA[PGYTECH]]></brand>
   <sku><![CDATA[FE-PGY-16510]]></sku>
   <barcode><![CDATA[6976100484672]]></barcode>
-  <price><![CDATA[2128]]></price>
+  <price><![CDATA[2129]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168044,7 +168044,7 @@
   <brand><![CDATA[PGYTECH]]></brand>
   <sku><![CDATA[FE-PGY-16511]]></sku>
   <barcode><![CDATA[6976100484665]]></barcode>
-  <price><![CDATA[2128]]></price>
+  <price><![CDATA[2129]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168100,7 +168100,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16512]]></sku>
   <barcode><![CDATA[810188400048]]></barcode>
-  <price><![CDATA[11620]]></price>
+  <price><![CDATA[11627]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168170,7 +168170,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16513]]></sku>
   <barcode><![CDATA[850061606150]]></barcode>
-  <price><![CDATA[26842]]></price>
+  <price><![CDATA[26855]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168239,7 +168239,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16514]]></sku>
   <barcode/>
-  <price><![CDATA[31587]]></price>
+  <price><![CDATA[31603]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168305,7 +168305,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16515]]></sku>
   <barcode><![CDATA[850061606174]]></barcode>
-  <price><![CDATA[50901]]></price>
+  <price><![CDATA[50925]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168374,7 +168374,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16516]]></sku>
   <barcode><![CDATA[850061606594]]></barcode>
-  <price><![CDATA[4856]]></price>
+  <price><![CDATA[4858]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168439,7 +168439,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16517]]></sku>
   <barcode><![CDATA[850061606945]]></barcode>
-  <price><![CDATA[14130]]></price>
+  <price><![CDATA[14137]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168505,7 +168505,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16518]]></sku>
   <barcode><![CDATA[850016593450]]></barcode>
-  <price><![CDATA[9111]]></price>
+  <price><![CDATA[9115]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168566,7 +168566,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16519]]></sku>
   <barcode><![CDATA[850061606938]]></barcode>
-  <price><![CDATA[14130]]></price>
+  <price><![CDATA[14137]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168632,7 +168632,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16520]]></sku>
   <barcode><![CDATA[850061606761]]></barcode>
-  <price><![CDATA[42336]]></price>
+  <price><![CDATA[42356]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168695,7 +168695,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16521]]></sku>
   <barcode><![CDATA[850061606778]]></barcode>
-  <price><![CDATA[65084]]></price>
+  <price><![CDATA[65116]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -168758,7 +168758,7 @@
   <brand><![CDATA[ProGrade Digital]]></brand>
   <sku><![CDATA[FE-PGD-16522]]></sku>
   <barcode/>
-  <price><![CDATA[24496]]></price>
+  <price><![CDATA[24508]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169157,7 +169157,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16528]]></sku>
   <barcode><![CDATA[619659218423]]></barcode>
-  <price><![CDATA[51828]]></price>
+  <price><![CDATA[51853]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169225,7 +169225,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16529]]></sku>
   <barcode><![CDATA[619659218430]]></barcode>
-  <price><![CDATA[109111]]></price>
+  <price><![CDATA[109164]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169293,7 +169293,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16530]]></sku>
   <barcode><![CDATA[619659216177]]></barcode>
-  <price><![CDATA[27279]]></price>
+  <price><![CDATA[27291]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169361,7 +169361,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16531]]></sku>
   <barcode><![CDATA[619659216269]]></barcode>
-  <price><![CDATA[37643]]></price>
+  <price><![CDATA[37661]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169627,7 +169627,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16535]]></sku>
   <barcode/>
-  <price><![CDATA[68195]]></price>
+  <price><![CDATA[68227]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169694,7 +169694,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16536]]></sku>
   <barcode><![CDATA[619659184674]]></barcode>
-  <price><![CDATA[31097]]></price>
+  <price><![CDATA[31111]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169890,7 +169890,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16539]]></sku>
   <barcode><![CDATA[619659181314]]></barcode>
-  <price><![CDATA[30006]]></price>
+  <price><![CDATA[30020]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -169955,7 +169955,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16540]]></sku>
   <barcode/>
-  <price><![CDATA[3546]]></price>
+  <price><![CDATA[3548]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170465,7 +170465,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16554]]></sku>
   <barcode><![CDATA[4712968954153]]></barcode>
-  <price><![CDATA[7365]]></price>
+  <price><![CDATA[7369]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170533,7 +170533,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16555]]></sku>
   <barcode/>
-  <price><![CDATA[68195]]></price>
+  <price><![CDATA[68227]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170604,7 +170604,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16556]]></sku>
   <barcode/>
-  <price><![CDATA[17731]]></price>
+  <price><![CDATA[17740]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170675,7 +170675,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16557]]></sku>
   <barcode/>
-  <price><![CDATA[38189]]></price>
+  <price><![CDATA[38207]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170746,7 +170746,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16558]]></sku>
   <barcode/>
-  <price><![CDATA[6001]]></price>
+  <price><![CDATA[6004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170809,7 +170809,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16559]]></sku>
   <barcode/>
-  <price><![CDATA[11839]]></price>
+  <price><![CDATA[11845]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -170881,7 +170881,7 @@
   <brand><![CDATA[Wise]]></brand>
   <sku><![CDATA[FE-WSE-16560]]></sku>
   <barcode/>
-  <price><![CDATA[8184]]></price>
+  <price><![CDATA[8188]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -173845,7 +173845,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16615]]></sku>
   <barcode/>
-  <price><![CDATA[25710]]></price>
+  <price><![CDATA[25724]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -174468,7 +174468,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16623]]></sku>
   <barcode/>
-  <price><![CDATA[44211]]></price>
+  <price><![CDATA[44233]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -176928,7 +176928,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16655]]></sku>
   <barcode/>
-  <price><![CDATA[190944]]></price>
+  <price><![CDATA[191035]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -177155,7 +177155,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16658]]></sku>
   <barcode/>
-  <price><![CDATA[42038]]></price>
+  <price><![CDATA[42058]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -177315,7 +177315,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16660]]></sku>
   <barcode/>
-  <price><![CDATA[86408]]></price>
+  <price><![CDATA[86450]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -177472,7 +177472,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16662]]></sku>
   <barcode/>
-  <price><![CDATA[25710]]></price>
+  <price><![CDATA[25724]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -177551,7 +177551,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16663]]></sku>
   <barcode/>
-  <price><![CDATA[25710]]></price>
+  <price><![CDATA[25724]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -179113,7 +179113,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16683]]></sku>
   <barcode/>
-  <price><![CDATA[21841]]></price>
+  <price><![CDATA[21852]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -180041,7 +180041,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16696]]></sku>
   <barcode/>
-  <price><![CDATA[67875]]></price>
+  <price><![CDATA[67908]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181226,7 +181226,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16711]]></sku>
   <barcode/>
-  <price><![CDATA[129241]]></price>
+  <price><![CDATA[129304]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181300,7 +181300,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16712]]></sku>
   <barcode/>
-  <price><![CDATA[43590]]></price>
+  <price><![CDATA[43611]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181372,7 +181372,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16713]]></sku>
   <barcode/>
-  <price><![CDATA[43590]]></price>
+  <price><![CDATA[43611]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181445,7 +181445,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16714]]></sku>
   <barcode/>
-  <price><![CDATA[49046]]></price>
+  <price><![CDATA[49069]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181519,7 +181519,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16715]]></sku>
   <barcode/>
-  <price><![CDATA[187615]]></price>
+  <price><![CDATA[187705]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181593,7 +181593,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16716]]></sku>
   <barcode/>
-  <price><![CDATA[53465]]></price>
+  <price><![CDATA[53490]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -181669,7 +181669,7 @@
   <brand><![CDATA[Sigma]]></brand>
   <sku><![CDATA[FE-SGM-16717]]></sku>
   <barcode/>
-  <price><![CDATA[179486]]></price>
+  <price><![CDATA[179573]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -196922,7 +196922,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-16990]]></sku>
   <barcode><![CDATA[FE-VLT-16990-F1]]></barcode>
-  <price><![CDATA[16119]]></price>
+  <price><![CDATA[14143]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -197988,7 +197988,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17005]]></sku>
   <barcode><![CDATA[FE-VLT-17005-F1]]></barcode>
-  <price><![CDATA[16119]]></price>
+  <price><![CDATA[12375]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -198122,7 +198122,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17007]]></sku>
   <barcode><![CDATA[FE-VLT-17007-F1]]></barcode>
-  <price><![CDATA[12479]]></price>
+  <price><![CDATA[10399]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -198563,7 +198563,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17013]]></sku>
   <barcode><![CDATA[FE-VLT-17013-F1]]></barcode>
-  <price><![CDATA[10815]]></price>
+  <price><![CDATA[13519]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -199499,7 +199499,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17025]]></sku>
   <barcode><![CDATA[FE-VLT-17025-F1]]></barcode>
-  <price><![CDATA[16119]]></price>
+  <price><![CDATA[16639]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -199764,7 +199764,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17028]]></sku>
   <barcode><![CDATA[FE-VLT-17028-F1]]></barcode>
-  <price><![CDATA[12479]]></price>
+  <price><![CDATA[12271]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -203291,7 +203291,7 @@
   <barcode><![CDATA[FE-TMR-17071-F1]]></barcode>
   <price><![CDATA[44719]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[TAMRON]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -203751,7 +203751,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17076]]></sku>
   <barcode><![CDATA[FE-TMR-17076-F1]]></barcode>
-  <price><![CDATA[46799]]></price>
+  <price><![CDATA[45031]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -204119,7 +204119,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17081]]></sku>
   <barcode><![CDATA[FE-TMR-17081-F1]]></barcode>
-  <price><![CDATA[46799]]></price>
+  <price><![CDATA[44199]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -204687,7 +204687,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17088]]></sku>
   <barcode><![CDATA[FE-TMR-17088-F1]]></barcode>
-  <price><![CDATA[31195]]></price>
+  <price><![CDATA[27507]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -207232,7 +207232,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17119]]></sku>
   <barcode><![CDATA[FE-SRU-17119-F1]]></barcode>
-  <price><![CDATA[22859]]></price>
+  <price><![CDATA[22870]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -207344,7 +207344,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17121]]></sku>
   <barcode><![CDATA[FE-SRU-17121-F1]]></barcode>
-  <price><![CDATA[31152]]></price>
+  <price><![CDATA[31167]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -208912,7 +208912,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17145]]></sku>
   <barcode><![CDATA[FE-SRU-17145-F1]]></barcode>
-  <price><![CDATA[29406]]></price>
+  <price><![CDATA[29420]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209009,7 +209009,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17146]]></sku>
   <barcode><![CDATA[FE-SRU-17146-F1]]></barcode>
-  <price><![CDATA[35953]]></price>
+  <price><![CDATA[35969]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209204,7 +209204,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17148]]></sku>
   <barcode><![CDATA[FE-SRU-17148-F1]]></barcode>
-  <price><![CDATA[35941]]></price>
+  <price><![CDATA[35959]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211987,7 +211987,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17185]]></sku>
   <barcode><![CDATA[FE-SMY-17185-F1]]></barcode>
-  <price><![CDATA[29733]]></price>
+  <price><![CDATA[29747]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212071,7 +212071,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17186]]></sku>
   <barcode><![CDATA[FE-SMY-17186-F1]]></barcode>
-  <price><![CDATA[28751]]></price>
+  <price><![CDATA[28765]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212220,7 +212220,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17188]]></sku>
   <barcode><![CDATA[FE-SMY-17188-F1]]></barcode>
-  <price><![CDATA[62685]]></price>
+  <price><![CDATA[62714]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212298,7 +212298,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17189]]></sku>
   <barcode><![CDATA[FE-SMY-17189-F1]]></barcode>
-  <price><![CDATA[50410]]></price>
+  <price><![CDATA[50433]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212882,7 +212882,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17196]]></sku>
   <barcode><![CDATA[FE-SMY-17196-F1]]></barcode>
-  <price><![CDATA[34042]]></price>
+  <price><![CDATA[34059]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212928,7 +212928,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17197]]></sku>
   <barcode><![CDATA[FE-SMY-17197-F1]]></barcode>
-  <price><![CDATA[44136]]></price>
+  <price><![CDATA[44157]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212979,7 +212979,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17198]]></sku>
   <barcode><![CDATA[FE-SMY-17198-F1]]></barcode>
-  <price><![CDATA[53737]]></price>
+  <price><![CDATA[53763]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213132,7 +213132,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17200]]></sku>
   <barcode><![CDATA[FE-SMY-17200-F1]]></barcode>
-  <price><![CDATA[51064]]></price>
+  <price><![CDATA[51088]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213288,7 +213288,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17202]]></sku>
   <barcode><![CDATA[FE-SMY-17202-F1]]></barcode>
-  <price><![CDATA[28588]]></price>
+  <price><![CDATA[28601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213772,7 +213772,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17209]]></sku>
   <barcode><![CDATA[FE-SMY-17209-F1]]></barcode>
-  <price><![CDATA[28588]]></price>
+  <price><![CDATA[28601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213847,7 +213847,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17210]]></sku>
   <barcode><![CDATA[FE-SMY-17210-F1]]></barcode>
-  <price><![CDATA[27823]]></price>
+  <price><![CDATA[27837]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213910,7 +213910,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17211]]></sku>
   <barcode><![CDATA[FE-SMY-17211-F1]]></barcode>
-  <price><![CDATA[41572]]></price>
+  <price><![CDATA[41592]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216772,7 +216772,7 @@
   <brand><![CDATA[OM System]]></brand>
   <sku><![CDATA[FE-OMS-17266]]></sku>
   <barcode><![CDATA[FE-OMS-17266-F1]]></barcode>
-  <price><![CDATA[272722]]></price>
+  <price><![CDATA[272853]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217124,7 +217124,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17237]]></sku>
   <barcode><![CDATA[FE-TKN-17237-F1]]></barcode>
-  <price><![CDATA[31152]]></price>
+  <price><![CDATA[31167]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217191,7 +217191,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17238]]></sku>
   <barcode><![CDATA[FE-TKN-17238-F1]]></barcode>
-  <price><![CDATA[35025]]></price>
+  <price><![CDATA[35042]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217266,7 +217266,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17239]]></sku>
   <barcode><![CDATA[FE-TKN-17239-F1]]></barcode>
-  <price><![CDATA[42117]]></price>
+  <price><![CDATA[42138]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217344,7 +217344,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17240]]></sku>
   <barcode><![CDATA[FE-TKN-17240-F1]]></barcode>
-  <price><![CDATA[55428]]></price>
+  <price><![CDATA[55455]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217862,7 +217862,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17247]]></sku>
   <barcode><![CDATA[FE-TKN-17247-F1]]></barcode>
-  <price><![CDATA[66503]]></price>
+  <price><![CDATA[66536]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217983,7 +217983,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17249]]></sku>
   <barcode><![CDATA[FE-TKN-17249-F1]]></barcode>
-  <price><![CDATA[30060]]></price>
+  <price><![CDATA[30075]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219212,7 +219212,7 @@
   <brand><![CDATA[Panasonic]]></brand>
   <sku><![CDATA[FE-PAN-17277]]></sku>
   <barcode><![CDATA[FE-PAN-17277-F1]]></barcode>
-  <price><![CDATA[46033]]></price>
+  <price><![CDATA[45989]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219298,7 +219298,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17278]]></sku>
   <barcode><![CDATA[FE-ATM-17278-F1]]></barcode>
-  <price><![CDATA[27374]]></price>
+  <price><![CDATA[27347]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219380,7 +219380,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17279]]></sku>
   <barcode><![CDATA[FE-ATM-17279-F1]]></barcode>
-  <price><![CDATA[43717]]></price>
+  <price><![CDATA[43675]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219465,7 +219465,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17280]]></sku>
   <barcode><![CDATA[FE-ATM-17280-F1]]></barcode>
-  <price><![CDATA[24047]]></price>
+  <price><![CDATA[24024]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219663,7 +219663,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17282]]></sku>
   <barcode><![CDATA[FE-ATM-17282-F1]]></barcode>
-  <price><![CDATA[41733]]></price>
+  <price><![CDATA[41692]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219730,7 +219730,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17283]]></sku>
   <barcode><![CDATA[FE-ATM-17283-F1]]></barcode>
-  <price><![CDATA[55390]]></price>
+  <price><![CDATA[55337]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220315,7 +220315,7 @@
   <brand><![CDATA[Lilliput]]></brand>
   <sku><![CDATA[FE-LLP-17290]]></sku>
   <barcode><![CDATA[FE-LLP-17290-F1]]></barcode>
-  <price><![CDATA[42008]]></price>
+  <price><![CDATA[42028]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220394,7 +220394,7 @@
   <brand><![CDATA[Lilliput]]></brand>
   <sku><![CDATA[FE-LLP-17291]]></sku>
   <barcode><![CDATA[FE-LLP-17291-F1]]></barcode>
-  <price><![CDATA[33825]]></price>
+  <price><![CDATA[33841]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220988,7 +220988,7 @@
   <brand><![CDATA[Neewer]]></brand>
   <sku><![CDATA[FE-NWR-17299]]></sku>
   <barcode><![CDATA[FE-NWR-17299-F1]]></barcode>
-  <price><![CDATA[11403]]></price>
+  <price><![CDATA[11408]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -229942,7 +229942,7 @@
   <barcode><![CDATA[FE-TLS-17457-F1]]></barcode>
   <price><![CDATA[830]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[4]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -230286,7 +230286,7 @@
   <brand><![CDATA[DJI]]></brand>
   <sku><![CDATA[FE-DJI-17463]]></sku>
   <barcode><![CDATA[FE-DJI-17463-F1]]></barcode>
-  <price><![CDATA[50368]]></price>
+  <price><![CDATA[49950]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -263705,5 +263705,1715 @@
   <image6><![CDATA[https://www.bikamera.com/idea/fi/44/myassets/products/090/ulanzi-la04-isik-ayagi-adaptoru-47405.jpeg]]></image6>
   <image7><![CDATA[https://www.bikamera.com/idea/fi/44/myassets/products/090/ulanzi-la04-isik-ayagi-adaptoru-47406.jpeg]]></image7>
   <image8><![CDATA[https://www.bikamera.com/idea/fi/44/myassets/products/090/ulanzi-la04-isik-ayagi-adaptoru-47407.jpeg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[4437]]></id>
+  <name><![CDATA[Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17541]]></sku>
+  <barcode><![CDATA[FE-CNN-17541-F1]]></barcode>
+  <price><![CDATA[20377]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon PIXMA PRO-200S, fotoğraflarını kendi stüdyosunda ya da evinde basmak isteyenler için geliştirilmiş, A3+ boyutuna kadar kenarlıksız baskı alabilen 8 renkli bir fotoğraf yazıcısıdır.</div>
+<div>&nbsp;</div>
+<div>Boya bazlı mürekkepleri özellikle parlak ve yarı parlak kağıtlarda canlı renkler ve derin siyahlar verir. Portfolyo hazırlayan fotoğrafçılar, sergi baskısı alanlar ve müşterisine aynı gün büyük boy baskı teslim etmek isteyen stüdyolar için uygundur.</div>
+<div>&nbsp;</div>
+<div>A3+ sınıfında olmasına rağmen masaüstüne sığan gövdesiyle küçük stüdyolarda da rahatça kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>8 renkli boya bazlı mürekkep sistemi (ChromaLife 100+)</div>
+<div>A3+ boyutuna kadar kenarlıksız baskı</div>
+<div>Panoramik baskı desteği: 99 cm uzunluğa kadar</div>
+<div>A3+ kağıtta 11x14 inç renkli fotoğrafı yaklaşık 90 saniyede basar</div>
+<div>Mürekkep durumunu ve bakım adımlarını gösteren 3 inç renkli LCD ekran</div>
+<div>Wi-Fi, Ethernet ve USB ile bağlantı</div>
+<div>&nbsp;</div>
+<div><strong>Renk ve Baskı Kalitesi</strong></div>
+<div>Sekiz mürekkebin üçü siyah ve gri tonlarına ayrılmıştır. Bu sayede siyah beyaz fotoğraflarda ton geçişleri daha yumuşak olur ve istenmeyen renk kayması azalır.</div>
+<div>4800 x 2400 dpi çözünürlük, saç teli ve kumaş dokusu gibi ince ayrıntıların büyük baskılarda da korunmasına yardımcı olur.</div>
+<div>&nbsp;</div>
+<div><strong>Kağıt ve İş Akışı</strong></div>
+<div>Üst tepsi ve manuel besleme sayesinde hem standart fotoğraf kağıtları hem de kalın sanat kağıtları kullanılabilir.</div>
+<div>Canon Professional Print &amp; Layout yazılımı ile kenar boşluğu, yerleşim ve renk ayarları baskıdan önce kontrol edilir.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı teknolojisi: Mürekkep püskürtmeli, 8 renk boya bazlı</div>
+<div>Mürekkep kartuşu: CLI-65 (BK, C, M, Y, PC, PM, GY, LGY)</div>
+<div>Çözünürlük: 4800 x 2400 dpi</div>
+<div>En büyük kenarlıksız boyut: A3+ (329 x 483 mm)</div>
+<div>Ekran: 3 inç LCD</div>
+<div>Bağlantı: Wi-Fi, Ethernet, USB</div>
+<div>Ağırlık: Yaklaşık 14,1 kg</div>
+<div>&nbsp;</div>
+<div><strong>Kimler İçin Uygun?</strong></div>
+<div>Kendi baskısını alan fotoğrafçılar ve tasarımcılar</div>
+<div>Büyük boy portre ve düğün baskısı veren stüdyolar</div>
+<div>Sergi, poster ve portfolyo hazırlayanlar</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Hangi kartuşu kullanıyor?</strong></div>
+<div>Canon CLI-65 serisi, sekiz ayrı renk kartuşu kullanır; biten renk tek başına değiştirilir.</div>
+<div>&nbsp;</div>
+<div><strong>Telefondan baskı alınır mı?</strong></div>
+<div>Evet, Wi-Fi bağlantısı üzerinden kablosuz baskı alınabilir.</div>
+<div>&nbsp;</div>
+<div><strong>PRO-310 modelinden farkı nedir?</strong></div>
+<div>PRO-200S boya bazlı mürekkebiyle parlak kağıtlarda canlı renkleri öne çıkarır, PRO-310 ise pigment mürekkeple mat ve sanat kağıtlarında öne çıkar.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Mürekkep uçlarının kurumaması için yazıcıyla düzenli olarak renkli baskı alın.</div>
+<div>Kağıt türünü sürücüde doğru seçin; renk doğruluğu buna bağlıdır.</div>
+<div>Baskıları üst üste koymadan önce tamamen kurumasını bekleyin.</div>
+<div>Yazıcıyı güç düğmesinden kapatın, fişten çekerek kapatmayın.</div>
+<div>Kağıtları nemden uzak, düz şekilde saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-1.jpeg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-2.jpeg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-3.jpeg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-4.jpeg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-5.jpeg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-6.jpeg]]></image6>
+  <image7><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-7.jpeg]]></image7>
+  <image8><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/069/canon-pixma-pro-200-fotograf-yazicisi-8.jpeg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[4438]]></id>
+  <name><![CDATA[DNP DS620 Termal Fotoğraf Yazıcısı]]></name>
+  <brand><![CDATA[DNP]]></brand>
+  <sku><![CDATA[FE-DNP-17542]]></sku>
+  <barcode><![CDATA[FE-DNP-17542-F1]]></barcode>
+  <price><![CDATA[67545]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>DNP DS620 Termal Fotoğraf Yazıcısı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>DNP DS620, etkinlikte çekilen fotoğrafı saniyeler içinde kuru ve dayanıklı baskıya dönüştüren profesyonel bir termal fotoğraf yazıcısıdır.</div>
+<div>&nbsp;</div>
+<div>Düğün, mezuniyet ve kurumsal etkinlik fotoğrafçıları, fotoğraf kabini işletmecileri ve vesikalık çeken stüdyolar için tasarlanmıştır. Mürekkep kartuşu kullanmaz; renkler ısıyla kağıda aktarılır ve üzerine koruyucu bir katman kaplanır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>10x15 cm baskı yaklaşık 8,9 saniye</div>
+<div>Saatte yaklaşık 400 adet 10x15 cm baskı</div>
+<div>5x15 cm fotoğraf kabini şeridinden 15x23 cm'ye kadar farklı ölçüler</div>
+<div>Aynı kağıtla parlak veya mat baskı seçeneği</div>
+<div>Geri sarma özelliğiyle kağıt ve şeritten tasarruf</div>
+<div>Önden kağıt yükleme ve uyku modu</div>
+<div>&nbsp;</div>
+<div><strong>Etkinlikte Kullanım</strong></div>
+<div>Baskılar yazıcıdan kuru çıkar, bekletmeden misafire verilebilir. Koruyucu katman, fotoğrafın elden ele dolaşırken lekelenmesini zorlaştırır.</div>
+<div>Geri sarma özelliği sayesinde 15x20 cm kağıt takılıyken 10x15 cm baskı alındığında şeridin kalan bölümü de kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı teknolojisi: Boya süblimasyon, termal transfer</div>
+<div>Çözünürlük: 300 x 300 dpi (yüksek hız modu)</div>
+<div>Baskı ölçüleri: 5x15, 9x13, 10x15, 13x18, 15x15, 15x20, 15x23 cm</div>
+<div>Baskı süresi: 10x15 cm 8,9 sn, 15x20 cm 17,2 sn</div>
+<div>Rulo başına baskı: 13x18 cm 230, 15x20 cm 200, 15x23 cm 180 adet</div>
+<div>Yüzey: Parlak, mat</div>
+<div>Bağlantı: USB 2.0</div>
+<div>Ölçüler: 275 x 366 x 170 mm</div>
+<div>Ağırlık: 12 kg</div>
+<div>&nbsp;</div>
+<div><strong>Kimler İçin Uygun?</strong></div>
+<div>Düğün, mezuniyet ve fuar fotoğrafçıları</div>
+<div>Fotoğraf kabini (photo booth) işletmecileri</div>
+<div>Hızlı teslim yapan fotoğraf stüdyoları</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Mürekkep kartuşu gerekiyor mu?</strong></div>
+<div>Hayır. DS620'ye uygun kağıt ve renk şeridi (ribbon) seti ile çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Mat baskı için ayrı kağıt almak gerekir mi?</strong></div>
+<div>Hayır, parlak ya da mat yüzey yazdırma ayarlarından seçilir.</div>
+<div>&nbsp;</div>
+<div><strong>Bilgisayara nasıl bağlanır?</strong></div>
+<div>USB 2.0 kablosuyla bağlanır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/853/123.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/853/1234.jpg]]></image2>
+ </product>
+ <product>
+  <id><![CDATA[4439]]></id>
+  <name><![CDATA[Citizen CX-02 Termal Fotoğraf Yazıcısı]]></name>
+  <brand><![CDATA[Citizen]]></brand>
+  <sku><![CDATA[FE-CTZ-17543]]></sku>
+  <barcode><![CDATA[FE-CTZ-17543-F1]]></barcode>
+  <price><![CDATA[56335]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Citizen CX-02 Termal Fotoğraf Yazıcısı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Citizen CX-02, etkinlik alanında ve stüdyoda hızlı fotoğraf teslimi için tasarlanmış kompakt bir termal fotoğraf yazıcısıdır.</div>
+<div>&nbsp;</div>
+<div>Bir önceki CX modeline göre 2 kg daha hafif ve %15 daha küçüktür; bu da onu sürekli taşınan etkinlik ekipmanları ve dar fotoğraf kabinleri için pratik hale getirir. 10x15 cm baskıyı 8,4 saniyeye inen sürede tamamlar.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>10x15 cm baskı 8,4 saniyeye kadar iner</div>
+<div>9x13 cm'den 15x23 cm'ye kadar beş baskı ölçüsü</div>
+<div>Yüksek kalite modunda 600 dpi</div>
+<div>Parlak, mat, ince mat ve luster yüzey seçenekleri</div>
+<div>Şerit geri sarma ile daha az israf</div>
+<div>Kağıt ve şerit değişimi tamamen önden yapılır</div>
+<div>Uyku modunda düşük enerji tüketimi</div>
+<div>&nbsp;</div>
+<div><strong>Etkinlik ve Stüdyo Kullanımı</strong></div>
+<div>Yoğun anlarda yüksek hız modu, portre ve stüdyo işlerinde ise daha yumuşak geçişler için yüksek kalite modu kullanılabilir.</div>
+<div>Sürücü, kalan medya miktarını ekranda gösterir; böylece kağıdın etkinliğin ortasında bitmesi önlenir.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı teknolojisi: Boya süblimasyon, koruyucu katmanlı</div>
+<div>Çözünürlük: 300 dpi (hızlı), 600 dpi (yüksek kalite)</div>
+<div>Baskı ölçüleri: 9x13, 10x15, 13x18, 15x20, 15x23 cm</div>
+<div>Set başına baskı: 10x15 cm 400, 13x18 cm 230, 15x20 cm 200, 15x23 cm 180 adet</div>
+<div>Bağlantı: USB 2.0 (Type-B)</div>
+<div>İşletim sistemi: Windows 7, 10, 11, Windows Server 2022, Mac OS X</div>
+<div>Ölçüler: 275 x 366 x 170 mm</div>
+<div>Ağırlık: Yaklaşık 12 kg (medya hariç)</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Citizen CX-02 yazıcı</div>
+<div>Güç kablosu</div>
+<div>Kağıt tepsisi ve kağıt tutucu</div>
+<div>Şerit kaseti</div>
+<div>Atık kutusu</div>
+<div>Kullanım kılavuzları</div>
+<div>Kağıt, renk şeridi ve USB kablosu kutuya dahil değildir.</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Hangi kağıdı kullanıyor?</strong></div>
+<div>CX-02 için üretilen CX2 kodlu setleri kullanır. 10x15 ve 15x20 cm baskılar için set kodu CX2-MS68-2PC'dir.</div>
+<div>&nbsp;</div>
+<div><strong>Eski CX kağıtları takılır mı?</strong></div>
+<div>Hayır, CX-02 kendi CX2 serisi medyasıyla çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Mat baskı alınır mı?</strong></div>
+<div>Evet; parlak, mat, ince mat ve luster yüzey seçenekleri vardır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87511-23-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87439-23-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87441-23-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87440-23-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87442-23-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87443-23-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/citizen-cx-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87445-23-B.jpg]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[4440]]></id>
+  <name><![CDATA[Citizen CY-02 Termal Fotoğraf Yazıcısı]]></name>
+  <brand><![CDATA[Citizen]]></brand>
+  <sku><![CDATA[FE-CTZ-17544]]></sku>
+  <barcode><![CDATA[FE-CTZ-17544-F1]]></barcode>
+  <price><![CDATA[37671]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Citizen CY-02 Termal Fotoğraf Yazıcısı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Citizen CY-02, uzun süren etkinliklerde kağıt değiştirmeye ara vermeden baskı almak isteyenler için geliştirilmiş yüksek kapasiteli bir termal fotoğraf yazıcısıdır.</div>
+<div>&nbsp;</div>
+<div>Tek ruloyla 700 adet 10x15 cm baskı alır. Yoğun düğünler, festivaller, perakende fotoğraf noktaları ve vesikalık çekim yapan stüdyolar için iş akışını kesintisiz tutar.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Tek ruloda 700 adet 10x15 cm veya 350 adet 15x20 cm baskı</div>
+<div>10x15 cm baskı 12,4 saniye, 15x20 cm baskı 21,9 saniye</div>
+<div>Yüksek kalite modunda 600 dpi</div>
+<div>Aynı kağıtla parlak veya mat yüzey</div>
+<div>Önden medya değişimi ve bakım</div>
+<div>&nbsp;</div>
+<div><strong>Yüksek Kapasite Ne Kazandırır?</strong></div>
+<div>İki rulolu bir medya kutusuyla 1.400 adet 10x15 cm baskı alınır. Etkinlik başında takılan rulo çoğu organizasyonu tek seferde çıkarır.</div>
+<div>Yazıcı başında geçen süre azalır, çekime ve müşteriye daha çok zaman kalır.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı teknolojisi: Boya süblimasyon, koruyucu katmanlı (YMC + koruyucu)</div>
+<div>Çözünürlük: 300 dpi (hızlı), 600 dpi (yüksek kalite)</div>
+<div>Baskı ölçüleri: 10x15 cm ve 15x20 cm</div>
+<div>Bağlantı: USB 2.0 (Type-B)</div>
+<div>İşletim sistemi: Windows 7, 10, 11, Windows Server 2022, Mac OS X</div>
+<div>Güç: AC 100-240 V, 50/60 Hz</div>
+<div>Ölçüler: 322 x 351 x 281 mm</div>
+<div>Ağırlık: Yaklaşık 13,8 kg (medya hariç)</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Citizen CY-02 yazıcı</div>
+<div>Güç kablosu</div>
+<div>Kağıt tepsisi ve kağıt tutucu</div>
+<div>Atık kutusu</div>
+<div>Kullanım kılavuzları</div>
+<div>Kağıt, renk şeridi ve USB kablosu kutuya dahil değildir.</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Hangi kağıtlarla çalışır?</strong></div>
+<div>10x15 cm için CY-MS46-PC, 15x20 cm için CY-MS68-A5 setini kullanır.</div>
+<div>&nbsp;</div>
+<div><strong>CX-02 ile farkı nedir?</strong></div>
+<div>CY-02 rulo kapasitesiyle, CX-02 ise daha hızlı baskı, daha küçük gövde ve daha fazla ölçü seçeneğiyle öne çıkar.</div>
+<div>&nbsp;</div>
+<div><strong>Mat baskı alınır mı?</strong></div>
+<div>Evet, yüzey seçimi yazıcı sürücüsünden yapılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/citizen-cy-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87510-23-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/citizen-cy-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87507-23-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/citizen-cy-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87508-23-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/citizen-cy-02-termal-fotograf-yazicisi-profesyonel-fotograf-yazicilari-citizen-87509-23-B.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[4441]]></id>
+  <name><![CDATA[Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı (Beyaz)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17545]]></sku>
+  <barcode><![CDATA[FE-CNN-17545-F1]]></barcode>
+  <price><![CDATA[11341]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı (Beyaz) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon SELPHY CP1500, telefonunuzdaki veya hafıza kartınızdaki fotoğrafları evde kartpostal boyutunda basan küçük ve hafif bir fotoğraf yazıcısıdır.</div>
+<div>&nbsp;</div>
+<div>Beyaz gövdesiyle ev, ofis ve etkinlik masalarında az yer kaplar. Aile albümü hazırlayanlar, doğum günü ve kutlamalarda misafirine fotoğraf hediye etmek isteyenler ve küçük işletmeler için pratik bir çözümdür.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Kartpostal boyutunda (100x148 mm) fotoğrafı yaklaşık 41 saniyede basar</div>
+<div>Yazıcıdan kuru ve koruyucu katmanla kaplanmış çıkan baskılar</div>
+<div>3,5 inç (8,9 cm) renkli LCD ekran</div>
+<div>Wi-Fi ile telefondan ve bilgisayardan kablosuz baskı</div>
+<div>SD, SDHC, SDXC kart yuvası ve USB-C bağlantı</div>
+<div>SELPHY Photo Layout uygulaması ile yerleşim, filtre, damga ve QR kod ekleme</div>
+<div>&nbsp;</div>
+<div><strong>Baskı Kalitesi ve Dayanıklılık</strong></div>
+<div>Boya süblimasyon yöntemi renkleri kağıda katman katman aktarır; bu yüzden ten tonlarında nokta görünümü oluşmaz.</div>
+<div>Son aşamada uygulanan koruyucu katman, baskıyı suya, çizilmeye ve parmak izine karşı korur. Albümde saklanan baskılar için üretici 100 yıla varan dayanım belirtir.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı teknolojisi: Boya süblimasyon, 300 x 300 dpi</div>
+<div>Baskı ölçüleri: 100x148 mm, 89x119 mm, 54x86 mm ve çıkartma boyutları</div>
+<div>Kart boyutu baskı için ayrıca satılan kart kaseti gerekir</div>
+<div>Kağıt kapasitesi: 18 yaprak</div>
+<div>Ekran: 3,5 inç LCD</div>
+<div>Bağlantı: Wi-Fi, USB-C, SD kart</div>
+<div>Ölçüler: Yaklaşık 182 x 58 x 133 mm</div>
+<div>Ağırlık: Yaklaşık 850 g</div>
+<div>Renk: Beyaz</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Canon SELPHY CP1500 yazıcı</div>
+<div>Kartpostal boyu kağıt kaseti (PCP-CP400)</div>
+<div>Güç adaptörü ve güç kablosu</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Hangi kağıtlarla uyumlu?</strong></div>
+<div>KP-36IP, KP-108, RP-54 ve RP-108 setleriyle uyumludur. Bu setlerin içinde kağıt ve renk kartuşu birlikte gelir.</div>
+<div>&nbsp;</div>
+<div><strong>Bilgisayar olmadan baskı alınır mı?</strong></div>
+<div>Evet, telefondan veya doğrudan SD karttan baskı alınabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Pille çalışır mı?</strong></div>
+<div>Kutudaki adaptörle çalışır. Taşınabilir kullanım için Canon NB-CP2LI batarya ayrıca satın alınabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Yazıcıyı düz, tozsuz ve havalandırması iyi bir yüzeyde kullanın.</div>
+<div>Baskı sırasında kağıdı elle çekmeyin; kağıt baskı boyunca birkaç kez ileri geri hareket eder.</div>
+<div>Kağıt ve kartuş kasetini yalnızca yazıcı durduğunda çıkarın.</div>
+<div>Kağıtları parmak izi bırakmamak için kenarlarından tutun.</div>
+<div>Uzun süre kullanmayacaksanız kağıt kasetini çıkarıp kapağı kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100606-25-B.webp]]></image1>
+  <image2><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100607-25-B.webp]]></image2>
+  <image3><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100608-25-B.webp]]></image3>
+  <image4><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100609-25-B.webp]]></image4>
+  <image5><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100610-25-B.webp]]></image5>
+  <image6><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100611-25-B.webp]]></image6>
+  <image7><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100621-25-B.jpg]]></image7>
+  <image8><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-beyaz-mobil-yazicilar-canon-canon-selphy-cp1500-yazici-100622-25-B.jpg]]></image8>
+ </product>
+ <product>
+  <id><![CDATA[4442]]></id>
+  <name><![CDATA[Canon SELPHY CP1500 Fotoğraf Yazıcısı + KP-36IP Kağıt Seti]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17546]]></sku>
+  <barcode><![CDATA[FE-CNN-17546-F1]]></barcode>
+  <price><![CDATA[12786]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon SELPHY CP1500 Fotoğraf Yazıcısı + KP-36IP Kağıt Seti Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Bu set, Canon SELPHY CP1500 kompakt fotoğraf yazıcısını 36 baskılık KP-36IP kağıt ve kartuş setiyle bir araya getirir; ayrıca kağıt almadan ilk günden baskıya başlarsınız.</div>
+<div>&nbsp;</div>
+<div>Hediye olarak düşünenler ve ilk kez evde fotoğraf basacaklar için hazır bir başlangıç paketidir. Yazıcının rengi stok durumuna göre siyah veya beyaz olabilir; renk tercihiniz için sipariş öncesinde bize ulaşabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Kartpostal boyutunda (100x148 mm) fotoğrafı yaklaşık 41 saniyede basar</div>
+<div>Yazıcıdan kuru ve koruyucu katmanla kaplanmış çıkan baskılar</div>
+<div>3,5 inç (8,9 cm) renkli LCD ekran</div>
+<div>Wi-Fi ile telefondan ve bilgisayardan kablosuz baskı</div>
+<div>SD, SDHC, SDXC kart yuvası ve USB-C bağlantı</div>
+<div>SELPHY Photo Layout uygulaması ile yerleşim, filtre, damga ve QR kod ekleme</div>
+<div>&nbsp;</div>
+<div><strong>Baskı Kalitesi ve Dayanıklılık</strong></div>
+<div>Boya süblimasyon yöntemi renkleri kağıda katman katman aktarır; bu yüzden ten tonlarında nokta görünümü oluşmaz.</div>
+<div>Son aşamada uygulanan koruyucu katman, baskıyı suya, çizilmeye ve parmak izine karşı korur. Albümde saklanan baskılar için üretici 100 yıla varan dayanım belirtir.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı teknolojisi: Boya süblimasyon, 300 x 300 dpi</div>
+<div>Baskı ölçüleri: 100x148 mm, 89x119 mm, 54x86 mm ve çıkartma boyutları</div>
+<div>Kart boyutu baskı için ayrıca satılan kart kaseti gerekir</div>
+<div>Kağıt kapasitesi: 18 yaprak</div>
+<div>Ekran: 3,5 inç LCD</div>
+<div>Bağlantı: Wi-Fi, USB-C, SD kart</div>
+<div>Ölçüler: Yaklaşık 182 x 58 x 133 mm</div>
+<div>Ağırlık: Yaklaşık 850 g</div>
+<div>&nbsp;</div>
+<div><strong>Set İçeriği</strong></div>
+<div>Canon SELPHY CP1500 yazıcı</div>
+<div>Kartpostal boyu kağıt kaseti (PCP-CP400)</div>
+<div>Güç adaptörü ve güç kablosu</div>
+<div>Canon KP-36IP set: 36 yaprak 100x148 mm kağıt ve renk kartuşu</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Hangi kağıtlarla uyumlu?</strong></div>
+<div>KP-36IP, KP-108, RP-54 ve RP-108 setleriyle uyumludur. Bu setlerin içinde kağıt ve renk kartuşu birlikte gelir.</div>
+<div>&nbsp;</div>
+<div><strong>Bilgisayar olmadan baskı alınır mı?</strong></div>
+<div>Evet, telefondan veya doğrudan SD karttan baskı alınabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Pille çalışır mı?</strong></div>
+<div>Kutudaki adaptörle çalışır. Taşınabilir kullanım için Canon NB-CP2LI batarya ayrıca satın alınabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Yazıcıyı düz, tozsuz ve havalandırması iyi bir yüzeyde kullanın.</div>
+<div>Baskı sırasında kağıdı elle çekmeyin; kağıt baskı boyunca birkaç kez ileri geri hareket eder.</div>
+<div>Kağıt ve kartuş kasetini yalnızca yazıcı durduğunda çıkarın.</div>
+<div>Kağıtları parmak izi bırakmamak için kenarlarından tutun.</div>
+<div>Uzun süre kullanmayacaksanız kağıt kasetini çıkarıp kapağı kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57254-18-B.webp]]></image1>
+  <image2><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57261-18-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57274-18-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57269-18-B.jpg]]></image4>
+  <image5><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57260-18-B.jpg]]></image5>
+  <image6><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57267-18-B.jpg]]></image6>
+  <image7><![CDATA[https://fotografium.com/canon-selphy-cp1500-yazici-kp36-baski-kagidi-mobil-yazicilar-canon-0-57266-18-B.jpg]]></image7>
+ </product>
+ <product>
+  <id><![CDATA[4443]]></id>
+  <name><![CDATA[Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Siyah)]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17547]]></sku>
+  <barcode><![CDATA[FE-PLD-17547-F1]]></barcode>
+  <price><![CDATA[9629]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Siyah) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Hi-Print 2x3 Gen 2, telefonunuzdaki fotoğrafları cebinize sığan siyah bir yazıcıyla yapışkanlı baskılara dönüştürür.</div>
+<div>&nbsp;</div>
+<div>Everything Box paketinde yazıcıyla birlikte 40 baskılık kağıt gelir; kutuyu açtığınız gibi kullanmaya başlarsınız. Seyahat defteri tutanlar, öğrenciler ve arkadaşlarına küçük sürprizler hazırlamayı sevenler için eğlenceli bir hediyedir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>2x3 inç, arkası yapışkanlı fotoğraflar</div>
+<div>Boya süblimasyon baskı teknolojisi</div>
+<div>Bir fotoğrafı 60 saniyeden kısa sürede basar</div>
+<div>Bluetooth ile iPhone ve Android telefonlara bağlanır</div>
+<div>USB-C ile şarj edilen dahili batarya</div>
+<div>Kutuda 40 baskılık kağıt</div>
+<div>&nbsp;</div>
+<div><strong>Yapıştır, Süsle, Paylaş</strong></div>
+<div>Baskının arka yüzünü ayırıp deftere, telefon kılıfına, buzdolabına ya da hediye paketine yapıştırabilirsiniz.</div>
+<div>Polaroid Hi-Print uygulaması üzerinden fotoğrafı baskıdan önce düzenleyebilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı boyutu: 2x3 inç (yaklaşık 5x7,6 cm)</div>
+<div>Baskı yüzeyi: Mat, yapışkanlı arka</div>
+<div>Bağlantı: Bluetooth</div>
+<div>Şarj: USB-C</div>
+<div>Uyumlu kağıt: Polaroid Hi-Print 2x3 kağıt kartuşu</div>
+<div>Renk: Siyah</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Polaroid Hi-Print 2x3 Gen 2 yazıcı (siyah)</div>
+<div>2 adet Hi-Print 2x3 kağıt kartuşu (toplam 40 baskı)</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Mürekkep almak gerekiyor mu?</strong></div>
+<div>Hayır, renk şeridi kağıt kartuşunun içindedir.</div>
+<div>&nbsp;</div>
+<div><strong>Başka kağıt kullanılabilir mi?</strong></div>
+<div>Yalnızca Polaroid Hi-Print 2x3 kağıt kartuşlarıyla çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Hangi telefonlarla uyumlu?</strong></div>
+<div>Bluetooth üzerinden iPhone ve Android telefonlarla kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Yazıcıyı düz, tozsuz ve havalandırması iyi bir yüzeyde kullanın.</div>
+<div>Baskı sırasında kağıdı elle çekmeyin; kağıt baskı boyunca birkaç kez ileri geri hareket eder.</div>
+<div>Kağıt ve kartuş kasetini yalnızca yazıcı durduğunda çıkarın.</div>
+<div>Kağıtları parmak izi bırakmamak için kenarlarından tutun.</div>
+<div>Uzun süre kullanmayacaksanız kağıt kasetini çıkarıp kapağı kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil-5.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil-2.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil-4.jpg]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil-1.jpg]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/017/polaroid-hi-print-2x3-tasinabilir-bluetooth-foto-yazicisi-everything-box-40li-film-dahil-3.jpg]]></image6>
+ </product>
+ <product>
+  <id><![CDATA[4444]]></id>
+  <name><![CDATA[Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Beyaz)]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17548]]></sku>
+  <barcode><![CDATA[FE-PLD-17548-F1]]></barcode>
+  <price><![CDATA[8024]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Beyaz) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Hi-Print 2x3 Gen 2, telefonunuzdaki fotoğrafları cebinize sığan beyaz bir yazıcıyla yapışkanlı baskılara dönüştürür.</div>
+<div>&nbsp;</div>
+<div>Everything Box paketinde yazıcıyla birlikte 40 baskılık kağıt gelir; kutuyu açtığınız gibi kullanmaya başlarsınız. Seyahat defteri tutanlar, öğrenciler ve arkadaşlarına küçük sürprizler hazırlamayı sevenler için eğlenceli bir hediyedir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>2x3 inç, arkası yapışkanlı fotoğraflar</div>
+<div>Boya süblimasyon baskı teknolojisi</div>
+<div>Bir fotoğrafı 60 saniyeden kısa sürede basar</div>
+<div>Bluetooth ile iPhone ve Android telefonlara bağlanır</div>
+<div>USB-C ile şarj edilen dahili batarya</div>
+<div>Kutuda 40 baskılık kağıt</div>
+<div>&nbsp;</div>
+<div><strong>Yapıştır, Süsle, Paylaş</strong></div>
+<div>Baskının arka yüzünü ayırıp deftere, telefon kılıfına, buzdolabına ya da hediye paketine yapıştırabilirsiniz.</div>
+<div>Polaroid Hi-Print uygulaması üzerinden fotoğrafı baskıdan önce düzenleyebilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı boyutu: 2x3 inç (yaklaşık 5x7,6 cm)</div>
+<div>Baskı yüzeyi: Mat, yapışkanlı arka</div>
+<div>Bağlantı: Bluetooth</div>
+<div>Şarj: USB-C</div>
+<div>Uyumlu kağıt: Polaroid Hi-Print 2x3 kağıt kartuşu</div>
+<div>Renk: Beyaz</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>Polaroid Hi-Print 2x3 Gen 2 yazıcı (beyaz)</div>
+<div>2 adet Hi-Print 2x3 kağıt kartuşu (toplam 40 baskı)</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Mürekkep almak gerekiyor mu?</strong></div>
+<div>Hayır, renk şeridi kağıt kartuşunun içindedir.</div>
+<div>&nbsp;</div>
+<div><strong>Başka kağıt kullanılabilir mi?</strong></div>
+<div>Yalnızca Polaroid Hi-Print 2x3 kağıt kartuşlarıyla çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Hangi telefonlarla uyumlu?</strong></div>
+<div>Bluetooth üzerinden iPhone ve Android telefonlarla kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Yazıcıyı düz, tozsuz ve havalandırması iyi bir yüzeyde kullanın.</div>
+<div>Baskı sırasında kağıdı elle çekmeyin; kağıt baskı boyunca birkaç kez ileri geri hareket eder.</div>
+<div>Kağıt ve kartuş kasetini yalnızca yazıcı durduğunda çıkarın.</div>
+<div>Kağıtları parmak izi bırakmamak için kenarlarından tutun.</div>
+<div>Uzun süre kullanmayacaksanız kağıt kasetini çıkarıp kapağı kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/1714578017-1824567-1.jpg]]></image1>
+  <image2><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/polaroid-36-2048x2048-fotograf-yazdirma-seti-2.jpg]]></image2>
+  <image3><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/polaroid-36-2048x2048-fotograf-yazdirma-seti-3.jpg]]></image3>
+  <image4><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/polaroid-36-2048x2048-fotograf-yazdirma-seti-4.jpg]]></image4>
+  <image5><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/polaroid-36-2048x2048-fotograf-yazdirma-seti-6.jpg]]></image5>
+  <image6><![CDATA[https://www.novafotograf.com/shop/br/67/myassets/products/492/polaroid-36-2048x2048-fotograf-yazdirma-seti-7.jpg]]></image6>
+ </product>
+ <product>
+  <id><![CDATA[4445]]></id>
+  <name><![CDATA[Polaroid Hi-Print 4x6 Fotoğraf Yazıcısı]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17549]]></sku>
+  <barcode><![CDATA[FE-PLD-17549-F1]]></barcode>
+  <price><![CDATA[9201]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Hi-Print 4x6 Fotoğraf Yazıcısı Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Hi-Print 4x6, telefonunuzdaki fotoğrafları evde klasik 10x15 cm boyutunda basan şık bir masaüstü yazıcıdır.</div>
+<div>&nbsp;</div>
+<div>Albüm, çerçeve ve duvar süslemesi için ideal ölçüde baskı verir. Bluetooth ile telefona bağlanır, bilgisayara ihtiyaç duymaz.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>102x152 mm (4x6 inç) kartpostal boyutunda baskı</div>
+<div>Bir fotoğrafı 70 saniyeden kısa sürede basar</div>
+<div>Bluetooth ile iPhone ve Android telefonlardan baskı</div>
+<div>Boya difüzyon termal transfer teknolojisi</div>
+<div>Polaroid Hi-Print mobil uygulaması ile kullanım</div>
+<div>&nbsp;</div>
+<div><strong>Evde Kullanım</strong></div>
+<div>Düz ve ince gövdesi çalışma masasında ya da rafta az yer kaplar. Aile fotoğraflarını telefonda bırakmak yerine kısa sürede albüme eklemenizi sağlar.</div>
+<div>Standart 4x6 inç ölçü sayesinde baskılarınız için kolayca çerçeve ve albüm bulabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Baskı boyutu: 102 x 152 mm (4x6 inç)</div>
+<div>Baskı süresi: 70 saniyenin altında</div>
+<div>Bağlantı: Bluetooth</div>
+<div>Ölçüler: 268 x 169 x 66 mm</div>
+<div>Ağırlık: 980 g (kartuş hariç)</div>
+<div>Uyumlu kağıt: Polaroid Hi-Print 4x6 kağıt kartuşu</div>
+<div>&nbsp;</div>
+<div><strong>Önemli Bilgi</strong></div>
+<div>Kağıt ve kartuş kutuya dahil değildir, ayrıca satın alınmalıdır.</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>2x3 modelin kağıdı takılır mı?</strong></div>
+<div>Hayır, yalnızca Hi-Print 4x6 kağıt kartuşuyla çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Bilgisayara gerek var mı?</strong></div>
+<div>Hayır, baskılar telefondaki uygulamadan gönderilir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Yazıcıyı düz, tozsuz ve havalandırması iyi bir yüzeyde kullanın.</div>
+<div>Baskı sırasında kağıdı elle çekmeyin; kağıt baskı boyunca birkaç kez ileri geri hareket eder.</div>
+<div>Kağıt ve kartuş kasetini yalnızca yazıcı durduğunda çıkarın.</div>
+<div>Kağıtları parmak izi bırakmamak için kenarlarından tutun.</div>
+<div>Uzun süre kullanmayacaksanız kağıt kasetini çıkarıp kapağı kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer-4.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer-3.png]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer-2.png]]></image4>
+  <image5><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer-1.png]]></image5>
+  <image6><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/204/polaroid-hi-print-4x6-photo-printer-5.png]]></image6>
+ </product>
+ <product>
+  <id><![CDATA[4446]]></id>
+  <name><![CDATA[Canon KP-108IN Fotoğraf Kağıdı ve Kartuş Seti (108 Yaprak)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17550]]></sku>
+  <barcode><![CDATA[FE-CNN-17550-F1]]></barcode>
+  <price><![CDATA[3068]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon KP-108IN Fotoğraf Kağıdı ve Kartuş Seti (108 Yaprak) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon KP-108IN, SELPHY yazıcınızla 108 adet kartpostal boyutunda fotoğraf basmanız için gereken kağıdı ve renk kartuşunu tek kutuda sunar.</div>
+<div>&nbsp;</div>
+<div>Sık fotoğraf basanlar, etkinliklerde misafirlerine baskı verenler ve albüm hazırlayanlar için uzun süre yetecek bir settir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>108 baskı için kağıt ve renk kartuşu tek kutuda</div>
+<div>100x148 mm (10x15 cm) kartpostal boyutu</div>
+<div>Orijinal Canon sarf malzemesi</div>
+<div>Boya süblimasyon ile nokta görünümü olmayan yumuşak ton geçişleri</div>
+<div>Baskı yazıcıdan kuru çıkar, koruyucu katman suya ve parmak izine karşı korur</div>
+<div>&nbsp;</div>
+<div><strong>Neden Set Halinde?</strong></div>
+<div>Kartuş, kutudaki yaprak sayısına göre hazırlanmıştır. Kağıt bittiğinde kartuş da biter, ayrıca mürekkep hesabı yapmanız gerekmez.</div>
+<div>Tatil, doğum günü ve düğün gibi çok fotoğraflı günlerin ardından tek setle bütün bir albümü tamamlayabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: KP-108IN</div>
+<div>Baskı adedi: 108</div>
+<div>Kağıt boyutu: 100 x 148 mm</div>
+<div>Baskı yöntemi: Boya süblimasyon</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Yazıcılar</strong></div>
+<div>Canon SELPHY CP1500</div>
+<div>Canon SELPHY CP1300</div>
+<div>Canon SELPHY CP1200</div>
+<div>Canon SELPHY CP900 ve CP800</div>
+<div>SELPHY QX serisi farklı kağıt kullandığı için bu set o modellere uymaz.</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>108 yaprak 100x148 mm fotoğraf kağıdı</div>
+<div>108 baskıya yetecek 3 renk kartuşu</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Ayrıca mürekkep almalı mıyım?</strong></div>
+<div>Hayır, renk kartuşu kutunun içindedir.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf albümüne uyar mı?</strong></div>
+<div>Evet, 10x15 cm için hazırlanmış standart albüm ve çerçevelere uygundur.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kağıtları ambalajında, serin ve kuru bir yerde saklayın.</div>
+<div>Doğrudan güneş ışığından ve nemden koruyun.</div>
+<div>Baskı yüzeyine dokunmayın, yaprakları kenarlarından tutun.</div>
+<div>Farklı setlerin kağıt ve kartuşlarını karıştırmayın.</div>
+<div>Yarım kalan seti toz almayacak şekilde kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/218/canon-kp-108in-renkli-murekkep-ve-kagit-seti-resim-12429.jpg]]></image1>
+  <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/218/canon-kp-108in-renkli-murekkep-ve-kagit-seti-resim2-12429.jpg]]></image2>
+ </product>
+ <product>
+  <id><![CDATA[4447]]></id>
+  <name><![CDATA[Canon KP-36IP Fotoğraf Kağıdı ve Kartuş Seti (36 Yaprak)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17551]]></sku>
+  <barcode><![CDATA[FE-CNN-17551-F1]]></barcode>
+  <price><![CDATA[1880]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon KP-36IP Fotoğraf Kağıdı ve Kartuş Seti (36 Yaprak) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon KP-36IP, SELPHY yazıcınız için 36 adet kartpostal boyutunda kağıt ve bu baskılara yetecek renk kartuşundan oluşan başlangıç setidir.</div>
+<div>&nbsp;</div>
+<div>Arka yüzünde adres alanı bulunan kağıtları sayesinde bastığınız fotoğrafı gerçek bir kartpostal olarak da gönderebilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>36 baskı için kağıt ve renk kartuşu tek kutuda</div>
+<div>100x148 mm (10x15 cm) kartpostal boyutu</div>
+<div>Orijinal Canon sarf malzemesi</div>
+<div>Boya süblimasyon ile nokta görünümü olmayan yumuşak ton geçişleri</div>
+<div>Baskı yazıcıdan kuru çıkar, koruyucu katman suya ve parmak izine karşı korur</div>
+<div>&nbsp;</div>
+<div><strong>Neden Set Halinde?</strong></div>
+<div>Kartuş, kutudaki yaprak sayısına göre hazırlanmıştır. Kağıt bittiğinde kartuş da biter, ayrıca mürekkep hesabı yapmanız gerekmez.</div>
+<div>Az sayıda baskı alanlar veya SELPHY'yi yeni alıp denemek isteyenler için ekonomik bir seçenektir.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: KP-36IP</div>
+<div>Baskı adedi: 36</div>
+<div>Kağıt boyutu: 100 x 148 mm</div>
+<div>Baskı yöntemi: Boya süblimasyon</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Yazıcılar</strong></div>
+<div>Canon SELPHY CP1500</div>
+<div>Canon SELPHY CP1300</div>
+<div>Canon SELPHY CP1200</div>
+<div>SELPHY QX serisi farklı kağıt kullandığı için bu set o modellere uymaz.</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>36 yaprak 100x148 mm kartpostal kağıdı</div>
+<div>36 baskıya yetecek renk kartuşu</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Ayrıca mürekkep almalı mıyım?</strong></div>
+<div>Hayır, renk kartuşu kutunun içindedir.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf albümüne uyar mı?</strong></div>
+<div>Evet, 10x15 cm için hazırlanmış standart albüm ve çerçevelere uygundur.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kağıtları ambalajında, serin ve kuru bir yerde saklayın.</div>
+<div>Doğrudan güneş ışığından ve nemden koruyun.</div>
+<div>Baskı yüzeyine dokunmayın, yaprakları kenarlarından tutun.</div>
+<div>Farklı setlerin kağıt ve kartuşlarını karıştırmayın.</div>
+<div>Yarım kalan seti toz almayacak şekilde kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/canon-kp-36ip-color-ink-kagit-seti-fotograf-kagitlari-canon-39461-13-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/canon-kp-36ip-color-ink-kagit-seti-fotograf-kagitlari-canon-39463-13-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/canon-kp-36ip-color-ink-kagit-seti-fotograf-kagitlari-canon-39462-13-B.jpg]]></image3>
+ </product>
+ <product>
+  <id><![CDATA[4448]]></id>
+  <name><![CDATA[Canon RP-54 Fotoğraf Kağıdı ve Kartuş Seti (54 Yaprak)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17552]]></sku>
+  <barcode><![CDATA[FE-CNN-17552-F1]]></barcode>
+  <price><![CDATA[1637]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon RP-54 Fotoğraf Kağıdı ve Kartuş Seti (54 Yaprak) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon RP-54, SELPHY kompakt yazıcılar için 54 adet 10x15 cm fotoğraf baskısı veren orijinal kağıt ve kartuş setidir.</div>
+<div>&nbsp;</div>
+<div>36 yapraklık setin az, 108 yapraklık setin fazla geldiği kullanıcılar için dengeli bir ara seçenektir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>54 baskı için kağıt ve renk kartuşu tek kutuda</div>
+<div>100x148 mm (10x15 cm) kartpostal boyutu</div>
+<div>Orijinal Canon sarf malzemesi</div>
+<div>Boya süblimasyon ile nokta görünümü olmayan yumuşak ton geçişleri</div>
+<div>Baskı yazıcıdan kuru çıkar, koruyucu katman suya ve parmak izine karşı korur</div>
+<div>&nbsp;</div>
+<div><strong>Neden Set Halinde?</strong></div>
+<div>Kartuş, kutudaki yaprak sayısına göre hazırlanmıştır. Kağıt bittiğinde kartuş da biter, ayrıca mürekkep hesabı yapmanız gerekmez.</div>
+<div>Ayda birkaç kez fotoğraf basan aileler ve hobi kullanıcıları için kağıdı uzun süre bekletmeden tüketilecek bir miktar sunar.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: RP-54</div>
+<div>Baskı adedi: 54</div>
+<div>Kağıt boyutu: 100 x 148 mm</div>
+<div>Baskı yöntemi: Boya süblimasyon</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Yazıcılar</strong></div>
+<div>Canon SELPHY CP1500</div>
+<div>Canon SELPHY CP1300</div>
+<div>Canon SELPHY CP1200</div>
+<div>Canon SELPHY CP1000, CP910 ve CP820</div>
+<div>SELPHY QX serisi farklı kağıt kullandığı için bu set o modellere uymaz.</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>54 yaprak 100x148 mm fotoğraf kağıdı</div>
+<div>54 baskıya yetecek renk kartuşu</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Ayrıca mürekkep almalı mıyım?</strong></div>
+<div>Hayır, renk kartuşu kutunun içindedir.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf albümüne uyar mı?</strong></div>
+<div>Evet, 10x15 cm için hazırlanmış standart albüm ve çerçevelere uygundur.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kağıtları ambalajında, serin ve kuru bir yerde saklayın.</div>
+<div>Doğrudan güneş ışığından ve nemden koruyun.</div>
+<div>Baskı yüzeyine dokunmayın, yaprakları kenarlarından tutun.</div>
+<div>Farklı setlerin kağıt ve kartuşlarını karıştırmayın.</div>
+<div>Yarım kalan seti toz almayacak şekilde kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/canon-rp-54-fotograf-kagidi-ve-kartus-seti-54-yaprak-10x15-cm-kartus-ve-murekkep-canon-canon-rp-54-135177-32-B.jpg]]></image1>
+ </product>
+ <product>
+  <id><![CDATA[4449]]></id>
+  <name><![CDATA[Canon VP-101 Fotoğraf Kağıdı Deneme Paketi (A4 + 10x15 cm, 20 Yaprak)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17553]]></sku>
+  <barcode><![CDATA[FE-CNN-17553-F1]]></barcode>
+  <price><![CDATA[267]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon VP-101 Fotoğraf Kağıdı Deneme Paketi (A4 + 10x15 cm, 20 Yaprak) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon VP-101, mürekkep püskürtmeli yazıcınızda hangi kağıdın size uygun olduğunu görmeniz için dört farklı Canon fotoğraf kağıdını tek pakette toplar.</div>
+<div>&nbsp;</div>
+<div>Paket almadan önce kağıtları karşılaştırmak isteyenler ve farklı işlerde farklı yüzey kullananlar için pratik bir başlangıçtır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Paket İçeriği</strong></div>
+<div>5 yaprak Photo Paper Plus Glossy II PP-201, 10x15 cm (parlak)</div>
+<div>5 yaprak Photo Paper Plus Semi-gloss SG-201, 10x15 cm (yarı parlak)</div>
+<div>5 yaprak Matte Photo Paper MP-101, A4 (mat)</div>
+<div>5 yaprak Everyday Glossy GP-501, A4 (günlük parlak)</div>
+<div>&nbsp;</div>
+<div><strong>Hangi Kağıt Ne İçin?</strong></div>
+<div>PP-201: Canlı renkli tatil, portre ve aile fotoğrafları</div>
+<div>SG-201: Yansımanın istenmediği, çerçevelenecek fotoğraflar</div>
+<div>MP-101: Tebrik kartı, davetiye, grafik ve el işi projeleri</div>
+<div>GP-501: Günlük fotoğraf baskıları</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Toplam yaprak: 20</div>
+<div>Boyutlar: A4 ve 10x15 cm</div>
+<div>Baskı yönü: Tek yüz</div>
+<div>Uyumluluk: Mürekkep püskürtmeli yazıcılar (Canon PIXMA serisi)</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>SELPHY yazıcıda kullanılır mı?</strong></div>
+<div>Hayır, SELPHY yazıcılar kendi kağıt ve kartuş setleriyle çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Lazer yazıcıda kullanılır mı?</strong></div>
+<div>Hayır, bu kağıtlar mürekkep püskürtmeli yazıcılar içindir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kağıtları ambalajında, serin ve kuru bir yerde saklayın.</div>
+<div>Doğrudan güneş ışığından ve nemden koruyun.</div>
+<div>Baskı yüzeyine dokunmayın, yaprakları kenarlarından tutun.</div>
+<div>Farklı setlerin kağıt ve kartuşlarını karıştırmayın.</div>
+<div>Yarım kalan seti toz almayacak şekilde kapalı saklayın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/canon-vp-101-a4-10x15-fotograf-kagidi-kartus-ve-murekkep-canon-canon-vp-101-52923-17-B.jpg]]></image1>
+ </product>
+ <product>
+  <id><![CDATA[4450]]></id>
+  <name><![CDATA[Canon PFI-4100 12 Renk Mürekkep Seti (imagePROGRAF PRO-1100)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17554]]></sku>
+  <barcode><![CDATA[FE-CNN-17554-F1]]></barcode>
+  <price><![CDATA[51204]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon PFI-4100 12 Renk Mürekkep Seti (imagePROGRAF PRO-1100) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon PFI-4100 seti, imagePROGRAF PRO-1100 fotoğraf yazıcısının kullandığı 12 orijinal mürekkep kartuşunu tek pakette sunar.</div>
+<div>&nbsp;</div>
+<div>Sanat baskısı, sergi ve profesyonel fotoğraf işleri yapan stüdyolar için bütün renkleri aynı anda yenilemenin en pratik yoludur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>12 kartuşun tamamı tek pakette</div>
+<div>Orijinal Canon pigment mürekkep</div>
+<div>Kartuş başına 80 ml mürekkep</div>
+<div>Mat, parlak ve sanat kağıtlarında kullanıma uygun</div>
+<div>Pigment yapısı sayesinde ışığa dayanıklı baskılar</div>
+<div>&nbsp;</div>
+<div><strong>Paketteki Kartuşlar</strong></div>
+<div>Mat Siyah (MBK)</div>
+<div>Fotoğraf Siyahı (PBK)</div>
+<div>Camgöbeği (C)</div>
+<div>Macenta (M)</div>
+<div>Sarı (Y)</div>
+<div>Fotoğraf Camgöbeği (PC)</div>
+<div>Fotoğraf Macenta (PM)</div>
+<div>Gri (GY)</div>
+<div>Fotoğraf Gri (PGY)</div>
+<div>Kırmızı (R)</div>
+<div>Mavi (B)</div>
+<div>Chroma Optimizer (CO)</div>
+<div>&nbsp;</div>
+<div><strong>Neden Set Olarak?</strong></div>
+<div>Bütün renkleri aynı anda elinizde bulundurmak, büyük bir baskının ortasında eksik renk yüzünden işin yarım kalmasını önler. Sergi ve müşteri işi hazırlayan stüdyolar için güvenli bir yedektir.</div>
+<div>Chroma Optimizer, parlak kağıtlarda yüzey parlaklığını eşitler ve siyahların daha derin görünmesine yardımcı olur.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: PFI-4100</div>
+<div>Kartuş sayısı: 12</div>
+<div>Kartuş hacmi: 80 ml</div>
+<div>Mürekkep tipi: Pigment</div>
+<div>Uyumlu yazıcı: Canon imagePROGRAF PRO-1100</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>PRO-1000 yazıcıda kullanılır mı?</strong></div>
+<div>Hayır. PRO-1000 modeli PFI-1000 serisi kartuş kullanır.</div>
+<div>&nbsp;</div>
+<div><strong>Kartuşlar tek tek değiştirilebilir mi?</strong></div>
+<div>Evet, her renk ayrı kartuştur; yalnızca biten rengi değiştirmeniz yeterlidir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kartuşları takılacağı ana kadar ambalajında tutun.</div>
+<div>Kartuşun çipine ve mürekkep çıkışına dokunmayın.</div>
+<div>Mürekkepleri oda sıcaklığında, güneş görmeyen bir yerde saklayın.</div>
+<div>Yazıcıyı uzun süre kapalı bırakmayın; düzenli baskı almak püskürtme uçlarının tıkanmasını önler.</div>
+<div>Biten kartuşu yerinden çıkardığınızda yenisini bekletmeden takın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/canon-ink-pfi-4100-12-renk-murekkep-paketi-pro-1100-icin-kartus-ve-murekkep-canon-95939-25-B.jpg]]></image1>
+ </product>
+ <product>
+  <id><![CDATA[4451]]></id>
+  <name><![CDATA[Canon PFI-1000 12 Renk Mürekkep Seti (imagePROGRAF PRO-1000)]]></name>
+  <brand><![CDATA[Canon]]></brand>
+  <sku><![CDATA[FE-CNN-17555]]></sku>
+  <barcode><![CDATA[FE-CNN-17555-F1]]></barcode>
+  <price><![CDATA[49798]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Canon PFI-1000 12 Renk Mürekkep Seti (imagePROGRAF PRO-1000) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Canon PFI-1000 seti, imagePROGRAF PRO-1000 yazıcınız için gereken 12 orijinal mürekkep kartuşunun tamamını bir arada getirir.</div>
+<div>&nbsp;</div>
+<div>A2 boyutuna kadar sergi ve sanat baskısı alan PRO-1000 sahipleri için baskı kalitesini ilk günkü seviyesinde tutmanın güvenli yoludur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>12 kartuşun tamamı tek pakette</div>
+<div>Orijinal Canon LUCIA PRO pigment mürekkep</div>
+<div>Kartuş başına 80 ml mürekkep</div>
+<div>Mat, parlak ve sanat kağıtlarında kullanıma uygun</div>
+<div>Pigment yapısı sayesinde ışığa dayanıklı baskılar</div>
+<div>&nbsp;</div>
+<div><strong>Paketteki Kartuşlar</strong></div>
+<div>Mat Siyah (MBK)</div>
+<div>Fotoğraf Siyahı (PBK)</div>
+<div>Camgöbeği (C)</div>
+<div>Macenta (M)</div>
+<div>Sarı (Y)</div>
+<div>Fotoğraf Camgöbeği (PC)</div>
+<div>Fotoğraf Macenta (PM)</div>
+<div>Gri (GY)</div>
+<div>Fotoğraf Gri (PGY)</div>
+<div>Kırmızı (R)</div>
+<div>Mavi (B)</div>
+<div>Chroma Optimizer (CO)</div>
+<div>&nbsp;</div>
+<div><strong>Neden Set Olarak?</strong></div>
+<div>Bütün renkleri aynı anda elinizde bulundurmak, büyük bir baskının ortasında eksik renk yüzünden işin yarım kalmasını önler. Sergi ve müşteri işi hazırlayan stüdyolar için güvenli bir yedektir.</div>
+<div>Chroma Optimizer, parlak kağıtlarda yüzey parlaklığını eşitler ve siyahların daha derin görünmesine yardımcı olur.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: PFI-1000</div>
+<div>Kartuş sayısı: 12</div>
+<div>Kartuş hacmi: 80 ml</div>
+<div>Mürekkep tipi: Pigment</div>
+<div>Uyumlu yazıcı: Canon imagePROGRAF PRO-1000</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>PRO-1100 yazıcıda kullanılır mı?</strong></div>
+<div>Hayır. PRO-1100 modeli PFI-4100 serisi kartuş kullanır.</div>
+<div>&nbsp;</div>
+<div><strong>Kartuşlar tek tek değiştirilebilir mi?</strong></div>
+<div>Evet, her renk ayrı kartuştur; yalnızca biten rengi değiştirmeniz yeterlidir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Kartuşları takılacağı ana kadar ambalajında tutun.</div>
+<div>Kartuşun çipine ve mürekkep çıkışına dokunmayın.</div>
+<div>Mürekkepleri oda sıcaklığında, güneş görmeyen bir yerde saklayın.</div>
+<div>Yazıcıyı uzun süre kapalı bırakmayın; düzenli baskı almak püskürtme uçlarının tıkanmasını önler.</div>
+<div>Biten kartuşu yerinden çıkardığınızda yenisini bekletmeden takın.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/307/canon-pfi-1000-12-renk-murekkep-paketi-imageprograf-pro-1000-resim-13063.jpg]]></image1>
+  <image2><![CDATA[https://www.akelektronik.com/idea/mp/55/myassets/products/307/canon-pfi-1000-12-renk-murekkep-paketi-imageprograf-pro-1000-resim2-13063.jpg]]></image2>
+ </product>
+ <product>
+  <id><![CDATA[4452]]></id>
+  <name><![CDATA[Citizen CX-02 10x15 / 15x20 cm Kağıt ve Ribbon Seti (CX2-MS68-2PC)]]></name>
+  <brand><![CDATA[Citizen]]></brand>
+  <sku><![CDATA[FE-CTZ-17556]]></sku>
+  <barcode><![CDATA[FE-CTZ-17556-F1]]></barcode>
+  <price><![CDATA[8048]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Citizen CX-02 10x15 / 15x20 cm Kağıt ve Ribbon Seti (CX2-MS68-2PC) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Citizen CX2-MS68-2PC, Citizen CX-02 termal fotoğraf yazıcısı için üretilmiş orijinal kağıt ve renk şeridi setidir.</div>
+<div>&nbsp;</div>
+<div>Aynı setle hem 15x20 cm hem 10x15 cm baskı alınır. CX-02'nin şerit geri sarma özelliği sayesinde küçük ölçülerde de kağıt ve şerit boşa gitmez.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Kutu başına 400 adet 15x20 cm baskı (2x200)</div>
+<div>Kutu başına 800 adet 10x15 cm baskı (2x400)</div>
+<div>Kağıt rulosu ve renk şeridi birbirine uygun, aynı kutuda</div>
+<div>Yüzey seçenekleri: Parlak, mat, ince mat, luster</div>
+<div>Koruyucu katman sayesinde kuru ve dayanıklı baskılar</div>
+<div>&nbsp;</div>
+<div><strong>Nasıl Çalışır?</strong></div>
+<div>Renkler, şeritten kağıda ısı yoluyla aktarılır; ardından yüzeye koruyucu katman kaplanır. Bu katman baskıyı suya ve parmak izine karşı korur.</div>
+<div>Kağıt ile şerit aynı anda bittiği için etkinlik öncesinde kaç baskı alabileceğinizi kolayca hesaplarsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: CX2-MS68-2PC</div>
+<div>Uyumlu yazıcı: Citizen CX-02</div>
+<div>Baskı yöntemi: Boya süblimasyon, termal transfer</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>2 rulo termal fotoğraf kağıdı</div>
+<div>2 adet renk şeridi (ribbon)</div>
+<div>&nbsp;</div>
+<div><strong>Kimler İçin Uygun?</strong></div>
+<div>Düğün, mezuniyet ve etkinlik fotoğrafçıları</div>
+<div>Fotoğraf kabini işletmecileri</div>
+<div>Vesikalık ve hızlı baskı yapan stüdyolar</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Eski Citizen CX yazıcıda kullanılır mı?</strong></div>
+<div>Hayır, bu set yalnızca CX-02 içindir. Eski CX modeli farklı kodlu medya kullanır.</div>
+<div>&nbsp;</div>
+<div><strong>Mat baskı için ayrı kağıt gerekir mi?</strong></div>
+<div>Hayır, yüzey seçimi yazıcı sürücüsünden yapılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/citizen-cx-02-10x15-15x20cm-kagit-ribbon-cx2-68-2pc-fotograf-kagitlari-citizen-116402-28-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/citizen-cx-02-10x15-15x20cm-kagit-ribbon-cx2-68-2pc-fotograf-kagitlari-citizen-116401-28-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/citizen-cx-02-10x15-15x20cm-kagit-ribbon-cx2-68-2pc-fotograf-kagitlari-citizen-116400-28-B.jpg]]></image3>
+ </product>
+ <product>
+  <id><![CDATA[4453]]></id>
+  <name><![CDATA[Citizen CY-02 10x15 cm Kağıt ve Ribbon Seti 2x700 (CY-MS46-PC)]]></name>
+  <brand><![CDATA[Citizen]]></brand>
+  <sku><![CDATA[FE-CTZ-17557]]></sku>
+  <barcode><![CDATA[FE-CTZ-17557-F1]]></barcode>
+  <price><![CDATA[11478]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Citizen CY-02 10x15 cm Kağıt ve Ribbon Seti 2x700 (CY-MS46-PC) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Citizen CY-MS46-PC, CY-02 yazıcıyla bir kutuda 1.400 adet 10x15 cm baskı almanızı sağlayan orijinal kağıt ve renk şeridi setidir.</div>
+<div>&nbsp;</div>
+<div>Yüksek rulo kapasitesi, kalabalık düğün ve festivallerde medya değiştirmek için ara verme ihtiyacını en aza indirir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Rulo başına 700 adet 10x15 cm baskı</div>
+<div>Kutu başına toplam 1.400 baskı</div>
+<div>Kağıt rulosu ve renk şeridi birbirine uygun, aynı kutuda</div>
+<div>Yüzey seçenekleri: Parlak, mat</div>
+<div>Koruyucu katman sayesinde kuru ve dayanıklı baskılar</div>
+<div>&nbsp;</div>
+<div><strong>Nasıl Çalışır?</strong></div>
+<div>Renkler, şeritten kağıda ısı yoluyla aktarılır; ardından yüzeye koruyucu katman kaplanır. Bu katman baskıyı suya ve parmak izine karşı korur.</div>
+<div>Kağıt ile şerit aynı anda bittiği için etkinlik öncesinde kaç baskı alabileceğinizi kolayca hesaplarsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: CY-MS46-PC</div>
+<div>Uyumlu yazıcı: Citizen CY-02</div>
+<div>Baskı yöntemi: Boya süblimasyon, termal transfer</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>2 rulo termal fotoğraf kağıdı</div>
+<div>2 adet renk şeridi (ribbon)</div>
+<div>&nbsp;</div>
+<div><strong>Kimler İçin Uygun?</strong></div>
+<div>Düğün, mezuniyet ve etkinlik fotoğrafçıları</div>
+<div>Fotoğraf kabini işletmecileri</div>
+<div>Vesikalık ve hızlı baskı yapan stüdyolar</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>15x20 cm baskı alınır mı?</strong></div>
+<div>Bu set 10x15 cm içindir. 15x20 cm için CY-MS68-A5 seti kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>CX-02 yazıcıya uyar mı?</strong></div>
+<div>Hayır, yalnızca Citizen CY-02 ile kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/citizen-cy-02-10x15cm-kagit-ribbon-2x700-yaprak-orijinal-fotograf-kagitlari-citizen-89673-24-B.png]]></image1>
+  <image2><![CDATA[https://fotografium.com/citizen-cy-02-10x15cm-kagit-ribbon-2x700-yaprak-orijinal-fotograf-kagitlari-citizen-89675-24-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/citizen-cy-02-10x15cm-kagit-ribbon-2x700-yaprak-orijinal-fotograf-kagitlari-citizen-89676-24-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/citizen-cy-02-10x15cm-kagit-ribbon-2x700-yaprak-orijinal-fotograf-kagitlari-citizen-89674-24-B.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[4454]]></id>
+  <name><![CDATA[Citizen CY-02 15x20 cm Kağıt ve Ribbon Seti 2x350 (CY-MS68-A5)]]></name>
+  <brand><![CDATA[Citizen]]></brand>
+  <sku><![CDATA[FE-CTZ-17558]]></sku>
+  <barcode><![CDATA[FE-CTZ-17558-F1]]></barcode>
+  <price><![CDATA[12067]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Citizen CY-02 15x20 cm Kağıt ve Ribbon Seti 2x350 (CY-MS68-A5) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Citizen CY-MS68-A5, CY-02 yazıcı için hazırlanmış, kutu başına 700 adet 15x20 cm baskı veren orijinal kağıt ve renk şeridi setidir.</div>
+<div>&nbsp;</div>
+<div>Büyük boy hatıra fotoğrafı, okul çekimi ve grup fotoğrafı teslim eden fotoğrafçılar için yüksek kapasiteli bir seçimdir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Rulo başına 350 adet 15x20 cm baskı</div>
+<div>Kutu başına toplam 700 baskı</div>
+<div>Kağıt rulosu ve renk şeridi birbirine uygun, aynı kutuda</div>
+<div>Yüzey seçenekleri: Parlak, mat</div>
+<div>Koruyucu katman sayesinde kuru ve dayanıklı baskılar</div>
+<div>&nbsp;</div>
+<div><strong>Nasıl Çalışır?</strong></div>
+<div>Renkler, şeritten kağıda ısı yoluyla aktarılır; ardından yüzeye koruyucu katman kaplanır. Bu katman baskıyı suya ve parmak izine karşı korur.</div>
+<div>Kağıt ile şerit aynı anda bittiği için etkinlik öncesinde kaç baskı alabileceğinizi kolayca hesaplarsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Ürün kodu: CY-MS68-A5</div>
+<div>Uyumlu yazıcı: Citizen CY-02</div>
+<div>Baskı yöntemi: Boya süblimasyon, termal transfer</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>2 rulo termal fotoğraf kağıdı</div>
+<div>2 adet renk şeridi (ribbon)</div>
+<div>&nbsp;</div>
+<div><strong>Kimler İçin Uygun?</strong></div>
+<div>Düğün, mezuniyet ve etkinlik fotoğrafçıları</div>
+<div>Fotoğraf kabini işletmecileri</div>
+<div>Vesikalık ve hızlı baskı yapan stüdyolar</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>10x15 cm için hangi set gerekir?</strong></div>
+<div>10x15 cm baskılar için CY-MS46-PC seti kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>CX-02 yazıcıya uyar mı?</strong></div>
+<div>Hayır, yalnızca Citizen CY-02 ile kullanılır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/citizen-cy-ms-68-68-15x21cm-termal-kagit-2li-paket-350-adet-fotograf-kagitlari-citizen-105969-26-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/citizen-cy-ms-68-68-15x21cm-termal-kagit-2li-paket-350-adet-fotograf-kagitlari-citizen-105968-26-B.jpg]]></image2>
+  <image3><![CDATA[https://fotografium.com/citizen-cy-ms-68-68-15x21cm-termal-kagit-2li-paket-350-adet-fotograf-kagitlari-citizen-105967-26-B.jpg]]></image3>
+  <image4><![CDATA[https://fotografium.com/citizen-cy-ms-68-68-15x21cm-termal-kagit-2li-paket-350-adet-fotograf-kagitlari-citizen-105970-26-B.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[4455]]></id>
+  <name><![CDATA[DNP DS620 15x20 cm Kağıt ve Ribbon Seti (2x200)]]></name>
+  <brand><![CDATA[DNP]]></brand>
+  <sku><![CDATA[FE-DNP-17559]]></sku>
+  <barcode><![CDATA[FE-DNP-17559-F1]]></barcode>
+  <price><![CDATA[8535]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>DNP DS620 15x20 cm Kağıt ve Ribbon Seti (2x200) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>DNP DS620 yazıcı için hazırlanan bu set, 15x20 cm ve 10x15 cm baskıları aynı medyayla almanızı sağlar.</div>
+<div>&nbsp;</div>
+<div>Bir koli ile yüzlerce baskı alabildiğiniz için etkinlik ve stüdyo işlerinde kağıt planlaması kolaylaşır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>Koli başına 400 adet 15x20 cm baskı (2x200)</div>
+<div>Koli başına 800 adet 10x15 cm baskı (2x400)</div>
+<div>Kağıt rulosu ve renk şeridi birbirine uygun, aynı kutuda</div>
+<div>Yüzey seçenekleri: Parlak, mat</div>
+<div>Koruyucu katman sayesinde kuru ve dayanıklı baskılar</div>
+<div>&nbsp;</div>
+<div><strong>Nasıl Çalışır?</strong></div>
+<div>Renkler, şeritten kağıda ısı yoluyla aktarılır; ardından yüzeye koruyucu katman kaplanır. Bu katman baskıyı suya ve parmak izine karşı korur.</div>
+<div>Kağıt ile şerit aynı anda bittiği için etkinlik öncesinde kaç baskı alabileceğinizi kolayca hesaplarsınız.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Uyumlu yazıcı: DNP DS620</div>
+<div>Baskı yöntemi: Boya süblimasyon, termal transfer</div>
+<div>&nbsp;</div>
+<div><strong>Kutu İçeriği</strong></div>
+<div>2 rulo termal fotoğraf kağıdı</div>
+<div>2 adet renk şeridi (ribbon)</div>
+<div>&nbsp;</div>
+<div><strong>Kimler İçin Uygun?</strong></div>
+<div>Düğün, mezuniyet ve etkinlik fotoğrafçıları</div>
+<div>Fotoğraf kabini işletmecileri</div>
+<div>Vesikalık ve hızlı baskı yapan stüdyolar</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Mat baskı alınır mı?</strong></div>
+<div>Evet, DS620 aynı kağıtla parlak veya mat baskı verir.</div>
+<div>&nbsp;</div>
+<div><strong>Başka marka yazıcıda kullanılır mı?</strong></div>
+<div>Hayır, DNP DS620 için hazırlanmıştır.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Rulo ve şeridi (ribbon) aynı kutudan, birlikte kullanın; biri bittiğinde ikisini birden değiştirin.</div>
+<div>Ruloyu takarken baskı yüzeyine çıplak elle dokunmayın.</div>
+<div>Medyayı kutusunda, serin, kuru ve güneş görmeyen bir yerde saklayın.</div>
+<div>Soğuk ortamdan gelen medyayı kullanmadan önce oda sıcaklığına gelmesini bekleyin.</div>
+<div>Baskıda çizgi görürseniz baskı kafasını üreticinin önerdiği temizlik malzemesiyle temizleyin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://fotografium.com/dnp-ds620-15x20cm-baski-kagit-fotograf-kagitlari-dnp-39487-13-B.jpg]]></image1>
+  <image2><![CDATA[https://fotografium.com/dnp-ds620-15x20cm-baski-kagit-fotograf-kagitlari-dnp-39488-13-B.jpg]]></image2>
+ </product>
+ <product>
+  <id><![CDATA[4456]]></id>
+  <name><![CDATA[Polaroid Color i-Type Film (8 Fotoğraf)]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17560]]></sku>
+  <barcode><![CDATA[FE-PLD-17560-F1]]></barcode>
+  <price><![CDATA[2460]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Color i-Type Film (8 Fotoğraf) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Color i-Type, Polaroid Now, I-2 ve Lab gibi yeni nesil Polaroid cihazları için 8 pozluk renkli şipşak filmdir.</div>
+<div>&nbsp;</div>
+<div>Polaroid ile yeni tanışanlar veya hediyenin yanına eklemek isteyenler için ideal miktardadır.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>8 adet renkli şipşak fotoğraf</div>
+<div>Klasik beyaz Polaroid çerçevesi</div>
+<div>Yumuşak, nostaljik Polaroid renkleri</div>
+<div>Pilsiz film: enerjisini kendi bataryası olan i-Type kameralardan alır</div>
+<div>&nbsp;</div>
+<div><strong>Polaroid Deneyimi</strong></div>
+<div>Her kare tektir; fotoğraf makineden çıktıktan sonra gözünüzün önünde yavaşça belirir. Doğum günü, düğün ve seyahatlerde anında elinizde tutabileceğiniz hatıralar bırakır.</div>
+<div>Beyaz çerçevenin altına tarih veya kısa bir not yazabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Film tipi: i-Type, renkli</div>
+<div>Fotoğraf adedi: 8</div>
+<div>ISO: 640</div>
+<div>Fotoğraf boyutu: 107 x 88 mm</div>
+<div>Görüntü alanı: 79 x 79 mm</div>
+<div>Gelişme süresi: Yaklaşık 10-15 dakika</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Kameralar</strong></div>
+<div>Polaroid Now ve Now+</div>
+<div>Polaroid I-2</div>
+<div>Polaroid Lab</div>
+<div>Polaroid OneStep 2 ve OneStep+</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Eski Polaroid 600 makinemde çalışır mı?</strong></div>
+<div>Hayır. i-Type filmde pil bulunmadığı için pili filmden alan eski makinelerde çalışmaz; onlar için 600 film gerekir.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf çıkınca sallamalı mıyım?</strong></div>
+<div>Hayır. İlk anlarda ışıktan korumak ve düz bırakmak daha iyi sonuç verir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Filmi buzdolabında (dondurucuda değil) saklayın, çekimden önce oda sıcaklığına getirin.</div>
+<div>Fotoğraf çıktığı anda ışıktan koruyun ve gelişirken yüzü aşağı bakacak şekilde bırakın.</div>
+<div>Fotoğrafı sallamayın veya bükmeyin.</div>
+<div>Çok soğuk ve çok sıcak havalarda çekim yapmaktan kaçının.</div>
+<div>Filmi ambalajdaki son kullanma tarihinden önce tüketin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/749/polaroid-color-film-for-i-type-1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/749/polaroid-color-film-for-i-type-2.jpeg]]></image2>
+ </product>
+ <product>
+  <id><![CDATA[4457]]></id>
+  <name><![CDATA[Polaroid Color i-Type Film İkili Paket (16 Fotoğraf)]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17561]]></sku>
+  <barcode><![CDATA[FE-PLD-17561-F1]]></barcode>
+  <price><![CDATA[4600]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Color i-Type Film İkili Paket (16 Fotoğraf) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Color i-Type 16'lı paket, yeni nesil Polaroid kameranızla bir gününüzü rahatça fotoğraflamanız için iki kat film sunar.</div>
+<div>&nbsp;</div>
+<div>Hafta sonu gezileri ve küçük kutlamalar için tek paket almaktan daha pratiktir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>16 adet renkli şipşak fotoğraf</div>
+<div>Klasik beyaz Polaroid çerçevesi</div>
+<div>Yumuşak, nostaljik Polaroid renkleri</div>
+<div>Pilsiz film: enerjisini kendi bataryası olan i-Type kameralardan alır</div>
+<div>&nbsp;</div>
+<div><strong>Polaroid Deneyimi</strong></div>
+<div>Her kare tektir; fotoğraf makineden çıktıktan sonra gözünüzün önünde yavaşça belirir. Doğum günü, düğün ve seyahatlerde anında elinizde tutabileceğiniz hatıralar bırakır.</div>
+<div>Beyaz çerçevenin altına tarih veya kısa bir not yazabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Film tipi: i-Type, renkli</div>
+<div>Fotoğraf adedi: 16</div>
+<div>ISO: 640</div>
+<div>Fotoğraf boyutu: 107 x 88 mm</div>
+<div>Görüntü alanı: 79 x 79 mm</div>
+<div>Gelişme süresi: Yaklaşık 10-15 dakika</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Kameralar</strong></div>
+<div>Polaroid Now ve Now+</div>
+<div>Polaroid I-2</div>
+<div>Polaroid Lab</div>
+<div>Polaroid OneStep 2 ve OneStep+</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Eski Polaroid 600 makinemde çalışır mı?</strong></div>
+<div>Hayır. i-Type filmde pil bulunmadığı için pili filmden alan eski makinelerde çalışmaz; onlar için 600 film gerekir.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf çıkınca sallamalı mıyım?</strong></div>
+<div>Hayır. İlk anlarda ışıktan korumak ve düz bırakmak daha iyi sonuç verir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Filmi buzdolabında (dondurucuda değil) saklayın, çekimden önce oda sıcaklığına getirin.</div>
+<div>Fotoğraf çıktığı anda ışıktan koruyun ve gelişirken yüzü aşağı bakacak şekilde bırakın.</div>
+<div>Fotoğrafı sallamayın veya bükmeyin.</div>
+<div>Çok soğuk ve çok sıcak havalarda çekim yapmaktan kaçının.</div>
+<div>Filmi ambalajdaki son kullanma tarihinden önce tüketin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/646/71sups2djtl-ac-sl1500.jpg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/646/71ww9b1bhgl-ac-sl1500.jpg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/646/81key1o25yl-ac-sl1500.jpg]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/646/81mt3t-f5vl-ac-sl1500.jpg]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[4458]]></id>
+  <name><![CDATA[Polaroid Color i-Type Film X40 Paket (40 Fotoğraf)]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17562]]></sku>
+  <barcode><![CDATA[FE-PLD-17562-F1]]></barcode>
+  <price><![CDATA[11234]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Color i-Type Film X40 Paket (40 Fotoğraf) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Color i-Type X40, içindeki beş film paketiyle toplam 40 renkli şipşak fotoğraf çekmenizi sağlar.</div>
+<div>&nbsp;</div>
+<div>Düğün anı köşesi, doğum günü ve uzun tatiller gibi çok fotoğraf çekilecek günler için uygundur.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>40 adet renkli şipşak fotoğraf</div>
+<div>Klasik beyaz Polaroid çerçevesi</div>
+<div>Yumuşak, nostaljik Polaroid renkleri</div>
+<div>Pilsiz film: enerjisini kendi bataryası olan i-Type kameralardan alır</div>
+<div>&nbsp;</div>
+<div><strong>Polaroid Deneyimi</strong></div>
+<div>Her kare tektir; fotoğraf makineden çıktıktan sonra gözünüzün önünde yavaşça belirir. Doğum günü, düğün ve seyahatlerde anında elinizde tutabileceğiniz hatıralar bırakır.</div>
+<div>Beyaz çerçevenin altına tarih veya kısa bir not yazabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Film tipi: i-Type, renkli</div>
+<div>Fotoğraf adedi: 40 (5 paket x 8)</div>
+<div>ISO: 640</div>
+<div>Fotoğraf boyutu: 107 x 88 mm</div>
+<div>Görüntü alanı: 79 x 79 mm</div>
+<div>Gelişme süresi: Yaklaşık 10-15 dakika</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Kameralar</strong></div>
+<div>Polaroid Now ve Now+</div>
+<div>Polaroid I-2</div>
+<div>Polaroid Lab</div>
+<div>Polaroid OneStep 2 ve OneStep+</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>Eski Polaroid 600 makinemde çalışır mı?</strong></div>
+<div>Hayır. i-Type filmde pil bulunmadığı için pili filmden alan eski makinelerde çalışmaz; onlar için 600 film gerekir.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf çıkınca sallamalı mıyım?</strong></div>
+<div>Hayır. İlk anlarda ışıktan korumak ve düz bırakmak daha iyi sonuç verir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Filmi buzdolabında (dondurucuda değil) saklayın, çekimden önce oda sıcaklığına getirin.</div>
+<div>Fotoğraf çıktığı anda ışıktan koruyun ve gelişirken yüzü aşağı bakacak şekilde bırakın.</div>
+<div>Fotoğrafı sallamayın veya bükmeyin.</div>
+<div>Çok soğuk ve çok sıcak havalarda çekim yapmaktan kaçının.</div>
+<div>Filmi ambalajdaki son kullanma tarihinden önce tüketin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/763/polaroid-color-i-type-instant-film-x40-film-pack-1.jpeg]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/763/polaroid-color-i-type-instant-film-x40-film-pack-2.jpeg]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/763/polaroid-color-i-type-instant-film-x40-film-pack-3.png]]></image3>
+  <image4><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/763/polaroid-color-i-type-instant-film-x40-film-pack-4.png]]></image4>
+ </product>
+ <product>
+  <id><![CDATA[4459]]></id>
+  <name><![CDATA[Polaroid Color 600 Film X40 Paket (40 Fotoğraf)]]></name>
+  <brand><![CDATA[Polaroid]]></brand>
+  <sku><![CDATA[FE-PLD-17563]]></sku>
+  <barcode><![CDATA[FE-PLD-17563-F1]]></barcode>
+  <price><![CDATA[9201]]></price>
+  <currency><![CDATA[TRY]]></currency>
+  <stock><![CDATA[5]]></stock>
+  <availability><![CDATA[https://schema.org/InStock]]></availability>
+  <category><![CDATA[YAZICI KAĞIT]]></category>
+  <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
+<div><strong>Polaroid Color 600 Film X40 Paket (40 Fotoğraf) Resmi Türkiye Garantili</strong></div>
+<div>&nbsp;</div>
+<div>Polaroid Color 600 X40, klasik Polaroid 600 makineler için beş paket halinde toplam 40 renkli şipşak fotoğraf sunar.</div>
+<div>&nbsp;</div>
+<div>Çekmecesinden eski Polaroid'ini çıkaranlar için doğru film budur; yeni nesil Polaroid kameralarda da kullanılabilir.</div>
+<div>&nbsp;</div>
+<div><strong>Ürün Detayları</strong></div>
+<div>&nbsp;</div>
+<div><strong>Öne Çıkan Özellikler</strong></div>
+<div>40 adet renkli şipşak fotoğraf</div>
+<div>Klasik beyaz Polaroid çerçevesi</div>
+<div>Yumuşak, nostaljik Polaroid renkleri</div>
+<div>Her pakette kameraya ve flaşa güç veren pil bulunur</div>
+<div>&nbsp;</div>
+<div><strong>Polaroid Deneyimi</strong></div>
+<div>Her kare tektir; fotoğraf makineden çıktıktan sonra gözünüzün önünde yavaşça belirir. Doğum günü, düğün ve seyahatlerde anında elinizde tutabileceğiniz hatıralar bırakır.</div>
+<div>Beyaz çerçevenin altına tarih veya kısa bir not yazabilirsiniz.</div>
+<div>&nbsp;</div>
+<div><strong>Teknik Özellikler</strong></div>
+<div>Film tipi: 600, renkli</div>
+<div>Fotoğraf adedi: 40 (5 paket x 8)</div>
+<div>ISO: 640</div>
+<div>Fotoğraf boyutu: 107 x 88 mm</div>
+<div>Görüntü alanı: 79 x 79 mm</div>
+<div>Gelişme süresi: Yaklaşık 10-15 dakika</div>
+<div>&nbsp;</div>
+<div><strong>Uyumlu Kameralar</strong></div>
+<div>Klasik Polaroid 600 serisi makineler</div>
+<div>Polaroid Now ve Now+</div>
+<div>Polaroid Lab</div>
+<div>Polaroid OneStep 2 ve OneStep+</div>
+<div>&nbsp;</div>
+<div><strong>Sık Sorulan Sorular</strong></div>
+<div>&nbsp;</div>
+<div><strong>i-Type filmden farkı nedir?</strong></div>
+<div>600 filmde pil bulunur, bu yüzden kendi bataryası olmayan eski 600 makinelerde de çalışır.</div>
+<div>&nbsp;</div>
+<div><strong>Fotoğraf çıkınca sallamalı mıyım?</strong></div>
+<div>Hayır. İlk anlarda ışıktan korumak ve düz bırakmak daha iyi sonuç verir.</div>
+<div>&nbsp;</div>
+<div><strong>Kullanım ve Bakım Önerileri</strong></div>
+<div>Filmi buzdolabında (dondurucuda değil) saklayın, çekimden önce oda sıcaklığına getirin.</div>
+<div>Fotoğraf çıktığı anda ışıktan koruyun ve gelişirken yüzü aşağı bakacak şekilde bırakın.</div>
+<div>Fotoğrafı sallamayın veya bükmeyin.</div>
+<div>Çok soğuk ve çok sıcak havalarda çekim yapmaktan kaçının.</div>
+<div>Filmi ambalajdaki son kullanma tarihinden önce tüketin.</div>
+<div>&nbsp;</div>
+<div><strong>Neden Foto Ekspres?</strong></div>
+<div>Resmi Türkiye Garantili ürün</div>
+<div>14 gün içinde ücretsiz iade ve değişim</div>
+<div>İstanbul içi kurye ile aynı gün teslimat imkânı</div>
+<div>Sirkeci mağazamızda uzman destek</div>
+</div>]]></description>
+  <status><![CDATA[passive]]></status>
+  <image1><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/polaroid-color-film-600-x40-film-paketi-1.png]]></image1>
+  <image2><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/polaroid-color-film-600-x40-film-paketi-2.png]]></image2>
+  <image3><![CDATA[https://www.klasfoto.com.tr/shop/rc/57/myassets/products/768/polaroid-color-film-600-x40-film-paketi-3.jpeg]]></image3>
  </product>
 </products>

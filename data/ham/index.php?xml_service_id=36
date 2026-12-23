@@ -16270,7 +16270,7 @@
 <price1><![CDATA[22.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[3]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f1/Kaiser-Print-Tongs-Stainless-ste_9601_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[]]></picture2Path>
@@ -20835,9 +20835,9 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[]]></picture1Path>
-<picture2Path><![CDATA[]]></picture2Path>
-<picture3Path><![CDATA[]]></picture3Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTcxNDEx_1.jpg]]></picture1Path>
+<picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTcxNDEx_2.jpg]]></picture2Path>
+<picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTcxNDEx_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
 <details><![CDATA[]]></details>
