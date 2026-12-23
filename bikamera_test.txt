@@ -1,0 +1,1 @@
+SONUC 78 [('/urun/dji-osmo-mobile-8p-advanced-tracking-combo-12443', (0.0, True)), ('/urun/dji-osmo-mobile-8-device-only-12442', (0.0, True)), ('/urun/dji-osmo-pocket-4-creator-combo-12318', (0.0, True))]
