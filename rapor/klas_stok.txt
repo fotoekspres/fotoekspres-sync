@@ -1,7 +1,7 @@
-2026-12-23 19:21 UTC
+2026-12-24 01:56 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (353 stokta, 30 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 1 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 3 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
@@ -11,6 +11,3 @@ FE-CNN-13330 Canon RF 15-30mm f/4.5-6.3 IS STM Lens: XML 31999 < Klas 33499 -> K
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
-
-Değişenler:
-FE-DJI-13018 DJI Osmo 360 Adventure Combo Aksiyon Kamerası: fiyat 33803 -> 35099, stok 5 -> 5
