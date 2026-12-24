@@ -1,12 +1,12 @@
-2026-12-24 11:53 UTC
-FE-CNN-17090 Canon EF 50mm f/1.8 STM Lens: 9404 -> 9557 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 8999, Ak Elektronik 9145
-FE-CNN-17091 Canon EF-S 10-18mm f/4.5-5.6 IS STM Lens: 15779 -> 16510 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 15099, Ak Elektronik 15799
+2026-12-24 14:47 UTC
+FE-CNN-17090 Canon EF 50mm f/1.8 STM Lens: 9557 -> 9557 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 8999, Ak Elektronik 9145
+FE-CNN-17091 Canon EF-S 10-18mm f/4.5-5.6 IS STM Lens: 16510 -> 16510 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 15099, Ak Elektronik 15799
 FE-CNN-17092 Canon RF 135mm f/1.8 L IS USM Lens: 141075 -> 141075 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 134999, Nova 135000
-FE-CNN-17093 Canon RF 600mm f/4L IS USM Lens: 829729 -> 829730 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 793999, Ak Elektronik 794000
+FE-CNN-17093 Canon RF 600mm f/4L IS USM Lens: 829730 -> 829730 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 793999, Ak Elektronik 794000
 FE-CNN-17094 Canon RF-S 3.9mm f/3.5 STM Dual Fisheye Lens: 74195 -> 74195 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 65999, Nova 71000
 FE-CNN-17095 Canon RF-S 55-210mm f/5-7.1 IS STM Lens: 31349 -> 31349 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 24999, Fotografium 29999
 FE-CNN-17096 Canon RF-S 7.8mm f/4 STM Dual Lens: 30294 -> 30294 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 28989, Fotografium 28989
-FE-NKN-17097 Nikon NIKKOR Z 28mm f/2.8 Lens: 15674 -> 16375 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 14999, Ak Elektronik 15669
+FE-NKN-17097 Nikon NIKKOR Z 28mm f/2.8 Lens: 16375 -> 16375 (stok 5) | 2. ucuz (Ak Elektronik) + %4.5 | Fotografium 14999, Ak Elektronik 15669
 FE-NKN-17098 Nikon NIKKOR Z 14-24mm f/2.8 S Lens: 141074 -> 141074 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 124899, Fotografium 134999
 FE-NKN-17099 Nikon NIKKOR Z 35mm f/1.2 S Lens: 173166 -> 173166 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 147999, Fotografium 165709
 FE-SNY-17100 Sony FE 55mm f/1.8 ZA Sonnar T* Lens: 39918 -> 39918 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 31129, Fotografium 38199
