@@ -1,15 +1,8 @@
-2026-12-24 10:57 UTC
+2026-12-24 19:16 UTC
 Excel hazır: feed/klas_stok.xls — 382 ürün (350 stokta, 32 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 5 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
-
-Değişenler:
-FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): fiyat 11389 -> 11389, stok 5 -> 0
-FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: fiyat 17764 -> 17764, stok 5 -> 0
-FE-CNN-13458 Canon RF 24-70mm f/2.8L IS USM Lens: fiyat 119129 -> 117561, stok 5 -> 5
-FE-CNN-13461 Canon RF 15-35mm f/2.8L IS USM Lens: fiyat 122159 -> 121210, stok 5 -> 5
-FE-SNY-13122 Sony DC-C1 DC Bağlantı Parçası: fiyat 9090 -> 9090, stok 5 -> 0
