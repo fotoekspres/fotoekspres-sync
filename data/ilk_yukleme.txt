@@ -1,1 +1,1 @@
-bikamera_canta.xml
+bikamera_kart.xml

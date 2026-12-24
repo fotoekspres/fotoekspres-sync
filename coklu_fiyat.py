@@ -138,7 +138,8 @@ PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.c
     "bikamera": [("https://www.bikamera.com/kategori/tripod?stoktakiler=1", "bikamera"),
                  ("https://www.bikamera.com/kategori/pro-isik?stoktakiler=1", "bikamera"),
                  ("https://www.bikamera.com/kategori/pro-audio-1?stoktakiler=1", "bikamera"),
-                 ("https://www.bikamera.com/marka/boya?stoktakiler=1", "bikamera"), ("https://www.bikamera.com/kategori/cantalar?stoktakiler=1", "bikamera")],
+                 ("https://www.bikamera.com/marka/boya?stoktakiler=1", "bikamera"), ("https://www.bikamera.com/kategori/cantalar?stoktakiler=1", "bikamera"),
+                 ("https://www.bikamera.com/kategori/hafiza-kartlari-ve-depolama?stoktakiler=1", "bikamera")],
 }))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
 MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045), "Yazici": (1.045, 1.07)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
@@ -152,6 +153,17 @@ def uygula(sync, urunler, ozet):
         except Exception as e:  # noqa: BLE001
             print(f"coklu_fiyat {ad}: hata {e}")
             ozet.append(f"ÇOK KAYNAKLI FİYAT ({ad}): HATA ({e}), bu turda uygulanmadı")
+
+
+KART_SINIR, KART_UCUZ_MARJ = 2000, 1.10  # Bikamera depolama (grup "kart"): Bikamera fiyatı 2000 TL ve altıysa +%10, üstü +%4,5 (24 Aralık 2026)
+
+
+def _tek_fiyat(fiyat, marj, grup):
+    """Tek firma satış fiyatı ve kullanılan marj."""
+    if grup == "kart":
+        marj = KART_UCUZ_MARJ if fiyat <= KART_SINIR else marj
+        return int(math.ceil(round(fiyat * marj, 4))), marj
+    return int(math.ceil(fiyat * marj)), marj
 
 
 _BIKAMERA_AD = {}  # ürün yolu -> (ad, kategori); yeni ürün raporu için
@@ -214,7 +226,7 @@ def _bikamera_yeni(okunan, satirlar, ozet):
         if stok and y not in bilinen:
             link = "https://www.bikamera.com" + y
             ad, kategori = _BIKAMERA_AD.get(y, ("", ""))
-            yeni.append([eski.get(link, bugun), kategori, ad, f"{fiyat:g}", int(math.ceil(fiyat * MARJLAR["Bikamera"][1])), link])
+            yeni.append([eski.get(link, bugun), kategori, ad, f"{fiyat:g}", _tek_fiyat(fiyat, MARJLAR["Bikamera"][1], "kart" if kategori == "hafiza-kartlari-ve-depolama" else "")[0], link])
     yeni.sort(key=lambda x: (x[0], x[2]), reverse=True)
     os.makedirs(os.path.dirname(rapor_yol), exist_ok=True)
     with open(rapor_yol, "w", encoding="utf-8", newline="") as f:
@@ -280,7 +292,8 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
             yeni, kural = (u["price"], "0"), "hiçbir firmada stok yok"
         elif len(saticilar) == 1:
             ad, f = saticilar[0]
-            yeni, kural = (str(int(math.ceil(f * tek_marj))), STOK_VAR), f"tek firma ({ad}) + %{(tek_marj - 1) * 100:g}"
+            satis, m = _tek_fiyat(f, tek_marj, r.get("grup"))
+            yeni, kural = (str(satis), STOK_VAR), f"tek firma ({ad}) + %{(m - 1) * 100:g}"
         else:
             if profil in EN_UCUZ:
                 ad, f = saticilar[0]
