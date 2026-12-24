@@ -1,4 +1,4 @@
-2026-12-23 23:48 UTC
+2026-12-24 02:52 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1
@@ -25,8 +25,7 @@ EKİNCİ: kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu s�
   stokta olmayan/bulunamayan: FE-KNK-14768, FE-KNK-14775, FE-KNK-14889, FE-VNG-14947, FE-VNG-14960, FE-TTL-14972, FE-TTL-15005, FE-VNG-15234, FE-VNG-15301, FE-VNG-15343, FE-VNG-15358, FE-VNG-15401, FE-VNG-15427, FE-VNG-15430
 KAMER: kaynakta 1117 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-BNR-15602, FE-BNR-15644, FE-HLP-15861, FE-HLP-15862, FE-KSR-15897, FE-KSR-15908, FE-KSR-15912, FE-KSR-15921, FE-KSR-15928, FE-KTA-15993, FE-KTA-16006, FE-TNB-16103
-HOBİFOTO INSTAX: kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0
-  stokta olmayan/bulunamayan: FE-INX-16164, FE-INX-16166, FE-INX-16167, FE-INX-16188, FE-INX-16205, FE-INX-16216, FE-INX-16232, FE-INX-16249, FE-INX-16250, FE-INX-16251, FE-INX-16255
+HOBİFOTO INSTAX: KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün)
 KLAS KART: kaynakta 124 ürün, bizde 127, eşleşen 115, değişen 71, stoğu sıfırlanan 12
   stokta olmayan/bulunamayan: FE-EXS-16306, FE-EXS-16307, FE-EXS-16308, FE-EXS-16309, FE-EXS-16310, FE-EXS-16311, FE-LXR-16350, FE-PGY-16388, FE-PGD-16389, FE-PGD-16390, FE-PGD-16391, FE-PGD-16392
 KLAS CANON: kaynakta 183 ürün, bizde 159, eşleşen 151, değişen 0, stoğu sıfırlanan 0
@@ -45,13 +44,13 @@ FOTOKOLİK PULUZ: kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğ
 RAKİBE GÖRE FİYAT: 205 ürün, değişen 72
 ÇOK KAYNAKLI FİYAT (Sigma): 112 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Batarya): 48 ürün, değişen 0
-ÇOK KAYNAKLI FİYAT (Lens): 101 ürün, değişen 10
+ÇOK KAYNAKLI FİYAT (Lens): 101 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (LensCSN): 12 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (LensDiger): 166 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Video): 10 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Monitor): 27 ürün, değişen 0
 ÇOK KAYNAKLI FİYAT (Aksiyon): 18 ürün, değişen 0, okunamayan firma: Klas
-ÇOK KAYNAKLI FİYAT (Drone): 3 ürün, değişen 1, okunamayan firma: Klas
+ÇOK KAYNAKLI FİYAT (Drone): 3 ürün, değişen 0, okunamayan firma: Klas
 ÇOK KAYNAKLI FİYAT (Gimbal): 8 ürün, değişen 2
 ÇOK KAYNAKLI FİYAT (Yazici): 23 ürün, değişen 0
 BİKAMERA YENİ ÜRÜN: 1 ürün bizde yok, liste: `rapor/bikamera_yeni.csv`
