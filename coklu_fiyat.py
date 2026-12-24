@@ -144,7 +144,9 @@ PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.c
                  ("https://www.bikamera.com/kategori/sarj-cihazlari-1?stoktakiler=1", "bikamera"),
                  ("https://www.bikamera.com/kategori/adaptor-pil-sarj-cihazlari?stoktakiler=1", "bikamera"),
                  ("https://www.bikamera.com/kategori/mobil-foto-video?stoktakiler=1", "bikamera"),
-                 ("https://www.bikamera.com/kategori/pro-video-1?stoktakiler=1", "bikamera")],
+                 ("https://www.bikamera.com/kategori/pro-video-1?stoktakiler=1", "bikamera"),
+                 ("https://www.bikamera.com/kategori/aksiyon-kamera-aksesuarlari?stoktakiler=1", "bikamera"),
+                 ("https://www.bikamera.com/kategori/filtreler-1?stoktakiler=1", "bikamera")],
 }))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
 MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045), "Yazici": (1.045, 1.07)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
@@ -160,13 +162,14 @@ def uygula(sync, urunler, ozet):
             ozet.append(f"ÇOK KAYNAKLI FİYAT ({ad}): HATA ({e}), bu turda uygulanmadı")
 
 
-KART_SINIR, KART_UCUZ_MARJ = 2000, 1.10  # Bikamera depolama, batarya, mobil ve video (grup "kart", "pil", "mobil", "video"): Bikamera fiyatı 2000 TL ve altıysa +%10, üstü +%4,5 (24 Aralık 2026)
-UCUZ_KATEGORI = ("hafiza-kartlari-ve-depolama", "bataryalar-ve-piller", "sarj-cihazlari-1", "adaptor-pil-sarj-cihazlari", "mobil-foto-video", "pro-video-1")
+KART_SINIR, KART_UCUZ_MARJ = 2000, 1.10  # Bikamera depolama, batarya, mobil, video, aksiyon ve filtre (grup "kart", "pil", "mobil", "video", "aksiyon", "filtre"): Bikamera fiyatı 2000 TL ve altıysa +%10, üstü +%4,5 (24 Aralık 2026)
+UCUZ_KATEGORI = ("hafiza-kartlari-ve-depolama", "bataryalar-ve-piller", "sarj-cihazlari-1", "adaptor-pil-sarj-cihazlari", "mobil-foto-video", "pro-video-1",
+                  "aksiyon-kamera-aksesuarlari", "filtreler-1")
 
 
 def _tek_fiyat(fiyat, marj, grup):
     """Tek firma satış fiyatı ve kullanılan marj."""
-    if grup in ("kart", "pil", "mobil", "video"):
+    if grup in ("kart", "pil", "mobil", "video", "aksiyon", "filtre"):
         marj = KART_UCUZ_MARJ if fiyat <= KART_SINIR else marj
         return int(math.ceil(round(fiyat * marj, 4))), marj
     return int(math.ceil(fiyat * marj)), marj
