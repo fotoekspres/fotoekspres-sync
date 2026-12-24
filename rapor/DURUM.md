@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **24.12.2026 20:41** (Türkiye saati)
+Son çalışma: **24.12.2026 23:41** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -12,12 +12,12 @@ Bütün kaynaklar okundu.
 |---|---|
 | KLAS NİKON | kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1 |
-| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 223, stoğu sıfırlanan 18 |
+| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
-| FOTOGRAFIUM SARAMONİC | kaynakta 39 ürün, bizde 35, eşleşen 31, değişen 3, stoğu sıfırlanan 0 |
+| FOTOGRAFIUM SARAMONİC | kaynakta 39 ürün, bizde 35, eşleşen 31, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu sıfırlanan 0 |
-| FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 63, değişen 44, stoğu sıfırlanan 0 |
+| FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 320 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
@@ -32,9 +32,9 @@ Bütün kaynaklar okundu.
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 110, stoğu sıfırlanan 3 |
-| FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 45, stoğu sıfırlanan 0 |
-| RAKİBE GÖRE FİYAT | 205 ürün, değişen 73 |
+| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
+| RAKİBE GÖRE FİYAT | 205 ürün, değişen 72 |
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
