@@ -79,7 +79,7 @@ Bu listelerdeki ürünlerin fiyatı ve stoğu tek kaynağa değil dört firmaya 
 - Okunan sayfalar ve marjlar `coklu_fiyat.py` içindedir (`PROFILLER`, `MARJLAR`, `EN_UCUZ`).
 - Ayrıntı: `rapor/coklu_fiyat*.txt`.
 - Bikamera kategorilerine sonradan eklenen veya stoğa giren, bizde olmayan ürünler: `rapor/bikamera_yeni.csv`.
-- Bikamera depolama ürünleri (grup `kart`): Bikamera fiyatı 2.000 TL ve altıysa +%10, üstündeyse +%4,5. Sitede önceden olan 29 kart Klas/Nova/Ak/Fotografium kuralında kalır (`data/bikamera_haric.csv`).
+- Bikamera depolama ve batarya ürünleri (grup `kart`, `pil`): Bikamera fiyatı 2.000 TL ve altıysa +%10, üstündeyse +%4,5. Sitede önceden olan 29 kart Klas/Nova/Ak/Fotografium kuralında kalır (`data/bikamera_haric.csv`).
 - Insta360 ürünleri ayrıdır: `insta360_fiyat.py` + `data/insta360_kaynak.csv` (resmî site).
 
 ## Rakibe göre fiyat (KLAS KART)
