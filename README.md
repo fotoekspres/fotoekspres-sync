@@ -71,7 +71,7 @@ Bu listelerdeki ürünlerin fiyatı ve stoğu tek kaynağa değil dört firmaya 
 | `coklu_kaynak_drone.csv` | Drone |
 | `coklu_kaynak_gimbal.csv` | Gimbal |
 | `coklu_kaynak_yazici.csv` | Yazıcı, kağıt, mürekkep (tek firma +%7) |
-| `coklu_kaynak_bikamera.csv` | Bikamera ürünleri: fiyat ve stok yalnız Bikamera'dan, +%4,5. `grup` sütunu, ileride pazaryeri dosyasına toplanacak ürünleri gösterir |
+| `coklu_kaynak_bikamera.csv` | Bikamera ürünleri: fiyat ve stok yalnız Bikamera'dan, +%4,5. Boya ürünleri de buradadır. `grup` sütunu, ileride pazaryeri dosyasına toplanacak ürünleri gösterir |
 | `bikamera_haric.csv` | Bikamera'da olup bilerek almadığımız ürünler (yeni ürün raporunda çıkmaz) |
 | `coklu_kaynak_excel.csv` | Excel ile güncellenen DJI ürünlerinden dört firmaya bağlananlar (`klas_stok.py` kullanır) |
 

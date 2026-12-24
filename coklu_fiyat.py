@@ -131,10 +131,14 @@ PROFILLER.append(("Yazici", os.path.join(KOK, "data", "coklu_kaynak_yazici.csv")
     "fotografium": [("https://fotografium.com/yazicilar?stock=1", "tsoft")],
 }))
 # Bikamera: fiyat ve stok yalnız Bikamera'dan, +%4,5 (kullanıcı kararı, 23 Aralık 2026).
-# Liste: sku, model, bikamera, grup. Yeni kategori gelince sayfası buraya eklenir.
+# Liste: sku, model, bikamera, grup. bikamera sütununda '|' ile birden çok adres olabilir (renk seçenekleri); stokta olan ilki kullanılır.
+# Boya ürünleri 24 Aralık 2026'da Fotokolik'ten Bikamera'ya bağlandı (kullanıcı kararı).
+# Yeni kategori gelince sayfası buraya eklenir.
 PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.csv"), {
     "bikamera": [("https://www.bikamera.com/kategori/tripod?stoktakiler=1", "bikamera"),
-                 ("https://www.bikamera.com/kategori/pro-isik?stoktakiler=1", "bikamera")],
+                 ("https://www.bikamera.com/kategori/pro-isik?stoktakiler=1", "bikamera"),
+                 ("https://www.bikamera.com/kategori/pro-audio-1?stoktakiler=1", "bikamera"),
+                 ("https://www.bikamera.com/marka/boya?stoktakiler=1", "bikamera")],
 }))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
 MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045), "Yazici": (1.045, 1.07)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
@@ -170,7 +174,7 @@ def _bikamera(sync, url):
                 continue
             yeni += 1
             a = re.search(r'showcase-title.*?<a[^>]*>(.*?)</a>', p, re.S)
-            _BIKAMERA_AD.setdefault(rf.yol(m.group(1)), (sync.temiz(a.group(1)).strip() if a else "", re.search(r"/kategori/([^?/]+)", url).group(1)))
+            _BIKAMERA_AD.setdefault(rf.yol(m.group(1)), (sync.temiz(a.group(1)).strip() if a else "", re.search(r"/(?:kategori|marka)/([^?/]+)", url).group(1)))
             kartlar[rf.yol(m.group(1))] = (fiyat, not re.search(r"stokta yok|tükendi|gelince haber", sync.temiz(p), re.I))
         if yeni == 0:
             break
@@ -200,7 +204,7 @@ def _oku(sync, sayfalar):
 def _bikamera_yeni(okunan, satirlar, ozet):
     """Takip edilen Bikamera kategorilerinde stokta olup bizde olmayanlar: rapor/bikamera_yeni.csv. Ürün yüklemez, yalnız bildirir."""
     haric_yol, rapor_yol = os.path.join(KOK, "data", "bikamera_haric.csv"), os.path.join(KOK, "rapor", "bikamera_yeni.csv")
-    bilinen = {rf.yol(r["bikamera"]) for r in satirlar if (r.get("bikamera") or "").strip()}
+    bilinen = {rf.yol(a) for r in satirlar for a in (r.get("bikamera") or "").split("|") if a.strip()}
     if os.path.exists(haric_yol):
         bilinen |= {rf.yol(r["bikamera"]) for r in csv.DictReader(open(haric_yol, encoding="utf-8"))}
     eski = {r["link"]: r["ilk_gorulme"] for r in csv.DictReader(open(rapor_yol, encoding="utf-8"))} if os.path.exists(rapor_yol) else {}
@@ -255,7 +259,8 @@ def _uygula(sync, urunler, ozet, profil, LISTE, SAYFALAR):
             if not hedef or okunan.get(kod) is None:
                 continue
             okundu = True
-            fiyat, stok = okunan[kod].get(rf.yol(hedef), (0.0, False))
+            secenek = [okunan[kod].get(rf.yol(a), (0.0, False)) for a in hedef.split("|")]
+            fiyat, stok = next((x for x in secenek if x[1] and x[0] > 0), secenek[0])
             if stok and fiyat > 0:
                 aday.append((ad, fiyat))
         saticilar = []

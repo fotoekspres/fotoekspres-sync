@@ -1,1 +1,1 @@
-bikamera_isik.xml
+bikamera_ses.xml
