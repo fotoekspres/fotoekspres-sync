@@ -1,1 +1,1 @@
-bikamera_pil.xml
+bikamera_mobil.xml
