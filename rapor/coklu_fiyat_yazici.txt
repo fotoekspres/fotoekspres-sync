@@ -1,4 +1,4 @@
-2026-12-24 06:00 UTC
+2026-12-24 07:59 UTC
 FE-CNN-17541 Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı: 20377 -> 20377 (stok 5) | 2. ucuz (Nova) + %4.5 | Klas 19499, Nova 19499, Ak Elektronik 26698
 FE-DNP-17542 DNP DS620 Termal Fotoğraf Yazıcısı: 67545 -> 67545 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 63848, Fotografium 64636
 FE-CTZ-17543 Citizen CX-02 Termal Fotoğraf Yazıcısı: 56335 -> 56335 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 51911, Fotografium 53909

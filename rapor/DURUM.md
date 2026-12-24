@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **24.12.2026 09:00** (Türkiye saati)
+Son çalışma: **24.12.2026 11:00** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -20,13 +20,13 @@ Bütün kaynaklar okundu.
 | FOTOKOLİK BOYA | kaynakta 257 ürün, bizde 103, eşleşen 103, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
-| NOVA SES | kaynakta 321 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
+| NOVA SES | kaynakta 320 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1117 ürün, bizde 716, eşleşen 716, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 124 ürün, bizde 127, eşleşen 115, değişen 71, stoğu sıfırlanan 12 |
-| KLAS CANON | kaynakta 183 ürün, bizde 159, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
+| KLAS CANON | kaynakta 183 ürün, bizde 159, eşleşen 151, değişen 1, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
 | KLAS DJI | kaynakta 72 ürün, bizde 75, eşleşen 65, değişen 1, stoğu sıfırlanan 1 |
 | NOVA MAKİNE | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
@@ -39,12 +39,12 @@ Bütün kaynaklar okundu.
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 5, okunamayan firma: Ak Elektronik |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 14, okunamayan firma: Ak Elektronik |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
-| ÇOK KAYNAKLI FİYAT (Drone) | 3 ürün, değişen 0, okunamayan firma: Klas |
+| ÇOK KAYNAKLI FİYAT (Drone) | 3 ürün, değişen 0, okunamayan firma: Klas, Ak Elektronik |
 | ÇOK KAYNAKLI FİYAT (Gimbal) | 8 ürün, değişen 2 |
 | ÇOK KAYNAKLI FİYAT (Yazici) | 23 ürün, değişen 0 |
 | BİKAMERA YENİ ÜRÜN | 1 ürün bizde yok, liste: `rapor/bikamera_yeni.csv` |
@@ -52,5 +52,5 @@ Bütün kaynaklar okundu.
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 119, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1009 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1008 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
