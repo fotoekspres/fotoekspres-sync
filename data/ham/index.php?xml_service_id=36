@@ -259,7 +259,7 @@
 <price1><![CDATA[24.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[3]]></stockAmount>
+<stockAmount><![CDATA[2]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f75/Benro-82-mm-Slim-UD-UV-SC-filtre_8775_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f75/Benro-82-mm-Slim-UD-UV-SC-filtre_8775_2.jpg]]></picture2Path>
@@ -2203,7 +2203,7 @@
 <price1><![CDATA[49.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[6]]></stockAmount>
+<stockAmount><![CDATA[5]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f40/Benro-T-800EX-Photo-ve-Video-Tri_9040_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f40/Benro-T-800EX-Photo-ve-Video-Tri_9040_2.jpg]]></picture2Path>
@@ -9317,33 +9317,6 @@
 
 
 <item>
-<stockCode><![CDATA[105ELC19295]]></stockCode>
-<label><![CDATA[Elinchrom RQ Lithium-Ion Battery 16.8V-3.3Ah]]></label>
-<status>1</status>
-<brand><![CDATA[Elinchrom]]></brand>
-<mainCategory><![CDATA[Stüdyo Işık]]></mainCategory>	
-<category><![CDATA[]]></category>
-<subCategory></subCategory>
-<isOptionedProduct>0</isOptionedProduct>
-<isOptionOfAProduct>0</isOptionOfAProduct>
-<rootProductStockCode><![CDATA[105ELC19295]]></rootProductStockCode>
-<marketPrice><![CDATA[397.00]]></marketPrice>
-<price1><![CDATA[397.00]]></price1>
-<tax><![CDATA[0.20]]></tax>	
-<currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[1]]></stockAmount>
-<stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f1/Elinchrom-RQ-Lithium-Ion-Battery_9201_1.jpg]]></picture1Path>
-<picture2Path><![CDATA[]]></picture2Path>
-<picture3Path><![CDATA[]]></picture3Path>
-<picture4Path><![CDATA[]]></picture4Path>
-<picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[<p><u><strong>Elinchrom RQ Lithium-Ion Battery 16.8V-3.3Ah</strong></u><br /><br />Elinchrom Quadra i&ccedil;in Lithium-Ion batarya.<br />Quadra kullanıcıları i&ccedil;in en ideal &ccedil;&ouml;z&uuml;md&uuml;r.<br />Boyutları k&uuml;&ccedil;&uuml;lt&uuml;lm&uuml;ş bu batarya ile Ranger Quadra &ccedil;ok kolay taşınabilir.<br />Daha hızlı geri d&ouml;n&uuml;ş s&uuml;resiyle tam g&uuml;&ccedil;te 320 &ccedil;akım sağlar.<br />&nbsp;* Hafif, k&uuml;&ccedil;&uuml;k boy<br />&nbsp;* Hafıza etkisi yok<br />&nbsp;* Y&uuml;ksek kapasite<br />&nbsp;* Basit kontrol d&uuml;ğmesi ile, ışıklı şarj durumu g&ouml;stergesi<br />&nbsp;* Sağlam konstr&uuml;ksiyon<br />&nbsp;* Y&uuml;ksek g&uuml;venlik devresi<br />&nbsp;* Batarya &uuml;zerinde yedek sigorta<br />&nbsp;* G&uuml;venli ak&uuml; kilitleme sistemi<br />&nbsp;* Uluslararası kılavuz ve test kriterlerini karşılar</p>]]></details>
-<barcode><![CDATA[7630006309093]]></barcode>
-</item>
-
-
-<item>
 <stockCode><![CDATA[105ELC24084]]></stockCode>
 <label><![CDATA[Elinchrom Plug-in S (ELC) Flaş Tüpü]]></label>
 <status>1</status>
@@ -13462,7 +13435,7 @@
 <price1><![CDATA[46.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[2]]></stockAmount>
+<stockAmount><![CDATA[1]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f84/Kaiser-Changing-Bag-69-x-76-cm-6_8484_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[]]></picture2Path>
@@ -13921,7 +13894,7 @@
 <price1><![CDATA[45.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[3]]></stockAmount>
+<stockAmount><![CDATA[2]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f13/Kaiser-All-Purpose-Magnifier-4-5_8513_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f13/Kaiser-All-Purpose-Magnifier-4-5_8513_2.jpg]]></picture2Path>
@@ -14704,7 +14677,7 @@
 <price1><![CDATA[5.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[79]]></stockAmount>
+<stockAmount><![CDATA[77]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f92/kaiser-optik-temizleyici-kagit-6_8592_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f92/kaiser-optik-temizleyici-kagit-6_8592_2.jpg]]></picture2Path>
@@ -15217,7 +15190,7 @@
 <price1><![CDATA[250.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[4]]></stockAmount>
+<stockAmount><![CDATA[3]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f67/Kaiser-LED-Slimlite-plano-LF-32-_9267_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f67/Kaiser-LED-Slimlite-plano-LF-32-_9267_2.jpg]]></picture2Path>
@@ -17944,7 +17917,7 @@
 <price1><![CDATA[24.50]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[10]]></stockAmount>
+<stockAmount><![CDATA[9]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f61/kaiser-hava-pompasi-6306-_MTAwNjExMzAz_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f61/kaiser-hava-pompasi-6306-_MTAwNjEzMjQ0_2.jpg]]></picture2Path>
@@ -20322,7 +20295,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f78/kaiser-polarizers-for-5284-and-5_MTAyNzgzNzA2_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f78/kaiser-polarizers-for-5284-and-5_MTAyNzgwNjA5_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f78/kaiser-polarizers-for-5284-and-5_MTAyNzgzODA4_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
@@ -20457,7 +20430,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f83/kaiser-rdmot-1-2-column-5623-_MTAyODMwNzIz_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f83/kaiser-rdmot-1-2-column-5623-_MTAyODMwMjI3_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f83/kaiser-rdmot-1-2-column-5623-_MTAyODMwNzI3_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f83/kaiser-rdmot-1-2-column-5623-_MTAyODMwNzI5_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
@@ -20538,7 +20511,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f86/kaiser-close-up-adapter-5627-_MTAyODYzNDA3_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f86/kaiser-close-up-adapter-5627-_MTAyODY1NTIw_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[]]></picture2Path>
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
@@ -20592,7 +20565,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f88/kaiser-45-30-book-cradle-book-co_MTAyODg0NjI2_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f88/kaiser-45-30-book-cradle-book-co_MTAyODg1MzI4_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f88/kaiser-45-30-book-cradle-book-co_MTAyODg0MzE5_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f88/kaiser-45-30-book-cradle-book-co_MTAyODg0NjI3_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f88/kaiser-45-30-book-cradle-book-co_MTAyODg0MzIw_4.jpg]]></picture4Path>
@@ -20700,7 +20673,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f92/kaiser-table-for-copying-works-5_MTAyOTI0MzEy_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f92/kaiser-table-for-copying-works-5_MTAyOTI1MDI2_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f92/kaiser-table-for-copying-works-5_MTAyOTI0MzE1_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
@@ -20781,7 +20754,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f95/kaiser-rsp-xtra-autodrive-copy-s_MTAyOTUyNjIy_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f95/kaiser-rsp-xtra-autodrive-copy-s_MTAyOTU0NjQz_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f95/kaiser-rsp-xtra-autodrive-copy-s_MTAyOTUyNjI0_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f95/kaiser-rsp-xtra-autodrive-copy-s_MTAyOTUyNjI2_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
@@ -20808,7 +20781,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f96/kaiser-copy-plate-5901-_MTAyOTY1OTMz_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f96/kaiser-copy-plate-5901-_MTAyOTY0MzQy_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f96/kaiser-copy-plate-5901-_MTAyOTY1OTM0_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
@@ -20835,7 +20808,7 @@
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
 <stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
-<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTcxNDEx_1.jpg]]></picture1Path>
+<picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTc0MDU4_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTcxNDEx_2.jpg]]></picture2Path>
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f97/kaiser-flashtrig-16-radio-trigge_MTAyOTcxNDEx_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>

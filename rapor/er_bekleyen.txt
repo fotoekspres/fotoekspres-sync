@@ -1,6 +1,7 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 19
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 20
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+FDCA69226	SMALLRİG	SmallRig 6379 Canon EOS R6 V HawkLock Hızlı Çıkarma Kamera Kafes Kiti
 KF08.082	K&F Concept	K&F Concept KF08.082  3 Kademeli 110.000 RPM Elektrikli Hava Üfleyici Taşınabilir Toz Temizleme Cihazı
 KF08.068	K&F Concept	K&F Concept KF08.068 Şarjlı Hava 15.000 RPM Üfleyici Fırçasız Motorlu 3 Kademeli Güç Ayarlı Taşınabilir Toz Temizleme Cihazı
 KF08.074	K&F Concept	K&F Concept KF08.074 2'si 1 Arada 300.000 RPM Manyetik Hava Üfleyici ve Vakumlu Temizleyici  Kademeli Şarjlı Fırçasız Motor
