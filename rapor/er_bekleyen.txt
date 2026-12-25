@@ -1,6 +1,9 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 26
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 29
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+SKU.2222	K&F Concept	K&F Concept SKU.2222 Sony E-Mount Uyumlu 7 Parça Gövde Kapağı Arka Lens Kapağı Flaş Yuvası Kapağı ve Temizlik Seti
+KF31.054	K&F Concept	K&F Concept KF31.054 3'lü Esnek 3M Yapışkanlı Kask Montaj Aparatı GoPro / DJI Osmo Action / Insta360 Uyumlu
+KF12.0002V1	K&F Concept	K&F Concept KF12.0002V1 Insta360 X5 / Ace Pro 2 Uyumlu Manyetik Hızlı Çıkarma Adaptörü
 KF3102.0201.0020	K&F Concept	K&F Concept KF3102 DJI Osmo Pocket 4 / 3 / Xtra Muse Filtre Saklama Bölmeli Sert Koruyucu Taşıma Kılıfı  Pembe
 KF3102.0201.0010	K&F Concept	K&F Concept KF3102 DJI Osmo Pocket 4 / 3 / Xtra MuseFiltre Saklama Bölmeli Sert Koruyucu Taşıma Kılıfı Mavi
 KF1204.0405.0010	K&F Concept	K&F Concept KF1204 DJI Osmo Pocket 4P Koruyucu Kılıf Siyah
