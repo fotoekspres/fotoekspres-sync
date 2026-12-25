@@ -1,10 +1,11 @@
-2026-12-25 11:07 UTC
-Excel hazır: feed/klas_stok.xls — 382 ürün (348 stokta, 34 stok 0)
-Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 5 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+2026-12-25 19:02 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (349 stokta, 34 stok 0)
+Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
+Dünden bu yana değişen: 71 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 3 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): XML 10899 < Klas 12599 -> Klas fiyatı esas alındı
 FE-SNY-13085 Sony GP-VPT3 Kablosuz Uzaktan Kumandalı Çekim Kolu: XML 6999 < Klas 7999 -> Klas fiyatı esas alındı
 FE-SNY-13160 Sony A7 IV Body + Sigma 24-70mm f/2.8 DG DN II Art: XML 144999 < Klas 146399 -> Klas fiyatı esas alındı
 
@@ -12,8 +13,74 @@ Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
 
 Değişenler:
-FE-CNN-13265 Canon PowerShot V10 Vlog Kamera: fiyat 29781 -> 29781, stok 5 -> 0
-FE-CNN-13417 Canon RF 1.4X Extender: fiyat 30670 -> 30670, stok 5 -> 0
-FE-SNY-13085 Sony GP-VPT3 Kablosuz Uzaktan Kumandalı Çekim Kolu: fiyat 7314 -> 8359, stok 5 -> 5
-FE-SNY-13152 Sony Alpha A1 II Body: fiyat 407549 -> 395636, stok 5 -> 5
-FE-SNY-13160 Sony A7 IV Body + Sigma 24-70mm f/2.8 DG DN II Art: fiyat 151524 -> 152987, stok 5 -> 5
+FE-DJI-12972 DJI Osmo 360 II Motosiklet Set 256GB Hafıza Kartı : fiyat 44225 -> 42792, stok 5 -> 5
+FE-DJI-12973 DJI Osmo 360 II Motosiklet Set 128GB Hafıza Kartı : fiyat 42119 -> 40754, stok 5 -> 5
+FE-DJI-12974 DJI Osmo 360 II Adventure Combo: fiyat 38123 -> 36887, stok 5 -> 5
+FE-DJI-12975 DJI Osmo 360 II Limitless Riding Combo: fiyat 34127 -> 33021, stok 5 -> 5
+FE-DJI-12976 DJI Osmo 360 II Standard Combo: fiyat 35628 -> 34474, stok 5 -> 5
+FE-DJI-12977 DJI Lito X1 Fly More Combo DJI RC N3: fiyat 38663 -> 37410, stok 5 -> 5
+FE-DJI-12978 DJI Osmo Mobile 8 (Sadece Cihaz): fiyat 7343 -> 7105, stok 5 -> 5
+FE-DJI-12979 DJI Mic Mini 2S (2TX + 1RX + Şarj Kutusu): fiyat 10583 -> 10240, stok 5 -> 5
+FE-DJI-12980 DJI Mic Mini 2S (1TX + 1RX): fiyat 5615 -> 5433, stok 5 -> 5
+FE-DJI-12981 DJI Mic Mini 2S (1TX + 1 Mobile RX + Şarj Kutusu): fiyat 6479 -> 6269, stok 5 -> 5
+FE-DJI-12982 DJI Mic Mini 2 (1 TX + 1 RX): fiyat 4967 -> 4806, stok 5 -> 5
+FE-DJI-12983 DJI Osmo Mobile 8P Creator Combo: fiyat 16199 -> 15674, stok 5 -> 5
+FE-DJI-12984 DJI Power 1000 Mini: fiyat 43199 -> 41799, stok 5 -> 5
+FE-DJI-12985 DJI Matrice 4D Drone ( RC Plus 2 Enterprise ): fiyat 581747 -> 562895, stok 5 -> 5
+FE-DJI-12986 DJI Dock 3 Drone: fiyat 877777 -> 849331, stok 5 -> 5
+FE-DJI-12987 DJI Osmo Pocket 4P Standard Combo Gimbal: fiyat 45467 -> 43993, stok 5 -> 5
+FE-DJI-12988 DJI Osmo 360 Adjustable Quick-Release Adapter Moun: fiyat 4211 -> 4074, stok 5 -> 5
+FE-DJI-12989 DJI Mic Mini 2 Transmitter: fiyat 3779 -> 3656, stok 5 -> 5
+FE-DJI-12990 DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case: fiyat 4319 -> 4179, stok 5 -> 5
+FE-DJI-12991 DJI Mic Mini 2 (2 TX + 1 Mobile RX + Charging Case: fiyat 7127 -> 6896, stok 5 -> 5
+FE-DJI-12992 DJI Mic Mini 2 (2 TX + 1 RX + Charging Case): fiyat 6371 -> 6164, stok 5 -> 5
+FE-DJI-12993 DJI Osmo Pocket 4 Standard Combo: fiyat 31751 -> 30722, stok 5 -> 5
+FE-DJI-12994 DJI Lito 1 Drone: fiyat 19871 -> 19227, stok 5 -> 5
+FE-DJI-12995 DJI Osmo Pocket 4 Creator Combo: fiyat 42875 -> 41485, stok 5 -> 5
+FE-DJI-12996 DJI Intelligent Flight Battery PLUS (Mini 5 Pro): fiyat 6371 -> 6164, stok 0 -> 0
+FE-DJI-12997 DJI Avata 360 Fly More Combo (RC 2): fiyat 62423 -> 60400, stok 5 -> 5
+FE-DJI-12998 DJI Avata 360 Motion Fly More Combo: fiyat 68903 -> 66670, stok 5 -> 5
+FE-DJI-12999 DJI Avata 2 Fly Smart Combo Üç Bataryalı: fiyat 50759 -> 49114, stok 5 -> 5
+FE-DJI-13000 DJI RS 5 Gimbal Stabilizer Combo Kit: fiyat 41039 -> 39709, stok 5 -> 5
+FE-DJI-13001 DJI Neo 2 Fly More Combo: fiyat 29375 -> 28423, stok 5 -> 5
+FE-DJI-13002 DJI Neo 2 Motion Fly More Combo: fiyat 36157 -> 34986, stok 5 -> 5
+FE-DJI-13003 DJI Osmo Action 6 Waterproof Case: fiyat 7019 -> 6791, stok 5 -> 5
+FE-DJI-13004 DJI Osmo Action 6 Adventure Combo: fiyat 34883 -> 33752, stok 5 -> 5
+FE-DJI-13006 DJI Osmo 2.5m Karbon Fiber Selfie Stick: fiyat 9935 -> 9613, stok 5 -> 5
+FE-DJI-13007 DJI Osmo High-Strength Carbon Fiber Invisible Self: fiyat 4023 -> 3893, stok 5 -> 5
+FE-DJI-13008 DJI Osmo Dual Heavy-Duty Clamp (Motosiklet için): fiyat 4319 -> 4179, stok 5 -> 5
+FE-DJI-13009 DJI Osmo Nano Standard Combo Aksiyon Kamerası (64 : fiyat 22032 -> 21318, stok 5 -> 5
+FE-DJI-13011 DJI Mini 5 Pro Fly More Combo Plus (DJI RC2): fiyat 73439 -> 71059, stok 5 -> 5
+FE-DJI-13012 DJI Mini 5 Pro Fly More Combo (RC2): fiyat 69119 -> 66879, stok 5 -> 5
+FE-DJI-13013 DJI Mini 5 Pro Fly More Combo (RC-N3): fiyat 58643 -> 56742, stok 5 -> 5
+FE-DJI-13014 DJI Mini 5 Pro Drone: fiyat 51083 -> 49427, stok 5 -> 5
+FE-DJI-13015 DJI Mic 3 Kamera Montajlı Kablosuz Alıcı: fiyat 9935 -> 9613, stok 5 -> 5
+FE-DJI-13016 DJI Mic 3 Kompakt Kablosuz Mikrofon Sistemi/Kamera: fiyat 12959 -> 12539, stok 5 -> 5
+FE-DJI-13017 DJI Osmo 360 Standard Combo Aksiyon Kamerası: fiyat 27755 -> 26855, stok 5 -> 5
+FE-DJI-13018 DJI Osmo 360 Adventure Combo Aksiyon Kamerası: fiyat 35099 -> 33961, stok 5 -> 5
+FE-DJI-13019 DJI RS 4 Mini: fiyat 19547 -> 18913, stok 5 -> 5
+FE-DJI-13020 DJI Osmo Mobile 7 Smartphone Gimbal: fiyat 5399 -> 5224, stok 0 -> 0
+FE-DJI-13021 DJI Osmo Pocket 3 Vlog Combo (DJI Mic Mini İki Kiş: fiyat 43091 -> 41694, stok 5 -> 5
+FE-DJI-13024 DJI Mic 3 Mobile Phone Adapter (Lightning): fiyat 2267 -> 2193, stok 5 -> 5
+FE-DJI-13025 DJI Mic Mini Transmitter (Infinity Black): fiyat 3131 -> 3029, stok 5 -> 5
+FE-DJI-13026 DJI Mic Mini Transmitter (Arctic White): fiyat 3131 -> 3029, stok 5 -> 5
+FE-DJI-13027 DJI Mic Mini Tek Kişilik Kompakt Kablosuz Mikrofon: fiyat 4643 -> 4492, stok 0 -> 0
+FE-DJI-13028 DJI Mic Mini İki Kişilik Kompakt Kablosuz Mikrofon: fiyat 6263 -> 6060, stok 5 -> 5
+FE-DJI-13030 DJI Zenmuse X5R SSD (512GB): fiyat 4752 -> 4598, stok 5 -> 5
+FE-DJI-13032 DJI Osmo Pocket 3 Battery Handle: fiyat 7451 -> 7209, stok 0 -> 0
+FE-DJI-13034 DJI Neo Intelligent Flight Battery: fiyat 2429 -> 2350, stok 0 -> 0
+FE-DJI-13035 DJI Osmo Action 5 Extreme Battery Plus (1950mAh): fiyat 3671 -> 3552, stok 5 -> 5
+FE-DJI-13036 DJI Osmo Action 5 Pro Adventure Combo: fiyat 30887 -> 29886, stok 5 -> 5
+FE-DJI-13039 DJI Osmo Pocket 3 Creator Combo: fiyat 28727 -> 27796, stok 0 -> 0
+FE-DJI-13040 DJI Osmo Pocket 3 Standard: fiyat 34127 -> 33021, stok 5 -> 5
+FE-DJI-13041 DJI Osmo Action 4 Camera Adventure Combo: fiyat 21275 -> 20585, stok 5 -> 5
+FE-DJI-13042 DJI Osmo Action 4 Camera Standard: fiyat 16739 -> 16196, stok 5 -> 5
+FE-DJI-13043 DJI OM Fill Light Phone Clamp: fiyat 3995 -> 3865, stok 5 -> 5
+FE-DJI-13044 DJI Osmo Action 3-4-5 için Waterproof Case Su Altı: fiyat 6263 -> 6060, stok 5 -> 5
+FE-DJI-13045 DJI ND Filtre Seti (Mavic 3) ND4, ND8, ND16, ND32: fiyat 4967 -> 4806, stok 0 -> 0
+FE-DJI-13046 DJI Pocket 2 Do-It-All Handle: fiyat 4967 -> 4806, stok 0 -> 0
+FE-DJI-13162 DJI Wireless Microphone Transmitter (Pocket 2 için: fiyat 5075 -> 4910, stok 5 -> 5
+FE-DJI-13165 DJI Mavic 2 Enterprise Zoom Fly More Combo: fiyat 195994 -> 189642, stok 5 -> 5
+FE-DJI-13168 DJI Ronin-S Multi-Camera Control Cable (Sony Multi: fiyat 1943 -> 1880, stok 5 -> 5
+FE-DJI-13171 DJI Mavic 2 Enterprise Zoom Drone: fiyat 146305 -> 141564, stok 5 -> 5
+FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): fiyat 11389 -> 13166, stok 0 -> 0
