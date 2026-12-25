@@ -15,6 +15,7 @@ Foto Ekspres (fotoekspres.com, İdeaSoft) ürünlerinin fiyat ve stoklarını ba
 | Excel-Platinium | `feed/klas_stok.xls` | DJI / Sony / Canon (sadece **Stok + Fiyat** adımı) |
 | XML BANKASI, ANADOLUİRFAN, ANADOLUİRFA1 | `feed/bos.xml` | Boş dosya. Eski entegrasyonlar yanlışlıkla çekilirse ürün açılmasın diye. **Silinmemeli.** |
 | 3E Commerce paneli (pazaryerleri), "fotokolik" XML kaynağı | `feed/pazaryeri_telesin.xml` | Telesin + K&F Concept + PULUZ, eski Fotokolik XML yapısında (`pazaryeri_uret.py`) |
+| panel.flymiletr.com (kendi pazaryeri panelimiz) | `pazaryeri` dalı: `pazaryeri_bikamera.xml` | Bikamera ürünleri, tek dosya, kategorileri içinde (`pazaryeri_bikamera.py`, ürün listesi `data/pazaryeri_bikamera.csv`). İdeaSoft'a verilmez |
 
 Linkler `https://raw.githubusercontent.com/fotoekspres/fotoekspres-sync/main/feed/<dosya>` biçimindedir. Bu dosyaların adı değişirse İdeaSoft'taki link de değiştirilmelidir.
 
@@ -28,6 +29,7 @@ Site fiyatları ancak İdeaSoft'ta ilgili entegrasyon güncellendiğinde ("Dosya
 |---|---|---|
 | Gunluk fiyat-stok (`sync.yml` → `sync.py`) | Günde 8 kez: 02:20, 05:20, 08:20, 10:20, 14:20, 17:20, 20:20, 23:20 (dışarıdan tetiklenir) | Bütün grupları ve dört firmalı takip listelerini tarar, `feed/fotoekspres.xml`, Erdijital dosyaları ve raporları üretir |
 | Klas DJI-Sony-Canon Excel (`klas_stok.yml` → `klas_stok.py`) | 3 saatte bir (00:47, 03:47, 06:47 ... Türkiye saati) | `feed/klas_stok.xls` |
+| Pazaryeri XML Bikamera (`pazaryeri_bikamera.yml`) | Her saat :38 | Bikamera'dan fiyat ve stok okur, `pazaryeri` dalındaki XML'i yeniler |
 | Klas hafiza karti urunleri (`klas_kart.yml`) | Elle | Klas hafıza kartı ürünlerini ilk kez üretir (yapıldı) |
 | Fiyat analizi (`analiz.yml` → `analiz_topla.py`) | Elle | Makine ve lens fiyatlarını `data/analiz/` klasörüne toplar |
 | Erdijital yeni urunler eklendi (`er_eklendi.yml`) | Elle | Erdijital'den yeni ürünler siteye yüklendikten sonra çalıştırılır |

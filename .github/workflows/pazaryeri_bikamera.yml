@@ -1,0 +1,36 @@
+name: Pazaryeri XML (Bikamera)
+on:
+  schedule:
+    - cron: "38 * * * *"   # her saat :38'de. Panel (panel.flymiletr.com) her saat :05'te okur.
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pazaryeri-dali   # ana dalı yazan işlerden ayrı; onları bekletmez
+  cancel-in-progress: false
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bikamera'yi oku, XML'i uret
+        run: |
+          if git ls-remote --exit-code --heads origin pazaryeri > /dev/null; then
+            git fetch -q --depth 1 origin pazaryeri
+            git show FETCH_HEAD:durum.json > /tmp/durum.json
+          fi
+          python pazaryeri_bikamera.py /tmp/durum.json /tmp/cikti
+      - name: pazaryeri dalina yaz
+        run: |
+          cp -r .git /tmp/cikti/.git
+          cd /tmp/cikti
+          git config user.name "fotoekspres-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git checkout -q --orphan yeni
+          git add -A
+          git commit -q -m "Pazaryeri XML: $(TZ=Europe/Istanbul date '+%F %H:%M')"
+          git push -q -f origin yeni:pazaryeri
