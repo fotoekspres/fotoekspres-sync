@@ -1,4 +1,4 @@
-2026-12-25 05:41 UTC
+2026-12-25 07:42 UTC
 FE-ULZ-17471 Ulanzi JJ05 GlideGo Karbon Fiber Seyahat Tripodu T140: 22990 -> 22990 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 22000
 FE-ULZ-17472 Ulanzi TT35 Karbon Fiber Yürüyüş Çubuğu Tripod Seti T068: 12540 -> 12540 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 12000
 FE-ULZ-17473 Ulanzi MT-59 Çok Fonksiyonlu Alüminyum Tripod Monopod 3114: 10346 -> 10346 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 9900
@@ -394,7 +394,7 @@ FE-SDK-17774 SanDisk Ultra 128GB microSDXC 100MB/s Hafıza Kartı SDSQUNR-128G-G
 FE-SDK-17775 SanDisk Ultra 256GB microSDXC 100MB/s Hafıza Kartı SDSQUNR-256G-GN3MN: 2665 -> 2665 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 2550
 FE-SDK-17776 SanDisk Ultra 256GB microSDXC 150MB/s A1 Hafıza Kartı SDSQUAC-256G-GN6MN: 2874 -> 2874 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 2750
 FE-SDK-17777 SanDisk High Endurance 64GB microSDXC V30 Hafıza Kartı + SD Adaptör SDSQQNR-064G-GN6IA: 1760 -> 1760 (stok 5) | tek firma (Bikamera) + %10 | Bikamera 1600
-FE-LXR-17778 Lexar Professional 1066x 64GB microSDXC 160MB/s V30 A2 Hafıza Kartı + SD Adaptör: 1320 -> 1320 (stok 5) | tek firma (Bikamera) + %10 | Bikamera 1200
+FE-LXR-17778 Lexar Professional 1066x 64GB microSDXC 160MB/s V30 A2 Hafıza Kartı + SD Adaptör: 1320 -> 1320 (stok 0) | hiçbir firmada stok yok | -
 FE-SDK-17779 SanDisk Extreme PRO 64GB CompactFlash 160MB/s UDMA 7 Hafıza Kartı SDCFXPS-064G-X46: 6741 -> 6741 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 6450
 FE-SDK-17780 SanDisk Extreme PRO 256GB CFexpress Type B 1700MB/s FIFA World Cup 2026 Edition SDCFE-256G-GF4NN: 18288 -> 18288 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 17500
 FE-SDK-17781 SanDisk QuickFlow microSD USB-C UHS-II Kart Okuyucu SDDR-B751-GNANN: 2035 -> 2035 (stok 5) | tek firma (Bikamera) + %10 | Bikamera 1850
