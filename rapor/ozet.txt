@@ -1,9 +1,9 @@
-2026-12-24 23:42 UTC
+2026-12-25 02:44 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483, FE-BNR-13484, FE-BNR-13487
-FOTOKOLİK TELESİN: kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 1, stoğu sıfırlanan 0
+FOTOKOLİK TELESİN: kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TLS-13661, FE-TLS-13687, FE-TLS-13705, FE-TLS-13715, FE-TLS-13719, FE-TLS-13725, FE-TLS-13760, FE-TLS-13764, FE-TLS-13775, FE-TLS-13790, FE-TLS-13807, FE-TLS-13821, FE-TLS-13830, FE-TLS-13834, FE-TLS-13836, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16734, FE-TLS-16739, FE-TLS-16742, FE-TLS-16745, FE-TLS-16754, FE-TLS-16757, FE-TLS-16760, FE-TLS-17446, FE-TLS-17447, FE-TLS-17448, FE-TLS-17450, FE-TLS-17451, FE-TLS-17453, FE-TLS-17454, FE-TLS-17455, FE-TLS-17456, FE-TLS-17457, FE-TLS-17458, FE-TLS-17459, FE-TLS-17460, FE-TLS-17461
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13913, FE-RDE-13927, FE-RDE-13929, FE-RDE-13934
@@ -14,7 +14,7 @@ FOTOKOLİK SES: kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu
   stokta olmayan/bulunamayan: FE-ULZ-14065, FE-ULZ-14072, FE-HLL-14278
 FOTOGRAFIUM SES: kaynakta 442 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-LUC-14097, FE-LUC-14098, FE-MAO-14120, FE-MAO-14121, FE-MAO-14123, FE-HLL-14261
-KLAS SES: kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
+KLAS SES: kaynakta 170 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0
 NOVA SES: kaynakta 320 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-LNG-14049
 GDX: kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0
