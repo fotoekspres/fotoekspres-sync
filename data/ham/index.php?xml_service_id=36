@@ -15487,7 +15487,7 @@
 <price1><![CDATA[1923.50]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[1]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f73/Kaiser-Copy-Stand-Tabla-Kolon-Se_9373_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f73/Kaiser-Copy-Stand-Tabla-Kolon-Se_9373_2.jpg]]></picture2Path>
@@ -20064,7 +20064,7 @@
 
 <item>
 <stockCode><![CDATA[109KAISER5294]]></stockCode>
-<label><![CDATA[Kaiser Metal Plate for Copylizer and Illumina (5294)]]></label>
+<label><![CDATA[Kaiser Copylizer ve Aydınlatma Tabanları İçin Metal Plaka (5294)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20091,7 +20091,7 @@
 
 <item>
 <stockCode><![CDATA[109KAISER5301]]></stockCode>
-<label><![CDATA[Kaiser RS 2 CP Copy Stand (5301)]]></label>
+<label><![CDATA[Kaiser RS 2 CP Taşınabilir Copy Stand (5301)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20111,14 +20111,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser RS 2 CP Taşınabilir Copy Stand (5301)</u></strong><br />Yansıma &ouml;nleyici, mat gri kaplamalı taban platformu &uuml;zerinde santimerte ve in&ccedil; &ouml;l&ccedil;ekleri basılıdır.<br />Kılavuz kolonu, santimetre ve in&ccedil; &ouml;l&ccedil;ekli mat siyah, eloksallı al&uuml;minyum profilden &uuml;retilmiştir.<br />Y&uuml;kseklik ayarı, plastik rulmanlı, s&uuml;rt&uuml;nmeli hareket sistemi ve el krankı ile yapılır. Kamera kolu, kılavuz kolondan uzaklığı değiştirmek i&ccedil;in yatay olarak ayarlanabilir. Ayar aralığı yaklaşık 7 cm&#39;dir.&nbsp;<br />Montaj vidası 1/4&quot; tir.<br />Kolon, taban platformuna d&uuml;z bir şekilde katlanır.<br />Taşıma sapı ve geniş omuz askısı bulunan sağlam bir taşıma &ccedil;antası (67 x 47 x 23 cm) i&ccedil;inde komple set.<br />Taban platformu (G x Y x D) 400 x 25 x 420) mm<br />Kılavuz kolon y&uuml;ksekliği 60 cm<br />Maksimum taşıma kapatitesi 1.5 kg<br />&nbsp;</p>]]></details>
 <barcode><![CDATA[4001072053013]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER5361]]></stockCode>
-<label><![CDATA[Kaiser Repro Kid Copy Stand (5361)]]></label>
+<label><![CDATA[Kaiser Kompakt Reprodüksiyon Standı (5361)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20138,14 +20138,14 @@
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA2_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA2_4.jpg]]></picture4Path>
 <picture5Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f72/kaiser-repro-kid-copy-stand-5361_MTAyNzI0NjA2_5.jpg]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser Kompakt Reprod&uuml;ksiyon Standı (5361)</u></strong><br />K&uuml;&ccedil;&uuml;k ve hafif kameralar i&ccedil;in s&uuml;per kompakt reprod&uuml;ksiyon standı.<br />Taban platformu, yansıma &ouml;nleyici mat gri kaplamalıdır.<br />Kılavuz kolonu santimetre ve in&ccedil; &ouml;l&ccedil;eklidir.<br />Kamera kolunun y&uuml;ksekliği ayarlanabilir ve kamera montaj vidası 1/4&quot; dişlidir.<br />Taban platformu (G x Y x D) 32 x 1.9 x 38 cm<br />Kolon y&uuml;ksekliği 59 cm<br />Maksimum taşıma kapasitesi 1 kg</p>]]></details>
 <barcode><![CDATA[4001072053617]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER5362]]></stockCode>
-<label><![CDATA[Kaiser Reprokid LED Reproduction Starter Kit (5362)]]></label>
+<label><![CDATA[Kaiser LED Işıklı Reprokid Başlangıç Kiti (5362)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20165,14 +20165,14 @@
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f73/kaiser-reprokid-led-reproduction_MTAyNzMzMjMw_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser LED Işıklı Reprokid Başlangı&ccedil; Kiti (5362)</u></strong><br />İki boyutlu g&ouml;r&uuml;nt&uuml;leri kopyalamak ve k&uuml;&ccedil;&uuml;k, d&uuml;z nesneleri akıllı telefonunuz ya da hafif bir kamera ile yukarıdan hassas bir şekilde fotoğraflamak i&ccedil;in eksiksiz bir set.<br />Kamera ya da birlikte verilen telefon tutucusunu monte etmek i&ccedil;in kompakt reprokit replika standı ile yumuşak ve eşit aydınlatma i&ccedil;in iki LED masa lambasından oluşmaktadır.</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER5504]]></stockCode>
-<label><![CDATA[Kaiser Metal Base Plate (5504)]]></label>
+<label><![CDATA[Kaiser Metal Taban Platformu (5504)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20192,14 +20192,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser Metal Taban Platformu (5504)</u></strong><br /><u>4407</u>, <u>4475</u> ve diğer kılavuz kolonları i&ccedil;in d&ouml;kme tabanlı, koyu gri &ccedil;elik levha.<br />16 mm standart pimli (k&uuml;&ccedil;&uuml;k pim) aksesuarlar i&ccedil;in montaj adapt&ouml;r&uuml; (&ouml;rneğin <u>5040</u>) sol veya sağ tarafa monte edilebilir.<br />Ayakların y&uuml;ksekliği ayarlanabilir.<br />Boyutlar; (G&nbsp;x D) 45 x 45 cm<br />Levha kalınlığı 8 mm<br />Ağırlık; yaklaşık 13.5 kg<br />&nbsp;</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER5517]]></stockCode>
-<label><![CDATA[Kaiser Grid Baseboard with Levelling Feet (5517)]]></label>
+<label><![CDATA[Kaiser 45x50 Taban Platformu (5517)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20219,14 +20219,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser 45x50 Taban Platformu (5517)</u></strong><br />Mat gri kaplamalı, kılavuz kolonun takılması i&ccedil;in monte edilmiş kaideli, milimetrik baskılı, santimetre ve in&ccedil; &ouml;l&ccedil;ekli taban platformu.<br />Kaideye entegre edilmiş su terazisi ve&nbsp;&nbsp;y&uuml;ksekliği ayrı ayrı ayarlanabilen ayaklar.<br />Boyutlar (G x Y x D) 450 x 28 x 500 mm</p>]]></details>
 <barcode><![CDATA[4001072055178]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER5539]]></stockCode>
-<label><![CDATA[Kaiser RLR Camera Arm (5539)]]></label>
+<label><![CDATA[Kaiser RLR Kamera Kolu (5539)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20246,14 +20246,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser RLR Kamera Kolu (5539)</u></strong><br />Yatay ayarlanabilir ve kilitlenebilir kamera yuvası.<br />Kol u&ccedil;larında ayarlanabilir tutucular bulunur.<br />Kamera yatay ve dikey konumda monte edilebilir. Kitaplardan sayfa &ccedil;oğaltma i&ccedil;in <u>5571</u> kitap tutucu ile kullanım i&ccedil;in idealdir.<br />Kamera yuvası ayar aralığı; merkezden sağa ve sola 15 cm</p>]]></details>
 <barcode><![CDATA[4001072055390]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER5542]]></stockCode>
-<label><![CDATA[Kaiser RB 40D LED Lighting Unit (5542)]]></label>
+<label><![CDATA[Kaiser RB 40D LED Işık Ünitesi (5542)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20273,7 +20273,7 @@
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f77/kaiser-rb-40d-led-lighting-unit-_MTAyNzcyNjIw_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f77/kaiser-rb-40d-led-lighting-unit-_MTAyNzcyNjIx_4.jpg]]></picture4Path>
 <picture5Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f77/kaiser-rb-40d-led-lighting-unit-_MTAyNzcyNjIx_5.jpg]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser RB 40D LED Işık &Uuml;nitesi (5542)</u></strong><br />Eşit ve yumuşak aydınlatma i&ccedil;in iki adet 40 watt PL 40D panel LED lambalı, kısılabilir g&uuml;n ışığı aydınlatma sistemi.<br />Renk sıcaklığı 5600 Kelvin (G&uuml;n ışığı. N&ouml;tr renk oluşturma) ve renk doğruluğu indeksi; CRI 95.<br />Kızıl&ouml;tesi ve UV bileşenlerinden arındırılmış titreşimsiz ışık.<br />Armat&uuml;rler ayrı ayrı kontrol edilebilir. Yayılan ışığı dağıtıp y&ouml;nlendirerek yumuşak aydınlatma ve y&uuml;ksek parlaklık sağlar. Y&uuml;ksek kaliteli plastikten yapılmıştır ve destek &ccedil;ubukları boyunca d&ouml;nebilir, y&uuml;ksekliği ayarlanabilir.<br />* Işık kaynağı; 2 x 200 y&uuml;ksek CRI LED (SMD)<br />* Renk sıcaklığı 5600 Kelvin<br />* Renk doğruluğu indeksi&nbsp; CRI: 95<br />* Işın a&ccedil;ısı&nbsp;80&deg; (Armat&uuml;r başına)<br />* Işık yayılım alanı 28 x 20 cm<br />* Aydınlatma 3300 LUX<br />* G&uuml;&ccedil; t&uuml;ketimi 2 x 40 Watt<br />* &Ccedil;alışma gerilimi 100 - 240 V<br />* Destek &ccedil;ubukları uzunluğu 73.5 cm<br />* Destek &ccedil;ubukları kesiti 20 x 20 mm</p><p>&nbsp;</p><p>&nbsp;</p><p><br />&nbsp;</p>]]></details>
 <barcode><![CDATA[4001072055420]]></barcode>
 </item>
 

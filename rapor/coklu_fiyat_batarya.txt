@@ -1,4 +1,4 @@
-2026-12-25 11:34 UTC
+2026-12-25 14:42 UTC
 FE-CNN-16941 Canon NB-13L Batarya: 4424 -> 4424 (stok 5) | 2. ucuz (Fotografium) + %3 | Ak Elektronik 4129, Fotografium 4295, Nova 4299, Klas 4990
 FE-CNN-16942 Canon LP-E19 Batarya: 11329 -> 11329 (stok 5) | 2. ucuz (Klas) + %3 | Ak Elektronik 10775, Klas 10999
 FE-CNN-16943 Canon LP-E17 Batarya: 2977 -> 2977 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 2869, Klas 2890, Nova 2949, Ak Elektronik 3099
@@ -19,13 +19,13 @@ FE-CNN-16957 Canon CG-110E Şarj Cihazı: 1059 -> 1059 (stok 5) | tek firma (Fot
 FE-CNN-16958 Canon AC-E6N AC Adaptör: 6677 -> 6677 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 6299
 FE-CNN-16959 Canon CA-A10 AC Adaptör: 13779 -> 13779 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 12999
 FE-CNN-16960 Canon CA-946 AC Adaptör: 19079 -> 19079 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 17999
-FE-SNY-16961 Sony BC-ZD1 Şarj Cihazı: 9661 -> 9661 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Klas 8499, Ak Elektronik 9379, Fotografium 9499
+FE-SNY-16961 Sony BC-ZD1 Şarj Cihazı: 9661 -> 9661 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Klas 8499, Ak Elektronik 9379
 FE-SNY-16962 Sony BC-SAD1 Şarj Cihazı: 9784 -> 9784 (stok 5) | 2. ucuz (Fotografium) + %3 | Ak Elektronik 9375, Fotografium 9499, Nova 9999
 FE-SNY-16963 Sony ACC-TRDCY Kit: 1059 -> 1059 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 999
 FE-SNY-16964 Sony NP-FV50A Batarya: 4633 -> 4633 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 4370
 FE-SNY-16965 Sony ACC-BBV5 Kit: 4133 -> 4133 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 3899
 FE-SNY-16966 Sony BP-U100 Batarya: 44918 -> 44918 (stok 0) | hiçbir firmada stok yok | -
-FE-SNY-16967 Sony BP-U70 Batarya: 26287 -> 26287 (stok 0) | hiçbir firmada stok yok | -
+FE-SNY-16967 Sony BP-U70 Batarya: 26287 -> 26285 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 24797
 FE-SNY-16968 Sony BC-TRW Şarj Cihazı: 4239 -> 4239 (stok 0) | hiçbir firmada stok yok | -
 FE-NKN-16969 Nikon EN-EL18d Batarya: 17771 -> 17771 (stok 0) | hiçbir firmada stok yok | -
 FE-NKN-16970 Nikon EN-EL24 Batarya: 1409 -> 1409 (stok 5) | tek firma (Nova) + %6 | Nova 1329
