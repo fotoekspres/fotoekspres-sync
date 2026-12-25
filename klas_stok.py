@@ -36,7 +36,7 @@ RAPOR = os.path.join(KOK, "rapor", "klas_stok.txt")
 
 # stok kodu ön eki: (XML adresi, marj %)  -- marj değişecekse sadece burası değişir
 KAYNAK = {
-    "DJI": ("https://flymileturkiye.xyz/site-sync-feed/3.xml", 8.0),
+    "DJI": ("https://flymileturkiye.xyz/site-sync-feed/3.xml", 4.5),
     "CNN": ("https://flymileturkiye.xyz/site-sync-feed/4.xml", 4.5),
     "SNY": ("https://flymileturkiye.xyz/site-sync-feed/5.xml", 4.5),
 }
