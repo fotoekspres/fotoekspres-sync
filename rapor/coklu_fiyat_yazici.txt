@@ -1,23 +1,23 @@
-2026-12-25 14:53 UTC
+2026-12-25 17:46 UTC
 FE-CNN-17541 Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı: 20377 -> 20377 (stok 5) | 2. ucuz (Nova) + %4.5 | Klas 19499, Nova 19499, Ak Elektronik 26698
-FE-DNP-17542 DNP DS620 Termal Fotoğraf Yazıcısı: 68249 -> 68423 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 63848, Fotografium 65476
-FE-CTZ-17543 Citizen CX-02 Termal Fotoğraf Yazıcısı: 56923 -> 57067 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 51911, Fotografium 54609
-FE-CTZ-17544 Citizen CY-02 Termal Fotoğraf Yazıcısı: 38064 -> 38160 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 35663
+FE-DNP-17542 DNP DS620 Termal Fotoğraf Yazıcısı: 68423 -> 68423 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 63848, Fotografium 65476
+FE-CTZ-17543 Citizen CX-02 Termal Fotoğraf Yazıcısı: 57067 -> 57067 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 51911, Fotografium 54609
+FE-CTZ-17544 Citizen CY-02 Termal Fotoğraf Yazıcısı: 38160 -> 38160 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 35663
 FE-CNN-17545 Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı (Beyaz): 11341 -> 11341 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 10599
 FE-CNN-17546 Canon SELPHY CP1500 Fotoğraf Yazıcısı + KP-36IP Kağıt Seti: 12786 -> 12786 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 11949
 FE-PLD-17547 Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Siyah): 9629 -> 9629 (stok 5) | tek firma (Klas) + %7 | Klas 8999
 FE-PLD-17548 Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Beyaz): 8024 -> 8024 (stok 5) | tek firma (Nova) + %7 | Nova 7499
 FE-PLD-17549 Polaroid Hi-Print 4x6 Fotoğraf Yazıcısı: 9201 -> 9201 (stok 0) | hiçbir firmada stok yok | -
-FE-CNN-17550 Canon KP-108IN Fotoğraf Kağıdı ve Kartuş Seti (108 Yaprak): 3099 -> 3102 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 2399, Fotografium 2968
+FE-CNN-17550 Canon KP-108IN Fotoğraf Kağıdı ve Kartuş Seti (108 Yaprak): 3102 -> 3102 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 2399, Fotografium 2968
 FE-CNN-17551 Canon KP-36IP Fotoğraf Kağıdı ve Kartuş Seti (36 Yaprak): 1880 -> 1880 (stok 5) | 2. ucuz (Klas) + %4.5 | Fotografium 1499, Klas 1799
 FE-CNN-17552 Canon RP-54 Fotoğraf Kağıdı ve Kartuş Seti (54 Yaprak): 1637 -> 1637 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 1529
 FE-CNN-17553 Canon VP-101 Fotoğraf Kağıdı Deneme Paketi (A4 + 10x15 cm, 20 Yaprak): 267 -> 267 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 249
 FE-CNN-17554 Canon PFI-4100 12 Renk Mürekkep Seti (imagePROGRAF PRO-1100): 51204 -> 51204 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 46999, Fotografium 48999
 FE-CNN-17555 Canon PFI-1000 12 Renk Mürekkep Seti (imagePROGRAF PRO-1000): 49798 -> 49798 (stok 5) | tek firma (Ak Elektronik) + %7 | Ak Elektronik 46540
-FE-CTZ-17556 Citizen CX-02 10x15 / 15x20 cm Kağıt ve Ribbon Seti (CX2-MS68-2PC): 8133 -> 8153 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 6662, Fotografium 7801
-FE-CTZ-17557 Citizen CY-02 10x15 cm Kağıt ve Ribbon Seti 2x700 (CY-MS46-PC): 11598 -> 11627 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 10866
-FE-CTZ-17558 Citizen CY-02 15x20 cm Kağıt ve Ribbon Seti 2x350 (CY-MS68-A5): 12192 -> 12223 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 11423
-FE-DNP-17559 DNP DS620 15x20 cm Kağıt ve Ribbon Seti (2x200): 8625 -> 8646 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 8080
+FE-CTZ-17556 Citizen CX-02 10x15 / 15x20 cm Kağıt ve Ribbon Seti (CX2-MS68-2PC): 8153 -> 8153 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 6662, Fotografium 7801
+FE-CTZ-17557 Citizen CY-02 10x15 cm Kağıt ve Ribbon Seti 2x700 (CY-MS46-PC): 11627 -> 11627 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 10866
+FE-CTZ-17558 Citizen CY-02 15x20 cm Kağıt ve Ribbon Seti 2x350 (CY-MS68-A5): 12223 -> 12223 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 11423
+FE-DNP-17559 DNP DS620 15x20 cm Kağıt ve Ribbon Seti (2x200): 8646 -> 8646 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 8080
 FE-PLD-17560 Polaroid Color i-Type Film (8 Fotoğraf): 1283 -> 1283 (stok 5) | tek firma (Klas) + %7 | Klas 1199
 FE-PLD-17561 Polaroid Color i-Type Film İkili Paket (16 Fotoğraf): 2514 -> 2514 (stok 5) | tek firma (Klas) + %7 | Klas 2349
 FE-PLD-17562 Polaroid Color i-Type Film X40 Paket (40 Fotoğraf): 5670 -> 5670 (stok 5) | tek firma (Klas) + %7 | Klas 5299
