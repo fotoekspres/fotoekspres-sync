@@ -1,7 +1,7 @@
-2026-12-25 07:39 UTC
-FE-ATM-17278 Atomos Shinobi II 5.2" 4K HDMI HDR Monitör: 27559 -> 27559 (stok 5) | en ucuz (Ak Elektronik) + %6 | Ak Elektronik 25999, Fotografium 26068, Nova 26264
-FE-ATM-17279 Atomos Shinobi 7" 4K HDMI/SDI HDR Monitör: 44095 -> 44095 (stok 5) | en ucuz (Ak Elektronik) + %6 | Ak Elektronik 41599, Fotografium 41632, Nova 41944
-FE-ATM-17280 Atomos Shinobi GO HDMI Kamera Üstü Monitör: 24274 -> 24274 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 22900, Nova 23072
+2026-12-25 11:42 UTC
+FE-ATM-17278 Atomos Shinobi II 5.2" 4K HDMI HDR Monitör: 27559 -> 27559 (stok 5) | en ucuz (Ak Elektronik) + %6 | Ak Elektronik 25999, Nova 26264, Fotografium 31282
+FE-ATM-17279 Atomos Shinobi 7" 4K HDMI/SDI HDR Monitör: 44095 -> 44095 (stok 5) | en ucuz (Ak Elektronik) + %6 | Ak Elektronik 41599, Nova 41944, Fotografium 49958
+FE-ATM-17280 Atomos Shinobi GO HDMI Kamera Üstü Monitör: 24274 -> 24457 (stok 5) | en ucuz (Nova) + %6 | Nova 23072, Fotografium 27480
 FE-ATM-17281 Atomos Ninja RAW 5" HDMI Kayıtçı Monitör: 44307 -> 44307 (stok 5) | en ucuz (Klas) + %6 | Klas 41799, Ak Elektronik 45788, Fotografium 45856
 FE-ATM-17282 Atomos Ninja Ultra 5.2" 4K HDMI Kayıtçı Monitör: 42127 -> 42127 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 39742, Ak Elektronik 39849
 FE-ATM-17283 Atomos Ninja TX GO 5.2" HDMI Wi-Fi Kayıtçı Monitör: 55913 -> 55913 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 52748

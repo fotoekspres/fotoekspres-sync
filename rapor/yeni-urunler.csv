@@ -1,6 +1,7 @@
 grup,urun,kaynak_fiyat,url
 KLAS NİKON,Nikon AF-S DX NIKKOR 55-200mm f/4-5.6G ED VR II Lens,21999.00,/urun/nikon-af-s-dx-nikkor-55-200mm-f-4-5-6g-ed-vr-ii-lens
 KLAS NİKON,Nikon DSLR Omuz Çantası,1018.04,/urun/nikon-dslr-omuz-cantasi
+NOVA GİMBAL,DJI RS 5 Gimbal,30849.00,/urun/dji-rs-5-gimbal-48460
 FOTOKOLİK TELESİN,Telesin Osmo Pocket 4 için Dolgu Işığı (2'li Set),1299.00,https://www.fotokolik.com/xml/S5-BGD-23-TDJ
 FOTOKOLİK TELESİN,Telesin iPhone 17 Pro ve Pro Max için Master Lens iPhone 17 Pro - P5-FLT-014-TIP,6479.00,https://www.fotokolik.com/xml/P5-FLT-014-TIP-17PRO
 FOTOKOLİK TELESİN,"Telesın Osmo Nano Su Geçirmez Kılıf (60M), Osmo Nano Waterproof Dive Case",1522.00,https://www.fotokolik.com/xml/S4-WTP-13-TDJ
@@ -168,8 +169,7 @@ FOTOGRAFIUM SES,Boya BY-BM3011 Kompakt Shotgun Mikrofon,1500.00,https://fotograf
 FOTOGRAFIUM SES,Boya BY-BM3031 Profesyonel Shotgun Mikrofon,4500.00,https://fotografium.com/boya-by-bm3031-profesyonel-shotgun-mikrofon
 FOTOGRAFIUM SES,Boya BY-VG380 Akıllı Telefon Video Kiti,3000.00,https://fotografium.com/boya-by-vg380-akilli-telefon-video-kiti-23756
 FOTOGRAFIUM SES,Hollyland Lark Max Duo İkili Kablosuz Mikrofon Sistemi,9204.00,https://fotografium.com/hollyland-lark-max-duo-ikili-kablosuz-mikrofon-sistemi-28877
-FOTOGRAFIUM SES,Hollyland Lark M2 Combo İkili Kablosuz Mikrofon Sistemi - Siyah,5999.00,https://fotografium.com/hollyland-lark-m2-combo-ikili-kablosuz-mikrofon-sistemi-siyah
-FOTOGRAFIUM SES,Hollyland Lark M1 Duo İkili Kablosuz Mikrofon Sistemi,4149.00,https://fotografium.com/hollyland-lark-m1-duo-ikili-kablosuz-mikrofon-sistemi-28881
+FOTOGRAFIUM SES,Hollyland Lark M1 Duo İkili Kablosuz Mikrofon Sistemi,215841.00,https://fotografium.com/hollyland-lark-m1-duo-ikili-kablosuz-mikrofon-sistemi-28881
 FOTOGRAFIUM SES,Boya BY-WM8 Pro Kit-2 Pro. İkili Kablosuz Mikrofon,7649.00,https://fotografium.com/boya-by-wm8-pro-kit-2-pro-ikili-kablosuz-mikrofon
 FOTOGRAFIUM SES,Boya BY-DM100 Type-c Girişli Telefon Mikrofonu,2000.00,https://fotografium.com/boya-by-dm100-type-c-girisli-telefon-mikrofonu-23600
 FOTOGRAFIUM SES,Boya BY-K1 Lightning to 3.5mm Mikrofon Kablosu,1100.00,https://fotografium.com/boya-by-k1-lightning-to-35mm-mikrofon-kablosu-23537
@@ -231,13 +231,15 @@ FOTOGRAFIUM SES,Boya BY-WHM8 Pro Kablosuz Dinamik El Mikrofonu,5500.00,https://f
 FOTOGRAFIUM SES,Boya BY-WM4 Pro TX Kablosuz Mikrofon Vericisi,3500.00,https://fotografium.com/boya-by-wm4-pro-tx-kablosuz-mikrofon-vericisi-23568
 FOTOGRAFIUM SES,Comica CVM-DL-XLR Erkek 3.5mm TRS Alıcısı için Ses Kablosu,1029.00,https://fotografium.com/comica-cvm-dl-xlr-erkek-35mm-trs-alicisi-icin-ses-kablosu
 FOTOGRAFIUM SES,Benro RAMC1 Yaka Mikrofonu,1224.00,https://fotografium.com/benro-ramc1-yaka-mikrofonu-21450
-FOTOGRAFIUM SES,Hollyland Lark C1 Duo İkili Kablosuz Mikrofon Sistemi (IOS Uyumlu),6451.00,https://fotografium.com/hollyland-lark-c1-duo-ikili-kablosuz-mikrofon-sistemi-ios-uyumlu-28883
+FOTOGRAFIUM SES,Hollyland Lark C1 Duo İkili Kablosuz Mikrofon Sistemi (IOS Uyumlu),7741.00,https://fotografium.com/hollyland-lark-c1-duo-ikili-kablosuz-mikrofon-sistemi-ios-uyumlu-28883
 FOTOGRAFIUM SES,RODE PodMic Mikrofon,10144.00,https://fotografium.com/rode-podmic-mikrofon
 FOTOGRAFIUM SES,RODE Lavalier GO,6295.00,https://fotografium.com/rode-lavalier-go
 FOTOGRAFIUM SES,SmallRig 4851B Kablosuz Telefon Video Monitörü (Vlog Kiti),5767.00,https://fotografium.com/smallrig-4851b-kablosuz-telefon-video-monitoru-vlog-kiti
 FOTOGRAFIUM SES,Saramonic K9 Digital DUO UHF Kablosuz Yaka Mikrofonu,41999.00,https://fotografium.com/saramonic-k9-digital-duo-uhf-kablosuz-yaka-mikrofonu
 FOTOGRAFIUM SES,SmallRig 4706 S60 Kablosuz Mikrofon (Beyaz / USB-C Versiyonu),5128.00,https://fotografium.com/smallrig-4706-s60-kablosuz-mikrofon-beyaz-usb-c-versiyonu
 FOTOGRAFIUM SES,Oem Marka Ecm-nv1 Mikrofon Sony-Panasonic Video Kameralar ile Uyumlu,1029.00,https://fotografium.com/oem-marka-ecm-nv1-mikrofon-sony-panasonic-video-kameralar-ile-uyumlu
+FOTOGRAFIUM SES,Hollyland Lark C1 Duo İkili Kablosuz Mikrofon Sistemi (Android Uyumlu),6555.00,https://fotografium.com/hollyland-lark-c1-duo-ikili-kablosuz-mikrofon-sistemi-android-uyumlu-28885
+FOTOGRAFIUM SES,Hollyland Lark M2 Transmitter / Yalnız Verici (Mikrofon),3995.00,https://fotografium.com/lark-m2-transmitter-yalniz-verici-mikrofon
 FOTOGRAFIUM SES,OM SYSTEM VN-540PC Ses Kayıt Cihazı (4GB),3199.00,https://fotografium.com/om-system-vn-540pc-ses-kayit-cihazi-4gb
 FOTOGRAFIUM SES,Comica BoomX-U U2 Mini Çiftli Yaka Röportaj Mikrofonu,3089.00,https://fotografium.com/comica-boomx-u-u2-mini-ciftli-yaka-roportaj-mikrofonu
 FOTOGRAFIUM SES,Rode NTG-4 Boom Mikrofon,23618.00,https://fotografium.com/rode-ntg-4-boom-mikrofon
@@ -256,7 +258,7 @@ FOTOGRAFIUM SES,RODE WS-LAV Pop-Filtre / Windshield,2237.00,https://fotografium.
 FOTOGRAFIUM SES,Sennheiser 005022 CL1-N EW Alıcı Kablosu 3.5mm ile 3.5mm,2299.00,https://fotografium.com/sennheiser-cl1-n-ew-serisi-kamera-montaj-alicisi-icin-35mm-ile-35mm-cikis-kablosu
 FOTOGRAFIUM SES,RODE MiniFur-LAV Windshield,1665.00,https://fotografium.com/rode-minifur-lav-windshield
 FOTOGRAFIUM SES,RODE i-XLR Dijital XLR Dönüştürücü (XLR to Lightning),6503.00,https://fotografium.com/rode-i-xlr-dijital-xlr-donusturucu-xlr-to-lightning
-FOTOGRAFIUM SES,Ultrasync One. Global Versiyon,18287.00,https://fotografium.com/ultrasync-one-global-versiyon
+FOTOGRAFIUM SES,Ultrasync One. Global Versiyon,21944.00,https://fotografium.com/ultrasync-one-global-versiyon
 FOTOGRAFIUM SES,SmallRig BSM2352 Mikrofon Tutucu,2883.00,https://fotografium.com/smallrig-bsm2352-mikrofon-tutucu
 FOTOGRAFIUM SES,Saramonic Blink 500 ProX RXDi iPhone İçin Kablosuz Mikrofon Alıcı Ünite,3599.00,https://fotografium.com/saramonic-blink-500-prox-rxdi-iphone-icin-kablosuz-mikrofon-alici-unite
 FOTOGRAFIUM SES,Yongnuo YN220 Rüzgarlıklı Cardioid Shotgun Mikrofon,2199.00,https://fotografium.com/yongnuo-yn220-ruzgarlikli-cardioid-shotgun-mikrofon
@@ -302,6 +304,7 @@ FOTOGRAFIUM SES,RODE VXLR+ Minijack XLR Dönüştürücü,2497.00,https://fotogr
 FOTOGRAFIUM SES,Tascam US-2x2HR Ses Kartı,11561.00,https://fotografium.com/tascam-us-2x2-hr-ses-karti
 FOTOGRAFIUM SES,Tascam DR-70D DSLR Kameralar için 4-Kanal Ses Kayıt Cihazı,21399.00,https://fotografium.com/tascam-dr-70d-dslr-kameralar-icin-4-kanal-ses-kayit-cihazi
 FOTOGRAFIUM SES,Tascam Model 24 Mikser & Dijital Kayıt Cihazı,89433.00,https://fotografium.com/tascam-model-24-dijital-kayit-cihazi
+FOTOGRAFIUM SES,LARK MAX Transmitter (Black) / Yalnız Verici Mikrofon,10800.00,https://fotografium.com/lark-max-transmitter-black-yalniz-verici-mikrofon
 FOTOGRAFIUM SES,DJI Mic 3 Kablosuz Mikrofon Seti (1 Kişilik),12499.00,https://fotografium.com/dji-mic-3-kablosuz-mikrofon-seti-1-kisilik
 FOTOGRAFIUM SES,Luucco AirWave K2 Wireless Yaka Mikrofonu (Combo),4900.00,https://fotografium.com/luucco-airwave-k2-wireless-yaka-mikrofonu-combo
 FOTOGRAFIUM SES,Luucco AirWave K2 Wireless Yaka Mikrofonu (Kamera),3500.00,https://fotografium.com/luucco-airwave-k2-wireless-yaka-mikrofonu-type-c-25281
@@ -379,6 +382,8 @@ FOTOGRAFIUM SES,RODE Micon 8 Adaptör,1353.00,https://fotografium.com/rode-micon
 FOTOGRAFIUM SES,Boya BY-BA20 Masa Tipi Mikrofon Standı,2100.00,https://fotografium.com/boya-by-ba20-masa-tipi-mikrofon-standi-24586
 FOTOGRAFIUM SES,Boya BY-WM8 Pro Kit-3 Kablosuz El Mikrofonu Seti,12999.00,https://fotografium.com/boya-by-wm8-pro-kit-3-kablosuz-el-mikrofonu-seti-47130
 FOTOGRAFIUM SES,Boya BY-WM8 Pro Kit-1 Prof. Kablosuz Mikrofon,6000.00,https://fotografium.com/boya-by-wm8-pro-kit-1-prof-kablosuz-mikrofon
+FOTOGRAFIUM SES,Hollyland Lark M1 Solo Tekli Kablosuz Mikrofon Sistemi,156015.00,https://fotografium.com/hollyland-lark-m1-solo-tekli-kablosuz-mikrofon-sistemi
+FOTOGRAFIUM SES,Hollyland Solidcom SE-5S Kablosuz Intercom Sistemi Global Version (5 Kullanıcı),53500.00,https://fotografium.com/hollyland-solidcom-se-5s-kablosuz-intercom-sistemi-global-version-5-kullanici
 FOTOGRAFIUM SES,DJI Mic 3 Charging Case,7499.00,https://fotografium.com/dji-mic-3-charging-case
 FOTOGRAFIUM SES,DJI Mic 3 Receiver,7899.00,https://fotografium.com/dji-mic-3-receiver
 FOTOGRAFIUM SES,Zoom H6studio 6 Kanallı 32-Bit Float Ses Kayıt Cihazı,31213.00,https://fotografium.com/zoom-h6studio-6-kanalli-32-bit-float-ses-kayit-cihazi
@@ -432,7 +437,6 @@ FOTOGRAFIUM SES,DJI Mic Mini 2S Verici,4899.00,https://fotografium.com/dji-mic-m
 FOTOGRAFIUM SES,DJI Mic Mini 2S Kablosuz Yaka Mikrofonu (1 Verici + 1 Alıcı),5689.00,https://fotografium.com/dji-mic-mini-2s-kablosuz-yaka-mikrofonu-1-verici-1-alici
 FOTOGRAFIUM SES,DJI Mic Mini 2S Kablosuz Yaka Mikrofonu (1 Verici + 1 Mobil Alıcı + Şarj Kutusu),5689.00,https://fotografium.com/dji-mic-mini-2s-verici-mobil-alici-sarj-kutusu
 FOTOGRAFIUM SES,Apexel 2'li Kablosuz Yaka Mikrofonu (2.4G Type-C),2081.00,https://fotografium.com/apexel-2li-kablosuz-yaka-mikrofonu-24g-type-c
-FOTOGRAFIUM SES,Apexel Kablosuz Yaka Mikrofonu 2'si 1 Arada (Şarj Kutulu),2705.00,https://fotografium.com/apexel-kablosuz-yaka-mikrofonu-2si-1-arada-sarj-kutulu
 FOTOGRAFIUM SES,7Ryms iRay DW40 4 Kanal Mini Kablosuz Yaka Mikrofonu (Beyaz),12999.00,https://fotografium.com/7ryms-iray-dw40-4-kanal-mini-kablosuz-yaka-mikrofonu-beyaz
 FOTOGRAFIUM SES,7Ryms iRay DW40 4 Kanal Mini Kablosuz Yaka Mikrofonu (Siyah),12999.00,https://fotografium.com/7ryms-iray-dw40-4-kanal-mini-kablosuz-yaka-mikrofonu-siyah
 FOTOGRAFIUM SES,Sennheiser Profile Boom Arm,6999.00,https://fotografium.com/sennheiser-profile-boom-arm
@@ -465,6 +469,7 @@ FOTOGRAFIUM SES,Maono BA92 Mikrofon Boom Kolu,6399.00,https://fotografium.com/ma
 FOTOGRAFIUM SES,Comica CVM-D-UC II 3.5mm TRS USB-C Ses Çıkış Mikrofon Kablosu,1091.00,https://fotografium.com/comica-cvm-d-uc-ii-35mm-trs-usb-c-ses-cikis-mikrofon-kablosu
 FOTOGRAFIUM SES,Comica CVM-D-MI 3.5mm TRS LİGHTNİNG Ses Çıkış Mikrofon Kablosu,1781.00,https://fotografium.com/comica-cvm-d-mi-35mm-trs-lightning-ses-cikis-mikrofon-kablosu
 FOTOGRAFIUM SES,Hollyland LARK A1 Duo Type-C Kablosuz Yaka Mikrofonu Sistemi (Siyah),3059.00,https://fotografium.com/hollyland-lark-a1-duo-type-c-kablosuz-yaka-mikrofonu-sistemi-siyah
+FOTOGRAFIUM SES,Hollyland Solidcom M1 Pro Full-Duplex Wireless Intercom System | 8 Beltpacks & Headsets,11390.00,https://fotografium.com/hollyland-solidcom-m1-pro-full-duplex-wireless-intercom-system-8-beltpacks-headsets
 FOTOGRAFIUM SES,RODE Wireless Micro 2 Kişilik Kablosuz Yaka Mikrofonu (Camera Kit),12485.00,https://fotografium.com/rode-wireless-micro-2-kisilik-kablosuz-yaka-mikrofonu-camera-kit
 FOTOGRAFIUM SES,BOYA BOYAMIC 2 Uyumlu Lightning Adaptör,1350.00,https://fotografium.com/boya-boyamic-2-uyumlu-lightning-adaptor
 FOTOGRAFIUM SES,Boya BY-V4 Mikrofon Alıcısı - Type-C,2500.00,https://fotografium.com/boya-by-v4-mikrofon-alicisi-type-c
@@ -929,8 +934,8 @@ HOBİFOTO INSTAX,Fujifilm Instax Square White Marble Film 10’lu Film Skt:2022,
 HOBİFOTO INSTAX,Fujifilm Instax Square Star Illumination instax film Black skt:2021,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-star-illumination-instax-film-black-skt2021/
 KLAS KART,SanDisk 256GB Extreme Pro CompactFlash 160MB/sn Hafıza Kartı,18349.00,/urun/sandisk-256gb-extreme-pro-compactflash-160mb-sn-hafiza-karti
 KLAS KART,Sony MRW-G3 CFexpress Type A Kart Okuyucu,10199.00,/urun/sony-mrw-g3-cfexpress-type-a-kart-okuyucu
-KLAS KART,Think Tank Cable Management 30,2099.00,/urun/think-tank-cable-management-30
-KLAS KART,Think Tank Cable Management 20,1799.00,/urun/think-tank-cable-management-20
+KLAS KART,Think Tank Cable Management 30,2150.00,/urun/think-tank-cable-management-30
+KLAS KART,Think Tank Cable Management 20,1855.00,/urun/think-tank-cable-management-20
 KLAS KART,DJI Zenmuse X5R SSD (512GB),4400.00,/urun/dji-zenmuse-x5r-ssd-512gb
 KLAS KART,Sony SL-MG5 500GB 1000MB/S Tough SSD Type-C Taşınabilir Disk,6999.00,/urun/sony-sl-mg5-500gb-1000mb-s-tough-ssd-type-c-tasinabilir-disk
 KLAS KART,Sony 480GB CFexpress 4.0 Type A TOUGH Hafıza Kartı,24899.00,/urun/sony-480gb-cfexpress-4-0-type-a-tough-hafiza-karti
@@ -975,27 +980,27 @@ KLAS DJI,DJI Osmo Pocket 4P Vlog Combo Gimbal,47399.00,/urun/dji-osmo-pocket-4p-
 KLAS DJI,DJI Osmo Nano Standard Combo Aksiyon Kamerası (128 GB),22099.00,/urun/dji-osmo-nano-standard-combo-aksiyon-kamerasi-128-gb
 KLAS DJI,DJI RS 4 Mini Combo,20899.00,/urun/dji-rs-4-mini-combo
 KLAS DJI,DJI Osmo Action 5 Pro Standard Combo,20099.00,/urun/dji-osmo-action-5-pro-standard
-FOTOKOLİK K&F,K&F Concept 200cm Alüminyum Tripod (O234A7+FH-03),7497.00,https://www.fotokolik.com/xml/KF09.136
+FOTOKOLİK K&F,K&F Concept 200cm Alüminyum Tripod (O234A7+FH-03),6979.00,https://www.fotokolik.com/xml/KF09.136
 FOTOKOLİK K&F,K&F Concept 9.8'' Magic Arm with Super Clamp,1997.00,https://www.fotokolik.com/xml/KF31.131
-FOTOKOLİK K&F,K&F Concept iPhone Uyumlu MagSafe Selfie Çubuğu & Tripod (162cm),1497.00,https://www.fotokolik.com/xml/KF09.139
-FOTOKOLİK K&F,K&F Concept Magic Arm Clamp Kit (22''),3247.00,https://www.fotokolik.com/xml/KF31.201
-FOTOKOLİK K&F,K&F Concept 100cm Duvara Monte Üçgen Bom Kolu,2297.00,https://www.fotokolik.com/xml/KF34.047
+FOTOKOLİK K&F,K&F Concept iPhone Uyumlu MagSafe Selfie Çubuğu & Tripod (162cm),1479.00,https://www.fotokolik.com/xml/KF09.139
+FOTOKOLİK K&F,K&F Concept Magic Arm Clamp Kit (22''),2941.00,https://www.fotokolik.com/xml/KF31.201
+FOTOKOLİK K&F,K&F Concept 100cm Duvara Monte Üçgen Bom Kolu,2239.00,https://www.fotokolik.com/xml/KF34.047
 FOTOKOLİK K&F,K&F Concept 58 mm ND2-400 Lens Filtresi (Nano-B Serisi),1422.00,https://www.fotokolik.com/xml/KF01.1109
 FOTOKOLİK K&F,K&F Concept 67 mm CPL Lens Filtresi (Nano-C Serisi),1222.00,https://www.fotokolik.com/xml/KF01.1439
 FOTOKOLİK K&F,K&F Concept 67 mm ND2-400 Lens Filtresi (Nano-B Serisi),1922.00,https://www.fotokolik.com/xml/KF01.1111
 FOTOKOLİK K&F,K&F Concept Osmo Pocket 4P ND2-32 Filtre,2249.00,https://www.fotokolik.com/xml/KF0103.0202.0010
-FOTOKOLİK K&F,K&F Concept 82 mm ND2-32+CPL Filtre (2'si 1 Arada),5997.00,https://www.fotokolik.com/xml/KF01.1088V2
-FOTOKOLİK K&F,K&F Concept 67 mm ND2-32+CPL Filtre (2'si 1 Arada),5497.00,https://www.fotokolik.com/xml/KF01.1085V2
-FOTOKOLİK K&F,K&F Concept 58 mm ND Filtre ND2-400 Değişken (1-9 Stop),5222.05,https://www.fotokolik.com/xml/KF01.1461
+FOTOKOLİK K&F,K&F Concept 82 mm ND2-32+CPL Filtre (2'si 1 Arada),5553.05,https://www.fotokolik.com/xml/KF01.1088V2
+FOTOKOLİK K&F,K&F Concept 67 mm ND2-32+CPL Filtre (2'si 1 Arada),5078.05,https://www.fotokolik.com/xml/KF01.1085V2
+FOTOKOLİK K&F,K&F Concept 58 mm ND Filtre ND2-400 Değişken (1-9 Stop),5078.05,https://www.fotokolik.com/xml/KF01.1461
 FOTOKOLİK K&F,K&F Concept Insta360 X6 Lens Koruyucu Premium (HD UV),2497.00,https://www.fotokolik.com/xml/KF0104.0311.0020
 FOTOKOLİK K&F,K&F Concept Insta360 X6 Lens Koruyucu Standart (HD UV),1899.00,https://www.fotokolik.com/xml/KF0104.0311.0010
-FOTOKOLİK K&F,K&F Concept 77 mm CPL Lens Filtresi (Nano-C Serisi),1499.00,https://www.fotokolik.com/xml/KF01.1441
-FOTOKOLİK K&F,"K&F Concept Tripod Yatay Orta Kolon – 360° Döner, 5 kg Taşıma",2999.00,https://www.fotokolik.com/xml/KF31.037
-FOTOKOLİK K&F,"K&F Concept Tekerlekli Tripod Altlığı (Dolly) – Kilitli Tripod Tekerlekleri, 20 kg",4999.00,https://www.fotokolik.com/xml/KF31.118
+FOTOKOLİK K&F,K&F Concept 77 mm CPL Lens Filtresi (Nano-C Serisi),1479.00,https://www.fotokolik.com/xml/KF01.1441
+FOTOKOLİK K&F,"K&F Concept Tripod Yatay Orta Kolon – 360° Döner, 5 kg Taşıma",1479.00,https://www.fotokolik.com/xml/KF31.037
+FOTOKOLİK K&F,"K&F Concept Tekerlekli Tripod Altlığı (Dolly) – Kilitli Tripod Tekerlekleri, 20 kg",4604.00,https://www.fotokolik.com/xml/KF31.118
 FOTOKOLİK K&F,K&F Concept Osmo 360 II Metal Koruyucu Kafes (Osmo 360 Uyumlu),2499.00,https://www.fotokolik.com/xml/KF1204.0403.0010
 FOTOKOLİK K&F,K&F Concept Insta360 Luna Ultra Manyetik Hızlı Bağlantı Aparatı,1699.00,https://www.fotokolik.com/xml/KF3107.0909.0010
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max ND2-32 Değişken ND Filtre (Siyah),2399.00,https://www.fotokolik.com/xml/KF0105.0201.0040
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max ND2-32 Değişken ND Filtre (Kırmızı),2399.00,https://www.fotokolik.com/xml/KF0105.0201.0010
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max CPL Filtre (Siyah),1999.00,https://www.fotokolik.com/xml/KF0105.0101.0040
 FOTOKOLİK K&F,K&F Concept iPhone 18 Pro / 18 Pro Max CPL Filtre (Kırmızı),1999.00,https://www.fotokolik.com/xml/KF0105.0101.0010
-FOTOKOLİK K&F,K&F Concept 67 mm Manyetik Filtre Seti CPL + ND2-32 + Black Mist 1/4 (Nano-Xcel Serisi),8499.00,https://www.fotokolik.com/xml/SKU.2497
+FOTOKOLİK K&F,K&F Concept 67 mm Manyetik Filtre Seti CPL + ND2-32 + Black Mist 1/4 (Nano-Xcel Serisi),7929.00,https://www.fotokolik.com/xml/SKU.2497
