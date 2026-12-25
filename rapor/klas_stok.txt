@@ -1,8 +1,19 @@
-2026-12-25 01:50 UTC
-Excel hazır: feed/klas_stok.xls — 382 ürün (350 stokta, 32 stok 0)
+2026-12-25 11:07 UTC
+Excel hazır: feed/klas_stok.xls — 382 ürün (348 stokta, 34 stok 0)
 Marjlar: DJI %8, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Dünden bu yana değişen: 5 ürün
+Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+
+Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-SNY-13085 Sony GP-VPT3 Kablosuz Uzaktan Kumandalı Çekim Kolu: XML 6999 < Klas 7999 -> Klas fiyatı esas alındı
+FE-SNY-13160 Sony A7 IV Body + Sigma 24-70mm f/2.8 DG DN II Art: XML 144999 < Klas 146399 -> Klas fiyatı esas alındı
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
+
+Değişenler:
+FE-CNN-13265 Canon PowerShot V10 Vlog Kamera: fiyat 29781 -> 29781, stok 5 -> 0
+FE-CNN-13417 Canon RF 1.4X Extender: fiyat 30670 -> 30670, stok 5 -> 0
+FE-SNY-13085 Sony GP-VPT3 Kablosuz Uzaktan Kumandalı Çekim Kolu: fiyat 7314 -> 8359, stok 5 -> 5
+FE-SNY-13152 Sony Alpha A1 II Body: fiyat 407549 -> 395636, stok 5 -> 5
+FE-SNY-13160 Sony A7 IV Body + Sigma 24-70mm f/2.8 DG DN II Art: fiyat 151524 -> 152987, stok 5 -> 5
