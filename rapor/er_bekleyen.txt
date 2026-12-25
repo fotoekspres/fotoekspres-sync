@@ -1,6 +1,12 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 20
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 26
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+KF3102.0201.0020	K&F Concept	K&F Concept KF3102 DJI Osmo Pocket 4 / 3 / Xtra Muse Filtre Saklama Bölmeli Sert Koruyucu Taşıma Kılıfı  Pembe
+KF3102.0201.0010	K&F Concept	K&F Concept KF3102 DJI Osmo Pocket 4 / 3 / Xtra MuseFiltre Saklama Bölmeli Sert Koruyucu Taşıma Kılıfı Mavi
+KF1204.0405.0010	K&F Concept	K&F Concept KF1204 DJI Osmo Pocket 4P Koruyucu Kılıf Siyah
+KF1204.0403.0010	K&F Concept	K&F Concept CI02 Insta360 X6 Uyumlu Alüminyum Kamera Kafesi
+KF0912.9903.0010	K&F Concept	K&F Concept TQ53 56 cm Magic Arm C Kelepçeli 360° Manyetik Telefon Tutucu
+KF0912.9902.0010	K&F Concept	K&F Concept TQ52 56 cm Magic Arm Süper Kelepçeli Manyetik Telefon Tutucu
 FDCA69226	SMALLRİG	SmallRig 6379 Canon EOS R6 V HawkLock Hızlı Çıkarma Kamera Kafes Kiti
 KF08.082	K&F Concept	K&F Concept KF08.082  3 Kademeli 110.000 RPM Elektrikli Hava Üfleyici Taşınabilir Toz Temizleme Cihazı
 KF08.068	K&F Concept	K&F Concept KF08.068 Şarjlı Hava 15.000 RPM Üfleyici Fırçasız Motorlu 3 Kademeli Güç Ayarlı Taşınabilir Toz Temizleme Cihazı

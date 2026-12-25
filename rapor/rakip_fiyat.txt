@@ -1,87 +1,87 @@
-2026-12-25 17:32 UTC
+2026-12-25 20:37 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9629 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9630, Fotografium 426878
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 14681 -> 14681 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 12102, Fotografium 14682 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17097 -> 17097 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 14008, Nova 17098, Fotografium 20743
 FE-EXS-16309 Exascend Essential PRO CFexpress 4.0 A 256GB: 18178 -> 18178 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 16686, Nova 18180 | Fotografium stokta yok
 FE-EXS-16310 Exascend Essential PRO CFexpress 4.0 A 512GB: 26006 -> 26006 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 24308, Nova 26007, Fotografium 30552
 FE-EXS-16311 Exascend 4-in-1 Kart Okuyucu: 4582 -> 4582 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 4274, Nova 4584 | Fotografium stokta yok
-FE-KDK-16315 Kodak microSD Premium V10 32GB: 681 -> 681 (stok 5) | tek satıcı (Klas) | Klas 649 | Fotografium stokta yok
-FE-KDK-16321 Kodak C220 Okuyucu: 1311 -> 1311 (stok 5) | tek satıcı (Klas) | Klas 1249 | Fotografium stokta yok
-FE-KDK-16323 Kodak CRA100 Okuyucu: 2729 -> 2755 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 2599, Nova 2730, Fotografium 2999
-FE-KDK-16324 Kodak CRB200 Okuyucu: 2834 -> 2898 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 2699, Fotografium 2899
-FE-KDK-16327 Kodak SD V30 PRO 256GB: 4514 -> 5205 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 4299, Fotografium 5206
-FE-LXR-16329 Lexar Workflow Go Dock (WF600): 5249 -> 5406 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 4999, Ak Elektronik 5408
-FE-LXR-16330 Lexar CFexpress A Gold 160GB: 8399 -> 8479 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 7999, Nova 8199, Ak Elektronik 9321, Fotografium 10777
-FE-LXR-16331 Lexar CFexpress A Gold 320GB: 17849 -> 18019 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 16999, Ak Elektronik 17252, Fotografium 18223 | Nova stokta yok
-FE-LXR-16334 Lexar CFexpress 4.0 A Gold 640GB: 42941 -> 36998 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 29406, Nova 36999, Fotografium 38320, Klas 40896
-FE-LXR-16335 Lexar CFexpress 4.0 A Gold 1TB: 50992 -> 51478 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 48564, Fotografium 50763
-FE-LXR-16336 Lexar CFexpress B Gold 1750 128GB: 10682 -> 10171 (stok 5) | 2. satıcı (Klas) - 1 TL | Ak Elektronik 8188, Klas 10173, Fotografium 10478
-FE-LXR-16337 Lexar CFexpress B Gold 1750 256GB: 19860 -> 18913 (stok 5) | 2. satıcı (Klas) - 1 TL | Ak Elektronik 14266, Klas 18914, Fotografium 20956 | Nova stokta yok
-FE-LXR-16338 Lexar CFexpress B Gold 1750 512GB: 24154 -> 22471 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 21199, Ak Elektronik 21424, Klas 23004
-FE-LXR-16339 Lexar CFexpress B Silver 512GB: 25764 -> 20895 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 16738, Fotografium 20896, Klas 24538
-FE-LXR-16340 Lexar Silver Plus microSD 64GB: 2147 -> 2147 (stok 5) | tek satıcı (Klas) | Klas 2045 | Fotografium stokta yok
-FE-LXR-16341 Lexar Silver Plus microSD 128GB: 3045 -> 2883 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 2339, Ak Elektronik 2884, Klas 2900 | Fotografium stokta yok
-FE-LXR-16342 Lexar Gold microSD 128GB: 5099 -> 5148 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 4856, Ak Elektronik 5047, Nova 5999 | Fotografium stokta yok
-FE-LXR-16343 Lexar Silver Plus microSD 256GB: 5249 -> 4531 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 4274, Ak Elektronik 4532, Klas 4999 | Fotografium stokta yok
-FE-LXR-16345 Lexar Gold microSD 256GB: 8189 -> 8267 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 7799, Nova 7999, Ak Elektronik 8435 | Fotografium stokta yok
-FE-LXR-16346 Lexar Silver Plus microSD 512GB: 8397 -> 8477 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 7997, Nova 8299, Ak Elektronik 9528 | Fotografium stokta yok
-FE-LXR-16349 Lexar Silver Plus microSD 1TB: 21417 -> 20395 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 18999, Klas 20397 | Fotografium stokta yok
+FE-KDK-16315 Kodak microSD Premium V10 32GB: 681 -> 681 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-KDK-16321 Kodak C220 Okuyucu: 1311 -> 1311 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-KDK-16323 Kodak CRA100 Okuyucu: 2755 -> 2998 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 2730, Fotografium 2999
+FE-KDK-16324 Kodak CRB200 Okuyucu: 2898 -> 3073 (stok 5) | tek satıcı (Fotografium) | Fotografium 2899
+FE-KDK-16327 Kodak SD V30 PRO 256GB: 5205 -> 5519 (stok 5) | tek satıcı (Fotografium) | Fotografium 5206
+FE-LXR-16329 Lexar Workflow Go Dock (WF600): 5406 -> 5732 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 5408
+FE-LXR-16330 Lexar CFexpress A Gold 160GB: 8479 -> 9320 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 8199, Ak Elektronik 9321, Fotografium 10777
+FE-LXR-16331 Lexar CFexpress A Gold 320GB: 18019 -> 18288 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 17252, Fotografium 18223 | Nova stokta yok
+FE-LXR-16334 Lexar CFexpress 4.0 A Gold 640GB: 36998 -> 36998 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 29406, Nova 36999, Fotografium 38320
+FE-LXR-16335 Lexar CFexpress 4.0 A Gold 1TB: 51478 -> 53809 (stok 5) | tek satıcı (Fotografium) | Fotografium 50763
+FE-LXR-16336 Lexar CFexpress B Gold 1750 128GB: 10171 -> 10477 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 8188, Fotografium 10478
+FE-LXR-16337 Lexar CFexpress B Gold 1750 256GB: 18913 -> 20955 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 14266, Fotografium 20956 | Nova stokta yok
+FE-LXR-16338 Lexar CFexpress B Gold 1750 512GB: 22471 -> 22471 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 21199, Ak Elektronik 21424
+FE-LXR-16339 Lexar CFexpress B Silver 512GB: 20895 -> 20895 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 16738, Fotografium 20896
+FE-LXR-16340 Lexar Silver Plus microSD 64GB: 2147 -> 2147 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-LXR-16341 Lexar Silver Plus microSD 128GB: 2883 -> 2883 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 2339, Ak Elektronik 2884 | Fotografium stokta yok
+FE-LXR-16342 Lexar Gold microSD 128GB: 5148 -> 5998 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 5047, Nova 5999 | Fotografium stokta yok
+FE-LXR-16343 Lexar Silver Plus microSD 256GB: 4531 -> 4531 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 4274, Ak Elektronik 4532 | Fotografium stokta yok
+FE-LXR-16345 Lexar Gold microSD 256GB: 8267 -> 8479 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 7999, Ak Elektronik 8435 | Fotografium stokta yok
+FE-LXR-16346 Lexar Silver Plus microSD 512GB: 8477 -> 9526 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 8299, Ak Elektronik 9528 | Fotografium stokta yok
+FE-LXR-16349 Lexar Silver Plus microSD 1TB: 20395 -> 20139 (stok 5) | tek satıcı (Nova) | Nova 18999 | Fotografium stokta yok
 FE-LXR-16350 Lexar RW310: 1584 -> 1584 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 1493 | Fotografium stokta yok
-FE-LXR-16351 Lexar RW515: 3096 -> 3112 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 2936, Klas 2949, Fotografium 3488
-FE-LXR-16352 Lexar 3-in-1 Multi-Card: 3359 -> 2059 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 1799, Ak Elektronik 2060, Klas 3199
-FE-LXR-16353 Lexar RW510: 3489 -> 3385 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 3193, Klas 3323, Fotografium 3892
-FE-LXR-16354 Lexar RW530: 5144 -> 4898 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 4599, Klas 4899, Fotografium 6300
-FE-LXR-16355 Lexar Workflow CFexpress 4.0 B (WF740): 6299 -> 6385 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 5999, Ak Elektronik 6386
-FE-LXR-16356 Lexar RW520: 5249 -> 4968 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 4686, Nova 4899, Klas 4999 | Fotografium stokta yok
-FE-LXR-16357 Lexar Silver Plus SD 64GB: 2099 -> 2238 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 1999, Fotografium 2239
-FE-LXR-16358 Lexar Silver Plus SD 128GB: 3465 -> 3175 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 2987, Fotografium 3176, Klas 3300
-FE-LXR-16360 Lexar Silver Plus SD 256GB: 6299 -> 6221 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 5868, Klas 5999 | Ak Elektronik stokta yok
-FE-LXR-16361 Lexar 1800x Gold SD 64GB: 6710 -> 7184 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 6390, Fotografium 7185
-FE-LXR-16362 Lexar 1800x Gold SD 128GB: 7515 -> 6598 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 6026, Nova 6599, Klas 7157, Fotografium 7289
-FE-LXR-16363 Lexar Silver Plus SD 512GB: 10490 -> 13471 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 9990, Fotografium 13472
-FE-LXR-16364 Lexar Armor Gold SD 256GB: 11549 -> 11549 (stok 5) | tek satıcı (Klas) | Klas 10999 | Fotografium stokta yok
-FE-LXR-16365 Lexar Armor Gold SD 128GB: 12077 -> 11501 (stok 5) | 2. satıcı (Klas) - 1 TL | Ak Elektronik 9270, Klas 11502
-FE-LXR-16366 Lexar 1800x Gold SD 256GB: 15566 -> 15566 (stok 5) | tek satıcı (Klas) | Klas 14825 | Nova stokta yok
-FE-LXR-16367 Lexar 1800x Gold SD 512GB: 15539 -> 15539 (stok 5) | tek satıcı (Klas) | Klas 14799 | Fotografium stokta yok
-FE-LXR-16368 Lexar 2000x SD V90 128GB: 16589 -> 11447 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 10799, Ak Elektronik 11433, Klas 15799 | Fotografium stokta yok
-FE-LXR-16369 Lexar 2000x SD V90 256GB: 20934 -> 16408 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 15479, Ak Elektronik 15862, Klas 19937, Fotografium 20566
-FE-LXR-16370 Lexar 1800x Gold SD 1TB: 22595 -> 22595 (stok 5) | tek satıcı (Klas) | Klas 21519 | Fotografium stokta yok
-FE-LXR-16372 Lexar Armor Gold SD 1TB: 34889 -> 34889 (stok 5) | tek satıcı (Klas) | Klas 33228 | Fotografium stokta yok
-FE-LXR-16379 Lexar Armor 700 1TB: 13649 -> 13329 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 12574, Klas 12999, Ak Elektronik 13544
-FE-LXR-16380 Lexar Professional Go + Hub 1TB: 16103 -> 16257 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 15336, Ak Elektronik 16120
-FE-LXR-16381 Lexar Armor 700 2TB: 23624 -> 23849 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 22499, Ak Elektronik 22506
-FE-LXR-16383 Lexar Professional Go + Hub 2TB: 29522 -> 25446 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 19570, Fotografium 25447, Klas 28116
-FE-LXR-16384 Lexar SL600 2TB: 31499 -> 31499 (stok 5) | tek satıcı (Klas) | Klas 29999 | Fotografium stokta yok
-FE-LXR-16387 Lexar Armor 700 4TB: 69299 -> 65998 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 53106, Klas 65999 | Ak Elektronik stokta yok
+FE-LXR-16351 Lexar RW515: 3112 -> 3487 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 2936, Fotografium 3488
+FE-LXR-16352 Lexar 3-in-1 Multi-Card: 2059 -> 2059 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 1799, Ak Elektronik 2060
+FE-LXR-16353 Lexar RW510: 3385 -> 3891 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 3193, Fotografium 3892
+FE-LXR-16354 Lexar RW530: 4898 -> 6299 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 4599, Fotografium 6300
+FE-LXR-16355 Lexar Workflow CFexpress 4.0 B (WF740): 6385 -> 6770 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 6386
+FE-LXR-16356 Lexar RW520: 4968 -> 4968 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 4686, Nova 4899 | Fotografium stokta yok
+FE-LXR-16357 Lexar Silver Plus SD 64GB: 2238 -> 2374 (stok 5) | tek satıcı (Fotografium) | Fotografium 2239
+FE-LXR-16358 Lexar Silver Plus SD 128GB: 3175 -> 3175 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 2987, Fotografium 3176
+FE-LXR-16360 Lexar Silver Plus SD 256GB: 6221 -> 6221 (stok 5) | tek satıcı (Fotografium) | Fotografium 5868 | Ak Elektronik stokta yok
+FE-LXR-16361 Lexar 1800x Gold SD 64GB: 7184 -> 7617 (stok 5) | tek satıcı (Fotografium) | Fotografium 7185
+FE-LXR-16362 Lexar 1800x Gold SD 128GB: 6598 -> 6598 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 6026, Nova 6599, Fotografium 7289
+FE-LXR-16363 Lexar Silver Plus SD 512GB: 13471 -> 14281 (stok 5) | tek satıcı (Fotografium) | Fotografium 13472
+FE-LXR-16364 Lexar Armor Gold SD 256GB: 11549 -> 11549 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-LXR-16365 Lexar Armor Gold SD 128GB: 11501 -> 9827 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 9270
+FE-LXR-16366 Lexar 1800x Gold SD 256GB: 15566 -> 15566 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok
+FE-LXR-16367 Lexar 1800x Gold SD 512GB: 15539 -> 15539 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-LXR-16368 Lexar 2000x SD V90 128GB: 11447 -> 11447 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 10799, Ak Elektronik 11433 | Fotografium stokta yok
+FE-LXR-16369 Lexar 2000x SD V90 256GB: 16408 -> 16408 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 15479, Ak Elektronik 15862, Fotografium 20566
+FE-LXR-16370 Lexar 1800x Gold SD 1TB: 22595 -> 22595 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-LXR-16372 Lexar Armor Gold SD 1TB: 34889 -> 34889 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-LXR-16379 Lexar Armor 700 1TB: 13329 -> 13543 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Fotografium 12574, Ak Elektronik 13544
+FE-LXR-16380 Lexar Professional Go + Hub 1TB: 16257 -> 17087 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 16120
+FE-LXR-16381 Lexar Armor 700 2TB: 23849 -> 23856 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 22506
+FE-LXR-16383 Lexar Professional Go + Hub 2TB: 25446 -> 25446 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 19570, Fotografium 25447
+FE-LXR-16384 Lexar SL600 2TB: 31499 -> 31499 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-LXR-16387 Lexar Armor 700 4TB: 65998 -> 56293 (stok 5) | tek satıcı (Fotografium) | Fotografium 53106 | Ak Elektronik stokta yok
 FE-PGD-16389 ProGrade COBALT CFexpress B 325GB: 21236 -> 21236 (stok 5) | tek satıcı (Nova) | Nova 20034 | Fotografium stokta yok
 FE-PGD-16390 ProGrade CFexpress B + SD USB 3.1 (PG-05.5): 7043 -> 7043 (stok 5) | tek satıcı (Nova) | Nova 6644 | Fotografium stokta yok
 FE-PGD-16391 ProGrade CFexpress A + SD USB 3.1 (PG-09): 7043 -> 7043 (stok 5) | tek satıcı (Nova) | Nova 6644 | Fotografium stokta yok
 FE-PGD-16392 ProGrade CFast 2.0 + SD Okuyucu: 9868 -> 9868 (stok 5) | tek satıcı (Fotografium) | Fotografium 9309 | Nova stokta yok
 FE-PGY-16388 PGYTECH CreateMate B/SD Siyah: 6333 -> 6333 (stok 5) | tek satıcı (Nova) | Nova 5974 | Fotografium stokta yok
-FE-SDK-16394 SanDisk PRO-CINEMA CFexpress A 480GB: 26838 -> 22259 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 20999, Ak Elektronik 21939, Klas 25560, Fotografium 31239
-FE-SDK-16395 SanDisk PRO-CINEMA CFexpress A 960GB: 53676 -> 49336 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 26999, Ak Elektronik 49337, Klas 51120, Fotografium 53549
-FE-SDK-16396 SanDisk Extreme PRO CFexpress B 128GB: 13419 -> 12779 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 7289, Klas 12780
-FE-SDK-16397 SanDisk Extreme PRO CFexpress B 256GB: 18518 -> 21346 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 17636, Fotografium 21347
-FE-SDK-16399 SanDisk Extreme PRO CFexpress B 512GB: 24464 -> 24697 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 23299, Fotografium 24627
-FE-SDK-16400 SanDisk Extreme PRO microSD 64GB: 1610 -> 1853 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 1534, Ak Elektronik 1854, Fotografium 2031
-FE-SDK-16401 SanDisk Extreme PRO microSD 128GB: 2729 -> 2670 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 2518, Klas 2599, Fotografium 2759, Ak Elektronik 2936
-FE-SDK-16402 SanDisk Extreme PRO microSD 256GB: 5144 -> 5077 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 4789, Klas 4899 | Fotografium stokta yok
-FE-SDK-16404 SanDisk Extreme PRO microSD 512GB: 9449 -> 9998 (stok 5) | 2. satıcı (Nova) - 1 TL | Klas 8999, Nova 9999 | Fotografium stokta yok
-FE-SDK-16406 SanDisk Extreme PRO microSD 1TB: 20129 -> 20320 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 19169, Klas 19170
-FE-SDK-16407 SanDisk ImageMate PRO USB-C: 3113 -> 2967 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 2799, Klas 2965
-FE-SDK-16408 SanDisk Extreme PRO CFexpress B Okuyucu: 3462 -> 3496 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 3297, Ak Elektronik 3450, Fotografium 3905
-FE-SDK-16410 SanDisk Extreme PRO SD UHS-I 64GB: 2630 -> 1886 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 1779, Ak Elektronik 1802, Klas 2505 | Fotografium stokta yok
-FE-SDK-16413 SanDisk Extreme PRO SD UHS-I 128GB: 3779 -> 3298 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 2781, Nova 3299, Klas 3599
-FE-SDK-16415 SanDisk Extreme PRO SD UHS-I 256GB: 5984 -> 5509 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 4799, Ak Elektronik 5510, Klas 5699 | Fotografium stokta yok
-FE-SDK-16416 SanDisk Extreme PRO SD UHS-II V60 280MB/s 128GB: 9659 -> 9659 (stok 5) | tek satıcı (Klas) | Klas 9199 | Fotografium stokta yok
-FE-SDK-16418 SanDisk Extreme PRO SD UHS-I 512GB: 10467 -> 9967 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 8899, Klas 9968 | Fotografium stokta yok
-FE-SDK-16420 SanDisk Creator SD UHS-II V60 256GB: 13419 -> 13419 (stok 5) | tek satıcı (Klas) | Klas 12780 | Nova stokta yok
-FE-SDK-16421 SanDisk Extreme PRO SD UHS-II V90 300MB/s 128GB: 16589 -> 15798 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 14799, Klas 15799 | Fotografium stokta yok
-FE-SDK-16422 SanDisk Extreme PRO SD UHS-I 1TB: 17445 -> 14248 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 13081, Nova 14249, Klas 16614 | Fotografium stokta yok
-FE-SDK-16423 SanDisk Creator SD UHS-II V60 512GB: 26838 -> 26838 (stok 5) | tek satıcı (Klas) | Klas 25560 | Fotografium stokta yok
-FE-SDK-16424 SanDisk Extreme PRO SD UHS-II V60 280MB/s 512GB: 26838 -> 25559 (stok 5) | 2. satıcı (Klas) - 1 TL | Nova 16999, Klas 25560 | Fotografium stokta yok
-FE-SDK-16425 SanDisk Creator SD UHS-II V60 1TB: 45088 -> 45088 (stok 5) | tek satıcı (Klas) | Klas 42941 | Fotografium stokta yok
-FE-SDK-16426 SanDisk Extreme PRO SD UHS-II V90 300MB/s 512GB: 50455 -> 50455 (stok 5) | tek satıcı (Klas) | Klas 48053 | Fotografium stokta yok
+FE-SDK-16394 SanDisk PRO-CINEMA CFexpress A 480GB: 22259 -> 22259 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 20999, Ak Elektronik 21939, Fotografium 31239
+FE-SDK-16395 SanDisk PRO-CINEMA CFexpress A 960GB: 49336 -> 49336 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 26999, Ak Elektronik 49337, Fotografium 53549
+FE-SDK-16396 SanDisk Extreme PRO CFexpress B 128GB: 12779 -> 7727 (stok 5) | tek satıcı (Fotografium) | Fotografium 7289
+FE-SDK-16397 SanDisk Extreme PRO CFexpress B 256GB: 21346 -> 22628 (stok 5) | tek satıcı (Fotografium) | Fotografium 21347
+FE-SDK-16399 SanDisk Extreme PRO CFexpress B 512GB: 24697 -> 26105 (stok 5) | tek satıcı (Fotografium) | Fotografium 24627
+FE-SDK-16400 SanDisk Extreme PRO microSD 64GB: 1853 -> 2030 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 1854, Fotografium 2031
+FE-SDK-16401 SanDisk Extreme PRO microSD 128GB: 2670 -> 2758 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 2518, Fotografium 2759, Ak Elektronik 2936
+FE-SDK-16402 SanDisk Extreme PRO microSD 256GB: 5077 -> 5077 (stok 5) | tek satıcı (Nova) | Nova 4789 | Fotografium stokta yok
+FE-SDK-16404 SanDisk Extreme PRO microSD 512GB: 9998 -> 10599 (stok 5) | tek satıcı (Nova) | Nova 9999 | Fotografium stokta yok
+FE-SDK-16406 SanDisk Extreme PRO microSD 1TB: 20320 -> 20320 (stok 5) | tek satıcı (Nova) | Nova 19169
+FE-SDK-16407 SanDisk ImageMate PRO USB-C: 2967 -> 2967 (stok 5) | tek satıcı (Nova) | Nova 2799
+FE-SDK-16408 SanDisk Extreme PRO CFexpress B Okuyucu: 3496 -> 3904 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 3450, Fotografium 3905
+FE-SDK-16410 SanDisk Extreme PRO SD UHS-I 64GB: 1886 -> 1886 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 1779, Ak Elektronik 1802 | Fotografium stokta yok
+FE-SDK-16413 SanDisk Extreme PRO SD UHS-I 128GB: 3298 -> 3298 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 2781, Nova 3299
+FE-SDK-16415 SanDisk Extreme PRO SD UHS-I 256GB: 5509 -> 5509 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 4799, Ak Elektronik 5510 | Fotografium stokta yok
+FE-SDK-16416 SanDisk Extreme PRO SD UHS-II V60 280MB/s 128GB: 9659 -> 9659 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-SDK-16418 SanDisk Extreme PRO SD UHS-I 512GB: 9967 -> 9433 (stok 5) | tek satıcı (Nova) | Nova 8899 | Fotografium stokta yok
+FE-SDK-16420 SanDisk Creator SD UHS-II V60 256GB: 13419 -> 13419 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok
+FE-SDK-16421 SanDisk Extreme PRO SD UHS-II V90 300MB/s 128GB: 15798 -> 15687 (stok 5) | tek satıcı (Nova) | Nova 14799 | Fotografium stokta yok
+FE-SDK-16422 SanDisk Extreme PRO SD UHS-I 1TB: 14248 -> 14248 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 13081, Nova 14249 | Fotografium stokta yok
+FE-SDK-16423 SanDisk Creator SD UHS-II V60 512GB: 26838 -> 26838 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-SDK-16424 SanDisk Extreme PRO SD UHS-II V60 280MB/s 512GB: 25559 -> 18019 (stok 5) | tek satıcı (Nova) | Nova 16999 | Fotografium stokta yok
+FE-SDK-16425 SanDisk Creator SD UHS-II V60 1TB: 45088 -> 45088 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
+FE-SDK-16426 SanDisk Extreme PRO SD UHS-II V90 300MB/s 512GB: 50455 -> 50455 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-ANG-16429 Angelbird AV PRO CFexpress 4.0 A 512GB: 30355 -> 30355 (stok 5) | tek satıcı (Fotografium) | Fotografium 28636
 FE-ANG-16430 Angelbird AV PRO SE CFexpress A 330GB: 25663 -> 25663 (stok 5) | tek satıcı (Fotografium) | Fotografium 24210
 FE-ANG-16431 Angelbird AV PRO SE CFexpress 4.0 B 512GB: 22076 -> 22076 (stok 5) | tek satıcı (Fotografium) | Fotografium 20826 | Ak Elektronik stokta yok
