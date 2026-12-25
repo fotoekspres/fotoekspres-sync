@@ -146,7 +146,8 @@ PROFILLER.append(("Bikamera", os.path.join(KOK, "data", "coklu_kaynak_bikamera.c
                  ("https://www.bikamera.com/kategori/mobil-foto-video?stoktakiler=1", "bikamera"),
                  ("https://www.bikamera.com/kategori/pro-video-1?stoktakiler=1", "bikamera"),
                  ("https://www.bikamera.com/kategori/aksiyon-kamera-aksesuarlari?stoktakiler=1", "bikamera"),
-                 ("https://www.bikamera.com/kategori/filtreler-1?stoktakiler=1", "bikamera")],
+                 ("https://www.bikamera.com/kategori/filtreler-1?stoktakiler=1", "bikamera"),
+                                    ("https://www.bikamera.com/kategori/dji-store?stoktakiler=1", "bikamera")],  # dji-store: hepsi +%4,5
 }))
 EN_UCUZ = {"Monitor", "Aksiyon"}  # bu profillerde 2+ firmada stok varsa 2. ucuz yerine en ucuz firma esas alınır
 MARJLAR = {"Lens": (1.04, 1.04), "LensCSN": (1.045, 1.045), "LensDiger": (1.06, 1.06), "Video": (1.045, 1.045), "Monitor": (1.06, 1.06), "Aksiyon": (1.06, 1.06), "Drone": (1.045, 1.045), "Gimbal": (1.045, 1.045), "Excel": (1.045, 1.045), "Bikamera": (1.045, 1.045), "Yazici": (1.045, 1.07)}  # profil: (2. ucuz marjı, tek firma marjı); yoksa IKINCI_MARJ / TEK_MARJ
