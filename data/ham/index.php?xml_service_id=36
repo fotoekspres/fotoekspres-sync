@@ -4687,7 +4687,7 @@
 <price1><![CDATA[182.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[9]]></stockAmount>
+<stockAmount><![CDATA[8]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f19/benro-s4pro-fluid-video-head_9819_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f19/benro-s4pro-fluid-video-head_9819_2.jpg]]></picture2Path>
@@ -7495,7 +7495,7 @@
 <price1><![CDATA[554.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[USD]]></currencyAbbr>
-<stockAmount><![CDATA[3]]></stockAmount>
+<stockAmount><![CDATA[4]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f35/benro-mammoth-tmth34c-carbon-fib_MTAyMzUwMTI5_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f35/benro-mammoth-tmth34c-carbon-fib_MTAyMzUwMTI5_2.jpg]]></picture2Path>
@@ -16216,7 +16216,7 @@
 <price1><![CDATA[11.00]]></price1>
 <tax><![CDATA[0.20]]></tax>	
 <currencyAbbr><![CDATA[EUR]]></currencyAbbr>
-<stockAmount><![CDATA[2]]></stockAmount>
+<stockAmount><![CDATA[0]]></stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <picture1Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f0/Kaiser-Print-Tongs-Plastic-2-pie_9600_1.jpg]]></picture1Path>
 <picture2Path><![CDATA[]]></picture2Path>
@@ -19875,7 +19875,7 @@
 
 <item>
 <stockCode><![CDATA[109KAISER4407]]></stockCode>
-<label><![CDATA[Kaiser Kolon 80cm (4407)]]></label>
+<label><![CDATA[Kaiser Kremayer Dişli ve Hassas Ayarlı 80cm Kılavuz Kolon (4407)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Kaiser Çekim Masaları ve Işık Üniteleri]]></mainCategory>	
@@ -19895,14 +19895,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[<p><strong><u>Kaiser Kolon 80cm (4407)</u></strong><br />Geniş ve son derece d&uuml;ş&uuml;k titreşimli, mat siyah eloksallı al&uuml;minyum profilden yapılmış, santimetre ve in&ccedil; &ouml;l&ccedil;ekli kılavuz kolon.<br />Kamera kolları ve <u>4568</u>&nbsp;cihaz başlığı tabanı i&ccedil;in destek kolu ve montaj braketi i&ccedil;erir. Y&uuml;kseklik ayarı el krankı ile yapılır.<br />Kolon kesiti (G x D) yaklaşık 70 x 35 mm<br />Entegre yaylı mekanizma ile ağırlık dengelemesi ve 1:6 azaltma oranı ile ince ayar,&nbsp;kremayer ve pinyon mekanizması ile y&uuml;kseklik ayarı yapılır.<br />Ayarlanan y&uuml;ksekliği sabitlemek i&ccedil;in kilitleme vidası vardır.<br />Y&uuml;kseklik 1 m dir. <u>5504</u>&nbsp;metal taban plakası ve <u>5523</u>&nbsp;kamera kolu ile birleştirildiğinde bir Kaiser dikey tripod oluşturur.<br />Dahili yaylı mekanizma,&nbsp;karşı ağırlık ve plastik rulmanlı s&uuml;rt&uuml;nme sistemi ile y&uuml;kseklik ayarı yapılır.<br />&nbsp;</p>]]></details>
+<details><![CDATA[<p><strong><u>Kaiser Kremayer Dişli ve Hassas Ayarlı 80cm Kılavuz Kolon (4407)</u></strong><br />Geniş ve son derece d&uuml;ş&uuml;k titreşimli, mat siyah eloksallı al&uuml;minyum profilden yapılmış, santimetre ve in&ccedil; &ouml;l&ccedil;ekli kılavuz kolon.<br />Kamera kolları ve <u>4568</u>&nbsp;cihaz başlığı tabanı i&ccedil;in destek kolu ve montaj braketi i&ccedil;erir. Y&uuml;kseklik ayarı el krankı ile yapılır.<br />Kolon kesiti (G x D) yaklaşık 70 x 35 mm<br />Entegre yaylı mekanizma ile ağırlık dengelemesi ve 1:6 azaltma oranı ile ince ayar,&nbsp;kremayer ve pinyon mekanizması ile y&uuml;kseklik ayarı yapılır.<br />Ayarlanan y&uuml;ksekliği sabitlemek i&ccedil;in kilitleme vidası vardır.<br />Y&uuml;kseklik 1 m dir. <u>5504</u>&nbsp;metal taban plakası ve <u>5523</u>&nbsp;kamera kolu ile birleştirildiğinde bir Kaiser dikey tripod oluşturur.<br />Dahili yaylı mekanizma,&nbsp;karşı ağırlık ve plastik rulmanlı s&uuml;rt&uuml;nme sistemi ile y&uuml;kseklik ayarı yapılır.</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER4412]]></stockCode>
-<label><![CDATA[Kaiser Duvar Montaj Aparatı (4412)]]></label>
+<label><![CDATA[Kaiser 70mm Genişliğindeki Kolonlar İçin Duvar Montaj Aparatı (4412)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Kaiser Çekim Masaları ve Işık Üniteleri]]></mainCategory>	
@@ -19922,14 +19922,14 @@
 <picture3Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f56/kaiser-wall-mount-for-2-8-in-wid_MTAyNTYxMjM4_3.jpg]]></picture3Path>
 <picture4Path><![CDATA[https://www.kamerithalat.com/images_buyuk/f56/kaiser-wall-mount-for-2-8-in-wid_MTAyNTYxODI1_4.jpg]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[<p><strong><u>Kaiser Duvar Montaj Aparatı (4412)</u></strong></p><p>R1 sisteminin t&uuml;m kolonları i&ccedil;in sağlam, duvar montaj aparatı.<br />6 vida ile duvara monte edilir. M&uuml;kemmel dikey hizalama i&ccedil;in &uuml;st kısım ayarlanabilir. Taban kısmında su terazisi bulunur.<br />1 m uzunluğunda kılavuz kolon kullanılarak monte edildiğinde toplam y&uuml;kseklik 1.6 m&#39;dir.</p>]]></details>
+<details><![CDATA[<p><strong><u>Kaiser 70mm Genişliğindeki Kolonlar İ&ccedil;in Duvar Montaj Aparatı (4412)</u></strong></p><p>R1 sisteminin t&uuml;m kolonları i&ccedil;in sağlam, duvar montaj aparatı.<br />6 vida ile duvara monte edilir. M&uuml;kemmel dikey hizalama i&ccedil;in &uuml;st kısım ayarlanabilir. Taban kısmında su terazisi bulunur.<br />1 m uzunluğunda kılavuz kolon kullanılarak monte edildiğinde toplam y&uuml;kseklik 1.6 m&#39;dir.</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER4474]]></stockCode>
-<label><![CDATA[Kaiser Kolon 1,00m (4474)]]></label>
+<label><![CDATA[Kaiser Sürtünmeli 1m Kılavuz Kolon(4474)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -19949,14 +19949,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser S&uuml;rt&uuml;nmeli 1m Kılavuz Kolon(4474)</u></strong><br />Mat siyah eloksallı al&uuml;minyum profil borudan yapılmış, santimetre ve in&ccedil; &ouml;l&ccedil;eklerine sahip,<br />geniş ve son derece d&uuml;ş&uuml;k titreşimli kılavuz kolon.<br />Kamera taşıyıcı ve <u>4568</u> cihaz başlığı tabanı i&ccedil;in destek kolu ve montaj braketi i&ccedil;erir.&nbsp;<br />Y&uuml;kseklik ayarı el krankı ile yapılır.<br />Kolon kesiti; (G x D) yaklaşık 70 x 35 mm</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER4475]]></stockCode>
-<label><![CDATA[Kaiser Column 1m, with gear rack and fine drive (4475)]]></label>
+<label><![CDATA[Kaiser Kremayer Dişli ve Hassas Ayarlı 1m Kılavuz Kolon (4475)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -19976,14 +19976,14 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser Kremayer Dişli ve Hassas Ayarlı 1m Kılavuz Kolon (4475)</u></strong><br />Mat siyah eloksallı al&uuml;minyum profil borudan yapılmış, santimetre ve in&ccedil; &ouml;l&ccedil;eklerine sahip,<br />geniş ve son derece d&uuml;ş&uuml;k titreşimli kılavuz kolon.<br />Kamera taşıyıcı ve <u>4568</u> cihaz başlığı tabanı i&ccedil;in destek kolu ve montaj braketi i&ccedil;erir.&nbsp;<br />Y&uuml;kseklik ayarı el krankı ile yapılır.<br />Kolon kesiti; (G x D) yaklaşık 70 x 35 mm</p><p>&nbsp;</p><p>&nbsp;</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 
 
 <item>
 <stockCode><![CDATA[109KAISER4478]]></stockCode>
-<label><![CDATA[Kaiser Column 1 m, with gear rack and 2 mounts for camera arms (4478)]]></label>
+<label><![CDATA[Kaiser Dişli ve 2 Taşıyıcılı 1m Kılavuz Kolon(4478)]]></label>
 <status>1</status>
 <brand><![CDATA[Kaiser Fototechnik]]></brand>
 <mainCategory><![CDATA[Ürün Çekim Masaları ve Işık üniteleri]]></mainCategory>	
@@ -20003,7 +20003,7 @@
 <picture3Path><![CDATA[]]></picture3Path>
 <picture4Path><![CDATA[]]></picture4Path>
 <picture5Path><![CDATA[]]></picture5Path>
-<details><![CDATA[]]></details>
+<details><![CDATA[<p><strong><u>Kaiser Dişli ve 2 Taşıyıcılı 1m Kılavuz Kolon(4478)</u></strong><br />Mat siyah eloksallı, al&uuml;minyum profil borudan yapılmış, santimetre ve in&ccedil; &ouml;l&ccedil;eklerine sahip, geniş ve son derece d&uuml;ş&uuml;k titreşimli kılavuz kolon.<br />Kamera taşıyıcıları ve <u>4568</u> cihaz başlığı tabanı i&ccedil;in destek kolu ve montaj braketi i&ccedil;erir.<br />Y&uuml;kseklik ayarı el krankı ile yapılır.<br />Kolon kesiti; (G x D) yaklaşık 70 x 35 mm<br /><br />&nbsp;</p>]]></details>
 <barcode><![CDATA[]]></barcode>
 </item>
 

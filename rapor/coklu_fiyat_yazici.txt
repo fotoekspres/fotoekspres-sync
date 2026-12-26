@@ -1,11 +1,11 @@
-2026-12-26 07:42 UTC
+2026-12-26 11:50 UTC
 FE-CNN-17541 Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı: 20377 -> 20377 (stok 5) | 2. ucuz (Nova) + %4.5 | Klas 19499, Nova 19499, Ak Elektronik 26698
 FE-DNP-17542 DNP DS620 Termal Fotoğraf Yazıcısı: 68423 -> 68423 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 63848, Fotografium 65476
 FE-CTZ-17543 Citizen CX-02 Termal Fotoğraf Yazıcısı: 57067 -> 57067 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 51911, Fotografium 54609
 FE-CTZ-17544 Citizen CY-02 Termal Fotoğraf Yazıcısı: 38160 -> 38160 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 35663
 FE-CNN-17545 Canon SELPHY CP1500 Kompakt Fotoğraf Yazıcısı (Beyaz): 11341 -> 11341 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 10599
 FE-CNN-17546 Canon SELPHY CP1500 Fotoğraf Yazıcısı + KP-36IP Kağıt Seti: 12786 -> 12786 (stok 5) | tek firma (Fotografium) + %7 | Fotografium 11949
-FE-PLD-17547 Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Siyah): 9629 -> 9629 (stok 5) | tek firma (Klas) + %7 | Klas 8999
+FE-PLD-17547 Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Siyah): 9629 -> 9629 (stok 0) | hiçbir firmada stok yok | -
 FE-PLD-17548 Polaroid Hi-Print 2x3 Gen 2 Everything Box Taşınabilir Fotoğraf Yazıcısı (Beyaz): 8024 -> 8024 (stok 5) | tek firma (Nova) + %7 | Nova 7499
 FE-PLD-17549 Polaroid Hi-Print 4x6 Fotoğraf Yazıcısı: 9201 -> 9201 (stok 0) | hiçbir firmada stok yok | -
 FE-CNN-17550 Canon KP-108IN Fotoğraf Kağıdı ve Kartuş Seti (108 Yaprak): 3102 -> 3102 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Klas 2399, Fotografium 2968
