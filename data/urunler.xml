@@ -45915,7 +45915,7 @@
   <barcode/>
   <price><![CDATA[7864]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[GDX]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -201991,7 +201991,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17014]]></sku>
   <barcode><![CDATA[FE-VLT-17014-F1]]></barcode>
-  <price><![CDATA[22359]]></price>
+  <price><![CDATA[19239]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -203480,7 +203480,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17033]]></sku>
   <barcode><![CDATA[FE-VLT-17033-F1]]></barcode>
-  <price><![CDATA[65519]]></price>
+  <price><![CDATA[55119]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -203581,7 +203581,7 @@
   <barcode><![CDATA[FE-VLT-17034-F1]]></barcode>
   <price><![CDATA[10702]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[VİLTROX]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -205266,7 +205266,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17056]]></sku>
   <barcode><![CDATA[FE-TMR-17056-F1]]></barcode>
-  <price><![CDATA[43679]]></price>
+  <price><![CDATA[41599]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -205328,7 +205328,7 @@
   <barcode><![CDATA[FE-TMR-17057-F1]]></barcode>
   <price><![CDATA[36399]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[TAMRON]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -205493,7 +205493,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17059]]></sku>
   <barcode><![CDATA[FE-TMR-17059-F1]]></barcode>
-  <price><![CDATA[36711]]></price>
+  <price><![CDATA[36399]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -206230,7 +206230,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17067]]></sku>
   <barcode><![CDATA[FE-TMR-17067-F1]]></barcode>
-  <price><![CDATA[92559]]></price>
+  <price><![CDATA[88399]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -206530,7 +206530,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17070]]></sku>
   <barcode><![CDATA[FE-TMR-17070-F1]]></barcode>
-  <price><![CDATA[39519]]></price>
+  <price><![CDATA[37335]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -208128,7 +208128,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17089]]></sku>
   <barcode><![CDATA[FE-TMR-17089-F1]]></barcode>
-  <price><![CDATA[39519]]></price>
+  <price><![CDATA[37429]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210685,7 +210685,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17121]]></sku>
   <barcode><![CDATA[FE-SRU-17121-F1]]></barcode>
-  <price><![CDATA[39251]]></price>
+  <price><![CDATA[31513]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212253,7 +212253,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17145]]></sku>
   <barcode><![CDATA[FE-SRU-17145-F1]]></barcode>
-  <price><![CDATA[35964]]></price>
+  <price><![CDATA[29803]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212350,7 +212350,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17146]]></sku>
   <barcode><![CDATA[FE-SRU-17146-F1]]></barcode>
-  <price><![CDATA[43644]]></price>
+  <price><![CDATA[35976]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212545,7 +212545,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17148]]></sku>
   <barcode><![CDATA[FE-SRU-17148-F1]]></barcode>
-  <price><![CDATA[43630]]></price>
+  <price><![CDATA[35964]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -219937,7 +219937,7 @@
   <brand><![CDATA[7Artisans]]></brand>
   <sku><![CDATA[FE-7AR-17261]]></sku>
   <barcode><![CDATA[FE-7AR-17261-F1]]></barcode>
-  <price><![CDATA[16323]]></price>
+  <price><![CDATA[17914]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220309,7 +220309,7 @@
   <brand><![CDATA[Thypoch]]></brand>
   <sku><![CDATA[FE-THY-17267]]></sku>
   <barcode><![CDATA[FE-THY-17267-F1]]></barcode>
-  <price><![CDATA[41448]]></price>
+  <price><![CDATA[42399]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220607,7 +220607,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17239]]></sku>
   <barcode><![CDATA[FE-TKN-17239-F1]]></barcode>
-  <price><![CDATA[46358]]></price>
+  <price><![CDATA[42606]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220685,7 +220685,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17240]]></sku>
   <barcode><![CDATA[FE-TKN-17240-F1]]></barcode>
-  <price><![CDATA[62044]]></price>
+  <price><![CDATA[56072]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -221203,7 +221203,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17247]]></sku>
   <barcode><![CDATA[FE-TKN-17247-F1]]></barcode>
-  <price><![CDATA[74441]]></price>
+  <price><![CDATA[67276]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
