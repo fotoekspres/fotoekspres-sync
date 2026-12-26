@@ -1,4 +1,6 @@
 grup,urun,kaynak_fiyat,url
+KLAS NİKON,Nikon AF-S DX NIKKOR 55-200mm f/4-5.6G ED VR II Lens,21999.00,/urun/nikon-af-s-dx-nikkor-55-200mm-f-4-5-6g-ed-vr-ii-lens
+KLAS NİKON,Nikon DSLR Omuz Çantası,1018.04,/urun/nikon-dslr-omuz-cantasi
 NOVA GİMBAL,DJI RS 5 Gimbal,30849.00,/urun/dji-rs-5-gimbal-48460
 FOTOKOLİK TELESİN,Telesin Manyetik Sırt Çantası Klipsi,1004.00,https://www.fotokolik.com/xml/S2-JFM-01
 FOTOKOLİK TELESİN,Telesin Osmo Pocket 4 için Dolgu Işığı (2'li Set),1299.00,https://www.fotokolik.com/xml/S5-BGD-23-TDJ
@@ -159,7 +161,6 @@ FOTOKOLİK SES,GoPro Kablosuz Mikrofon Tekli - Wireless Mic Transmitter,4490.00,
 FOTOKOLİK SES,GoPro Kablosuz Mikrofon Seti - Wireless Mic Complete Kit (2 Mikrofon),14990.00,https://www.fotokolik.com/gopro-kablosuz-mikrofon-seti-wireless-mic-complete-kit-2-mikrofon
 FOTOKOLİK SES,Hollyland LARK MAX 2 Combo 2 Kişilik Kablosuz Mikrofon Sistemi,18350.01,https://www.fotokolik.com/hollyland-lark-max-2-combo-2-kisilik-kablosuz-mikrofon-sistemi-352729
 FOTOKOLİK SES,Hollyland LARK MAX 2 Combo 4 Kişilik Kablosuz Mikrofon Sistemi,21902.00,https://www.fotokolik.com/hollyland-lark-max-2-combo-4-kisilik-kablosuz-mikrofon-sistemi-352730
-FOTOKOLİK SES,Hollyland LARK MAX 2 Ultimate Combo,21378.42,https://www.fotokolik.com/hollyland-lark-max-2-ultimate-combo-352731
 FOTOKOLİK SES,NEEWER MST002 Sönümleme Özellikli Düşük Profilli Mikrofon Kolu Masa Montajı,5063.31,https://www.fotokolik.com/neewer-mst002-sonumleme-ozellikli-dusuk-profilli-mikrofon-kolu-masa-montaji1
 FOTOGRAFIUM SES,Boya BY-MM1+ Condenser Shotgun Mikrofon,1500.00,https://fotografium.com/boya-by-mm1-condenser-shotgun-mikrofon-23582
 FOTOGRAFIUM SES,Boya BY-MM3 Çift Kafa Mini Stereo Mikrofon,1500.00,https://fotografium.com/boya-by-mm3-cift-kafa-mini-stereo-mikrofon-23583
@@ -168,6 +169,7 @@ FOTOGRAFIUM SES,Boya BY-BM3011 Kompakt Shotgun Mikrofon,1500.00,https://fotograf
 FOTOGRAFIUM SES,Boya BY-BM3031 Profesyonel Shotgun Mikrofon,4500.00,https://fotografium.com/boya-by-bm3031-profesyonel-shotgun-mikrofon
 FOTOGRAFIUM SES,Boya BY-VG380 Akıllı Telefon Video Kiti,3000.00,https://fotografium.com/boya-by-vg380-akilli-telefon-video-kiti-23756
 FOTOGRAFIUM SES,Hollyland Lark Max Duo İkili Kablosuz Mikrofon Sistemi,9204.00,https://fotografium.com/hollyland-lark-max-duo-ikili-kablosuz-mikrofon-sistemi-28877
+FOTOGRAFIUM SES,Hollyland Lark M2 Combo İkili Kablosuz Mikrofon Sistemi - Siyah,5748.00,https://fotografium.com/hollyland-lark-m2-combo-ikili-kablosuz-mikrofon-sistemi-siyah
 FOTOGRAFIUM SES,Hollyland Lark M1 Duo İkili Kablosuz Mikrofon Sistemi,216016.00,https://fotografium.com/hollyland-lark-m1-duo-ikili-kablosuz-mikrofon-sistemi-28881
 FOTOGRAFIUM SES,Boya BY-WM8 Pro Kit-2 Pro. İkili Kablosuz Mikrofon,7649.00,https://fotografium.com/boya-by-wm8-pro-kit-2-pro-ikili-kablosuz-mikrofon
 FOTOGRAFIUM SES,Boya BY-DM100 Type-c Girişli Telefon Mikrofonu,2000.00,https://fotografium.com/boya-by-dm100-type-c-girisli-telefon-mikrofonu-23600
@@ -380,6 +382,7 @@ FOTOGRAFIUM SES,Saramonic Blink500 ProX B4,9099.00,https://fotografium.com/saram
 FOTOGRAFIUM SES,Canon DM-E1 Stereo Mikrofon,13899.00,https://fotografium.com/canon-dm-e1-stereo-mikrofon
 FOTOGRAFIUM SES,Saramonic Vlink2 Kit2 (TX+TX+RX) 2.4 GHz Kablosuz Mikrofon Sistemi,14999.00,https://fotografium.com/saramonic-vlink2-kit2-tx-tx-rx-24-ghz-kablosuz-mikrofon-sistemi
 FOTOGRAFIUM SES,RODE VideoMic Pro Mikrofon,20461.00,https://fotografium.com/rode-videomic-stereo-pro-mikrofon
+FOTOGRAFIUM SES,RODE Blimp,23169.00,https://fotografium.com/rode-blimp
 FOTOGRAFIUM SES,RODE DeadCat GO Windshield,2551.00,https://fotografium.com/rode-deadcat-go-windshield
 FOTOGRAFIUM SES,RODE DeadKitten Windshield,1770.00,https://fotografium.com/rode-deadkitten-windshield
 FOTOGRAFIUM SES,RODE WS8 Deluxe Rüzgarlık,2447.00,https://fotografium.com/rode-ws8-deluxe-ruzgarlik
@@ -935,13 +938,6 @@ KAMER,LENSGO LWM-328C Kablosuz Tekli Yaka Mikrofonu Seti,248.00,https://www.kame
 KAMER,LENSGO LWM-328C Kablosuz İkili Yaka Mikrofonu Seti,321.00,https://www.kamerithalat.com/outputxml/140LWM-328CİKİLİ
 KAMER,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (iOS),108.00,https://www.kamerithalat.com/outputxml/140518CIOS
 KAMER,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (Type-C),108.00,https://www.kamerithalat.com/outputxml/140518CTYPE-C
-HOBİFOTO INSTAX,Fujifilm Instax mini Evo 2 Anlık Film Fotoğraf Makinesi+20’li film,22999.00,https://www.hobifoto.com/urun/fujifilm-instax-mini-evo-2-anlik-film-fotograf-makinesi20li-film/
-HOBİFOTO INSTAX,Fujifilm Instax mini Evo 2 Anlık Film Fotoğraf Makinesi+10’lu film,22499.00,https://www.hobifoto.com/urun/fujifilm-instax-mini-evo-2-anlik-film-fotograf-makinesi10lu-film/
-HOBİFOTO INSTAX,Fujifilm Instax mini Evo 2 Anlık Film Fotoğraf Makinesi,21999.00,https://www.hobifoto.com/urun/fujifilm-instax-mini-evo-2-anlik-film-fotograf-makinesi/
-HOBİFOTO INSTAX,Fujifilm Analog Film Fujifilm C400 36Pozluk 35mm Renkli 400Asa Fujicolor,699.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor-2/
-HOBİFOTO INSTAX,Fujifilm C200 36pozluk 35mm Renkli Analog Film 200asa Fujicolor,799.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor/
-HOBİFOTO INSTAX,Fujifilm Instax Square White Marble Film 10’lu Film Skt:2022,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-white-marble-film-10lu-film-skt2022/
-HOBİFOTO INSTAX,Fujifilm Instax Square Star Illumination instax film Black skt:2021,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-star-illumination-instax-film-black-skt2021/
 KLAS KART,SanDisk 256GB Extreme Pro CompactFlash 160MB/sn Hafıza Kartı,18349.00,/urun/sandisk-256gb-extreme-pro-compactflash-160mb-sn-hafiza-karti
 KLAS KART,Sony MRW-G3 CFexpress Type A Kart Okuyucu,10199.00,/urun/sony-mrw-g3-cfexpress-type-a-kart-okuyucu
 KLAS KART,Think Tank Cable Management 30,2150.00,/urun/think-tank-cable-management-30
