@@ -1,13 +1,11 @@
-2026-12-26 01:47 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (349 stokta, 34 stok 0)
+2026-12-26 10:39 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 976 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 3 ürün
-
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): XML 10899 < Klas 12599 -> Klas fiyatı esas alındı
-FE-SNY-13085 Sony GP-VPT3 Kablosuz Uzaktan Kumandalı Çekim Kolu: XML 6999 < Klas 7999 -> Klas fiyatı esas alındı
-FE-SNY-13160 Sony A7 IV Body + Sigma 24-70mm f/2.8 DG DN II Art: XML 144999 < Klas 146399 -> Klas fiyatı esas alındı
+Dünden bu yana değişen: 1 ürün
+Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
+
+Değişenler:
+FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): fiyat 13166 -> 13166, stok 0 -> 5
