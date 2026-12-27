@@ -1,14 +1,13 @@
-2026-12-27 06:35 UTC
+2026-12-27 14:00 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 1 ürün
-Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 1 ürün
-
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13210 Canon EOS R5 Mark II Body: XML 184490 < Klas 186999 -> Klas fiyatı esas alındı
+Dünden bu yana değişen: 3 ürün
+Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
 
 Değişenler:
-FE-CNN-13210 Canon EOS R5 Mark II Body: fiyat 192792 -> 195414, stok 5 -> 5
+FE-CNN-13053 Canon EOS R3 Body: fiyat 309319 -> 290404, stok 5 -> 5
+FE-SNY-13106 Sony FE 100mm f/2.8 Macro GM Lens: fiyat 68446 -> 67914, stok 5 -> 5
+FE-DJI-13201 DJI Osmo Pocket 4P Vlog Combo Gimbal: fiyat 49532 -> 45979, stok 5 -> 5
