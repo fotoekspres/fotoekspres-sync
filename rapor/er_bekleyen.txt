@@ -1,6 +1,13 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 42
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 49
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+6971120984362	COMİCA	Comica Vimo Me (Combo) Kamera ve Akıllı Telefon Uyumlu Kablosuz Yaka Mikrofonu Seti
+KF3102.0102.0010	K&F Concept	K&F Concept DJI Osmo Action 6 Uyumlu 60 Metre Su Geçirmez Sualtı Dalış Kılıfı ve Yüzer Tutma Kolu Seti
+KF01.2160	K&F Concept	K&F Concept 77mm Nano-Xcel True Color VND ND2-32 (1-5 Stop) Değişken ND Filtre
+KF01.2573	K&F Concept	K&F Concept 77mm Nano-X True Color 2'si 1 Arada VND ND2-32 (1-5 Stop) Değişken ND ve CPL Dairesel Polarize Filtre
+KF01.2574	K&F Concept	K&F Concept 82mm Nano-X True Color 2'si 1 Arada VND ND2-32 (1-5 Stop) Değişken ND ve CPL Dairesel Polarize Filtre
+KF01.2161	K&F Concept	K&F Concept 82mm Nano-Xcel True Color VND ND2-32 (1-5 Stop) Değişken ND Filtre
+KF01.2896	K&F Concept	K&F Concept KF01.2896 82mm Nano-Xcel True Color CPL Dairesel Polarize Filtre
 KF06.467	K&F Concept	K&F Concept KF06.467 Canon EF / EF-S Lens  Canon EOS R (RF-Mount) Fotoğraf Makinesi Uyumlu Otomatik Odaklamalı
 KF06.465	K&F Concept	K&F Concept KF06.465 Canon EF / EF-S Lens Fujifilm X-Mount Fotoğraf Makinesi Uyumlu Otomatik Odaklamalı
 KF06.466	K&F Concept	K&F Concept KF06.466 Canon EF / EF-S Lens  Sony E-Mount Fotoğraf Makinesi Uyumlu Otomatik Odaklamalı

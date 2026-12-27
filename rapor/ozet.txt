@@ -1,9 +1,9 @@
-2026-12-27 17:39 UTC
+2026-12-27 20:39 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483, FE-BNR-13484, FE-BNR-13487
-FOTOKOLİK TELESİN: kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0
+FOTOKOLİK TELESİN: kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 1, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TLS-13661, FE-TLS-13687, FE-TLS-13705, FE-TLS-13715, FE-TLS-13719, FE-TLS-13725, FE-TLS-13760, FE-TLS-13764, FE-TLS-13790, FE-TLS-13807, FE-TLS-13830, FE-TLS-13834, FE-TLS-13836, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16734, FE-TLS-16745, FE-TLS-16754, FE-TLS-16757, FE-TLS-16760, FE-TLS-17448, FE-TLS-17453, FE-TLS-17459, FE-TLS-17460
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13927, FE-RDE-13929, FE-RDE-13934
@@ -53,6 +53,6 @@ RAKİBE GÖRE FİYAT: 205 ürün, değişen 71
 ÇOK KAYNAKLI FİYAT (Gimbal): 8 ürün, değişen 2
 ÇOK KAYNAKLI FİYAT (Yazici): 23 ürün, değişen 0
 BİKAMERA YENİ ÜRÜN: 2 ürün bizde yok, liste: `rapor/bikamera_yeni.csv`
-ÇOK KAYNAKLI FİYAT (Bikamera): 703 ürün, değişen 1
+ÇOK KAYNAKLI FİYAT (Bikamera): 703 ürün, değişen 0
 INSTA360 RESMİ SİTE: 122 ürün, stokta 116, değişen 0
 STOK SIFIR LİSTESİ: 16 ürün, bu turda sıfırlanan 3

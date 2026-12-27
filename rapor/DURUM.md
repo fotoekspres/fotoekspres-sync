@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **27.12.2026 20:39** (Türkiye saati)
+Son çalışma: **27.12.2026 23:39** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -12,7 +12,7 @@ Bütün kaynaklar okundu.
 |---|---|
 | KLAS NİKON | kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1 |
-| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 1, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 39 ürün, bizde 35, eşleşen 31, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
@@ -47,7 +47,7 @@ Bütün kaynaklar okundu.
 | ÇOK KAYNAKLI FİYAT (Gimbal) | 8 ürün, değişen 2 |
 | ÇOK KAYNAKLI FİYAT (Yazici) | 23 ürün, değişen 0 |
 | BİKAMERA YENİ ÜRÜN | 2 ürün bizde yok, liste: `rapor/bikamera_yeni.csv` |
-| ÇOK KAYNAKLI FİYAT (Bikamera) | 703 ürün, değişen 1 |
+| ÇOK KAYNAKLI FİYAT (Bikamera) | 703 ürün, değişen 0 |
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 116, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
