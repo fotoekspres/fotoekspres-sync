@@ -1,6 +1,15 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 33
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 42
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+KF06.467	K&F Concept	K&F Concept KF06.467 Canon EF / EF-S Lens  Canon EOS R (RF-Mount) Fotoğraf Makinesi Uyumlu Otomatik Odaklamalı
+KF06.465	K&F Concept	K&F Concept KF06.465 Canon EF / EF-S Lens Fujifilm X-Mount Fotoğraf Makinesi Uyumlu Otomatik Odaklamalı
+KF06.466	K&F Concept	K&F Concept KF06.466 Canon EF / EF-S Lens  Sony E-Mount Fotoğraf Makinesi Uyumlu Otomatik Odaklamalı
+SKU.2293	K&F Concept	K&F Concept SKU.2293 DJI Osmo Pocket 3 / Pocket 4 Uyumlu 4'lü Manyetik Lens ve Filtre Seti (Geniş Açı Lens + CPL + Black Mist 1/4 + ND2-32)
+KF01.2612	K&F Concept	K&F Concept KF01.2612 DJI Osmo Pocket 3 / Pocket 4 Uyumlu Manyetik Geniş Açı Lens Filtresi
+SKU.1953	K&F Concept	K&F Concept SKU.1953 GoPro Hero 9/10/11/12/13 Black Uyumlu 4'lü ND ve CPL Filtre Seti (ND8 + ND16 + ND32 + CPL) Yansıma Önleyici Yeşil Kaplamalı
+KF31.158	K&F Concept	K&F Concept KF31.158 GoPro Hero 13/12/11/10/9 Black Uyumlu 60 Metre Su Geçirmez Sualtı Dalış Kılıfı (Waterproof Housing)
+KF09.129	K&F Concept	K&F Concept KF09.129 Bluetooth Uzaktan Kumandalı Esnek Mini Tripod Telefon ve Kamera Tutucu
+SKU.2367	K&F Concept	K&F Concept SKU.2367 DJI Flip Uyumlu 6'lı ND PL ve UV Filtre Seti (UV + PL + ND8 + ND16 + ND32 + ND64) Çok Katmanlı HD Optik Cam
 KF13.204	K&F Concept	K&F Concept KF13.204 Canon Nikon Pentax Sony ve Olympus Uyumlu 4'lü Büzgülü Lens Koruma ve Taşıma Kılıfı Seti
 KF0912.0508.0010	K&F Concept	K&F Concept PP36 Insta360  DJI Osmo ve GoPro Uyumlu 2'li 1/4'' Vidalı Aksiyon Kamerası Montaj Adaptörü
 SKU.2250	K&F Concept	K&F Concept SKU.2250 Canon, Nikon Panasonic  Fujifilm  Olympus Pentax ve Sigma Uyumlu 6'lı Flaş Yuvası Koruyucu Kapak (Hot Shoe Cover)
