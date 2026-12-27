@@ -1,6 +1,10 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 29
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 33
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+KF13.204	K&F Concept	K&F Concept KF13.204 Canon Nikon Pentax Sony ve Olympus Uyumlu 4'lü Büzgülü Lens Koruma ve Taşıma Kılıfı Seti
+KF0912.0508.0010	K&F Concept	K&F Concept PP36 Insta360  DJI Osmo ve GoPro Uyumlu 2'li 1/4'' Vidalı Aksiyon Kamerası Montaj Adaptörü
+SKU.2250	K&F Concept	K&F Concept SKU.2250 Canon, Nikon Panasonic  Fujifilm  Olympus Pentax ve Sigma Uyumlu 6'lı Flaş Yuvası Koruyucu Kapak (Hot Shoe Cover)
+SKU.2223	K&F Concept	K&F Concept SKU.2223 Fujifilm X-Mount Uyumlu 7 Parça Gövde Kapağı Arka Lens Kapağı Flaş Yuvası Kapağı ve Temizlik Seti
 SKU.2222	K&F Concept	K&F Concept SKU.2222 Sony E-Mount Uyumlu 7 Parça Gövde Kapağı Arka Lens Kapağı Flaş Yuvası Kapağı ve Temizlik Seti
 KF31.054	K&F Concept	K&F Concept KF31.054 3'lü Esnek 3M Yapışkanlı Kask Montaj Aparatı GoPro / DJI Osmo Action / Insta360 Uyumlu
 KF12.0002V1	K&F Concept	K&F Concept KF12.0002V1 Insta360 X5 / Ace Pro 2 Uyumlu Manyetik Hızlı Çıkarma Adaptörü
