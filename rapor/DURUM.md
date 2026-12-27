@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **27.12.2026 02:40** (Türkiye saati)
+Son çalışma: **27.12.2026 05:40** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -16,7 +16,7 @@ Bütün kaynaklar okundu.
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 39 ürün, bizde 35, eşleşen 31, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 1, stoğu sıfırlanan 0 |
+| FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 467 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 320 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
@@ -35,9 +35,9 @@ Bütün kaynaklar okundu.
 | FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 71 |
-| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 54 |
-| ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 7 |
-| ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 10 |
+| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
