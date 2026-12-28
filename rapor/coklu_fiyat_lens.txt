@@ -1,4 +1,4 @@
-2026-12-28 07:31 UTC
+2026-12-28 11:32 UTC
 FE-VLT-16989 Viltrox AF 13mm F1.4 Lens (Fujifilm X): 33279 -> 33279 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 31999
 FE-VLT-16990 Viltrox AF 15mm F1.7 Air Lens (Fujifilm X): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Fotografium 13599, Ak Elektronik 15499
 FE-VLT-16991 Viltrox AF 25mm F1.7 Air Lens (Fujifilm X): 12479 -> 12479 (stok 5) | tek firma (Nova) + %4 | Nova 11999
@@ -12,7 +12,7 @@ FE-VLT-16998 Viltrox AF 75mm F1.2 Pro Lens (Fujifilm X): 37439 -> 37439 (stok 5)
 FE-VLT-16999 Viltrox AF 75mm F1.8 EVO Lens (Fujifilm X): 17679 -> 17679 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 16999, Fotografium 16999
 FE-VLT-17000 Viltrox AF 85mm F1.8 II Lens (Fujifilm X): 18719 -> 18719 (stok 5) | tek firma (Fotografium) + %4 | Fotografium 17999
 FE-VLT-17001 Viltrox AF 90mm F2.2 EVO Lens (Fujifilm X): 19239 -> 19239 (stok 5) | 2. ucuz (Nova) + %4 | Klas 18499, Nova 18499, Fotografium 18499
-FE-VLT-17002 Viltrox AF 9mm F2.8 Air Lens (Fujifilm X): 13519 -> 13519 (stok 5) | 2. ucuz (Fotografium) + %4 | Klas 12999, Fotografium 12999
+FE-VLT-17002 Viltrox AF 9mm F2.8 Air Lens (Fujifilm X): 13519 -> 13519 (stok 5) | tek firma (Klas) + %4 | Klas 12999
 FE-VLT-17003 Viltrox AF 135mm F1.8 LAB Lens (Nikon Z): 51999 -> 51999 (stok 5) | 2. ucuz (Fotografium) + %4 | Nova 49999, Fotografium 49999
 FE-VLT-17004 Viltrox AF 14mm F4 Air Lens (Nikon Z): 13519 -> 13519 (stok 5) | 2. ucuz (Nova) + %4 | Fotografium 11489, Nova 12999
 FE-VLT-17005 Viltrox AF 15mm F1.7 Air Lens (Nikon Z): 16119 -> 16119 (stok 5) | 2. ucuz (Ak Elektronik) + %4 | Nova 11899, Ak Elektronik 15499

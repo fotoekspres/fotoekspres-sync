@@ -1,4 +1,4 @@
-2026-12-28 07:28 UTC
+2026-12-28 11:29 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9629 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9630, Fotografium 426878
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 14681 -> 14681 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 12102, Fotografium 14682 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17097 -> 17097 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 14008, Nova 17098, Fotografium 20743
@@ -168,7 +168,7 @@ FE-PGD-16515 ProGrade Iridium CFexpress 4.0 A 960GB: 58291 -> 58291 (stok 5) | 2
 FE-PGD-16516 ProGrade CFexpress A USB4 Mobil Okuyucu: 5560 -> 5560 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 4584, Fotografium 5561
 FE-PGD-16517 ProGrade CFexpress A + SD USB4 Okuyucu: 16181 -> 16181 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 13338, Fotografium 16182
 FE-PGD-16518 ProGrade CFexpress B USB4 Tek Slot Okuyucu: 10433 -> 10433 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 8601, Fotografium 10434
-FE-PGD-16519 ProGrade CFexpress B + SD USB4 Okuyucu: 14139 -> 14139 (stok 5) | tek satıcı (Nova) | Nova 13338 | Fotografium stokta yok
+FE-PGD-16519 ProGrade CFexpress B + SD USB4 Okuyucu: 14139 -> 14139 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok; Fotografium stokta yok
 FE-PGD-16520 ProGrade Pro Mini SSD 2TB: 51392 -> 51392 (stok 5) | tek satıcı (Fotografium) | Fotografium 48483
 FE-PGD-16521 ProGrade Pro Mini SSD 4TB: 79009 -> 79009 (stok 5) | tek satıcı (Fotografium) | Fotografium 74536
 FE-PGD-16522 ProGrade Thunderbolt 5 Dock: 29736 -> 29736 (stok 5) | tek satıcı (Fotografium) | Fotografium 28052

@@ -1,4 +1,4 @@
-2026-12-28 07:34 UTC
+2026-12-28 11:35 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 90399 -> 90399 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70298, Fotografium 85282
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 90399 -> 90399 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70298, Fotografium 85282
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 90399 -> 90399 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70298, Fotografium 85282
@@ -28,7 +28,7 @@ FE-SRU-17127 Sirui 40mm T1.8 1.33X S35 Auto-Focus Anamorfik Lens (E Mount, Mavi 
 FE-SRU-17128 Sirui 40mm T1.8 1.33X S35 Auto-Focus Anamorfik Lens (X Mount, Mavi Flare): 63511 -> 63511 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 49389, Fotografium 59916
 FE-SRU-17129 Sirui 50mm F1.8 1.33x APS-C Anamorfik Lens (E Mount): 49604 -> 49604 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 38574, Fotografium 46796
 FE-SRU-17130 Sirui 50mm F1.8 1.33x APS-C Anamorfik Lens (MFT Mount): 46160 -> 46160 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 35895, Fotografium 43547
-FE-SRU-17131 Sirui VENUS 50mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 90399 -> 90399 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70298, Fotografium 85282
+FE-SRU-17131 Sirui VENUS 50mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 90399 -> 90399 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 85282
 FE-SRU-17132 Sirui Nightwalker 55mm T1.2 S35 Cine Lens (E Mount, Siyah): 30597 -> 30597 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 23793, Fotografium 28865
 FE-SRU-17133 Sirui Nightwalker 55mm T1.2 S35 Cine Lens (X Mount, Siyah): 30597 -> 30597 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 23793, Fotografium 28865
 FE-SRU-17134 Sirui Sniper 56mm f/1.2 Autofocus Lens (Sony E): 27749 -> 27749 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 21579, Fotografium 26178

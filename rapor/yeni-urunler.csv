@@ -2,7 +2,6 @@ grup,urun,kaynak_fiyat,url
 KLAS NİKON,Nikon AF-S DX NIKKOR 55-200mm f/4-5.6G ED VR II Lens,21999.00,/urun/nikon-af-s-dx-nikkor-55-200mm-f-4-5-6g-ed-vr-ii-lens
 KLAS NİKON,Nikon DSLR Omuz Çantası,1018.04,/urun/nikon-dslr-omuz-cantasi
 NOVA GİMBAL,DJI RS 5 Gimbal,30849.00,/urun/dji-rs-5-gimbal-48460
-FOTOKOLİK TELESİN,Telesin Manyetik Sırt Çantası Klipsi,1004.00,https://www.fotokolik.com/xml/S2-JFM-01
 FOTOKOLİK TELESİN,Telesin Osmo Pocket 4 için Dolgu Işığı (2'li Set),1299.00,https://www.fotokolik.com/xml/S5-BGD-23-TDJ
 FOTOKOLİK TELESİN,"Telesın Osmo Nano Su Geçirmez Kılıf (60M), Osmo Nano Waterproof Dive Case",1522.00,https://www.fotokolik.com/xml/S4-WTP-13-TDJ
 FOTOKOLİK TELESİN,Telesin iPhone 18 Pro Max Master Grip Kit + 3.5X Telefoto Lens,15499.00,https://www.fotokolik.com/xml/P5-MCS-34-TIP-LEN3.5X
@@ -451,6 +450,7 @@ FOTOGRAFIUM SES,DJI Mic Mini 2S Verici,4899.00,https://fotografium.com/dji-mic-m
 FOTOGRAFIUM SES,DJI Mic Mini 2S Kablosuz Yaka Mikrofonu (1 Verici + 1 Alıcı),5689.00,https://fotografium.com/dji-mic-mini-2s-kablosuz-yaka-mikrofonu-1-verici-1-alici
 FOTOGRAFIUM SES,DJI Mic Mini 2S Kablosuz Yaka Mikrofonu (1 Verici + 1 Mobil Alıcı + Şarj Kutusu),5689.00,https://fotografium.com/dji-mic-mini-2s-verici-mobil-alici-sarj-kutusu
 FOTOGRAFIUM SES,Apexel 2'li Kablosuz Yaka Mikrofonu (2.4G Type-C),2083.00,https://fotografium.com/apexel-2li-kablosuz-yaka-mikrofonu-24g-type-c
+FOTOGRAFIUM SES,Apexel Kablosuz Yaka Mikrofonu 2'si 1 Arada (Şarj Kutulu),2707.00,https://fotografium.com/apexel-kablosuz-yaka-mikrofonu-2si-1-arada-sarj-kutulu
 FOTOGRAFIUM SES,7Ryms iRay DW40 4 Kanal Mini Kablosuz Yaka Mikrofonu (Beyaz),12999.00,https://fotografium.com/7ryms-iray-dw40-4-kanal-mini-kablosuz-yaka-mikrofonu-beyaz
 FOTOGRAFIUM SES,7Ryms iRay DW40 4 Kanal Mini Kablosuz Yaka Mikrofonu (Siyah),12999.00,https://fotografium.com/7ryms-iray-dw40-4-kanal-mini-kablosuz-yaka-mikrofonu-siyah
 FOTOGRAFIUM SES,Sennheiser Profile Boom Arm,6999.00,https://fotografium.com/sennheiser-profile-boom-arm
@@ -812,11 +812,11 @@ NOVA SES,Apexel 2 li Kablosuz Yaka Mikrofonu,1957.00,/urun/apexel-2-li-kablosuz-
 NOVA SES,Apexel Kablosuz Yaka Mikrofonu 2 si 1 Arada,2544.10,/urun/apexel-kablosuz-yaka-mikrofonu-2-si-1-arada
 NOVA SES,TELESIN Type-C Kablosuz Mikrofon,3799.05,/urun/telesin-type-c-kablosuz-mikrofon
 NOVA SES,Insta360 Mic Pro Kablosuz Mikrofon Sistemi ( Tek Kişilik),16999.00,/urun/insta360-mic-pro-kablosuz-mikrofon-sistemi-tek-kisilik-49364
+NOVA SES,DJI Mic Mini 2 Kablosuz Mikrofon (2 TX + 1 Mobil RX + Şarj Kutusu),4999.00,/urun/dji-mic-mini-2-kablosuz-mikrofon-2-tx-1-mobil-rx-sarj-kutusu-49080
 NOVA SES,DJI Mic Mini 2 Kompakt Dijital Kablosuz Mikrofon Sistemi ( İki Kişilik),5599.00,/urun/dji-mic-mini-2-kompakt-dijital-kablosuz-mikrofon-sistemi-iki-kisilik-49072
 NOVA SES,Mamen SX31 İkili Kablosuz Mikrofon (Çift Girişli),3038.46,/urun/mamen-sx31-ikili-kablosuz-mikrofon-cift-girisli
 NOVA SES,Boya BY-V4 Mikrofon Alıcısı - Type-C,2499.90,/urun/boya-by-v4-mikrofon-alicisi-type-c-48506
 NOVA SES,BOYA Magic Kablosuz Mikrofon için 3.5mm TRS Kamera Alıcısı,1349.90,/urun/boya-magic-kablosuz-mikrofon-icin-3-5mm-trs-kamera-alicisi-48507
-NOVA SES,Hollyland LARK MAX 2 Ultimate Combo,20899.00,/urun/hollyland-lark-max-2-ultimate-combo
 NOVA SES,Hollyland LARK MAX 2 Combo 4 Kişilik Kablosuz Mikrofon Sistemi,23300.00,/urun/hollyland-lark-max-2-combo-4-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,Hollyland LARK MAX 2 Combo 2 Kişilik Kablosuz Mikrofon Sistemi,18000.00,/urun/hollyland-lark-max-2-combo-2-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,BOYA Magic Al-Powered Transformable Mini Wireless Mikrofon - SKU02,9749.90,/urun/boya-magic-al-powered-transformable-mini-wireless-mikrofon-sku02-47905
@@ -826,7 +826,6 @@ NOVA SES,BOYA Magic Al-Powered Transformable Mini Wireless Mikrofon - SKU05,6999
 NOVA SES,Comica Vimo Q (4) Kanallı Mini Kablosuz Mikrofon,9999.00,/urun/comica-vimo-q-4-kanalli-mini-kablosuz-mikrofon-47591
 NOVA SES,Comica Vimo C3 (2) Kanallı Mini Kablosuz Yaka Mikrofonu,3999.00,/urun/comica-vimo-c3-2-kanalli-mini-kablosuz-yaka-mikrofonu-47627
 NOVA SES,SmallRig 3487 Forevala W60 Kablosuz Mikrofon,5399.04,/urun/smallrig-3487-forevala-w60-kablosuz-mikrofon-46677
-NOVA SES,SmallRig 4934 S60 Kablosuz Mikrofon (Siyah / USB-C Versiyonu),4979.04,/urun/smallrig-4934-s60-kablosuz-mikrofon-siyah-usb-c-versiyonu-46673
 NOVA SES,Rode Wireless GO (Gen 3) 2 Kişilik Kablosuz Yaka Mikrofonu,17691.28,/urun/rode-wireless-go-gen-3-2-kisilik-kablosuz-yaka-mikrofonu-45165
 NOVA SES,SmallRig 4706 S60 Kablosuz Mikrofon (Beyaz / USB-C Versiyonu),4979.04,/urun/smallrig-4706-s60-kablosuz-mikrofon-beyaz-usb-c-versiyonu-43206
 NOVA SES,Saramonic Ultra 03 2 Kişilik Kablosuz Lavalier Yaka Mikrofonu,13599.00,/urun/saramonic-ultra-03-2-kisilik-kablosuz-lavalier-yaka-mikrofonu-43174
@@ -938,13 +937,6 @@ KAMER,LENSGO LWM-328C Kablosuz Tekli Yaka Mikrofonu Seti,248.00,https://www.kame
 KAMER,LENSGO LWM-328C Kablosuz İkili Yaka Mikrofonu Seti,321.00,https://www.kamerithalat.com/outputxml/140LWM-328CİKİLİ
 KAMER,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (iOS),108.00,https://www.kamerithalat.com/outputxml/140518CIOS
 KAMER,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (Type-C),108.00,https://www.kamerithalat.com/outputxml/140518CTYPE-C
-HOBİFOTO INSTAX,Fujifilm Instax mini Evo 2 Anlık Film Fotoğraf Makinesi+20’li film,22999.00,https://www.hobifoto.com/urun/fujifilm-instax-mini-evo-2-anlik-film-fotograf-makinesi20li-film/
-HOBİFOTO INSTAX,Fujifilm Instax mini Evo 2 Anlık Film Fotoğraf Makinesi+10’lu film,22499.00,https://www.hobifoto.com/urun/fujifilm-instax-mini-evo-2-anlik-film-fotograf-makinesi10lu-film/
-HOBİFOTO INSTAX,Fujifilm Instax mini Evo 2 Anlık Film Fotoğraf Makinesi,21999.00,https://www.hobifoto.com/urun/fujifilm-instax-mini-evo-2-anlik-film-fotograf-makinesi/
-HOBİFOTO INSTAX,Fujifilm Analog Film Fujifilm C400 36Pozluk 35mm Renkli 400Asa Fujicolor,699.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor-2/
-HOBİFOTO INSTAX,Fujifilm C200 36pozluk 35mm Renkli Analog Film 200asa Fujicolor,799.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor/
-HOBİFOTO INSTAX,Fujifilm Instax Square White Marble Film 10’lu Film Skt:2022,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-white-marble-film-10lu-film-skt2022/
-HOBİFOTO INSTAX,Fujifilm Instax Square Star Illumination instax film Black skt:2021,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-star-illumination-instax-film-black-skt2021/
 KLAS KART,SanDisk 256GB Extreme Pro CompactFlash 160MB/sn Hafıza Kartı,18349.00,/urun/sandisk-256gb-extreme-pro-compactflash-160mb-sn-hafiza-karti
 KLAS KART,Sony MRW-G3 CFexpress Type A Kart Okuyucu,10199.00,/urun/sony-mrw-g3-cfexpress-type-a-kart-okuyucu
 KLAS KART,Angelbird İkili SD Kart Okuyucu,7949.00,/urun/angelbird-sd-dual-card-reader
@@ -960,7 +952,7 @@ KLAS CANON,CANON FLASH SPEEDLITE EL-5 (Sürüm 2),27999.00,/urun/canon-flash-spe
 KLAS CANON,Canon HDU-4 Handle Unit (XA60B Uyumlu),14699.00,/urun/canon-hdu-4-handle-unit-xa60b-uyumlu
 KLAS CANON,Canon CF-R20EP Soğutma Fanlı Ethernet Özellikli Battery Grip (R5 Mark II),36479.00,/urun/canon-cf-r20ep-sogutma-fanli-ethernet-ozellikli-battery-grip-r5-mark-ii
 KLAS CANON,Canon EOS R100 18-45 Travel Kit,35899.00,/urun/canon-eos-r100-18-45-travel-kit
-KLAS CANON,Canon Speedlite EL-10 Tepe Flaşı,14449.00,/urun/canon-speedlite-el-10-tepe-flasi
+KLAS CANON,Canon Speedlite EL-10 Tepe Flaşı,15449.00,/urun/canon-speedlite-el-10-tepe-flasi
 KLAS CANON,Canon XA60B 4K Profesyonel Video Kamera,58999.00,/urun/canon-xa60b-4k-profesyonel-video-kamera
 KLAS CANON,Canon RF-S 55-210mm f/5-7.1 IS STM Lens,24999.00,/urun/canon-rf-s-55-210mm-f-5-7-1-is-stm-lens
 KLAS CANON,Canon EOS R8 + RF 24-50mm f/4.5-6.3 IS STM Lens,83499.00,/urun/canon-eos-r8-rf-24-50mm-f-4-5-6-3-is-stm-lens
@@ -988,6 +980,7 @@ KLAS CANON,Canon Macro Ring Lite MR-14EX II,32999.00,/urun/canon-macro-ring-lite
 KLAS CANON,Canon LC-E6 Şarj Cihazı,5979.00,/urun/canon-lc-e6-sarj-cihazi
 KLAS CANON,Canon LP-E12 Batarya,2599.00,/urun/canon-lp-e12-batarya
 KLAS CANON,Canon Extender EF 2x III,31299.00,/urun/canon-extender-ef-2x-iii
+KLAS SONY,Sony A6700 + Sigma 18-50mm F2.8 DC DN Contemporary Aynasız Fotoğraf Makinesi,102499.00,/urun/sony-a6700-sigma-18-50mm-f2-8-dc-dn-contemporary-aynasiz-fotograf-makinesi
 KLAS SONY,Sony MRW-G3 CFexpress Type A Kart Okuyucu,10199.00,/urun/sony-mrw-g3-cfexpress-type-a-kart-okuyucu
 KLAS SONY,Sony BC-ZD1 NP-FZ100 Bataryalar için Çift Batarya Şarj Cihazı,8499.00,/urun/sony-bc-zd1-np-fz100-bataryalar-icin-cift-batarya-sarj-cihazi
 KLAS SONY,Sony FX3 Body Sinema Kamerası,174599.00,/urun/sony-fx3-body-sinema-kamerasi
@@ -998,12 +991,10 @@ KLAS DJI,DJI Osmo Motorcycle Heavy-Duty Mount,4100.00,/urun/osmo-motorcycle-heav
 KLAS DJI,DJI Osmo Nano Standard Combo Aksiyon Kamerası (128 GB),22099.00,/urun/dji-osmo-nano-standard-combo-aksiyon-kamerasi-128-gb
 KLAS DJI,DJI RS 4 Mini Combo,20899.00,/urun/dji-rs-4-mini-combo
 KLAS DJI,DJI Osmo Action 5 Pro Standard Combo,20099.00,/urun/dji-osmo-action-5-pro-standard
-FOTOKOLİK K&F,K&F Concept Masaüstü Mini Tripod (52cm),3999.00,https://www.fotokolik.com/xml/KF09.150
 FOTOKOLİK K&F,K&F Concept 200cm Alüminyum Tripod (O234A7+FH-03),6979.00,https://www.fotokolik.com/xml/KF09.136
 FOTOKOLİK K&F,K&F Concept 9.8'' Magic Arm with Super Clamp,1997.00,https://www.fotokolik.com/xml/KF31.131
 FOTOKOLİK K&F,K&F Concept iPhone Uyumlu MagSafe Selfie Çubuğu & Tripod (162cm),1479.00,https://www.fotokolik.com/xml/KF09.139
 FOTOKOLİK K&F,K&F Concept Magic Arm Clamp Kit (22''),2941.00,https://www.fotokolik.com/xml/KF31.201
-FOTOKOLİK K&F,K&F Concept Cep Telefonu için 67 mm Filtre Adaptörü,699.00,https://www.fotokolik.com/xml/KF15.0028
 FOTOKOLİK K&F,K&F Concept 100cm Duvara Monte Üçgen Bom Kolu,2239.00,https://www.fotokolik.com/xml/KF34.047
 FOTOKOLİK K&F,K&F Concept 58 mm ND2-400 Lens Filtresi (Nano-B Serisi),1422.00,https://www.fotokolik.com/xml/KF01.1109
 FOTOKOLİK K&F,K&F Concept 67 mm CPL Lens Filtresi (Nano-C Serisi),1222.00,https://www.fotokolik.com/xml/KF01.1439
