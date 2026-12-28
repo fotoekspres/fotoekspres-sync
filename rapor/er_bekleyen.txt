@@ -1,6 +1,9 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 53
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 56
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+6971120982955	COMİCA	Comica ADCaster C2 48 kHz/24 Bit Bluetooth 5.3 Podcast Canlı Yayın Ses Mikseri
+6971120983679	COMİCA	Comica EJoy Uni Pro (A) RGB USB-C Kablolu ve Kablosuz Kardioid Kondenser Stüdyo Mikrofonu (Masa Tipi Boom Kollu)
+6971120984218	COMİCA	Comica Seekcom S1 5'li Full Duplex Kablosuz Intercom Kulaklık Seti
 6971120984485	COMİCA	Comica VM40 Lite Combo 2'li Set  Süper Kardioid Yönlü Kablosuz Shotgun Video Mikrofonu
 6971120984478	COMİCA	Comica VM40 Lite Süper Kardioid Yönlü Kablosuz Shotgun Video Mikrofonu
 6971120980838	COMİCA	Comica CVM-V30 Lite R Kamera Üstü Yönlü Shotgun Video Mikrofonu
