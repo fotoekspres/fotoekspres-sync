@@ -1,6 +1,8 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 51
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 53
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+6971120984485	COMİCA	Comica VM40 Lite Combo 2'li Set  Süper Kardioid Yönlü Kablosuz Shotgun Video Mikrofonu
+6971120984478	COMİCA	Comica VM40 Lite Süper Kardioid Yönlü Kablosuz Shotgun Video Mikrofonu
 6971120980838	COMİCA	Comica CVM-V30 Lite R Kamera Üstü Yönlü Shotgun Video Mikrofonu
 6971120984362	COMİCA	Comica Vimo Me (Combo) Kamera ve Akıllı Telefon Uyumlu Kablosuz Yaka Mikrofonu Seti
 KF3102.0102.0010	K&F Concept	K&F Concept DJI Osmo Action 6 Uyumlu 60 Metre Su Geçirmez Sualtı Dalış Kılıfı ve Yüzer Tutma Kolu Seti
