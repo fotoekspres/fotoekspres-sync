@@ -1,36 +1,15 @@
-2026-12-28 12:28 UTC
+2026-12-28 23:00 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 23 ürün
-Klas sitesi: 980 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 1 ürün
+Dünden bu yana değişen: 1 ürün
+Klas sitesi: 980 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
 FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: XML 66899 < Klas 68990 -> Klas fiyatı esas alındı
+FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: XML 73399 < Klas 74399 -> Klas fiyatı esas alındı
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
 
 Değişenler:
-FE-DJI-12992 DJI Mic Mini 2 (2 TX + 1 RX + Charging Case): fiyat 6164 -> 5830, stok 5 -> 5
-FE-DJI-13000 DJI RS 5 Gimbal Stabilizer Combo Kit: fiyat 39709 -> 42530, stok 5 -> 5
-FE-DJI-13028 DJI Mic Mini İki Kişilik Kompakt Kablosuz Mikrofon: fiyat 6060 -> 5799, stok 5 -> 5
-FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: fiyat 69909 -> 72095, stok 5 -> 5
-FE-CNN-13092 Canon EOS R6 Mark III + Canon RF 200-800mm f/6.3-9: fiyat 246619 -> 237214, stok 5 -> 5
-FE-CNN-13094 Canon EOS R6 Mark III + Canon RF 100-500mm f/4.5-7: fiyat 288419 -> 277969, stok 5 -> 5
-FE-CNN-13096 Canon EOS R6 Mark III + Canon RF 50mm f/1.8 STM Le: fiyat 152569 -> 145254, stok 5 -> 5
-FE-CNN-13098 Canon EOS R6 Mark III + Canon RF 100mm f/2.8L IS U: fiyat 206909 -> 202729, stok 5 -> 5
-FE-CNN-13100 Canon EOS R6 Mark III + Canon RF 45mm f/1.2 STM Le: fiyat 175559 -> 156749, stok 5 -> 5
-FE-CNN-13102 Canon EOS R6 Mark III + Canon RF 70-200mm f/4L IS : fiyat 277969 -> 225719, stok 5 -> 5
-FE-CNN-13105 Canon EOS R6 Mark III + Canon RF 70-200mm 2.8L IS : fiyat 282149 -> 267519, stok 5 -> 5
-FE-CNN-13107 Canon EOS R6 Mark III + Canon RF 15-35mm 2.8L IS U: fiyat 260204 -> 245574, stok 5 -> 5
-FE-CNN-13111 Canon EOS R6 Mark III + Canon EF-EOS R Mount Adapt: fiyat 142119 -> 137939, stok 5 -> 5
-FE-CNN-13114 Canon EOS R6 Mark III + Canon RF 24-240mm f/4-6.3 : fiyat 186009 -> 172946, stok 5 -> 5
-FE-CNN-13120 Canon EOS R6 Mark III 24-105mm f/4-7.1 IS STM Lens: fiyat 169289 -> 163019, stok 5 -> 5
-FE-CNN-13246 Canon EOS R6 Mark II + RF 24-70mm f/2.8L IS USM Le: fiyat 219449 -> 208999, stok 5 -> 5
-FE-CNN-13249 Canon EOS R6 Mark II Body + EF EOS R Mount Adaptör: fiyat 111291 -> 99796, stok 5 -> 5
-FE-CNN-13307 Canon EOS R6 Mark II Body + RF 50mm 1.8 STM Lens: fiyat 118084 -> 106066, stok 5 -> 5
-FE-CNN-13318 Canon EOS R6 Mark II RF 24-105mm f/4 L IS USM Lens: fiyat 175559 -> 167199, stok 5 -> 5
-FE-CNN-13322 Canon EOS R6 Mark II + 24-105mm f/4-7.1 IS STM Len: fiyat 135849 -> 124354, stok 5 -> 5
-FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: fiyat 50681 -> 47024, stok 5 -> 5
-FE-SNY-13220 Sony A6700 16-50mm Lens: fiyat 79419 -> 77224, stok 5 -> 5
-FE-SNY-13223 Sony A6700 18-135mm Lensli Aynasız Fotoğraf Makine: fiyat 108679 -> 102304, stok 5 -> 5
+FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: fiyat 76702 -> 77747, stok 5 -> 5
