@@ -1,7 +1,6 @@
 Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 51
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
-6971120984478	COMİCA	Comica VM40 Lite Süper Kardioid Yönlü Kablosuz Shotgun Video Mikrofonu
 6971120980838	COMİCA	Comica CVM-V30 Lite R Kamera Üstü Yönlü Shotgun Video Mikrofonu
 6971120984362	COMİCA	Comica Vimo Me (Combo) Kamera ve Akıllı Telefon Uyumlu Kablosuz Yaka Mikrofonu Seti
 KF3102.0102.0010	K&F Concept	K&F Concept DJI Osmo Action 6 Uyumlu 60 Metre Su Geçirmez Sualtı Dalış Kılıfı ve Yüzer Tutma Kolu Seti
@@ -40,6 +39,7 @@ KF08.050	K&F Concept	K&F Concept KF08.050 12'si 1 Arada Şarj Edilebilir Hava Ü
 KF31.037	K&F Concept	K&F Concept  KF31.010 360° Döner Çok Açılı Tripod Orta Kolu Magnezyum Alaşımlı Kilitleme Sistemli
 KF31.033	K&F Concept	K&F Concept KF31.033 Profesyonel 360° Panoramik  Tripod Kafası Alüminyum Alaşım 1/4'' Quick Release Plakalı
 KF13.164V1	K&F Concept	K&F Concept KF13.164V1 25L Profesyonel Kamera Sırt Çantası DSLR ve Aynasız Kamera Uyumlu 15.6 İnç Laptop Bölmeli Siyah
+KF09.179	K&F Concept	K&F Concept KF09.179 O234A3+BH-36 180 cm Alüminyum Tripod 8 kg Taşıma Kapasiteli
 KF31.221	K&F Concept	K&F Concept KF31.221 BH-36 Profesyonel 360° Bilyalı Tripod Başlığı – 1/4'' ve 3/8'' Bağlantılı
 EDK-9429	PATONA	PATONA 9429 Panasonic DMW-BLK22 için Güç Adaptörü Kiti Kukla Pil İle
 EDK-9432	PATONA	PATONA 9132 Sony NP-FZ100 için Güç Adaptörü Seti Kukla Pil İle
