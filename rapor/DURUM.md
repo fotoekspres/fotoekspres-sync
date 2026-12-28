@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **28.12.2026 08:39** (Türkiye saati)
+Son çalışma: **28.12.2026 10:38** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -19,15 +19,15 @@ Bütün kaynaklar okundu.
 | FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 466 ürün, bizde 69, eşleşen 63, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 171 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
-| NOVA SES | kaynakta 320 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
+| NOVA SES | kaynakta 319 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 404 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 125 ürün, bizde 127, eşleşen 115, değişen 70, stoğu sıfırlanan 12 |
-| KLAS CANON | kaynakta 183 ürün, bizde 159, eşleşen 150, değişen 0, stoğu sıfırlanan 0 |
+| KLAS CANON | kaynakta 183 ürün, bizde 159, eşleşen 150, değişen 18, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
-| KLAS DJI | kaynakta 76 ürün, bizde 75, eşleşen 66, değişen 1, stoğu sıfırlanan 1 |
+| KLAS DJI | kaynakta 76 ürün, bizde 75, eşleşen 66, değişen 2, stoğu sıfırlanan 1 |
 | NOVA MAKİNE | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
@@ -51,5 +51,5 @@ Bütün kaynaklar okundu.
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 116, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1026 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 1025 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
