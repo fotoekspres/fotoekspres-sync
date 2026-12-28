@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **28.12.2026 05:41** (Türkiye saati)
+Son çalışma: **28.12.2026 08:39** (Türkiye saati)
 
 ## 🟢 Her şey yolunda
 
@@ -47,7 +47,7 @@ Bütün kaynaklar okundu.
 | ÇOK KAYNAKLI FİYAT (Gimbal) | 8 ürün, değişen 2 |
 | ÇOK KAYNAKLI FİYAT (Yazici) | 23 ürün, değişen 0 |
 | BİKAMERA YENİ ÜRÜN | 2 ürün bizde yok, liste: `rapor/bikamera_yeni.csv` |
-| ÇOK KAYNAKLI FİYAT (Bikamera) | 703 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Bikamera) | 703 ürün, değişen 1 |
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 116, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 

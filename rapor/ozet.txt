@@ -1,4 +1,4 @@
-2026-12-28 02:41 UTC
+2026-12-28 05:39 UTC
 KLAS NİKON: kaynakta 142 ürün, bizde 141, eşleşen 136, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-16577
 NOVA GİMBAL: kaynakta 6 ürün, bizde 10, eşleşen 5, değişen 1, stoğu sıfırlanan 1
@@ -53,6 +53,6 @@ RAKİBE GÖRE FİYAT: 205 ürün, değişen 71
 ÇOK KAYNAKLI FİYAT (Gimbal): 8 ürün, değişen 2
 ÇOK KAYNAKLI FİYAT (Yazici): 23 ürün, değişen 0
 BİKAMERA YENİ ÜRÜN: 2 ürün bizde yok, liste: `rapor/bikamera_yeni.csv`
-ÇOK KAYNAKLI FİYAT (Bikamera): 703 ürün, değişen 0
+ÇOK KAYNAKLI FİYAT (Bikamera): 703 ürün, değişen 1
 INSTA360 RESMİ SİTE: 122 ürün, stokta 116, değişen 0
 STOK SIFIR LİSTESİ: 16 ürün, bu turda sıfırlanan 3
