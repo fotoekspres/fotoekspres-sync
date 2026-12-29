@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **29.12.2026 08:39** (Türkiye saati)
+Son çalışma: **29.12.2026 10:39** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -31,7 +31,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | KLAS KART | kaynakta 124 ürün, bizde 127, eşleşen 114, değişen 70, stoğu sıfırlanan 12 |
 | KLAS CANON | kaynakta 183 ürün, bizde 159, eşleşen 150, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 150, değişen 0, stoğu sıfırlanan 0 |
-| KLAS DJI | kaynakta 77 ürün, bizde 75, eşleşen 66, değişen 1, stoğu sıfırlanan 1 |
+| KLAS DJI | kaynakta 79 ürün, bizde 75, eşleşen 68, değişen 3, stoğu sıfırlanan 1 |
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
