@@ -37220,7 +37220,7 @@
 <price5>0.000</price5>
 <tax>20</tax>
 <currencyAbbr>TRL</currencyAbbr>
-<stockAmount>1</stockAmount>
+<stockAmount>0</stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <warranty>0</warranty>
 <picture1Path><![CDATA[http://cdn1.xmlbankasi.com/p1/ekincifotograf/image/data/resimler/vanguard-veo-ed-8x42-durbun-23055.jpg]]></picture1Path>
@@ -43956,7 +43956,7 @@
 <price5>0.000</price5>
 <tax>20</tax>
 <currencyAbbr>TRL</currencyAbbr>
-<stockAmount>60</stockAmount>
+<stockAmount>59</stockAmount>
 <stockType><![CDATA[Adet]]></stockType>
 <warranty>0</warranty>
 <picture1Path><![CDATA[http://cdn1.xmlbankasi.com/p1/ekincifotograf/image/data/resimler/coman-ex390-360-ayarlanabilir-metal-telefon-tutucu-26243.jpg]]></picture1Path>

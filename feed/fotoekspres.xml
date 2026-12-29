@@ -357,9 +357,9 @@
   <brand><![CDATA[Benro]]></brand>
   <sku><![CDATA[FE-BNR-13484]]></sku>
   <barcode><![CDATA[6931747312856]]></barcode>
-  <price><![CDATA[24395]]></price>
+  <price><![CDATA[25779]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA GİMBAL]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -528,9 +528,9 @@
   <brand><![CDATA[Benro]]></brand>
   <sku><![CDATA[FE-BNR-13487]]></sku>
   <barcode><![CDATA[6931747312863]]></barcode>
-  <price><![CDATA[29895]]></price>
+  <price><![CDATA[31591]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA GİMBAL]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -7733,7 +7733,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13624]]></sku>
   <barcode><![CDATA[738777067611]]></barcode>
-  <price><![CDATA[4843]]></price>
+  <price><![CDATA[4696]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[6]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -7807,7 +7807,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13627]]></sku>
   <barcode><![CDATA[849813012486]]></barcode>
-  <price><![CDATA[1833]]></price>
+  <price><![CDATA[1799]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[39]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -8134,7 +8134,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13640]]></sku>
   <barcode><![CDATA[176370799813]]></barcode>
-  <price><![CDATA[1527]]></price>
+  <price><![CDATA[1509]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[28]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -8255,7 +8255,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13645]]></sku>
   <barcode><![CDATA[176370800010]]></barcode>
-  <price><![CDATA[644]]></price>
+  <price><![CDATA[666]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[43]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -8296,9 +8296,9 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13646]]></sku>
   <barcode><![CDATA[176370800011]]></barcode>
-  <price><![CDATA[1527]]></price>
+  <price><![CDATA[1509]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[17]]></stock>
+  <stock><![CDATA[16]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8513,7 +8513,7 @@
   <barcode><![CDATA[559582199430]]></barcode>
   <price><![CDATA[2470]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[29]]></stock>
+  <stock><![CDATA[28]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8548,7 +8548,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13652]]></sku>
   <barcode><![CDATA[176370800111]]></barcode>
-  <price><![CDATA[813]]></price>
+  <price><![CDATA[830]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[7]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -8622,7 +8622,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13654]]></sku>
   <barcode><![CDATA[176370800113]]></barcode>
-  <price><![CDATA[1584]]></price>
+  <price><![CDATA[1509]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[38]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -9086,7 +9086,7 @@
   <barcode><![CDATA[7015149699858]]></barcode>
   <price><![CDATA[2542]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[22]]></stock>
+  <stock><![CDATA[21]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9169,9 +9169,9 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13675]]></sku>
   <barcode><![CDATA[FE-TLS-13675-F1]]></barcode>
-  <price><![CDATA[1695]]></price>
+  <price><![CDATA[1702]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[51]]></stock>
+  <stock><![CDATA[50]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9330,7 +9330,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13682]]></sku>
   <barcode><![CDATA[FE-TLS-13682-F1]]></barcode>
-  <price><![CDATA[2037]]></price>
+  <price><![CDATA[2094]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[4]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -9375,7 +9375,7 @@
   <barcode><![CDATA[FE-TLS-13683-F1]]></barcode>
   <price><![CDATA[3059]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[7]]></stock>
+  <stock><![CDATA[6]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9411,7 +9411,7 @@
   <barcode><![CDATA[FE-TLS-13684-F1]]></barcode>
   <price><![CDATA[3059]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[18]]></stock>
+  <stock><![CDATA[17]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -10034,7 +10034,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13708]]></sku>
   <barcode><![CDATA[FE-TLS-13708-F1]]></barcode>
-  <price><![CDATA[1012]]></price>
+  <price><![CDATA[1024]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[87]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -10347,9 +10347,9 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13720]]></sku>
   <barcode><![CDATA[FE-TLS-13720-F1]]></barcode>
-  <price><![CDATA[611]]></price>
+  <price><![CDATA[644]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[3]]></stock>
+  <stock><![CDATA[2]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -10596,7 +10596,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13727]]></sku>
   <barcode><![CDATA[774758004206]]></barcode>
-  <price><![CDATA[2848]]></price>
+  <price><![CDATA[2910]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[33]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -11109,7 +11109,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13744]]></sku>
   <barcode><![CDATA[FE-TLS-13744-F1]]></barcode>
-  <price><![CDATA[723]]></price>
+  <price><![CDATA[733]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[46]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -11362,7 +11362,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13751]]></sku>
   <barcode><![CDATA[FE-TLS-13751-F1]]></barcode>
-  <price><![CDATA[917]]></price>
+  <price><![CDATA[830]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[25]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -11542,9 +11542,9 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13755]]></sku>
   <barcode><![CDATA[FE-TLS-13755-F1]]></barcode>
-  <price><![CDATA[1323]]></price>
+  <price><![CDATA[1315]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[13]]></stock>
+  <stock><![CDATA[12]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -11582,7 +11582,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13756]]></sku>
   <barcode><![CDATA[FE-TLS-13756-F1]]></barcode>
-  <price><![CDATA[1935]]></price>
+  <price><![CDATA[1896]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[15]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -11669,7 +11669,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13759]]></sku>
   <barcode><![CDATA[7557940822678]]></barcode>
-  <price><![CDATA[1935]]></price>
+  <price><![CDATA[1896]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[35]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -12017,7 +12017,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13770]]></sku>
   <barcode><![CDATA[FE-TLS-13770-F1]]></barcode>
-  <price><![CDATA[3874]]></price>
+  <price><![CDATA[3727]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[46]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -12096,7 +12096,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13773]]></sku>
   <barcode><![CDATA[FE-TLS-13773-F1]]></barcode>
-  <price><![CDATA[2547]]></price>
+  <price><![CDATA[2478]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[20]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -12550,7 +12550,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13786]]></sku>
   <barcode><![CDATA[FE-TLS-13786-F1]]></barcode>
-  <price><![CDATA[1654]]></price>
+  <price><![CDATA[1686]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[24]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -12840,7 +12840,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13794]]></sku>
   <barcode><![CDATA[FE-TLS-13794-F1]]></barcode>
-  <price><![CDATA[4079]]></price>
+  <price><![CDATA[3727]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[24]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -12913,7 +12913,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13796]]></sku>
   <barcode><![CDATA[FE-TLS-13796-F1]]></barcode>
-  <price><![CDATA[3389]]></price>
+  <price><![CDATA[3243]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[7]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13066,7 +13066,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13800]]></sku>
   <barcode><![CDATA[6974944468674]]></barcode>
-  <price><![CDATA[2037]]></price>
+  <price><![CDATA[1993]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[18]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13102,7 +13102,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13802]]></sku>
   <barcode><![CDATA[FE-TLS-13802-F1]]></barcode>
-  <price><![CDATA[3057]]></price>
+  <price><![CDATA[2962]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[9]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13445,7 +13445,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13812]]></sku>
   <barcode><![CDATA[FE-TLS-13812-F1]]></barcode>
-  <price><![CDATA[2343]]></price>
+  <price><![CDATA[2284]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13512,7 +13512,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13814]]></sku>
   <barcode><![CDATA[FE-TLS-13814-F1]]></barcode>
-  <price><![CDATA[12595]]></price>
+  <price><![CDATA[12448]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[16]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13548,7 +13548,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13815]]></sku>
   <barcode><![CDATA[FE-TLS-13815-F1]]></barcode>
-  <price><![CDATA[15299]]></price>
+  <price><![CDATA[12448]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[14]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13584,7 +13584,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13816]]></sku>
   <barcode><![CDATA[FE-TLS-13816-F1]]></barcode>
-  <price><![CDATA[2037]]></price>
+  <price><![CDATA[1993]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[36]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -13988,7 +13988,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13829]]></sku>
   <barcode><![CDATA[736561553081]]></barcode>
-  <price><![CDATA[1273]]></price>
+  <price><![CDATA[1267]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[87]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -14439,7 +14439,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-13842]]></sku>
   <barcode><![CDATA[176370800412]]></barcode>
-  <price><![CDATA[1629]]></price>
+  <price><![CDATA[1605]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[14]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25037,9 +25037,9 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14049]]></sku>
   <barcode><![CDATA[6971297390454]]></barcode>
-  <price><![CDATA[17071]]></price>
+  <price><![CDATA[17138]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA SES]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -25181,7 +25181,7 @@
   <barcode><![CDATA[6971297395466]]></barcode>
   <price><![CDATA[2607]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK SES]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -37455,7 +37455,7 @@
   <barcode/>
   <price><![CDATA[14786]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[GDX]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -76381,7 +76381,7 @@
   <barcode/>
   <price><![CDATA[14999]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[EKİNCİ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -160295,7 +160295,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16394]]></sku>
   <barcode/>
-  <price><![CDATA[22259]]></price>
+  <price><![CDATA[23213]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -161989,7 +161989,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16419]]></sku>
   <barcode/>
-  <price><![CDATA[11549]]></price>
+  <price><![CDATA[13649]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -182685,7 +182685,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-16738]]></sku>
   <barcode><![CDATA[6974944466670]]></barcode>
-  <price><![CDATA[1552]]></price>
+  <price><![CDATA[1584]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[42]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -184006,7 +184006,7 @@
   <brand><![CDATA[Telesin]]></brand>
   <sku><![CDATA[FE-TLS-16759]]></sku>
   <barcode><![CDATA[6974944466595]]></barcode>
-  <price><![CDATA[2547]]></price>
+  <price><![CDATA[2478]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[1]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -184977,7 +184977,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16778]]></sku>
   <barcode><![CDATA[6942052586009]]></barcode>
-  <price><![CDATA[3569]]></price>
+  <price><![CDATA[2962]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[39]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -185738,7 +185738,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16794]]></sku>
   <barcode><![CDATA[6942052563079]]></barcode>
-  <price><![CDATA[2266]]></price>
+  <price><![CDATA[2298]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -186220,7 +186220,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16805]]></sku>
   <barcode><![CDATA[6942052586078]]></barcode>
-  <price><![CDATA[3874]]></price>
+  <price><![CDATA[3727]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[40]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -186396,7 +186396,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16808]]></sku>
   <barcode><![CDATA[6942052585170]]></barcode>
-  <price><![CDATA[2037]]></price>
+  <price><![CDATA[1993]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[40]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -186444,7 +186444,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16809]]></sku>
   <barcode><![CDATA[6942052585187]]></barcode>
-  <price><![CDATA[2037]]></price>
+  <price><![CDATA[1993]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[20]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -186482,7 +186482,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16810]]></sku>
   <barcode><![CDATA[6942052581431]]></barcode>
-  <price><![CDATA[1527]]></price>
+  <price><![CDATA[1509]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[36]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -187373,7 +187373,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16824]]></sku>
   <barcode><![CDATA[6942052563215]]></barcode>
-  <price><![CDATA[2853]]></price>
+  <price><![CDATA[2768]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[100]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -187686,7 +187686,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16829]]></sku>
   <barcode><![CDATA[6942052563222]]></barcode>
-  <price><![CDATA[3057]]></price>
+  <price><![CDATA[2962]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[47]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -188258,7 +188258,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16838]]></sku>
   <barcode><![CDATA[6942052585224]]></barcode>
-  <price><![CDATA[2547]]></price>
+  <price><![CDATA[2478]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[38]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -189051,7 +189051,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16852]]></sku>
   <barcode><![CDATA[6942052582124]]></barcode>
-  <price><![CDATA[1221]]></price>
+  <price><![CDATA[1218]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[14]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -189595,7 +189595,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16862]]></sku>
   <barcode><![CDATA[6942052582056]]></barcode>
-  <price><![CDATA[4212]]></price>
+  <price><![CDATA[4440]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -190972,7 +190972,7 @@
   <brand><![CDATA[K&F Concept]]></brand>
   <sku><![CDATA[FE-KAF-16894]]></sku>
   <barcode><![CDATA[6942052581929]]></barcode>
-  <price><![CDATA[3567]]></price>
+  <price><![CDATA[3420]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[20]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -196550,7 +196550,7 @@
   <brand><![CDATA[GoPro]]></brand>
   <sku><![CDATA[FE-GPR-16983]]></sku>
   <barcode><![CDATA[FE-GPR-16983-F1]]></barcode>
-  <price><![CDATA[6694]]></price>
+  <price><![CDATA[6889]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -222761,7 +222761,7 @@
   <barcode><![CDATA[FE-SJC-17319-F1]]></barcode>
   <price><![CDATA[4981]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[AKSİYON KAMERA]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -232237,7 +232237,7 @@
   <brand><![CDATA[DJI]]></brand>
   <sku><![CDATA[FE-DJI-12988]]></sku>
   <barcode><![CDATA[6937224114678]]></barcode>
-  <price><![CDATA[4074]]></price>
+  <price><![CDATA[3709]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -232288,7 +232288,7 @@
   <brand><![CDATA[DJI]]></brand>
   <sku><![CDATA[FE-DJI-12989]]></sku>
   <barcode><![CDATA[6937224139732]]></barcode>
-  <price><![CDATA[3656]]></price>
+  <price><![CDATA[4388]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -233299,7 +233299,7 @@
   <brand><![CDATA[DJI]]></brand>
   <sku><![CDATA[FE-DJI-13004]]></sku>
   <barcode><![CDATA[6937224126107]]></barcode>
-  <price><![CDATA[33752]]></price>
+  <price><![CDATA[29677]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -234557,7 +234557,7 @@
   <barcode><![CDATA[6941565991461]]></barcode>
   <price><![CDATA[3029]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS DJI]]></category>
   <description><![CDATA[<div style="text-align: center; color: #000000; font-family: helvetica, arial, sans-serif; font-size: 14pt;">
@@ -234611,7 +234611,7 @@
   <barcode><![CDATA[6941565991492]]></barcode>
   <price><![CDATA[3029]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS DJI]]></category>
   <description><![CDATA[<div style="text-align: center; color: #000000; font-family: helvetica, arial, sans-serif; font-size: 14pt;">
@@ -235014,7 +235014,7 @@
   <brand><![CDATA[DJI]]></brand>
   <sku><![CDATA[FE-DJI-13035]]></sku>
   <barcode><![CDATA[6941565986382]]></barcode>
-  <price><![CDATA[3552]]></price>
+  <price><![CDATA[2162]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -246862,7 +246862,7 @@
   <brand><![CDATA[Sony]]></brand>
   <sku><![CDATA[FE-SNY-13223]]></sku>
   <barcode><![CDATA[4548736146785]]></barcode>
-  <price><![CDATA[102304]]></price>
+  <price><![CDATA[106589]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -257186,7 +257186,7 @@
   <brand><![CDATA[Sony]]></brand>
   <sku><![CDATA[FE-SNY-13439]]></sku>
   <barcode><![CDATA[4548736038417]]></barcode>
-  <price><![CDATA[84121]]></price>
+  <price><![CDATA[87779]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -258698,7 +258698,7 @@
   <brand><![CDATA[Canon]]></brand>
   <sku><![CDATA[FE-CNN-13475]]></sku>
   <barcode><![CDATA[4549292151411]]></barcode>
-  <price><![CDATA[47024]]></price>
+  <price><![CDATA[54339]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -260686,7 +260686,7 @@
   <barcode><![CDATA[FE-ULZ-17496-F1]]></barcode>
   <price><![CDATA[1045]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ MİNİ VE MASAÜSTÜ TRİPOD]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -261623,7 +261623,7 @@
   <barcode><![CDATA[FE-ULZ-17510-F1]]></barcode>
   <price><![CDATA[1881]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ HIZLI BAĞLANTI PLAKASI]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -290229,7 +290229,7 @@
   <barcode><![CDATA[FE-ULZ-17943-F1]]></barcode>
   <price><![CDATA[550]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ TELEFON TUTUCU VE TRİPOD]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -292402,7 +292402,7 @@
   <barcode><![CDATA[FE-ULZ-17978-F1]]></barcode>
   <price><![CDATA[3397]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ MAGIC ARM VE KELEPÇE]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
