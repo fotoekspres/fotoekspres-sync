@@ -1,8 +1,8 @@
-2026-12-28 23:00 UTC
+2026-12-29 07:41 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 1 ürün
-Klas sitesi: 980 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+Dünden bu yana değişen: 0 ürün
+Klas sitesi: 981 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
 FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: XML 66899 < Klas 68990 -> Klas fiyatı esas alındı
@@ -10,6 +10,3 @@ FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: XML 73399 < Klas 74399 -> Klas fiyat
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
-
-Değişenler:
-FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: fiyat 76702 -> 77747, stok 5 -> 5
