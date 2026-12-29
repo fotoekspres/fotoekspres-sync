@@ -1,6 +1,10 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 58
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 62
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
+6971120983426	OEM	Comica MS1-L (Siyah) 1.8 kg Taşıma Kapasiteli Ayarlanabilir Masa Tipi Mikrofon Boom Kolu(Kopya)
+6971120983419	OEM	Comica MS1-S (Siyah) 1.8 kg Taşıma Kapasiteli Ayarlanabilir Masa Tipi Mikrofon Boom Kolu
+6973754270996	COMİCA	Comica UC-LN USB-C to Lightning Mikrofon ve Ses Kartı Bağlantı Kablosu
+6973754271009	COMİCA	Comica UC-UC USB-C to USB-C Mikrofon ve Ses Kartı Bağlantı Kablosu
 SKU0629	K&F Concept	K&F Concept SKU0629 37-82mm 18 Parça Step Up ve Step Down Metal Filtre Adaptör Halkası Seti
 KF3102.0209.0010	K&F Concept	K&F Concept Insta360 Luna Ultra Uyumlu Koruyucu Kılıf
 6971120982955	COMİCA	Comica ADCaster C2 48 kHz/24 Bit Bluetooth 5.3 Podcast Canlı Yayın Ses Mikseri
