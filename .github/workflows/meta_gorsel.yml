@@ -1,0 +1,47 @@
+name: Meta katalog gorselleri
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 2 * * *'   # her gun 05:30 (TR)
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: meta-gorsel
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Font ve kutuphaneler
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
+          pip install -q pillow numpy scipy
+      - name: Onbellek
+        uses: actions/cache@v4
+        with:
+          path: gorsel_cache
+          key: meta-gorsel-${{ github.run_id }}
+          restore-keys: meta-gorsel-
+      - name: Gorselleri uret
+        run: python meta_gorsel.py
+        env:
+          OUT_DIR: site
+          CACHE_DIR: gorsel_cache
+          BASE_URL: https://fotoekspres.github.io/fotoekspres-sync
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
