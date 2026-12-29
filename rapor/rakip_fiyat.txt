@@ -1,4 +1,4 @@
-2026-12-29 11:29 UTC
+2026-12-29 14:28 UTC
 FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9629 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9630, Fotografium 427716
 FE-EXS-16307 Exascend Essential CFexpress A 240GB: 14710 -> 14710 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Nova 12102, Fotografium 14711 | Ak Elektronik stokta yok
 FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17097 -> 17097 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 14008, Nova 17098, Fotografium 20783
@@ -9,7 +9,7 @@ FE-KDK-16315 Kodak microSD Premium V10 32GB: 681 -> 681 (stok 5) | tek satıcı 
 FE-KDK-16321 Kodak C220 Okuyucu: 1311 -> 1311 (stok 5) | tek satıcı (Klas) | Klas 1249 | Fotografium stokta yok
 FE-KDK-16323 Kodak CRA100 Okuyucu: 2729 -> 2755 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 2599, Nova 2730, Fotografium 2999
 FE-KDK-16324 Kodak CRB200 Okuyucu: 2834 -> 2698 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 2504, Klas 2699
-FE-KDK-16327 Kodak SD V30 PRO 256GB: 4514 -> 5216 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Klas 4299, Fotografium 5217
+FE-KDK-16327 Kodak SD V30 PRO 256GB: 4514 -> 4514 (stok 5) | tek satıcı (Klas) | Klas 4299 | Fotografium stokta yok
 FE-LXR-16329 Lexar Workflow Go Dock (WF600): 5249 -> 5406 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 4999, Ak Elektronik 5408
 FE-LXR-16330 Lexar CFexpress A Gold 160GB: 8399 -> 8479 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 7999, Nova 8199, Ak Elektronik 9321, Fotografium 10799
 FE-LXR-16331 Lexar CFexpress A Gold 320GB: 17849 -> 18019 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 16999, Ak Elektronik 17252, Fotografium 18258 | Nova stokta yok
@@ -186,7 +186,7 @@ FE-SDK-16533 SanDisk Dash Cam microSD 256GB: 5405 -> 5405 (stok 5) | tek satıc�
 FE-SDK-16534 SanDisk Dash Cam microSD 64GB: 2020 -> 2020 (stok 5) | tek satıcı (Nova) | Nova 1906
 FE-SDK-16535 SanDisk Desk Drive SSD 4TB: 69122 -> 69122 (stok 5) | tek satıcı (Fotografium) | Fotografium 65209
 FE-SDK-16536 SanDisk Extreme Portable SSD V2 2TB: 31520 -> 31520 (stok 5) | tek satıcı (Fotografium) | Fotografium 29735
-FE-SDK-16537 SanDisk Extreme GO microSD 128GB: 2730 -> 2730 (stok 5) | tek satıcı (Nova) | Nova 2575
+FE-SDK-16537 SanDisk Extreme GO microSD 128GB: 2730 -> 2321 (stok 5) | tek satıcı (Nova) | Nova 2189
 FE-SDK-16538 SanDisk Extreme GO microSD 64GB: 1911 -> 1911 (stok 5) | tek satıcı (Nova) | Nova 1802
 FE-SDK-16539 SanDisk Extreme PRO Portable SSD V2 2TB: 30414 -> 30414 (stok 5) | tek satıcı (Fotografium) | Fotografium 28692
 FE-SDK-16540 SanDisk SSD Transfer Kiti: 3595 -> 3595 (stok 5) | tek satıcı (Fotografium) | Fotografium 3391

@@ -357,7 +357,7 @@
   <brand><![CDATA[Benro]]></brand>
   <sku><![CDATA[FE-BNR-13484]]></sku>
   <barcode><![CDATA[6931747312856]]></barcode>
-  <price><![CDATA[25779]]></price>
+  <price><![CDATA[24490]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -528,7 +528,7 @@
   <brand><![CDATA[Benro]]></brand>
   <sku><![CDATA[FE-BNR-13487]]></sku>
   <barcode><![CDATA[6931747312863]]></barcode>
-  <price><![CDATA[31591]]></price>
+  <price><![CDATA[30011]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -36166,7 +36166,7 @@
   <barcode><![CDATA[6970758749534]]></barcode>
   <price><![CDATA[6419]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOGRAFIUM SES]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -111349,7 +111349,7 @@
   <barcode><![CDATA[6931747319015]]></barcode>
   <price><![CDATA[672.4]]></price>
   <currency><![CDATA[USD]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KAMER]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -114187,7 +114187,7 @@
   <barcode><![CDATA[6931747366491]]></barcode>
   <price><![CDATA[54.32]]></price>
   <currency><![CDATA[USD]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KAMER]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -157469,7 +157469,7 @@
   <brand><![CDATA[Kodak]]></brand>
   <sku><![CDATA[FE-KDK-16327]]></sku>
   <barcode/>
-  <price><![CDATA[5216]]></price>
+  <price><![CDATA[4514]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -171487,7 +171487,7 @@
   <brand><![CDATA[SanDisk]]></brand>
   <sku><![CDATA[FE-SDK-16537]]></sku>
   <barcode/>
-  <price><![CDATA[2730]]></price>
+  <price><![CDATA[2321]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -199140,7 +199140,7 @@
   <brand><![CDATA[Sony]]></brand>
   <sku><![CDATA[FE-SNY-16967]]></sku>
   <barcode><![CDATA[FE-SNY-16967-F1]]></barcode>
-  <price><![CDATA[26285]]></price>
+  <price><![CDATA[26275]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -200332,7 +200332,7 @@
   <barcode><![CDATA[FE-VLT-16991-F1]]></barcode>
   <price><![CDATA[12479]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[VİLTROX]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -201242,7 +201242,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17004]]></sku>
   <barcode><![CDATA[FE-VLT-17004-F1]]></barcode>
-  <price><![CDATA[13519]]></price>
+  <price><![CDATA[14559]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -201395,7 +201395,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17006]]></sku>
   <barcode><![CDATA[FE-VLT-17006-F1]]></barcode>
-  <price><![CDATA[12479]]></price>
+  <price><![CDATA[13519]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -201636,7 +201636,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17009]]></sku>
   <barcode><![CDATA[FE-VLT-17009-F1]]></barcode>
-  <price><![CDATA[6759]]></price>
+  <price><![CDATA[7279]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -203005,7 +203005,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17027]]></sku>
   <barcode><![CDATA[FE-VLT-17027-F1]]></barcode>
-  <price><![CDATA[12479]]></price>
+  <price><![CDATA[13519]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -203434,7 +203434,7 @@
   <brand><![CDATA[Viltrox]]></brand>
   <sku><![CDATA[FE-VLT-17032]]></sku>
   <barcode><![CDATA[FE-VLT-17032-F1]]></barcode>
-  <price><![CDATA[13519]]></price>
+  <price><![CDATA[13311]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -208028,7 +208028,7 @@
   <brand><![CDATA[Tamron]]></brand>
   <sku><![CDATA[FE-TMR-17088]]></sku>
   <barcode><![CDATA[FE-TMR-17088-F1]]></barcode>
-  <price><![CDATA[27507]]></price>
+  <price><![CDATA[31195]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209387,7 +209387,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17102]]></sku>
   <barcode><![CDATA[FE-SRU-17102-F1]]></barcode>
-  <price><![CDATA[90576]]></price>
+  <price><![CDATA[90622]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209450,7 +209450,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17103]]></sku>
   <barcode><![CDATA[FE-SRU-17103-F1]]></barcode>
-  <price><![CDATA[90576]]></price>
+  <price><![CDATA[90622]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209513,7 +209513,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17104]]></sku>
   <barcode><![CDATA[FE-SRU-17104-F1]]></barcode>
-  <price><![CDATA[90576]]></price>
+  <price><![CDATA[90622]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209573,7 +209573,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17105]]></sku>
   <barcode><![CDATA[FE-SRU-17105-F1]]></barcode>
-  <price><![CDATA[30989]]></price>
+  <price><![CDATA[31004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209652,7 +209652,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17106]]></sku>
   <barcode><![CDATA[FE-SRU-17106-F1]]></barcode>
-  <price><![CDATA[31122]]></price>
+  <price><![CDATA[31137]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209734,7 +209734,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17107]]></sku>
   <barcode><![CDATA[FE-SRU-17107-F1]]></barcode>
-  <price><![CDATA[30989]]></price>
+  <price><![CDATA[31004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209811,7 +209811,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17108]]></sku>
   <barcode><![CDATA[FE-SRU-17108-F1]]></barcode>
-  <price><![CDATA[30989]]></price>
+  <price><![CDATA[31004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209890,7 +209890,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17109]]></sku>
   <barcode><![CDATA[FE-SRU-17109-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -209953,7 +209953,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17110]]></sku>
   <barcode><![CDATA[FE-SRU-17110-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210029,7 +210029,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17111]]></sku>
   <barcode><![CDATA[FE-SRU-17111-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210106,7 +210106,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17112]]></sku>
   <barcode><![CDATA[FE-SRU-17112-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210183,7 +210183,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17113]]></sku>
   <barcode><![CDATA[FE-SRU-17113-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210260,7 +210260,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17114]]></sku>
   <barcode><![CDATA[FE-SRU-17114-F1]]></barcode>
-  <price><![CDATA[30657]]></price>
+  <price><![CDATA[30673]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210326,7 +210326,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17115]]></sku>
   <barcode><![CDATA[FE-SRU-17115-F1]]></barcode>
-  <price><![CDATA[50630]]></price>
+  <price><![CDATA[50656]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210392,7 +210392,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17116]]></sku>
   <barcode><![CDATA[FE-SRU-17116-F1]]></barcode>
-  <price><![CDATA[50630]]></price>
+  <price><![CDATA[50656]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210458,7 +210458,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17117]]></sku>
   <barcode><![CDATA[FE-SRU-17117-F1]]></barcode>
-  <price><![CDATA[50630]]></price>
+  <price><![CDATA[50656]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210524,7 +210524,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17118]]></sku>
   <barcode><![CDATA[FE-SRU-17118-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210624,7 +210624,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17120]]></sku>
   <barcode><![CDATA[FE-SRU-17120-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210685,7 +210685,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17121]]></sku>
   <barcode><![CDATA[FE-SRU-17121-F1]]></barcode>
-  <price><![CDATA[31575]]></price>
+  <price><![CDATA[31591]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210763,7 +210763,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17122]]></sku>
   <barcode><![CDATA[FE-SRU-17122-F1]]></barcode>
-  <price><![CDATA[46105]]></price>
+  <price><![CDATA[46127]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210842,7 +210842,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17123]]></sku>
   <barcode><![CDATA[FE-SRU-17123-F1]]></barcode>
-  <price><![CDATA[46105]]></price>
+  <price><![CDATA[46127]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210920,7 +210920,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17124]]></sku>
   <barcode><![CDATA[FE-SRU-17124-F1]]></barcode>
-  <price><![CDATA[46250]]></price>
+  <price><![CDATA[46274]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -210990,7 +210990,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17125]]></sku>
   <barcode><![CDATA[FE-SRU-17125-F1]]></barcode>
-  <price><![CDATA[132647]]></price>
+  <price><![CDATA[132712]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211053,7 +211053,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17126]]></sku>
   <barcode><![CDATA[FE-SRU-17126-F1]]></barcode>
-  <price><![CDATA[132647]]></price>
+  <price><![CDATA[132712]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211116,7 +211116,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17127]]></sku>
   <barcode><![CDATA[FE-SRU-17127-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211193,7 +211193,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17128]]></sku>
   <barcode><![CDATA[FE-SRU-17128-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211262,7 +211262,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17129]]></sku>
   <barcode><![CDATA[FE-SRU-17129-F1]]></barcode>
-  <price><![CDATA[49702]]></price>
+  <price><![CDATA[49726]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211324,7 +211324,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17130]]></sku>
   <barcode><![CDATA[FE-SRU-17130-F1]]></barcode>
-  <price><![CDATA[46250]]></price>
+  <price><![CDATA[46274]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211387,7 +211387,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17131]]></sku>
   <barcode><![CDATA[FE-SRU-17131-F1]]></barcode>
-  <price><![CDATA[90576]]></price>
+  <price><![CDATA[90622]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211451,7 +211451,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17132]]></sku>
   <barcode><![CDATA[FE-SRU-17132-F1]]></barcode>
-  <price><![CDATA[30657]]></price>
+  <price><![CDATA[30673]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211512,7 +211512,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17133]]></sku>
   <barcode><![CDATA[FE-SRU-17133-F1]]></barcode>
-  <price><![CDATA[30657]]></price>
+  <price><![CDATA[30673]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211573,7 +211573,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17134]]></sku>
   <barcode><![CDATA[FE-SRU-17134-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211623,7 +211623,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17135]]></sku>
   <barcode><![CDATA[FE-SRU-17135-F1]]></barcode>
-  <price><![CDATA[27804]]></price>
+  <price><![CDATA[27818]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211673,7 +211673,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17136]]></sku>
   <barcode><![CDATA[FE-SRU-17136-F1]]></barcode>
-  <price><![CDATA[30989]]></price>
+  <price><![CDATA[31004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211732,7 +211732,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17137]]></sku>
   <barcode><![CDATA[FE-SRU-17137-F1]]></barcode>
-  <price><![CDATA[30989]]></price>
+  <price><![CDATA[31004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211802,7 +211802,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17138]]></sku>
   <barcode><![CDATA[FE-SRU-17138-F1]]></barcode>
-  <price><![CDATA[34705]]></price>
+  <price><![CDATA[34722]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211861,7 +211861,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17139]]></sku>
   <barcode><![CDATA[FE-SRU-17139-F1]]></barcode>
-  <price><![CDATA[30989]]></price>
+  <price><![CDATA[31004]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -211931,7 +211931,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17140]]></sku>
   <barcode><![CDATA[FE-SRU-17140-F1]]></barcode>
-  <price><![CDATA[31122]]></price>
+  <price><![CDATA[31137]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212001,7 +212001,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17141]]></sku>
   <barcode><![CDATA[FE-SRU-17141-F1]]></barcode>
-  <price><![CDATA[49702]]></price>
+  <price><![CDATA[49726]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212064,7 +212064,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17142]]></sku>
   <barcode><![CDATA[FE-SRU-17142-F1]]></barcode>
-  <price><![CDATA[55501]]></price>
+  <price><![CDATA[55529]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212127,7 +212127,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17143]]></sku>
   <barcode><![CDATA[FE-SRU-17143-F1]]></barcode>
-  <price><![CDATA[46250]]></price>
+  <price><![CDATA[46274]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212190,7 +212190,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17144]]></sku>
   <barcode><![CDATA[FE-SRU-17144-F1]]></barcode>
-  <price><![CDATA[90576]]></price>
+  <price><![CDATA[90622]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212253,7 +212253,7 @@
   <brand><![CDATA[Sirui]]></brand>
   <sku><![CDATA[FE-SRU-17145]]></sku>
   <barcode><![CDATA[FE-SRU-17145-F1]]></barcode>
-  <price><![CDATA[29806]]></price>
+  <price><![CDATA[29820]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212642,7 +212642,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17149]]></sku>
   <barcode><![CDATA[FE-VGT-17149-F1]]></barcode>
-  <price><![CDATA[80889]]></price>
+  <price><![CDATA[80929]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212724,7 +212724,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17150]]></sku>
   <barcode><![CDATA[FE-VGT-17150-F1]]></barcode>
-  <price><![CDATA[79562]]></price>
+  <price><![CDATA[79601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212807,7 +212807,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17151]]></sku>
   <barcode><![CDATA[FE-VGT-17151-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212883,7 +212883,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17152]]></sku>
   <barcode><![CDATA[FE-VGT-17152-F1]]></barcode>
-  <price><![CDATA[64300]]></price>
+  <price><![CDATA[64332]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -212954,7 +212954,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17153]]></sku>
   <barcode><![CDATA[FE-VGT-17153-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213034,7 +213034,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17154]]></sku>
   <barcode><![CDATA[FE-VGT-17154-F1]]></barcode>
-  <price><![CDATA[47711]]></price>
+  <price><![CDATA[47734]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213114,7 +213114,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17155]]></sku>
   <barcode><![CDATA[FE-VGT-17155-F1]]></barcode>
-  <price><![CDATA[78235]]></price>
+  <price><![CDATA[78274]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213195,7 +213195,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17156]]></sku>
   <barcode><![CDATA[FE-VGT-17156-F1]]></barcode>
-  <price><![CDATA[53020]]></price>
+  <price><![CDATA[53046]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213273,7 +213273,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17157]]></sku>
   <barcode><![CDATA[FE-VGT-17157-F1]]></barcode>
-  <price><![CDATA[63637]]></price>
+  <price><![CDATA[63668]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213354,7 +213354,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17158]]></sku>
   <barcode><![CDATA[FE-VGT-17158-F1]]></barcode>
-  <price><![CDATA[46384]]></price>
+  <price><![CDATA[46406]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213424,7 +213424,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17159]]></sku>
   <barcode><![CDATA[FE-VGT-17159-F1]]></barcode>
-  <price><![CDATA[69609]]></price>
+  <price><![CDATA[69642]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213469,7 +213469,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17160]]></sku>
   <barcode><![CDATA[FE-VGT-17160-F1]]></barcode>
-  <price><![CDATA[83543]]></price>
+  <price><![CDATA[83585]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213546,7 +213546,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17161]]></sku>
   <barcode><![CDATA[FE-VGT-17161-F1]]></barcode>
-  <price><![CDATA[43730]]></price>
+  <price><![CDATA[43751]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213609,7 +213609,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17162]]></sku>
   <barcode><![CDATA[FE-VGT-17162-F1]]></barcode>
-  <price><![CDATA[99469]]></price>
+  <price><![CDATA[99519]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213690,7 +213690,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17163]]></sku>
   <barcode><![CDATA[FE-VGT-17163-F1]]></barcode>
-  <price><![CDATA[51692]]></price>
+  <price><![CDATA[51718]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213767,7 +213767,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17164]]></sku>
   <barcode><![CDATA[FE-VGT-17164-F1]]></barcode>
-  <price><![CDATA[51692]]></price>
+  <price><![CDATA[51718]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213836,7 +213836,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17165]]></sku>
   <barcode><![CDATA[FE-VGT-17165-F1]]></barcode>
-  <price><![CDATA[68945]]></price>
+  <price><![CDATA[68979]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213907,7 +213907,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17166]]></sku>
   <barcode><![CDATA[FE-VGT-17166-F1]]></barcode>
-  <price><![CDATA[64300]]></price>
+  <price><![CDATA[64332]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -213988,7 +213988,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17167]]></sku>
   <barcode><![CDATA[FE-VGT-17167-F1]]></barcode>
-  <price><![CDATA[66291]]></price>
+  <price><![CDATA[66324]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214068,7 +214068,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17168]]></sku>
   <barcode><![CDATA[FE-VGT-17168-F1]]></barcode>
-  <price><![CDATA[135301]]></price>
+  <price><![CDATA[135369]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214130,7 +214130,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17169]]></sku>
   <barcode><![CDATA[FE-VGT-17169-F1]]></barcode>
-  <price><![CDATA[128665]]></price>
+  <price><![CDATA[128729]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214210,7 +214210,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17170]]></sku>
   <barcode><![CDATA[FE-VGT-17170-F1]]></barcode>
-  <price><![CDATA[119376]]></price>
+  <price><![CDATA[119435]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214271,7 +214271,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17171]]></sku>
   <barcode><![CDATA[FE-VGT-17171-F1]]></barcode>
-  <price><![CDATA[55674]]></price>
+  <price><![CDATA[55701]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214349,7 +214349,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17172]]></sku>
   <barcode><![CDATA[FE-VGT-17172-F1]]></barcode>
-  <price><![CDATA[79562]]></price>
+  <price><![CDATA[79601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214432,7 +214432,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17173]]></sku>
   <barcode><![CDATA[FE-VGT-17173-F1]]></barcode>
-  <price><![CDATA[47711]]></price>
+  <price><![CDATA[47734]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214511,7 +214511,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17174]]></sku>
   <barcode><![CDATA[FE-VGT-17174-F1]]></barcode>
-  <price><![CDATA[47711]]></price>
+  <price><![CDATA[47734]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214590,7 +214590,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17175]]></sku>
   <barcode><![CDATA[FE-VGT-17175-F1]]></barcode>
-  <price><![CDATA[71599]]></price>
+  <price><![CDATA[71634]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214671,7 +214671,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17176]]></sku>
   <barcode><![CDATA[FE-VGT-17176-F1]]></barcode>
-  <price><![CDATA[43730]]></price>
+  <price><![CDATA[43751]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214737,7 +214737,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17177]]></sku>
   <barcode><![CDATA[FE-VGT-17177-F1]]></barcode>
-  <price><![CDATA[79562]]></price>
+  <price><![CDATA[79601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214821,7 +214821,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17178]]></sku>
   <barcode><![CDATA[FE-VGT-17178-F1]]></barcode>
-  <price><![CDATA[71599]]></price>
+  <price><![CDATA[71634]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214904,7 +214904,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17179]]></sku>
   <barcode><![CDATA[FE-VGT-17179-F1]]></barcode>
-  <price><![CDATA[76908]]></price>
+  <price><![CDATA[76946]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -214983,7 +214983,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17180]]></sku>
   <barcode><![CDATA[FE-VGT-17180-F1]]></barcode>
-  <price><![CDATA[72926]]></price>
+  <price><![CDATA[72962]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215059,7 +215059,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17181]]></sku>
   <barcode><![CDATA[FE-VGT-17181-F1]]></barcode>
-  <price><![CDATA[51692]]></price>
+  <price><![CDATA[51718]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215129,7 +215129,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17182]]></sku>
   <barcode><![CDATA[FE-VGT-17182-F1]]></barcode>
-  <price><![CDATA[71599]]></price>
+  <price><![CDATA[71634]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215200,7 +215200,7 @@
   <brand><![CDATA[Voigtländer]]></brand>
   <sku><![CDATA[FE-VGT-17183]]></sku>
   <barcode><![CDATA[FE-VGT-17183-F1]]></barcode>
-  <price><![CDATA[59655]]></price>
+  <price><![CDATA[59685]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215266,7 +215266,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17184]]></sku>
   <barcode><![CDATA[FE-SMY-17184-F1]]></barcode>
-  <price><![CDATA[50564]]></price>
+  <price><![CDATA[50589]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215328,7 +215328,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17185]]></sku>
   <barcode><![CDATA[FE-SMY-17185-F1]]></barcode>
-  <price><![CDATA[36165]]></price>
+  <price><![CDATA[36183]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215483,7 +215483,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17187]]></sku>
   <barcode><![CDATA[FE-SMY-17187-F1]]></barcode>
-  <price><![CDATA[39748]]></price>
+  <price><![CDATA[39767]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215561,7 +215561,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17188]]></sku>
   <barcode><![CDATA[FE-SMY-17188-F1]]></barcode>
-  <price><![CDATA[76244]]></price>
+  <price><![CDATA[76282]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215639,7 +215639,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17189]]></sku>
   <barcode><![CDATA[FE-SMY-17189-F1]]></barcode>
-  <price><![CDATA[61314]]></price>
+  <price><![CDATA[61344]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215801,7 +215801,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17191]]></sku>
   <barcode><![CDATA[FE-SMY-17191-F1]]></barcode>
-  <price><![CDATA[82890]]></price>
+  <price><![CDATA[82932]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -215889,7 +215889,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17192]]></sku>
   <barcode><![CDATA[FE-SMY-17192-F1]]></barcode>
-  <price><![CDATA[25947]]></price>
+  <price><![CDATA[25960]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216058,7 +216058,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17194]]></sku>
   <barcode><![CDATA[FE-SMY-17194-F1]]></barcode>
-  <price><![CDATA[50564]]></price>
+  <price><![CDATA[50589]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216223,7 +216223,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17196]]></sku>
   <barcode><![CDATA[FE-SMY-17196-F1]]></barcode>
-  <price><![CDATA[41407]]></price>
+  <price><![CDATA[41427]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216411,7 +216411,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17199]]></sku>
   <barcode><![CDATA[FE-SMY-17199-F1]]></barcode>
-  <price><![CDATA[66301]]></price>
+  <price><![CDATA[66334]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216473,7 +216473,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17200]]></sku>
   <barcode><![CDATA[FE-SMY-17200-F1]]></barcode>
-  <price><![CDATA[62110]]></price>
+  <price><![CDATA[62141]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216542,7 +216542,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17201]]></sku>
   <barcode><![CDATA[FE-SMY-17201-F1]]></barcode>
-  <price><![CDATA[53020]]></price>
+  <price><![CDATA[53046]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216629,7 +216629,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17202]]></sku>
   <barcode><![CDATA[FE-SMY-17202-F1]]></barcode>
-  <price><![CDATA[34772]]></price>
+  <price><![CDATA[34789]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216688,7 +216688,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17203]]></sku>
   <barcode><![CDATA[FE-SMY-17203-F1]]></barcode>
-  <price><![CDATA[50564]]></price>
+  <price><![CDATA[50589]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216739,7 +216739,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17204]]></sku>
   <barcode><![CDATA[FE-SMY-17204-F1]]></barcode>
-  <price><![CDATA[110749]]></price>
+  <price><![CDATA[110804]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -216812,7 +216812,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17205]]></sku>
   <barcode><![CDATA[FE-SMY-17205-F1]]></barcode>
-  <price><![CDATA[118313]]></price>
+  <price><![CDATA[118373]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -217188,7 +217188,7 @@
   <brand><![CDATA[Samyang]]></brand>
   <sku><![CDATA[FE-SMY-17210]]></sku>
   <barcode><![CDATA[FE-SMY-17210-F1]]></barcode>
-  <price><![CDATA[28202]]></price>
+  <price><![CDATA[28216]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220113,7 +220113,7 @@
   <brand><![CDATA[OM System]]></brand>
   <sku><![CDATA[FE-OMS-17266]]></sku>
   <barcode><![CDATA[FE-OMS-17266-F1]]></barcode>
-  <price><![CDATA[276429]]></price>
+  <price><![CDATA[276567]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220465,7 +220465,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17237]]></sku>
   <barcode><![CDATA[FE-TKN-17237-F1]]></barcode>
-  <price><![CDATA[31575]]></price>
+  <price><![CDATA[31591]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220532,7 +220532,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17238]]></sku>
   <barcode><![CDATA[FE-TKN-17238-F1]]></barcode>
-  <price><![CDATA[35501]]></price>
+  <price><![CDATA[35519]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220607,7 +220607,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17239]]></sku>
   <barcode><![CDATA[FE-TKN-17239-F1]]></barcode>
-  <price><![CDATA[42690]]></price>
+  <price><![CDATA[42711]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -220685,7 +220685,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17240]]></sku>
   <barcode><![CDATA[FE-TKN-17240-F1]]></barcode>
-  <price><![CDATA[56183]]></price>
+  <price><![CDATA[56210]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -221203,7 +221203,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17247]]></sku>
   <barcode><![CDATA[FE-TKN-17247-F1]]></barcode>
-  <price><![CDATA[67407]]></price>
+  <price><![CDATA[67441]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -221253,7 +221253,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17248]]></sku>
   <barcode><![CDATA[FE-TKN-17248-F1]]></barcode>
-  <price><![CDATA[28700]]></price>
+  <price><![CDATA[28714]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -221324,7 +221324,7 @@
   <brand><![CDATA[Tokina]]></brand>
   <sku><![CDATA[FE-TKN-17249]]></sku>
   <barcode><![CDATA[FE-TKN-17249-F1]]></barcode>
-  <price><![CDATA[30469]]></price>
+  <price><![CDATA[30484]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -222553,7 +222553,7 @@
   <brand><![CDATA[Panasonic]]></brand>
   <sku><![CDATA[FE-PAN-17277]]></sku>
   <barcode><![CDATA[FE-PAN-17277-F1]]></barcode>
-  <price><![CDATA[46586]]></price>
+  <price><![CDATA[46567]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -223004,7 +223004,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17282]]></sku>
   <barcode><![CDATA[FE-ATM-17282-F1]]></barcode>
-  <price><![CDATA[42234]]></price>
+  <price><![CDATA[42216]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -223071,7 +223071,7 @@
   <brand><![CDATA[Atomos]]></brand>
   <sku><![CDATA[FE-ATM-17283]]></sku>
   <barcode><![CDATA[FE-ATM-17283-F1]]></barcode>
-  <price><![CDATA[67266]]></price>
+  <price><![CDATA[67238]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -223656,7 +223656,7 @@
   <brand><![CDATA[Lilliput]]></brand>
   <sku><![CDATA[FE-LLP-17290]]></sku>
   <barcode><![CDATA[FE-LLP-17290-F1]]></barcode>
-  <price><![CDATA[42580]]></price>
+  <price><![CDATA[42601]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -223735,7 +223735,7 @@
   <brand><![CDATA[Lilliput]]></brand>
   <sku><![CDATA[FE-LLP-17291]]></sku>
   <barcode><![CDATA[FE-LLP-17291-F1]]></barcode>
-  <price><![CDATA[34284]]></price>
+  <price><![CDATA[34302]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -224329,7 +224329,7 @@
   <brand><![CDATA[Neewer]]></brand>
   <sku><![CDATA[FE-NWR-17299]]></sku>
   <barcode><![CDATA[FE-NWR-17299-F1]]></barcode>
-  <price><![CDATA[13868]]></price>
+  <price><![CDATA[13876]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -252601,7 +252601,7 @@
   <barcode><![CDATA[4549292148299]]></barcode>
   <price><![CDATA[26542]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[0]]></stock>
+  <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS CANON]]></category>
   <description><![CDATA[<div style="text-align: center; color: #000000; font-family: helvetica, arial, sans-serif; font-size: 14pt;">
@@ -267139,7 +267139,7 @@
   <brand><![CDATA[DNP]]></brand>
   <sku><![CDATA[FE-DNP-17542]]></sku>
   <barcode><![CDATA[FE-DNP-17542-F1]]></barcode>
-  <price><![CDATA[68422]]></price>
+  <price><![CDATA[68395]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -267215,7 +267215,7 @@
   <brand><![CDATA[Citizen]]></brand>
   <sku><![CDATA[FE-CTZ-17543]]></sku>
   <barcode><![CDATA[FE-CTZ-17543-F1]]></barcode>
-  <price><![CDATA[57067]]></price>
+  <price><![CDATA[57044]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -267300,7 +267300,7 @@
   <brand><![CDATA[Citizen]]></brand>
   <sku><![CDATA[FE-CTZ-17544]]></sku>
   <barcode><![CDATA[FE-CTZ-17544-F1]]></barcode>
-  <price><![CDATA[38160]]></price>
+  <price><![CDATA[38145]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -267765,7 +267765,7 @@
   <brand><![CDATA[Canon]]></brand>
   <sku><![CDATA[FE-CNN-17550]]></sku>
   <barcode><![CDATA[FE-CNN-17550-F1]]></barcode>
-  <price><![CDATA[3108]]></price>
+  <price><![CDATA[3109]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -268198,7 +268198,7 @@
   <brand><![CDATA[Citizen]]></brand>
   <sku><![CDATA[FE-CTZ-17556]]></sku>
   <barcode><![CDATA[FE-CTZ-17556-F1]]></barcode>
-  <price><![CDATA[8153]]></price>
+  <price><![CDATA[8149]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -268269,7 +268269,7 @@
   <brand><![CDATA[Citizen]]></brand>
   <sku><![CDATA[FE-CTZ-17557]]></sku>
   <barcode><![CDATA[FE-CTZ-17557-F1]]></barcode>
-  <price><![CDATA[11627]]></price>
+  <price><![CDATA[11623]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -268341,7 +268341,7 @@
   <brand><![CDATA[Citizen]]></brand>
   <sku><![CDATA[FE-CTZ-17558]]></sku>
   <barcode><![CDATA[FE-CTZ-17558-F1]]></barcode>
-  <price><![CDATA[12223]]></price>
+  <price><![CDATA[12219]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -268413,7 +268413,7 @@
   <brand><![CDATA[DNP]]></brand>
   <sku><![CDATA[FE-DNP-17559]]></sku>
   <barcode><![CDATA[FE-DNP-17559-F1]]></barcode>
-  <price><![CDATA[8646]]></price>
+  <price><![CDATA[8643]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -273290,7 +273290,7 @@
   <barcode><![CDATA[FE-HRG-17633-F1]]></barcode>
   <price><![CDATA[1411]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ MİNİ VE KAMERA ÜSTÜ LED IŞIK]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -280697,7 +280697,7 @@
   <barcode><![CDATA[FE-ULZ-17749-F1]]></barcode>
   <price><![CDATA[3135]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ KAMERA ÇANTASI]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
