@@ -1,12 +1,29 @@
-2026-12-29 07:41 UTC
-Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
+2026-12-29 17:42 UTC
+Excel hazır: feed/klas_stok.xls — 383 ürün (349 stokta, 34 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 981 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+Dünden bu yana değişen: 12 ürün
+Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+
+DİKKAT:
+FE-DJI-13035 DJI Osmo Action 5 Extreme Battery Plus (1950mAh): fiyat 3552 -> 2162 (%-39) KONTROL EDİN
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-CNN-13047 Canon RF 24-105mm f/4L IS USM Lens: XML 66899 < Klas 68990 -> Klas fiyatı esas alındı
-FE-SNY-13445 Sony FE 24-70mm f/2.8 GM Lens: XML 73399 < Klas 74399 -> Klas fiyatı esas alındı
+FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: XML 44999 < Klas 51999 -> Klas fiyatı esas alındı
+FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: XML 80499 < Klas 83999 -> Klas fiyatı esas alındı
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
+
+Değişenler:
+FE-DJI-12988 DJI Osmo 360 Adjustable Quick-Release Adapter Moun: fiyat 4074 -> 3709, stok 5 -> 5
+FE-DJI-12989 DJI Mic Mini 2 Transmitter: fiyat 3656 -> 4388, stok 5 -> 5
+FE-DJI-12996 DJI Intelligent Flight Battery PLUS (Mini 5 Pro): fiyat 6164 -> 5746, stok 0 -> 5
+FE-DJI-13025 DJI Mic Mini Transmitter (Infinity Black): fiyat 3029 -> 3029, stok 5 -> 0
+FE-DJI-13026 DJI Mic Mini Transmitter (Arctic White): fiyat 3029 -> 3029, stok 5 -> 0
+FE-DJI-13034 DJI Neo Intelligent Flight Battery: fiyat 2350 -> 2350, stok 0 -> 5
+FE-DJI-13035 DJI Osmo Action 5 Extreme Battery Plus (1950mAh): fiyat 3552 -> 2162, stok 5 -> 5
+FE-CNN-13424 Canon RF 600mm f/11 IS STM Lens: fiyat 55384 -> 51204, stok 5 -> 5
+FE-CNN-13475 Canon RF 24-240mm f/4-6.3 IS USM Lens: fiyat 47024 -> 54339, stok 5 -> 5
+FE-SNY-13193 Sony A7C II Body (Silver): fiyat 113590 -> 117979, stok 5 -> 0
+FE-SNY-13223 Sony A6700 18-135mm Lensli Aynasız Fotoğraf Makine: fiyat 102304 -> 106589, stok 5 -> 5
+FE-SNY-13439 Sony FE 70-200mm f/2.8 GM OSS Lens: fiyat 84121 -> 87779, stok 5 -> 5
