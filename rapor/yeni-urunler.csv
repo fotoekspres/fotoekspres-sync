@@ -483,12 +483,14 @@ KLAS SES,İnsta360 Mic Pro USB-C - 3.5mm Jak Adaptörü,1299.00,/urun/insta360-m
 KLAS SES,Apexel Kablosuz Yaka Mikrofonu 2 si 1 Arada,2631.66,/urun/apexel-kablosuz-yaka-mikrofonu-2-si-1-arada
 KLAS SES,Apexel 2 li Kablosuz Yaka Mikrofonu,2024.35,/urun/apexel-2-li-kablosuz-yaka-mikrofonu
 KLAS SES,DJI Mic Mini 2 Transmitter,4199.00,/urun/dji-mic-mini-2-transmitter
+KLAS SES,DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case),4199.00,/urun/dji-mic-mini-2-1-tx-1-mobile-rx-charging-case
 KLAS SES,DJI Mic Mini 2 (2 TX + 1 Mobile RX + Charging Case),6599.00,/urun/dji-mic-mini-2-2-tx-1-mobile-rx-charging-case
 KLAS SES,DJI Mic Mini 2 (2 TX + 1 RX + Charging Case),5579.00,/urun/dji-mic-mini-2-2-tx-1-rx-charging-case
 KLAS SES,DJI Mic 3 Kamera Montajlı Kablosuz Alıcı,9199.00,/urun/dji-mic-3-kamera-montajli-kablosuz-alici
 KLAS SES,DJI Mic 3 Kompakt Kablosuz Mikrofon Sistemi/Kamera ve Akıllı Telefon için Kaydedici,11999.00,/urun/dji-mic-3-kompakt-kablosuz-mikrofon-sistemi-kamera-ve-akilli-telefon-icin-kaydedici
 KLAS SES,DJI Mic 3 İki Kişilik Kompakt Kablosuz Mikrofon Sistemi/Kamera ve Akıllı Telefon için Kaydedici,19199.00,/urun/dji-mic-3-iki-kisilik-kompakt-kablosuz-mikrofon-sistemi-kamera-ve-akilli-telefon-icin-kaydedici
 KLAS SES,"Insta360 Mic Air Kablosuz Verici ve Alıcı Kiti 2,4 GHz (1 TX+ 1 RX)",5999.00,/urun/insta360-mic-air-1-tx-1-rx
+KLAS SES,Telesin Wireless Lavalier Microphone,5299.00,/urun/telesin-wireless-lavalier-microphone
 KLAS SES,DJI Mic Mini İki Kişilik Kompakt Kablosuz Mikrofon Sistemi (2TX+1RX+Charging Case),5549.00,/urun/dji-mic-mini-2-kisilik-kompakt-kablosuz-mikrofon-sistemi-2tx-1rx-charging-case
 KLAS SES,Rode Wireless ME İki Kişilik Kablosuz Yaka Mikrofonu,10349.00,/urun/rode-wireless-me-iki-kisilik-kablosuz-yaka-mikrofonu
 KLAS SES,Rode PodMic USB Mikrofon (Black),19681.20,/urun/rode-podmic-usb-mikrofon
@@ -534,7 +536,6 @@ KLAS SES,Deity Connect Interview Kit,46008.00,/urun/deity-connect-interview-kit
 KLAS SES,Rode VXLR Minijack XLR Dönüştürücü,1288.22,/urun/rode-vxlr-minijack-xlr-donusturucu-1
 KLAS SES,Ricoh TA-1 3D Mikrofon THETA V 360 için,21375.20,/urun/ricoh-ta-1-3d-mikrofon-theta-v-360-icin
 KLAS SES,Aputure A.Lav Yaka Mikrofonu,2504.88,/urun/aputure-a-lav-yaka-mikrofonu
-KLAS SES,Telesin Wireless Lavalier Microphone,5299.00,/urun/telesin-wireless-lavalier-microphone
 KLAS SES,Rode SC4 3.5mm TRSS Erkek - TRS Patch Cable,1175.76,/urun/rode-sc4-3-5mm-trss
 KLAS SES,Rode SC7 3.5mm TRRS Erkek - TRS Erkek Patch Cable,1124.64,/urun/rode-sc7-3-5mm-trrs
 KLAS SES,Rode SC6 2 x TRRS giriş / 1 stereo kulaklık çıkış breakout box,1124.64,/urun/rode-sc6-2-x-trrs-giris
@@ -575,8 +576,8 @@ KLAS SES,Hollyland Cosmo C2 Wireless Video Solution 1TX + 1RX,67499.00,/urun/hol
 KLAS SES,Hollyland LARK M2 Mini Combo Wireless Yaka Mikrofonu,5499.00,/urun/hollyland-lark-m2-mini-combo-wireless-yaka-mikrofonu
 KLAS SES,Hollyland LARK M2 Combo Kablosuz Yaka Mikrofonu,6399.00,/urun/hollyland-lark-m2-combo-kablosuz-yaka-mikrofonu
 KLAS SES,Hollyland LARK M3 Kablosuz Mikrofon Kiti 2TX+1RX,6579.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-1rx
-KLAS SES,Hollyland Lark M3 Kablosuz Mikrofon Kiti 2TX+2RX,8399.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-2rx
 KLAS SES,RODE RODECaster Video Core,53499.00,/urun/rode-rodecaster-video-core
+KLAS SES,Hollyland Lark M3 Kablosuz Mikrofon Kiti 2TX+2RX,8399.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-2rx
 KLAS SES,DJI Mic 3 Mobile Phone Adapter (Lightning),2099.00,/urun/dji-mic-3-mobile-phone-adapter-lightning
 KLAS SES,Rode RODECover Pro Cover (RODECaster Pro),3834.00,/urun/rode-rodecover-pro-cover-rodecaster-pro
 KLAS SES,"OEM Kablosuz 3 In 1 Type C - Lightning - 3,5mm Cep Telefonu Yaka Mikrofonu",2547.34,/urun/oem-kablosuz-3-in-1-type-c-lightning-3-5mm-cep-telefonu-yaka-mikrofonu
@@ -938,10 +939,6 @@ KAMER,LENSGO LWM-328C Kablosuz Tekli Yaka Mikrofonu Seti,248.00,https://www.kame
 KAMER,LENSGO LWM-328C Kablosuz İkili Yaka Mikrofonu Seti,321.00,https://www.kamerithalat.com/outputxml/140LWM-328CİKİLİ
 KAMER,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (iOS),108.00,https://www.kamerithalat.com/outputxml/140518CIOS
 KAMER,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (Type-C),108.00,https://www.kamerithalat.com/outputxml/140518CTYPE-C
-HOBİFOTO INSTAX,Fujifilm Analog Film Fujifilm C400 36Pozluk 35mm Renkli 400Asa Fujicolor,699.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor-2/
-HOBİFOTO INSTAX,Fujifilm C200 36pozluk 35mm Renkli Analog Film 200asa Fujicolor,799.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor/
-HOBİFOTO INSTAX,Fujifilm Instax Square White Marble Film 10’lu Film Skt:2022,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-white-marble-film-10lu-film-skt2022/
-HOBİFOTO INSTAX,Fujifilm Instax Square Star Illumination instax film Black skt:2021,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-star-illumination-instax-film-black-skt2021/
 KLAS KART,SanDisk 256GB Extreme Pro CompactFlash 160MB/sn Hafıza Kartı,18349.00,/urun/sandisk-256gb-extreme-pro-compactflash-160mb-sn-hafiza-karti
 KLAS KART,Sony MRW-G3 CFexpress Type A Kart Okuyucu,10199.00,/urun/sony-mrw-g3-cfexpress-type-a-kart-okuyucu
 KLAS KART,Angelbird İkili SD Kart Okuyucu,7949.00,/urun/angelbird-sd-dual-card-reader

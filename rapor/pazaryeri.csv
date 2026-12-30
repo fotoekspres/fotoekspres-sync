@@ -80,7 +80,7 @@ STOK 0 (yeni XML'de yok),354598,P4-WTP-06,6974944465161,0,0,4999.00,,,Telesın A
 GÜNCELLENDİ,354602,S5-FLT-32-TDJ,6974944465574,0,0,999.00,S5-FLT-32-TDJ,stok kodu,Telesin Osmo Pocket 4 ve 3 için ND16 Filter
 GÜNCELLENDİ,354603,S5-FLT-31-TDJ,6974944465567,3,3,999.00,S5-FLT-31-TDJ,stok kodu,TELESIN Osmo Pocket 4 ve 3 için CPL Filter
 GÜNCELLENDİ,354604,P5-BGD-04,6974944465543,10,10,709.00,P5-BGD-04,stok kodu,TELESIN Cep Telefonu için Dolgu Işığı
-GÜNCELLENDİ,354606,P3-FS-01,6974944463334,10,9,2999.00,P3-FS-01,stok kodu,Telesin Mobil Manyetik Zemin Standı
+GÜNCELLENDİ,354606,P3-FS-01,6974944463334,10,10,2999.00,P3-FS-01,stok kodu,Telesin Mobil Manyetik Zemin Standı
 GÜNCELLENDİ,354607,P5-MCP-01,6974944463532,10,10,3999.00,P5-MCP-01,stok kodu,Telesin Type-C Kablosuz Mikrofon
 GÜNCELLENDİ,354608,P3-EAK-02,6974944465215,3,3,909.00,P3-EAK-02,stok kodu,Telesin Telefon Filtre Montaj Kiti
 GÜNCELLENDİ,354609,P3-SUS-04,176370800412,0,0,1999.00,P3-SUS-04,stok kodu,Telesin Manyetik Elektrikli Vantuz
@@ -98,7 +98,7 @@ GÜNCELLENDİ,354624,GP-UCS-001,6974944461422,10,10,1179.00,GP-UCS-001,stok kodu
 GÜNCELLENDİ,354713,P5-MCS-13-TIP,6974944466236,10,10,6029.00,P5-MCS-13-TIP,stok kodu,Telesin Master Grip for iPhone 17 Pro Max Creator Combo
 GÜNCELLENDİ,354715,P5-MCS-12-TIP,6974944466229,10,10,6029.00,P5-MCS-12-TIP,stok kodu,Telesin Master Grip for iPhone 17 Pro Creator Combo
 GÜNCELLENDİ,354716,S7-JBK-06-TIS,6974944463631,10,10,787.00,S7-JBK-06-TIS,stok kodu,TELESIN Manyetik Adaptör Insta360 X5 / Ace Pro / Ace Pro 2
-GÜNCELLENDİ,354805,S6-FLM-26,6974944466793,0,3,814.00,S6-FLM-26,stok kodu,Telesin Osmo Action 6 Screen Protector
+GÜNCELLENDİ,354805,S6-FLM-26,6974944466793,0,0,814.00,S6-FLM-26,stok kodu,Telesin Osmo Action 6 Screen Protector
 GÜNCELLENDİ,354806,S7-JBK-25-TDJ,6974944466243,10,10,865.00,S7-JBK-25-TDJ,stok kodu,Telesin Osmo Action 6 Manyetik Adaptör
 GÜNCELLENDİ,354810,S6-FMS-35-TDJ,6974944466540,10,10,2492.00,S6-FMS-35-TDJ,stok kodu,Telesin Osmo Action 6 Alüminyum Kafes
 GÜNCELLENDİ,354811,S6-FMS-36-TDJ,6974944466557,10,10,4604.00,S6-FMS-36-TDJ,stok kodu,Telesin Osmo Action 6 StreetGrip Kit
@@ -141,7 +141,7 @@ GÜNCELLENDİ,356173,S5-FLT-50-TDJ,6974944467127,10,10,999.00,S5-FLT-50-TDJ,stok
 GÜNCELLENDİ,356174,S1-MNP-16,6974944466304,10,10,1199.00,S1-MNP-16,stok kodu,Telesin Mini Seflie Stick 3.0
 GÜNCELLENDİ,356175,WSS-001,6974944461705,10,10,1004.00,WSS-001,stok kodu,Telesin Alüminyum Su Altı için Selfie Stick
 GÜNCELLENDİ,356176,P1-TSS-001,6974944464874,10,10,1499.00,P1-TSS-001,stok kodu,Telesin Tripod & Selfie Stick (1.3M)
-GÜNCELLENDİ,356284,S6-PTC-11,763759818325,10,9,814.00,S6-PTC-11,stok kodu,Telesin Osmo Action 6 için Silikon Koruyucu Kılıf
+GÜNCELLENDİ,356284,S6-PTC-11,763759818325,10,10,814.00,S6-PTC-11,stok kodu,Telesin Osmo Action 6 için Silikon Koruyucu Kılıf
 STOK 0 (yeni XML'de yok),356285,S6-PRC-24BK,6974944466489,4,0,985.00,,,Telesin Aksiyon Kameralar Için Mini Taşıma Çantası Black
 GÜNCELLENDİ,356286,S3-JFM-03-TDJ,6974944464614,10,10,1322.00,S3-JFM-03-TDJ,stok kodu,"Telesin Sırt Çantası Montaj Kiti (DJI, Insta360, GoPro Uyumlu)"
 GÜNCELLENDİ,356287,S7-JBK-18-TIS,,0,0,899.00,S7-JBK-18-TIS,stok kodu,Telesin Insta360 Manyetik Hızlı Çıkarma Montaj Seti
@@ -263,7 +263,7 @@ GÜNCELLENDİ,358757,S3-EAK-10-TDJ,6974944468667,0,0,2239.00,S3-EAK-10-TDJ,stok 
 GÜNCELLENDİ,358761,S5-FLT-59-TDJ,6974944467370,10,10,2497.00,S5-FLT-59-TDJ,stok kodu,Telesin Osmo Action 5 Pro için Filtre Seti (CPL + VND + UV)
 GÜNCELLENDİ,358762,P5-MCS-34-TIP-LEN2X,2009000000841,10,10,12204.00,P5-MCS-34-TIP-LEN2X,stok kodu,Telesin iPhone 18 Pro Max Master Grip Kit + 2X Telefoto Lens
 GÜNCELLENDİ,358763,P5-MCS-33-TIP-LEN2X,2009000000896,10,10,12204.00,P5-MCS-33-TIP-LEN2X,stok kodu,Telesin iPhone 18 Pro Master Grip Kit + 2X Telefoto Lens
-GÜNCELLENDİ,358764,S5-FLT-98-TA,6974944468988,10,9,1853.00,S5-FLT-98-TA,stok kodu,Telesin Osmo Pocket 4P Geniş Açı Lens (0.75X)
+GÜNCELLENDİ,358764,S5-FLT-98-TA,6974944468988,10,10,1853.00,S5-FLT-98-TA,stok kodu,Telesin Osmo Pocket 4P Geniş Açı Lens (0.75X)
 GÜNCELLENDİ,358832,S0-BCG-11-TGP,6974944463709,10,10,1499.00,S0-BCG-11-TGP,stok kodu,Telesin GoPro HERO13 Uyumlu Batarya Şarj Ünitesi
 GÜNCELLENDİ,359094,CMM-001,6974944461842,10,10,1493.00,CMM-001,stok kodu,Telesin Manyetik Suction Cup
 GÜNCELLENDİ,359116,S2-WFS-012BK,6974944468094,10,10,2297.00,S2-WFS-012BK,stok kodu,Telesin 3'ü 1 Arada Hızlı Çıkarma Özellikli Kamera Askısı - Siyah
@@ -469,7 +469,7 @@ YENİ ÜRÜN,FE-PLZ-16905,PU223R,FE-PLZ-16905-F1,,10,1399.00,,,PULUZ 360° Alüm
 YENİ ÜRÜN,FE-PLZ-16940,PU210,FE-PLZ-16940-F1,,10,299.00,,,PULUZ Çift Somunlu 1/4 İnç Hot Shoe Flaş Kızağı Adaptörü
 YENİ ÜRÜN,FE-PLZ-16896,PU798B,FE-PLZ-16896-F1,,10,1999.00,,,"PULUZ 1,5 m Görünmez Selfie Çubuğu Kilitli (Alüminyum)"
 YENİ ÜRÜN,FE-PLZ-16918,PU543B,FE-PLZ-16918-F1,,10,1499.00,,,PULUZ GoPro Katlanabilir Yedek Montaj Ayağı / Tırnağı
-YENİ ÜRÜN,FE-PLZ-16939,PU1120B,FE-PLZ-16939-F1,,5,2999.00,,,PULUZ Çift Kıskaçlı Gidon Seti ve 150 cm Kilitli Selfie Çubuğu
+YENİ ÜRÜN,FE-PLZ-16939,PU1120B,FE-PLZ-16939-F1,,6,2999.00,,,PULUZ Çift Kıskaçlı Gidon Seti ve 150 cm Kilitli Selfie Çubuğu
 YENİ ÜRÜN,FE-PLZ-16931,PU847B,FE-PLZ-16931-F1,,10,399.00,,,PULUZ Kavisli Kask Çene Aparatı Aksiyon Kamera
 YENİ ÜRÜN,FE-PLZ-16933,PU1052B,FE-PLZ-16933-F1,,10,1199.00,,,PULUZ Manyetik Kask Çene Bağlantı Aparatı
 YENİ ÜRÜN,FE-PLZ-16900,PU145B,FE-PLZ-16900-F1,,10,399.00,,,PULUZ 1/4 İnç Tripod Adaptörü Aksiyon Kamera CNC (Siyah)
