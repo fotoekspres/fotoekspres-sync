@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **30.12.2026 05:39** (Türkiye saati)
+Son çalışma: **30.12.2026 08:39** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -26,7 +26,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | NOVA SES | kaynakta 338 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 414 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
-| KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 1, stoğu sıfırlanan 1 |
+| KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 124 ürün, bizde 127, eşleşen 114, değişen 68, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 183 ürün, bizde 159, eşleşen 150, değişen 0, stoğu sıfırlanan 0 |
