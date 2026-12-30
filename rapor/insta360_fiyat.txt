@@ -1,4 +1,4 @@
-2026-12-30 07:43 UTC
+2026-12-30 11:40 UTC
 FE-INS-17323 Insta360 GO Ultra Flexi Strap Mount: 3599 -> 3599 (stok 5) | resmi 3599 x 1
 FE-INS-17324 Insta360 GO Ultra Micro Lens Kit: 6799 -> 6799 (stok 5) | resmi 6799 x 1
 FE-INS-17325 Insta360 2-in-1 Selfie Stick + Throwpod Remote Kit: 6799 -> 6799 (stok 5) | resmi 6799 x 1
@@ -113,7 +113,7 @@ FE-INS-17433 Insta360 X6 360 Action Camera (Black): 40529 -> 40529 (stok 5) | re
 FE-INS-17434 Insta360 X6 360 Action Camera (White): 40529 -> 40529 (stok 5) | resmi 38599 x 1.05
 FE-INS-17435 Insta360 X6 Essentials Bundle (Black): 44729 -> 44729 (stok 0) | resmi 42599 x 1.05, resmi sitede stok yok
 FE-INS-17436 Insta360 X6 Harry Potter Edition: 49349 -> 49349 (stok 5) | resmi 46999 x 1.05
-FE-INS-17437 Insta360 X5 Motorcycle Bundle: 31499 -> 31499 (stok 5) | resmi 29999 x 1.05
+FE-INS-17437 Insta360 X5 Motorcycle Bundle: 31499 -> 31499 (stok 0) | resmi 29999 x 1.05, resmi sitede stok yok
 FE-INS-17438 Insta360 X4 Air 360 Action Camera (Black): 19634 -> 19634 (stok 5) | resmi 18699 x 1.05
 FE-INS-17439 Insta360 Ace Pro 2 Action Camera (Black): 21104 -> 21104 (stok 5) | resmi 20099 x 1.05
 FE-INS-17440 Insta360 Ace Pro 2 Flash Print Bundle: 27299 -> 27299 (stok 5) | resmi 25999 x 1.05
