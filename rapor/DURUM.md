@@ -1,13 +1,14 @@
 # Sistem durumu
 
-Son çalışma: **30.12.2026 23:40** (Türkiye saati)
+Son çalışma: **31.12.2026 02:40** (Türkiye saati)
 
-## 🔴 Dikkat: 1 grup sorunlu
+## 🔴 Dikkat: 2 grup sorunlu
 
 Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 
 | Grup | Durum |
 |---|---|
+| HOBİFOTO INSTAX | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (147 ürün) |
 | NOVA MAKİNE | KAYNAK OKUNAMADI, bu grup bugün güncellenmedi (1 ürün) |
 
 ## Gruplar
@@ -23,11 +24,10 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 443 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 169 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
-| NOVA SES | kaynakta 338 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
+| NOVA SES | kaynakta 249 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 414 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 0, stoğu sıfırlanan 0 |
-| HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
 | KLAS KART | kaynakta 124 ürün, bizde 127, eşleşen 114, değişen 68, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 184 ürün, bizde 159, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 150, değişen 0, stoğu sıfırlanan 0 |
@@ -54,5 +54,5 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | INSTA360 RESMİ SİTE | 122 ürün, stokta 114, değişen 0 |
 | STOK SIFIR LİSTESİ | 16 ürün, bu turda sıfırlanan 3 |
 
-Yeni ürün adayı (kaynakta olup sitede olmayan): 1026 — liste: `rapor/yeni-urunler.csv`
+Yeni ürün adayı (kaynakta olup sitede olmayan): 958 — liste: `rapor/yeni-urunler.csv`
 Rakibe göre fiyat ayrıntısı: `rapor/rakip_fiyat.txt` · DJI/Sony/Canon Excel raporu: `rapor/klas_stok.txt`
