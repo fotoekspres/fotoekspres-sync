@@ -1,4 +1,4 @@
-2026-12-31 07:29 UTC
+2026-12-31 11:29 UTC
 FE-SGM-16606 Sigma MC-11 Mount Converter (Canon EF - Sony E): 13690 -> 13690 (stok 5) | 2. ucuz (Klas) + %3 | Fotografium 12532, Klas 13291, Nova 14935
 FE-SGM-16607 Sigma 100-400mm f/5-6.3 DG DN OS Contemporary Lens (Sony E): 62316 -> 62316 (stok 0) | hiçbir firmada stok yok | -
 FE-SGM-16608 Sigma 105mm f/2.8 DG DN Macro Art Lens (Sony E): 40686 -> 40686 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Nova 38574, Ak Elektronik 39500, Klas 40640
@@ -15,7 +15,7 @@ FE-SGM-16618 Sigma 16mm f/1.4 DC DN Contemporary Lens (Sony E): 22429 -> 22429 (
 FE-SGM-16619 Sigma 17-40mm f/1.8 DC Art Lens (Sony E): 45089 -> 45089 (stok 5) | 2. ucuz (Ak Elektronik) + %3 | Klas 42499, Ak Elektronik 43775, Nova 43930
 FE-SGM-16620 Sigma 17mm f/4 DG DN Contemporary Lens (Sony E): 39286 -> 39286 (stok 5) | tek firma (Klas) + %6 | Klas 37062
 FE-SGM-16621 Sigma 18-50mm f/2.8 DC DN Contemporary Lens (Sony E): 28891 -> 28891 (stok 5) | 2. ucuz (Nova) + %3 | Klas 27399, Nova 28049, Ak Elektronik 28325
-FE-SGM-16622 Sigma 20-200mm f/3.5-6.3 DG Contemporary Lens (Sony E): 48537 -> 48537 (stok 5) | 2. ucuz (Nova) + %3 | Klas 44219, Nova 47122, Ak Elektronik 49028
+FE-SGM-16622 Sigma 20-200mm f/3.5-6.3 DG Contemporary Lens (Sony E): 48537 -> 48537 (stok 5) | 2. ucuz (Nova) + %3 | Klas 46008, Nova 47122, Ak Elektronik 49028
 FE-SGM-16623 Sigma 20-60mm f/2.8-4 DG Contemporary Lens (Sony E): 44756 -> 44756 (stok 5) | 2. ucuz (Klas) + %3 | Nova 42499, Klas 43452, Fotografium 43550, Ak Elektronik 44290
 FE-SGM-16624 Sigma 200mm f/2 DG OS Sports Lens (Sony E): 180831 -> 180831 (stok 5) | 2. ucuz (Nova) + %3 | Klas 161028, Nova 175564
 FE-SGM-16625 Sigma 20mm f/1.4 DG DN Art Lens (Sony E): 48165 -> 48165 (stok 5) | 2. ucuz (Nova) + %3 | Ak Elektronik 46659, Nova 46762

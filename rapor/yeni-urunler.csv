@@ -453,6 +453,7 @@ FOTOGRAFIUM SES,BOYA K5 - BOYA K5 Kablosuz Bağlantılı RGB Aydınlatmalı USB 
 FOTOGRAFIUM SES,BOYA Caster X1 USB Ses Kartı ve Dijital Mikser,8000.00,https://fotografium.com/boya-caster-x1-usb-ses-karti-ve-dijital-mikser
 FOTOGRAFIUM SES,DJI Mic Mini 2 Kablosuz Yaka Mikrofonu (1 Alıcı + 1 Verici),3549.00,https://fotografium.com/dji-mic-mini-2-kablosuz-yaka-mikrofonu-1-alici-1-verici
 FOTOGRAFIUM SES,DJI Mic Mini 2 Transmitter,2849.00,https://fotografium.com/dji-mic-mini-2-transmitter
+FOTOGRAFIUM SES,DJI Mic Mini 2 Kablosuz Yaka Mikrofonu (1 Mobil Alıcı + 1 Verici),4199.00,https://fotografium.com/dji-mic-mini-2-kablosuz-yaka-mikrofonu-1-mobil-alici-1-verici
 FOTOGRAFIUM SES,Neewer MS007 Masaüstü Mikrofon Standı,4438.00,https://fotografium.com/neewer-ms007-masaustu-mikrofon-standi
 FOTOGRAFIUM SES,Neewer MM02 Çift Kanallı Profesyonel Kamera Ses Mikseri,3342.00,https://fotografium.com/neewer-mm02-cift-kanalli-profesyonel-kamera-ses-mikseri
 FOTOGRAFIUM SES,NEEWER MH2 Profesyonel Mikrofon Shock Mount,2037.00,https://fotografium.com/neewer-mh2-profesyonel-mikrofon-shock-mount
@@ -483,14 +484,12 @@ KLAS SES,İnsta360 Mic Pro USB-C - 3.5mm Jak Adaptörü,1299.00,/urun/insta360-m
 KLAS SES,Apexel Kablosuz Yaka Mikrofonu 2 si 1 Arada,2631.66,/urun/apexel-kablosuz-yaka-mikrofonu-2-si-1-arada
 KLAS SES,Apexel 2 li Kablosuz Yaka Mikrofonu,2024.35,/urun/apexel-2-li-kablosuz-yaka-mikrofonu
 KLAS SES,DJI Mic Mini 2 Transmitter,4199.00,/urun/dji-mic-mini-2-transmitter
-KLAS SES,DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case),4199.00,/urun/dji-mic-mini-2-1-tx-1-mobile-rx-charging-case
 KLAS SES,DJI Mic Mini 2 (2 TX + 1 Mobile RX + Charging Case),6599.00,/urun/dji-mic-mini-2-2-tx-1-mobile-rx-charging-case
 KLAS SES,DJI Mic Mini 2 (2 TX + 1 RX + Charging Case),5579.00,/urun/dji-mic-mini-2-2-tx-1-rx-charging-case
 KLAS SES,DJI Mic 3 Kamera Montajlı Kablosuz Alıcı,9199.00,/urun/dji-mic-3-kamera-montajli-kablosuz-alici
 KLAS SES,DJI Mic 3 Kompakt Kablosuz Mikrofon Sistemi/Kamera ve Akıllı Telefon için Kaydedici,11999.00,/urun/dji-mic-3-kompakt-kablosuz-mikrofon-sistemi-kamera-ve-akilli-telefon-icin-kaydedici
 KLAS SES,DJI Mic 3 İki Kişilik Kompakt Kablosuz Mikrofon Sistemi/Kamera ve Akıllı Telefon için Kaydedici,19199.00,/urun/dji-mic-3-iki-kisilik-kompakt-kablosuz-mikrofon-sistemi-kamera-ve-akilli-telefon-icin-kaydedici
 KLAS SES,"Insta360 Mic Air Kablosuz Verici ve Alıcı Kiti 2,4 GHz (1 TX+ 1 RX)",5999.00,/urun/insta360-mic-air-1-tx-1-rx
-KLAS SES,Telesin Wireless Lavalier Microphone,5299.00,/urun/telesin-wireless-lavalier-microphone
 KLAS SES,DJI Mic Mini İki Kişilik Kompakt Kablosuz Mikrofon Sistemi (2TX+1RX+Charging Case),5549.00,/urun/dji-mic-mini-2-kisilik-kompakt-kablosuz-mikrofon-sistemi-2tx-1rx-charging-case
 KLAS SES,Rode Wireless ME İki Kişilik Kablosuz Yaka Mikrofonu,10349.00,/urun/rode-wireless-me-iki-kisilik-kablosuz-yaka-mikrofonu
 KLAS SES,Rode PodMic USB Mikrofon (Black),19681.20,/urun/rode-podmic-usb-mikrofon
@@ -536,6 +535,7 @@ KLAS SES,Deity Connect Interview Kit,46008.00,/urun/deity-connect-interview-kit
 KLAS SES,Rode VXLR Minijack XLR Dönüştürücü,1288.22,/urun/rode-vxlr-minijack-xlr-donusturucu-1
 KLAS SES,Ricoh TA-1 3D Mikrofon THETA V 360 için,21375.20,/urun/ricoh-ta-1-3d-mikrofon-theta-v-360-icin
 KLAS SES,Aputure A.Lav Yaka Mikrofonu,2504.88,/urun/aputure-a-lav-yaka-mikrofonu
+KLAS SES,Telesin Wireless Lavalier Microphone,5299.00,/urun/telesin-wireless-lavalier-microphone
 KLAS SES,Rode SC4 3.5mm TRSS Erkek - TRS Patch Cable,1175.76,/urun/rode-sc4-3-5mm-trss
 KLAS SES,Rode SC7 3.5mm TRRS Erkek - TRS Erkek Patch Cable,1124.64,/urun/rode-sc7-3-5mm-trrs
 KLAS SES,Rode SC6 2 x TRRS giriş / 1 stereo kulaklık çıkış breakout box,1124.64,/urun/rode-sc6-2-x-trrs-giris
@@ -576,8 +576,8 @@ KLAS SES,Hollyland Cosmo C2 Wireless Video Solution 1TX + 1RX,67499.00,/urun/hol
 KLAS SES,Hollyland LARK M2 Mini Combo Wireless Yaka Mikrofonu,5499.00,/urun/hollyland-lark-m2-mini-combo-wireless-yaka-mikrofonu
 KLAS SES,Hollyland LARK M2 Combo Kablosuz Yaka Mikrofonu,6399.00,/urun/hollyland-lark-m2-combo-kablosuz-yaka-mikrofonu
 KLAS SES,Hollyland LARK M3 Kablosuz Mikrofon Kiti 2TX+1RX,6579.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-1rx
-KLAS SES,RODE RODECaster Video Core,53499.00,/urun/rode-rodecaster-video-core
 KLAS SES,Hollyland Lark M3 Kablosuz Mikrofon Kiti 2TX+2RX,8399.00,/urun/hollyland-lark-m3-kablosuz-mikrofon-kiti-2tx-2rx
+KLAS SES,RODE RODECaster Video Core,53499.00,/urun/rode-rodecaster-video-core
 KLAS SES,DJI Mic 3 Mobile Phone Adapter (Lightning),2099.00,/urun/dji-mic-3-mobile-phone-adapter-lightning
 KLAS SES,Rode RODECover Pro Cover (RODECaster Pro),3834.00,/urun/rode-rodecover-pro-cover-rodecaster-pro
 KLAS SES,"OEM Kablosuz 3 In 1 Type C - Lightning - 3,5mm Cep Telefonu Yaka Mikrofonu",2547.34,/urun/oem-kablosuz-3-in-1-type-c-lightning-3-5mm-cep-telefonu-yaka-mikrofonu
@@ -625,12 +625,19 @@ NOVA SES,Elgato 10AAD9901 Çoklu Montaj Montaj Sistemi için Ağır Taban,2832.2
 NOVA SES,Elgato 10AAH9901 Multi Mount Flex Arm S Yayıncı Ekipmanı,2575.21,/urun/elgato-10aah9901-multi-mount-flex-arm-s-yayinci-ekipmani
 NOVA SES,Elgato 10AAK9901 Wave Panels Extension Set Akustik Ses Yalıtım Köpüğü,4377.29,/urun/elgato-10aak9901-wave-panels-extension-set-akustik-ses-yalitim-kopugu
 NOVA SES,Elgato Wave Mikrofon Ses Filtresi (10MAD9901),3090.00,/urun/elgato-wave-mikrofon-ses-filtresi-10mad9901
+NOVA SES,BOYA BOYAMIC 2 Uyumlu Lightning Adaptör,1349.90,/urun/boya-boyamic-2-uyumlu-lightning-adaptor-48516
 NOVA SES,Hollyland Lark M1 Duo İkili Kablosuz Mikrofon Sistemi,5149.79,/urun/hollyland-lark-m1-duo-ikili-kablosuz-mikrofon-sistemi
 NOVA SES,Hollyland Lark C1 Duo İkili Kablosuz Mikrofon Sistemi (IOS Uyumlu),6385.79,/urun/hollyland-lark-c1-duo-ikili-kablosuz-mikrofon-sistemi-ios-uyumlu
+NOVA SES,BOYA Mini Masaüstü Mikrofon Standı,1999.90,/urun/boya-mini-masaustu-mikrofon-standi-47897
+NOVA SES,BOYA BY-V3RXU Type-C Mikrofon Alıcısı – V2.0 Receiver,1349.90,/urun/boya-by-v3rxu-type-c-mikrofon-alicisi-v2-0-receiver-47697
 NOVA SES,Comica CVM-D-MI 3.5mm TRS LİGHTNİNG Ses Çıkış Mikrofon Kablosu,1728.96,/urun/comica-cvm-d-mi-3-5mm-trs-lightning-ses-cikis-mikrofon-kablosu-45077
 NOVA SES,Comica CVM-D-UC II 3.5mm TRS USB-C Ses Çıkış Mikrofon Kablosu,1059.00,/urun/comica-cvm-d-uc-ii-3-5mm-trs-usb-c-ses-cikis-mikrofon-kablosu-45076
 NOVA SES,DJI Mic 2 Camera Adapter,3546.00,/urun/dji-mic-2-camera-adapter
 NOVA SES,SmallRig 6269 S70 Kablosuz Mikrofon için Silikon Kılıf Seti (9 Renk),1149.00,/urun/smallrig-6269-s70-kablosuz-mikrofon-icin-silikon-kilif-seti-9-renk-50260
+NOVA SES,Boya BY-T180 Profesyonel Shotgun Mikrofon Süngeri,1799.90,/urun/boya-by-t180-profesyonel-shotgun-mikrofon-sungeri-1
+NOVA SES,Boya BY-P160 Profesyonel Shotgun Mikrofon Tüyü,1199.90,/urun/boya-by-p160-profesyonel-shotgun-mikrofon-tuyu-1
+NOVA SES,Boya BY-P240 Profesyonel Shotgun Mikrofon Tüyü,1799.90,/urun/boya-by-p240-profesyonel-shotgun-mikrofon-tuyu-1
+NOVA SES,Boya BY-B04 Rüzgar Engelleyici Mikrofon Tüyü,1099.90,/urun/boya-by-b04-ruzgar-engelleyici-mikrofon-tuyu-1
 NOVA SES,Azden SWS-30 Mikrofon Rüzgarlığı,3200.00,/urun/azden-sws-30-mikrofon-ruzgarligi
 NOVA SES,Azden SWS-15 Mikrofon Rüzgarlığı,2499.00,/urun/azden-sws-15-mikrofon-ruzgarligi
 NOVA SES,Azden SWS-200 Kedi Tüyü Rüzgarlık,2900.00,/urun/azden-sws-200-kedi-tuyu-ruzgarlik
@@ -640,6 +647,11 @@ NOVA SES,RODE DeadCat GO Windshield,3026.14,/urun/rode-deadcat-go-windshield
 NOVA SES,RODE WS7 Windshield,5412.14,/urun/rode-ws7-windshield
 NOVA SES,RODE WS6 Windshield,5412.14,/urun/rode-ws6-windshield
 NOVA SES,RODE DeadCat Windshield,4481.01,/urun/rode-deadcat-windshield
+NOVA SES,Boya BY-BCA60 48V Phantom Mobil XLR Mikrofon Kablo,1999.90,/urun/boya-by-bca60-48v-phantom-mobil-xlr-mikrofon-kablo-1
+NOVA SES,Boya BY-K2 Type-c to 3.5mm Mikrofon Kablosu,1099.90,/urun/boya-by-k2-type-c-to-3-5mm-mikrofon-kablosu-1
+NOVA SES,Boya BY-K1 Lightning to 3.5mm Mikrofon Kablosu,1099.90,/urun/boya-by-k1-lightning-to-3-5mm-mikrofon-kablosu-1
+NOVA SES,Boya BY-BCA7 XLR Mikrofon Iphone Bağlantı Kablosu,3499.90,/urun/boya-by-bca7-xlr-mikrofon-iphone-baglanti-kablosu-1
+NOVA SES,Boya BY-BCA6 XLR Mikrofon Telefon Bağlantı Kablosu,1799.90,/urun/boya-by-bca6-xlr-mikrofon-telefon-baglanti-kablosu-1
 NOVA SES,Rode SC27 2 mt. SuperSpeed USB-C - USB-C Kablo (Kırmızı),2793.36,/urun/rode-sc27-2-mt-superspeed-usb-c-usb-c-kablo-kirmizi
 NOVA SES,RODE Micon 3 Mt Kablo (Siyah),3433.50,/urun/rode-micon-3-mt-kablo-siyah
 NOVA SES,RODE SC1 3.5mm TRRS Uzatma kablosu,2036.82,/urun/rode-sc1-3-5mm-trrs-uzatma-kablosu
@@ -650,6 +662,9 @@ NOVA SES,Oem Marka AA-20 Pro Masa Üstü Mikrofon Standı,1728.96,/urun/oem-mark
 NOVA SES,K&F Concept 100cm Duvara Monte Üçgen Bom Kolu,2069.10,/urun/k-f-concept-100cm-duvara-monte-ucgen-bom-kolu
 NOVA SES,Elgato 10AAG9901 Multi Mount Solid Arm Yayıncı Ekipmanı,2059.79,/urun/elgato-10aag9901-multi-mount-solid-arm-yayinci-ekipmani
 NOVA SES,SmallRig BSM2352 Mikrofon Tutucu,2799.00,/urun/smallrig-bsm2352-mikrofon-tutucu-47808
+NOVA SES,Boya BY-BA30 Profesyonel Masa Tipi Mikrofon Standı,5999.90,/urun/boya-by-ba30-profesyonel-masa-tipi-mikrofon-standi-1
+NOVA SES,Boya BY-BA20 Masa Tipi Mikrofon Standı,2099.90,/urun/boya-by-ba20-masa-tipi-mikrofon-standi-1
+NOVA SES,Boya BY-PB25 Karbon Fiber Mikrofon Sopa Boom Pole,7249.90,/urun/boya-by-pb25-karbon-fiber-mikrofon-sopa-boom-pole
 NOVA SES,JieYang JY100A Mikrofon Boom Sopası 3 Metre,4661.16,/urun/jieyang-jy100a-mikrofon-boom-sopasi
 NOVA SES,RODE Boom Pole Micro Pro,9311.20,/urun/rode-boom-pole-micro-pro
 NOVA SES,RODE Boom Pole Mini,9020.22,/urun/rode-boom-pole-mini
@@ -659,10 +674,15 @@ NOVA SES,RODE i-XLR Dijital XLR Dönüştürücü,8089.11,/urun/rode-i-xlr-dijit
 NOVA SES,RODE Micon 8 Adaptör,1396.68,/urun/rode-micon-8-adaptor
 NOVA SES,RODE Micon 6 Adaptör,1745.85,/urun/rode-micon-6-adaptor
 NOVA SES,RODE VXLR Minijack XLR Dönüştürücü,1687.65,/urun/rode-vxlr-minijack-xlr-donusturucu
+NOVA SES,Boya BY-C10 Mikrofon İçin Sarsıntı Önleyici,1099.90,/urun/boya-by-c10-mikrofon-icin-sarsinti-onleyici
 NOVA SES,RODE SM3-R Shockmount,5295.75,/urun/rode-sm3-r-shockmount
 NOVA SES,RODE SM6 Shockmount + PopFiltre,6634.23,/urun/rode-sm6-shockmount-popfiltre
 NOVA SES,RODE PSM1 Shockmount,5004.77,/urun/rode-psm1-shockmount
 NOVA SES,SARAMONIC BLINK500 PROX RXDi,3299.00,/urun/saramonic-blink500-prox-rxdi
+NOVA SES,Boya BY-WM4 Pro TX Kablosuz Mikrofon Vericisi,3499.90,/urun/boya-by-wm4-pro-tx-kablosuz-mikrofon-vericisi-1
+NOVA SES,Boya RX8 Pro İki Mikrofon Destekli Kablosuz Alıcı,6499.90,/urun/boya-rx8-pro-iki-mikrofon-destekli-kablosuz-alici-1
+NOVA SES,Boya TX8 Pro Kablosuz Mikrofon Vericisi,5999.90,/urun/boya-tx8-pro-kablosuz-mikrofon-vericisi-1
+NOVA SES,Boya BY-WXLR8 Dinamik Mikrofon Vericisi,6999.90,/urun/boya-by-wxlr8-dinamik-mikrofon-vericisi-1
 NOVA SES,Sony UWP-D UTX-B40 Kablosuz Bel Tipi Ses Vericisi,9899.00,/urun/sony-utx-b40-kablosuz-bel-tipi-ses-vericisi
 NOVA SES,Sony UWP-D URX-P41D Çift Kanallı Taşınabilir Alıcı,29999.00,/urun/sony-urx-p41d-cift-kanalli-tasinabilir-alici
 NOVA SES,Saramonic Blink500 Pro RX Alıcı,3999.00,/urun/saramonic-blink500-pro-rx-alici
@@ -675,20 +695,33 @@ NOVA SES,Zoom SSH-6 Shotgun Kapsül Mikrofon,9270.00,/urun/zoom-ssh-6-shotgun-ka
 NOVA SES,Zoom SGH-6 H-6 İçin Shotgun Mikrofon,9270.00,/urun/zoom-sgh-6-shotgun-mikrofon
 NOVA SES,Zoom APH-6 Aksesuar Paketi,4377.50,/urun/zoom-aph-6-aksesuar-paketi
 NOVA SES,SmallRig 3182 Kablosuz Yaka Mikrofonları için Mikrofon Kolu,1848.96,/urun/smallrig-3182-kablosuz-yaka-mikrofonlari-icin-mikrofon-kolu-46676
+NOVA SES,Boya BY-M100 Kompakt 3.5mm Kamera Mikrofonu,1199.90,/urun/boya-by-m100-kompakt-3-5mm-kamera-mikrofonu-1
 NOVA SES,Boya BY-UM2 Gooseneck Esnek Boyun Tipi Mikrofon,1499.90,/urun/boya-by-um2-gooseneck-esnek-boyun-tipi-mikrofon-1
 NOVA SES,Comica HRM-S USB-C ve TRRS Grişli Telefonlar için Kaplolu Roportaj Mikrofonu,3798.96,/urun/comica-hrm-s-usb-c-ve-trrs-grisli-telefonlar-icin-kaplolu-roportaj-mikrofonu-50265
+NOVA SES,Boya BY-BM57 Cardioid Dinamik Enstruman Mikrofonu,2999.90,/urun/boya-by-bm57-cardioid-dinamik-enstruman-mikrofonu-1
+NOVA SES,Boya BY-BM58 Cardioid Dinamik Vokal Mikrofonu,2999.90,/urun/boya-by-bm58-cardioid-dinamik-vokal-mikrofonu-1
+NOVA SES,Boya BY-HM2 Pc Telefon Dijital El Mikrofonu,4999.90,/urun/boya-by-hm2-pc-telefon-dijital-el-mikrofonu-1
+NOVA SES,Boya BY-WHM8 Pro Kablosuz Dinamik El Mikrofonu,5499.90,/urun/boya-by-whm8-pro-kablosuz-dinamik-el-mikrofonu
+NOVA SES,Boya BY-HM100 Dinamik El Mikrofonu,2499.90,/urun/boya-by-hm100-dinamik-el-mikrofonu
 NOVA SES,Zoom M2 MicTrak 2-Kanal 32-bit Ses Kayıt Cihazı,17613.00,/urun/zoom-m2-mictrak-2-kanal-32-bit-ses-kayit-cihazi
 NOVA SES,Sennheiser AVX-Combo SET Kablosuz El ve Yaka Mikrofonu Sistemi,107411.14,/urun/sennheiser-avx-combo-set-kablosuz-el-ve-yaka-mikrofonu-sistemi
 NOVA SES,Sennheiser AVX-835 SET Dijital El Mikrofonu Sistemi,89644.80,/urun/sennheiser-avx-835-set-dijital-el-mikrofonu-sistemi
+NOVA SES,Boya BY-WM8 Pro Kit-3 Kablosuz El Mikrofonu Seti,12999.00,/urun/boya-by-wm8-pro-kit-3-kablosuz-el-mikrofonu-seti
 NOVA SES,RODE M1-S Mikrofon,11115.24,/urun/rode-m1-s-mikrofon
 NOVA SES,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (Type-C),5562.00,/urun/lensgo-518c-5-renkli-kablosuz-yaka-mikrofonu-type-c
 NOVA SES,LENSGO 518C 5 Renkli Kablosuz Yaka Mikrofonu (iOS),5562.00,/urun/lensgo-518c-5-renkli-kablosuz-yaka-mikrofonu-ios
 NOVA SES,Benro RAMC2 Akıllı Telefonlar İçin Mikrofon,1027.43,/urun/benro-ramc2-akilli-telefonlar-icin-mikrofon
 NOVA SES,Hollyland LARK A2 Duo Type-C Kablosuz Yaka Mikrofonu Sistemi (Siyah),3990.00,/urun/hollyland-lark-a2-duo-type-c-kablosuz-yaka-mikrofonu-sistemi-siyah
+NOVA SES,Ulanzi A21 2 Kişilik Kablosuz Yaka Mikrofonu AI Gürültü Azaltma Type-C Siyah Beyaz - A055,2900.00,/urun/ulanzi-a21-2-kisilik-kablosuz-yaka-mikrofonu-ai-gurultu-azaltma-type-c-siyah-beyaz-a055-49910
 NOVA SES,Mamen KM-93 İkili Kablosuz Yaka Mikrofonu (Telefon),2472.00,/urun/mamen-km-93-ikili-kablosuz-yaka-mikrofonu-telefon
 NOVA SES,Mamen KM-13 İkili Kablosuz Yaka Mikrofonu (Telefon),2368.98,/urun/mamen-km-13-ikili-kablosuz-yaka-mikrofonu-telefon
 NOVA SES,Mamen K21 İkili Kablosuz Yaka Mikrofonu (Telefon),1493.46,/urun/mamen-k21-ikili-kablosuz-yaka-mikrofonu-telefon
 NOVA SES,Saramonic Air SE-01 Type-C 2 Kişilik Kablosuz Yaka ve El Mikrofonu,2880.00,/urun/saramonic-air-se-01-type-c-2-kisilik-kablosuz-yaka-ve-el-mikrofonu-artikel-no-1253063-48679
+NOVA SES,Ulanzi A30 Tiny 2 Kişilik Mikrofon Seti - Beyaz,3500.00,/urun/ulanzi-a30-tiny-2-kisilik-mikrofon-seti-beyaz-45177
+NOVA SES,Boya BY-M100UC Kompakt Type-c Telefon Mikrofonu,1999.90,/urun/boya-by-m100uc-kompakt-type-c-telefon-mikrofonu-1
+NOVA SES,Boya BY-M100D Kompakt Lightning Telefon Mikrofonu,1999.90,/urun/boya-by-m100d-kompakt-lightning-telefon-mikrofonu-1
+NOVA SES,Boya BY-DM200 Iphone Lightning Telefon Mikrofonu,1999.90,/urun/boya-by-dm200-iphone-lightning-telefon-mikrofonu-1
+NOVA SES,Boya BY-DM100 Type-c Girişli Telefon Mikrofonu,1999.90,/urun/boya-by-dm100-type-c-girisli-telefon-mikrofonu-1
 NOVA SES,RODE Wireless ME Dual İki Kişilik Kablosuz Mikrofon Sistemi,12089.87,/urun/rode-wireless-me-dual-iki-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,Synco G1A1 Pro Kablosuz Mikrofon Sistemi,6746.50,/urun/synco-g1a1-pro-kablosuz-mikrofon-sistemi
 NOVA SES,Synco G1A2 Pro 2 Kişilik Kablosuz Mikrofon Sistemi,9218.50,/urun/synco-g1a2-pro-2-kisilik-kablosuz-mikrofon-sistemi
@@ -709,7 +742,17 @@ NOVA SES,Lensgo LYM-DM30 Kamera Üstü Shotgun Mikrofon Seti,5304.50,/urun/lensg
 NOVA SES,Mamen MIC-08A Shotgun Mikrofon,3090.00,/urun/mamen-mic-08a-shotgun-mikrofon
 NOVA SES,Sennheiser MKE 200 Mikrofon,12999.00,/urun/sennheiser-mke-200-mikrofon-47798
 NOVA SES,Zeniko OC-D1 Shotgun Mikrofon,2298.96,/urun/zeniko-oc-d1-shotgun-mikrofon-15906
+NOVA SES,Boya BY-MM1 Pro Çift Kafalı Shotgun Mikrofon,2999.90,/urun/boya-by-mm1-pro-cift-kafali-shotgun-mikrofon-1
+NOVA SES,Boya BY-MM3 Çift Kafa Mini Stereo Mikrofon,1499.90,/urun/boya-by-mm3-cift-kafa-mini-stereo-mikrofon-1
+NOVA SES,Boya BY-MM1+ Condenser Shotgun Mikrofon,1499.90,/urun/boya-by-mm1-condenser-shotgun-mikrofon-2
+NOVA SES,Boya BY-DM100-OP Dji Osmo Pocket Shotgun Mikrofon,2199.90,/urun/boya-by-dm100-op-dji-osmo-pocket-shotgun-mikrofon-1
+NOVA SES,Boya BY-VM01 Mini Kamera Mikrofonu,1199.90,/urun/boya-by-vm01-mini-kamera-mikrofonu
+NOVA SES,Boya BY-BM3011 Kompakt Shotgun Mikrofon,1499.90,/urun/boya-by-bm3011-kompakt-shotgun-mikrofon-1
+NOVA SES,Boya BY-BM3032 Prof. Shotgun Mikrofon,5499.90,/urun/boya-by-bm3032-prof-shotgun-mikrofon-1
+NOVA SES,Boya BY-BM2021 Süper Cardioid Shotgun Mikrofon,1499.90,/urun/boya-by-bm2021-super-cardioid-shotgun-mikrofon-1
+NOVA SES,Boya BY-BM3031 Profesyonel Shotgun Mikrofon,4499.90,/urun/boya-by-bm3031-profesyonel-shotgun-mikrofon
 NOVA SES,Boya BY-MM1 Condenser Shotgun Mikrofon,1299.90,/urun/boya-by-mm1-condenser-shotgun-mikrofon-1
+NOVA SES,Boya BY-VM600 Profesyonel Shotgun Mikrofon,1749.90,/urun/boya-by-vm600-profesyonel-shotgun-mikrofon
 NOVA SES,Saramonic SoundBird V6,13999.00,/urun/saramonic-soundbird-v6
 NOVA SES,Azden SMX-15 DSLR Video Mikrofon,8800.00,/urun/azden-smx-15-dslr-video-mikrofon
 NOVA SES,Azden SMX-10 Stereo Mikrofon,4900.00,/urun/azden-smx-10-stereo-mikrofon
@@ -720,7 +763,13 @@ NOVA SES,Moza N2 Ultra Kompakt Kamera Montajlı Shotgun Mikrofon,2016.00,/urun/m
 NOVA SES,Mcoplus Mic-109 Kompakt Mikrofon,3090.00,/urun/mcoplus-mic-109-kompakt-mikrofon
 NOVA SES,Rode NTG-4+ Boom Mikrofon,28515.55,/urun/rode-ntg-4-boom-mikrofon
 NOVA SES,RODE NTG-4 Mikrofon,26420.53,/urun/rode-ntg-4-mikrofon
+NOVA SES,BOYA K5 - BOYA K5 Kablosuz Bağlantılı RGB Aydınlatmalı USB Condenser Mikrofon,5500.00,/urun/boya-k5-boya-k5-kablosuz-baglantili-rgb-aydinlatmali-usb-condenser-mikrofon-49139
 NOVA SES,ELGATO 10MAI9901 Wave Neo Microphone,7467.29,/urun/elgato-10mai9901-wave-neo-microphone
+NOVA SES,Boya K3 RGB Aydınlatmalı Condenser USB Mikrofon,2499.90,/urun/boya-k3-rgb-aydinlatmali-condenser-usb-mikrofon-45245
+NOVA SES,Boya BY-PM500W Kablolu - Kablosuz USB Condenser Mikrofon,7499.90,/urun/boya-by-pm500w-kablolu-kablosuz-usb-condenser-mikrofon-1
+NOVA SES,Boya BY-DM500 Dinamik Yayın Mikrofonu,5999.90,/urun/boya-by-dm500-dinamik-yayin-mikrofonu-1
+NOVA SES,Boya BY-M1000 Stüdyo Mikrofonu,4999.90,/urun/boya-by-m1000-studyo-mikrofonu-1
+NOVA SES,Boya BY-PM700 USB Canlı Yayın Mikrofonu,5499.90,/urun/boya-by-pm700-usb-canli-yayin-mikrofonu-1
 NOVA SES,Relacart PM2 Kardioid Dinamik Podcast Mikrofonu,13843.20,/urun/relacart-pm2-kardioid-dinamik-podcast-mikrofonu
 NOVA SES,Sennheiser Profile USB Mikrofon - Yayın ve Podcast için Mikrofon,10708.99,/urun/sennheiser-profile-usb-mikrofon-yayin-ve-podcast-icin-mikrofon
 NOVA SES,Sennheiser Profile Streaming Set USB Mikrofon ve Stand,19824.00,/urun/sennheiser-profile-streaming-set-usb-mikrofon-ve-stand
@@ -742,6 +791,7 @@ NOVA SES,Lensgo 348C Sarı 1V1 Kablosuz Tekli Mikrofon Seti,11999.50,/urun/lensg
 NOVA SES,Lensgo 348C Siyah 1V1 Kablosuz Tekli Mikrofon Seti,11999.50,/urun/lensgo-348c-siyah-1v1-kablosuz-tekli-mikrofon-seti
 NOVA SES,SmallRig 5715 S70 Çoklu Cihaz Uyumluluğuna Sahip Kablosuz Mikrofon (Siyah),7499.04,/urun/smallrig-5715-s70-coklu-cihaz-uyumluluguna-sahip-kablosuz-mikrofon-siyah-50296
 NOVA SES,SmallRig 5716 S70 Çoklu Cihaz Uyumluluğuna Sahip Kablosuz Mikrofon (Beyaz),7499.04,/urun/smallrig-5716-s70-coklu-cihaz-uyumluluguna-sahip-kablosuz-mikrofon-beyaz-50294
+NOVA SES,BOYA BOYALINK 3 Yapay Zekâ Destekli Kablosuz Yaka Mikrofonu,7500.00,/urun/boya-boyalink-3-yapay-zek-destekli-kablosuz-yaka-mikrofonu-49143
 NOVA SES,Hollyland LARK M3 Combo 4TX&2RX Kablosuz Mikrofon Seti (Siyah),13990.00,/urun/hollyland-lark-m3-combo-4tx-2rx-kablosuz-mikrofon-seti-siyah
 NOVA SES,Hollyland LARK M3 Combo 2TX&4RX Kablosuz Mikrofon Seti (Siyah),13990.00,/urun/hollyland-lark-m3-combo-2tx-4rx-kablosuz-mikrofon-seti-siyah
 NOVA SES,Hollyland LARK M3 Combo 2TX&2RX Kablosuz Mikrofon Seti (Siyah),8599.00,/urun/hollyland-lark-m3-combo-2tx-2rx-kablosuz-mikrofon-seti-siyah
@@ -759,10 +809,14 @@ NOVA SES,Insta360 Mic Pro Kablosuz Mikrofon Sistemi ( Tek Kişilik),16999.00,/ur
 NOVA SES,DJI Mic Mini 2 Kablosuz Mikrofon (2 TX + 1 Mobil RX + Şarj Kutusu),4999.00,/urun/dji-mic-mini-2-kablosuz-mikrofon-2-tx-1-mobil-rx-sarj-kutusu-49080
 NOVA SES,DJI Mic Mini 2 Kompakt Dijital Kablosuz Mikrofon Sistemi ( İki Kişilik),5599.00,/urun/dji-mic-mini-2-kompakt-dijital-kablosuz-mikrofon-sistemi-iki-kisilik-49072
 NOVA SES,Mamen SX31 İkili Kablosuz Mikrofon (Çift Girişli),3038.46,/urun/mamen-sx31-ikili-kablosuz-mikrofon-cift-girisli
+NOVA SES,Boya BY-V4 Mikrofon Alıcısı - Type-C,2499.90,/urun/boya-by-v4-mikrofon-alicisi-type-c-48506
+NOVA SES,BOYA Magic Kablosuz Mikrofon için 3.5mm TRS Kamera Alıcısı,1349.90,/urun/boya-magic-kablosuz-mikrofon-icin-3-5mm-trs-kamera-alicisi-48507
 NOVA SES,Hollyland LARK MAX 2 Combo 4 Kişilik Kablosuz Mikrofon Sistemi,23300.00,/urun/hollyland-lark-max-2-combo-4-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,Hollyland LARK MAX 2 Combo 2 Kişilik Kablosuz Mikrofon Sistemi,18000.00,/urun/hollyland-lark-max-2-combo-2-kisilik-kablosuz-mikrofon-sistemi
 NOVA SES,BOYA Magic Al-Powered Transformable Mini Wireless Mikrofon - SKU02,9749.90,/urun/boya-magic-al-powered-transformable-mini-wireless-mikrofon-sku02-47905
+NOVA SES,BOYAMIC 2 AI Creator Edition Çift Kişilik Kablosuz Yaka Mikrofonu,11999.90,/urun/boyamic-2-ai-creator-edition-cift-kisilik-kablosuz-yaka-mikrofonu-47904
 NOVA SES,DJI Mic 3 2 Kişilik Kompakt Dijital Kablosuz Mikrofon Sistemi,18499.00,/urun/dji-mic-3-2-kisilik-kompakt-dijital-kablosuz-mikrofon-sistemi-47777
+NOVA SES,BOYA Magic Al-Powered Transformable Mini Wireless Mikrofon - SKU05,6999.90,/urun/boya-magic-al-powered-transformable-mini-wireless-mikrofon-sku05-47698
 NOVA SES,Comica Vimo Q (4) Kanallı Mini Kablosuz Mikrofon,9999.00,/urun/comica-vimo-q-4-kanalli-mini-kablosuz-mikrofon-47591
 NOVA SES,Comica Vimo C3 (2) Kanallı Mini Kablosuz Yaka Mikrofonu,3999.00,/urun/comica-vimo-c3-2-kanalli-mini-kablosuz-yaka-mikrofonu-47627
 NOVA SES,SmallRig 3487 Forevala W60 Kablosuz Mikrofon,5399.04,/urun/smallrig-3487-forevala-w60-kablosuz-mikrofon-46677
@@ -770,6 +824,15 @@ NOVA SES,Rode Wireless GO (Gen 3) 2 Kişilik Kablosuz Yaka Mikrofonu,17691.28,/u
 NOVA SES,SmallRig 4706 S60 Kablosuz Mikrofon (Beyaz / USB-C Versiyonu),4979.04,/urun/smallrig-4706-s60-kablosuz-mikrofon-beyaz-usb-c-versiyonu-43206
 NOVA SES,BOYA Omic-D Wireless İkili Yaka Mikrofonu Lightning (Siyah),3999.90,/urun/boya-omic-d-wireless-ikili-yaka-mikrofonu-lightning-siyah-43009
 NOVA SES,Comica CVM-WM200C Tekli Yaka Mikrofonu,1998.96,/urun/comica-cvm-wm200c-tekli-yaka-mikrofonu
+NOVA SES,Boya BY-LM40 Dijital USB Yaka Mikrofonu,1199.90,/urun/boya-by-lm40-dijital-usb-yaka-mikrofonu-1
+NOVA SES,Boya BY-WM6S Uhf Kablosuz Yaka Mikrofonu,8999.90,/urun/boya-by-wm6s-uhf-kablosuz-yaka-mikrofonu-1
+NOVA SES,Boya BY-DM10 PC Iphone Telefon Yaka Mikrofonu,3999.90,/urun/boya-by-dm10-pc-iphone-telefon-yaka-mikrofonu-1
+NOVA SES,Boya BY-M2D Lisanslı Iphone İkili Yaka Mikrofonu,2999.90,/urun/boya-by-m2d-lisansli-iphone-ikili-yaka-mikrofonu-1
+NOVA SES,Boya BY-WM8 Pro Kit-2 Pro. İkili Kablosuz Mikrofon,8499.90,/urun/boya-by-wm8-pro-kit-2-pro-ikili-kablosuz-mikrofon
+NOVA SES,Boya BY-WM8 Pro Kit-1 Prof. Kablosuz Mikrofon,5999.90,/urun/boya-by-wm8-pro-kit-1-prof-kablosuz-mikrofon
+NOVA SES,Boya BY-WFM12 VHF Profesyonel Wireless Mikrofon,2999.90,/urun/boya-by-wfm12-vhf-profesyonel-wireless-mikrofon-1
+NOVA SES,Boya BY-F8OD Çok Yönlü Akustik Vokal Yaka Mikrofon,3999.90,/urun/boya-by-f8od-cok-yonlu-akustik-vokal-yaka-mikrofon-1
+NOVA SES,Boya BY-F8C Tek Yönlü Akustik Vokal Yaka Mikrofonu,3999.90,/urun/boya-by-f8c-tek-yonlu-akustik-vokal-yaka-mikrofonu-1
 NOVA SES,Sennheiser ew 112P G4-A Kablosuz Yaka Mikrofon Seti,55944.00,/urun/sennheiser-ew-112p-g4-a-kablosuz-yaka-mikrofon-seti
 NOVA SES,Azden PRO-XD 2.4 GHz Digital Wireless Yaka Mikrofonu,9500.00,/urun/azden-pro-xd-2-4-ghz-digital-wireless-yaka-mikrofonu
 NOVA SES,Sony ECM-W3 2 Kişilik Kablosuz Mikrofon,16999.00,/urun/sony-ecm-w3-2-kisilik-kablosuz-mikrofon
@@ -814,6 +877,7 @@ NOVA SES,Saramonic WiTalk-WT9S 9 Kişilik Tam Çift Yönlü Kablosuz İnterkom S
 NOVA SES,Saramonic WiTalk-Hub Baz İstasyonu için WiTalk-LBH Kablolu Tek Kulaklı Kulaklık,4377.50,/urun/saramonic-witalk-hub-baz-istasyonu-icin-witalk-lbh-kablolu-tek-kulakli-kulaklik
 NOVA SES,Saramonic WiTalk-SRH Tam Çift Yönlü Kablosuz İnterkom Tek Kulaklı Uzak Kulaklık,10300.00,/urun/saramonic-witalk-srh-tam-cift-yonlu-kablosuz-interkom-tek-kulakli-uzak-kulaklik
 NOVA SES,Benro MeVIDEO MWH-1 Kablolu Kulak Üstü Stereo Kulaklık,2250.55,/urun/benro-mevideo-mwh-1-kablolu-kulak-ustu-stereo-kulaklik
+NOVA SES,BOYA Caster X1 USB Ses Kartı ve Dijital Mikser,8000.00,/urun/boya-caster-x1-usb-ses-karti-ve-dijital-mikser-49133
 NOVA SES,Rode RODECaster Pro II,60639.19,/urun/rode-rodecaster-pro-ii-entegre-ses-produksiyon-studyosu
 GDX,GDX LV-LED 120C 240W Bi-Color 2'li Işık Seti Batarya ve Şarj Cihazı Hediyeli,48999.00,https://gdx.com.tr/products/gdx-lv-led-120c-240w-bi-color-2li-isik-seti-batarya-ve-sarj-cihazi-hediyeli
 GDX,GDX LV-LED 120C 120W Ultra Sessiz Bi-Color LED Çantalı Sürekli COB LED Işık Batarya ve Şarj Cihazı Hediyeli,21399.00,https://gdx.com.tr/products/gdx-lv-led-120c-120w-ultra-sessiz-bi-color-led-cantali-surekli-cob-led-isik-batarya-ve-sarj-cihazi-hediyeli
@@ -879,13 +943,19 @@ HOBİFOTO INSTAX,Fujifilm Analog Film Fujifilm C400 36Pozluk 35mm Renkli 400Asa 
 HOBİFOTO INSTAX,Fujifilm C200 36pozluk 35mm Renkli Analog Film 200asa Fujicolor,799.00,https://www.hobifoto.com/urun/fujifilm-analog-film-fujifilm-c400-36pozluk-35mm-renkli-400asa-fujicolor/
 HOBİFOTO INSTAX,Fujifilm Instax Square White Marble Film 10’lu Film Skt:2022,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-white-marble-film-10lu-film-skt2022/
 HOBİFOTO INSTAX,Fujifilm Instax Square Star Illumination instax film Black skt:2021,799.00,https://www.hobifoto.com/urun/fujifilm-instax-square-star-illumination-instax-film-black-skt2021/
+KLAS KART,Kodak 512GB CF Express Type B 2.0 Hafıza Kartı (1700MB/s - 1000MB/s),12699.00,/urun/kodak-512gb-cf-express-type-b-2-0-hafiza-karti-1700mb-s-1000mb-s
+KLAS KART,Kodak 256GB CF Express Type B 2.0 Hafıza Kartı (1700MB/s - 500MB/s),9885.00,/urun/kodak-256gb-cf-express-type-b-2-0-hafiza-karti-1700mb-s-500mb-s
+KLAS KART,Kodak 512GB UHS-I U3 A2 V30Ultra DDR SD Hafıza Kartı (160MB/s - 150MB/s),7800.00,/urun/kodak-512gb-uhs-i-u3-a2-v30ultra-ddr-sd-hafiza-karti-160mb-s-150mb-s
 KLAS KART,SanDisk 256GB Extreme Pro CompactFlash 160MB/sn Hafıza Kartı,18349.00,/urun/sandisk-256gb-extreme-pro-compactflash-160mb-sn-hafiza-karti
 KLAS KART,Sony MRW-G3 CFexpress Type A Kart Okuyucu,10199.00,/urun/sony-mrw-g3-cfexpress-type-a-kart-okuyucu
 KLAS KART,Angelbird İkili SD Kart Okuyucu,7949.00,/urun/angelbird-sd-dual-card-reader
+KLAS KART,Kodak 128GB UHS-I U3 A2 V30Ultra Micro SD Hafıza Kartı (Pocket Kameralarla Uyumlu),2740.00,/urun/kodak-128gb-uhs-i-u3-a2-v30ultra-micro-sd-hafiza-karti-pocket-kameralarla-uyumlu
 KLAS KART,Think Tank Cable Management 30,2150.00,/urun/think-tank-cable-management-30
 KLAS KART,Think Tank Cable Management 20,1855.00,/urun/think-tank-cable-management-20
 KLAS KART,DJI Zenmuse X5R SSD (512GB),4400.00,/urun/dji-zenmuse-x5r-ssd-512gb
 KLAS KART,Sony SL-MG5 500GB 1000MB/S Tough SSD Type-C Taşınabilir Disk,6999.00,/urun/sony-sl-mg5-500gb-1000mb-s-tough-ssd-type-c-tasinabilir-disk
+KLAS KART,Kodak 1TB CF Express Type B 2.0 Hafıza Kartı (1700MB/s - 1650MB/s),23999.00,/urun/kodak-1tb-cf-express-type-b-2-0-hafiza-karti-1700mb-s-1650mb-s
+KLAS KART,Kodak 240GB CFexpress Type A 2.0 Hafıza Kartı (800MB/s - 700MB/s),13999.00,/urun/kodak-240gb-cfexpress-type-a-2-0-hafiza-karti-800mb-s-700mb-s
 KLAS KART,Sony 480GB CFexpress 4.0 Type A TOUGH Hafıza Kartı,24899.00,/urun/sony-480gb-cfexpress-4-0-type-a-tough-hafiza-karti
 KLAS KART,Sony 640GB CFexpress Type A TOUGH Hafıza Kartı,49599.00,/urun/sony-640gb-cfexpress-type-a-tough-hafiza-karti
 KLAS KART,Sony 160GB CFexpress Tough Hafıza Kartı,23999.00,/urun/sony-160gb-cfexpress-tough-hafiza-karti
@@ -903,7 +973,7 @@ KLAS CANON,Canon AD-E1 Çok İşlevli Yuva Adaptörü,5939.00,/urun/canon-ad-e1-
 KLAS CANON,Canon EOS R10 18-45mm Lensli Aynasız Fotoğraf Makinesi,48499.00,/urun/canon-eos-r10-18-45mm-lensli-aynasiz-fotograf-makinesi
 KLAS CANON,Canon KP-36IP Color INK Fotoğraf Baskı Kağıdı,1799.00,/urun/canon-kp-36ip-color-ink-fotograf-baski-kagidi
 KLAS CANON,Canon KP-108 Fotoğraf Baskı Kağıdı (Canon Selphy Yazıcılar için),2399.00,/urun/canon-kp-108-fotograf-baski-kagidi-canon-selphy-yazicilar-icin
-KLAS CANON,Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı,19490.00,/urun/canon-pixma-pro-200-fotograf-yazicisi
+KLAS CANON,Canon PIXMA PRO-200S A3+ Fotoğraf Yazıcısı,25999.00,/urun/canon-pixma-pro-200-fotograf-yazicisi
 KLAS CANON,Canon NB-13L Lithium-Ion Batarya (Orijinal),4990.00,/urun/canon-nb-13l-lithium-ion-batarya-orjinal
 KLAS CANON,Canon RF 35mm f/1.8 IS Macro STM Lens,26199.00,/urun/canon-rf-35mm-f-1-8-is-macro-stm-lens
 KLAS CANON,Canon RF 50mm f/1.2L USM Lens,113999.00,/urun/canon-rf-50mm-f-1-2l-usm-lens
