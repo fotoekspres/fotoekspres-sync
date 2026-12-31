@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **31.12.2026 23:38** (Türkiye saati)
+Son çalışma: **01.01.2027 02:40** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -16,7 +16,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 |---|---|
 | KLAS NİKON | kaynakta 141 ürün, bizde 141, eşleşen 135, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 8 ürün, bizde 10, eşleşen 7, değişen 1, stoğu sıfırlanan 1 |
-| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 1, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 38 ürün, bizde 35, eşleşen 30, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
@@ -28,7 +28,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
-| KLAS KART | kaynakta 121 ürün, bizde 127, eşleşen 106, değişen 69, stoğu sıfırlanan 11 |
+| KLAS KART | kaynakta 121 ürün, bizde 127, eşleşen 106, değişen 68, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 184 ürün, bizde 159, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
 | KLAS DJI | kaynakta 77 ürün, bizde 75, eşleşen 65, değişen 1, stoğu sıfırlanan 1 |
