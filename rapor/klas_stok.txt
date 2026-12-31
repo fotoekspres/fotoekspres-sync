@@ -1,7 +1,7 @@
-2026-12-30 18:12 UTC
+2026-12-31 00:03 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 8 ürün
+Dünden bu yana değişen: 0 ürün
 Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
 
 Klas fiyatı esas alınanlar (XML eski kalmış):
@@ -9,14 +9,4 @@ FE-DJI-12990 DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case: XML 3999 < Klas
 FE-CNN-13464 Canon PowerShot G7X Mark III - Silver: XML 71899 < Klas 74999 -> Klas fiyatı esas alındı
 
 Dört firmadan takip edilenler:
-FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 8359 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 7599, Nova 7999, Ak Elektronik 8699
-
-Değişenler:
-FE-DJI-12990 DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case: fiyat 4179 -> 4388, stok 5 -> 5
-FE-DJI-13004 DJI Osmo Action 6 Adventure Combo: fiyat 33752 -> 29677, stok 5 -> 5
-FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: fiyat 7941 -> 8359, stok 5 -> 5
-FE-CNN-13272 Canon 10x20 IS Image-Stabilizer Dürbün: fiyat 26542 -> 26542, stok 0 -> 5
-FE-CNN-13293 Canon SELPHY CP1500 Compact Photo Printer (Black): fiyat 13166 -> 13166, stok 5 -> 0
-FE-CNN-13358 Canon EOS R7 18-150mm Lens + EF-EOS R Adaptör: fiyat 98229 -> 104499, stok 5 -> 5
-FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: fiyat 17764 -> 17241, stok 0 -> 5
-FE-CNN-13464 Canon PowerShot G7X Mark III - Silver: fiyat 75134 -> 78374, stok 5 -> 5
+FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 8359 -> 8359 (stok 5) | 2. ucuz (Nova) + %4.5 | Fotografium 7599, Nova 7999, Ak Elektronik 8699
