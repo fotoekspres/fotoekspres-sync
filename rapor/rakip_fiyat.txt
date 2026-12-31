@@ -1,13 +1,13 @@
-2026-12-31 11:28 UTC
-FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9629 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9630, Fotografium 9765
-FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12829 -> 12829 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 12102, Fotografium 12271 | Ak Elektronik stokta yok
-FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17097 -> 17097 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 14008, Nova 17098, Fotografium 17337
-FE-EXS-16309 Exascend Essential PRO CFexpress 4.0 A 256GB: 18178 -> 18178 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 16686, Nova 18180 | Fotografium stokta yok
-FE-EXS-16310 Exascend Essential PRO CFexpress 4.0 A 512GB: 26006 -> 26006 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 24308, Nova 26007, Fotografium 30642
-FE-EXS-16311 Exascend 4-in-1 Kart Okuyucu: 4582 -> 4582 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 4274, Nova 4584 | Fotografium stokta yok
+2026-12-31 14:28 UTC
+FE-EXS-16306 Exascend Essential CFexpress A 180GB: 9629 -> 9722 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 8703, Nova 9724, Fotografium 9765
+FE-EXS-16307 Exascend Essential CFexpress A 240GB: 12829 -> 12953 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 12220, Fotografium 12271 | Ak Elektronik stokta yok
+FE-EXS-16308 Exascend Essential CFexpress A 360GB: 17097 -> 17263 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 14008, Nova 17264, Fotografium 17337
+FE-EXS-16309 Exascend Essential PRO CFexpress 4.0 A 256GB: 18178 -> 18355 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 16686, Nova 18356 | Fotografium stokta yok
+FE-EXS-16310 Exascend Essential PRO CFexpress 4.0 A 512GB: 26006 -> 26258 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 24308, Nova 26260, Fotografium 30642
+FE-EXS-16311 Exascend 4-in-1 Kart Okuyucu: 4582 -> 4627 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 4274, Nova 4628 | Fotografium stokta yok
 FE-KDK-16315 Kodak microSD Premium V10 32GB: 681 -> 681 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-KDK-16321 Kodak C220 Okuyucu: 1311 -> 1311 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
-FE-KDK-16323 Kodak CRA100 Okuyucu: 2729 -> 2755 (stok 5) | taban: en ucuz (Klas) + %6 | Klas 2599, Nova 2730, Fotografium 2999
+FE-KDK-16323 Kodak CRA100 Okuyucu: 2729 -> 2755 (stok 5) | 2. satıcı (Nova) - 1 TL | Klas 2599, Nova 2756, Fotografium 2999
 FE-KDK-16324 Kodak CRB200 Okuyucu: 2834 -> 2698 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 2506, Klas 2699
 FE-KDK-16327 Kodak SD V30 PRO 256GB: 5564 -> 5564 (stok 5) | tek satıcı (Klas) | Klas 5299 | Fotografium stokta yok
 FE-LXR-16329 Lexar Workflow Go Dock (WF600): 5249 -> 5406 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Klas 4999, Ak Elektronik 5408
@@ -53,11 +53,11 @@ FE-LXR-16381 Lexar Armor 700 2TB: 23624 -> 23849 (stok 5) | taban: en ucuz (Klas
 FE-LXR-16383 Lexar Professional Go + Hub 2TB: 29522 -> 25521 (stok 5) | 2. satıcı (Fotografium) - 1 TL | Ak Elektronik 19570, Fotografium 25522, Klas 28116
 FE-LXR-16384 Lexar SL600 2TB: 31499 -> 31499 (stok 5) | tek satıcı (Klas) | Klas 29999 | Fotografium stokta yok
 FE-LXR-16387 Lexar Armor 700 4TB: 69299 -> 65998 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 53262, Klas 65999 | Ak Elektronik stokta yok
-FE-PGD-16389 ProGrade COBALT CFexpress B 325GB: 21236 -> 21236 (stok 5) | tek satıcı (Nova) | Nova 20034 | Fotografium stokta yok
-FE-PGD-16390 ProGrade CFexpress B + SD USB 3.1 (PG-05.5): 7043 -> 7043 (stok 5) | tek satıcı (Nova) | Nova 6644 | Fotografium stokta yok
-FE-PGD-16391 ProGrade CFexpress A + SD USB 3.1 (PG-09): 7043 -> 7043 (stok 5) | tek satıcı (Nova) | Nova 6644 | Fotografium stokta yok
+FE-PGD-16389 ProGrade COBALT CFexpress B 325GB: 21236 -> 21442 (stok 5) | tek satıcı (Nova) | Nova 20228 | Fotografium stokta yok
+FE-PGD-16390 ProGrade CFexpress B + SD USB 3.1 (PG-05.5): 7043 -> 7111 (stok 5) | tek satıcı (Nova) | Nova 6708 | Fotografium stokta yok
+FE-PGD-16391 ProGrade CFexpress A + SD USB 3.1 (PG-09): 7043 -> 7111 (stok 5) | tek satıcı (Nova) | Nova 6708 | Fotografium stokta yok
 FE-PGD-16392 ProGrade CFast 2.0 + SD Okuyucu: 9887 -> 9887 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok; Fotografium stokta yok
-FE-PGY-16388 PGYTECH CreateMate B/SD Siyah: 6333 -> 6333 (stok 5) | tek satıcı (Nova) | Nova 5974 | Fotografium stokta yok
+FE-PGY-16388 PGYTECH CreateMate B/SD Siyah: 6333 -> 6395 (stok 5) | tek satıcı (Nova) | Nova 6032 | Fotografium stokta yok
 FE-SDK-16394 SanDisk PRO-CINEMA CFexpress A 480GB: 26838 -> 23213 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 21899, Ak Elektronik 21939, Klas 25560, Fotografium 31331
 FE-SDK-16395 SanDisk PRO-CINEMA CFexpress A 960GB: 53676 -> 49336 (stok 5) | 2. satıcı (Ak Elektronik) - 1 TL | Nova 26999, Ak Elektronik 49337, Klas 51120, Fotografium 53706
 FE-SDK-16396 SanDisk Extreme PRO CFexpress B 128GB: 13419 -> 12779 (stok 5) | 2. satıcı (Klas) - 1 TL | Fotografium 7311, Klas 12780
@@ -90,22 +90,22 @@ FE-ANG-16433 Angelbird SD Dual Okuyucu: 8469 -> 8469 (stok 5) | tek satıcı (Fo
 FE-DLK-16434 Delkin Black CFexpress B 325GB: 18019 -> 18019 (stok 5) | tek satıcı (Fotografium) | Fotografium 16999
 FE-DLK-16435 Delkin Power microSD V90 64GB: 6366 -> 6366 (stok 5) | tek satıcı (Fotografium) | Fotografium 6005
 FE-DLK-16436 Delkin Black CFexpress B 650GB: 34119 -> 34119 (stok 5) | tek satıcı (Fotografium) | Fotografium 32187
-FE-EXS-16437 Exascend Catalyst microSD V30 128GB: 2934 -> 2934 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 2678, Nova 2936 | Fotografium stokta yok
+FE-EXS-16437 Exascend Catalyst microSD V30 128GB: 2934 -> 2963 (stok 5) | 2. satıcı (Nova) - 1 TL | Ak Elektronik 2678, Nova 2964 | Fotografium stokta yok
 FE-EXS-16438 Exascend Catalyst microSD UHS-II V60 256GB: 5842 -> 5842 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 5510
-FE-EXS-16439 Exascend Catalyst microSD V30 64GB: 1857 -> 1857 (stok 5) | tek satıcı (Nova) | Nova 1751 | Fotografium stokta yok
-FE-EXS-16440 Exascend Element PRO CFexpress 4.0 B 1TB: 31936 -> 31936 (stok 5) | tek satıcı (Nova) | Nova 30128 | Fotografium stokta yok
+FE-EXS-16439 Exascend Catalyst microSD V30 64GB: 1857 -> 1875 (stok 5) | tek satıcı (Nova) | Nova 1768 | Fotografium stokta yok
+FE-EXS-16440 Exascend Element PRO CFexpress 4.0 B 1TB: 31936 -> 32246 (stok 5) | tek satıcı (Nova) | Nova 30420 | Fotografium stokta yok
 FE-EXS-16441 Exascend Element PRO CFexpress 4.0 A 256GB: 14614 -> 14614 (stok 5) | tek satıcı (Fotografium) | Fotografium 13786
-FE-EXS-16442 Exascend Element PRO CFexpress 4.0 B 256GB: 12884 -> 12884 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 12154, Ak Elektronik 12206 | Fotografium stokta yok
+FE-EXS-16442 Exascend Element PRO CFexpress 4.0 B 256GB: 12884 -> 12938 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 12206, Nova 12272 | Fotografium stokta yok
 FE-EXS-16443 Exascend Element PRO CFexpress 4.0 A 512GB: 23525 -> 23525 (stok 5) | tek satıcı (Fotografium) | Fotografium 22193
 FE-EXS-16444 Exascend Essential CFexpress A 1TB: 37794 -> 37794 (stok 5) | tek satıcı (Fotografium) | Fotografium 35654
 FE-EXS-16445 Exascend Essential CFexpress A 480GB: 23314 -> 23314 (stok 5) | tek satıcı (Fotografium) | Fotografium 21994
-FE-EXS-16446 Exascend Essential PRO CFexpress 4.0 A 1TB: 45147 -> 45147 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 42591, Fotografium 43184
+FE-EXS-16446 Exascend Essential PRO CFexpress 4.0 A 1TB: 45147 -> 45585 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 43004, Fotografium 43184
 FE-EXS-16447 Exascend Essential PRO MAX CFexpress 4.0 A 1TB: 59724 -> 59724 (stok 5) | tek satıcı (Fotografium) | Fotografium 56343
-FE-EXS-16448 Exascend Essential PRO MAX CFexpress 4.0 A 256GB: 20690 -> 20690 (stok 5) | tek satıcı (Nova) | Nova 19518 | Fotografium stokta yok
+FE-EXS-16448 Exascend Essential PRO MAX CFexpress 4.0 A 256GB: 20690 -> 20891 (stok 5) | tek satıcı (Nova) | Nova 19708 | Fotografium stokta yok
 FE-EXS-16449 Exascend Essential PRO MAX CFexpress 4.0 A 512GB: 34585 -> 34585 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok
 FE-EXS-16450 Exascend Nitro Portable SSD 4TB: 103506 -> 103506 (stok 5) | tek satıcı (Fotografium) | Fotografium 97647
-FE-EXS-16451 Exascend Nitro CFexpress 4.0 A Okuyucu: 7261 -> 7261 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 6849, Nova 7056, Fotografium 7154
-FE-EXS-16452 Exascend Nitro CFexpress 4.0 B Okuyucu: 7261 -> 7261 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 6849, Nova 7056, Fotografium 7154
+FE-EXS-16451 Exascend Nitro CFexpress 4.0 A Okuyucu: 7261 -> 7261 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 6849, Nova 7124, Fotografium 7154
+FE-EXS-16452 Exascend Nitro CFexpress 4.0 B Okuyucu: 7261 -> 7261 (stok 5) | taban: en ucuz (Ak Elektronik) + %6 | Ak Elektronik 6849, Nova 7124, Fotografium 7154
 FE-FRW-16453 Freewell Pro Card Reader Plus: 6919 -> 6919 (stok 5) | tek satıcı (Fotografium) | Fotografium 6527
 FE-IST-16454 Insta360 Quick Reader X3: 7514 -> 7514 (stok 5) | tek satıcı (Fotografium) | Fotografium 7088
 FE-IST-16455 Insta360 Quick Reader X4: 5009 -> 5009 (stok 5) | tek satıcı (Fotografium) | Fotografium 4725
@@ -142,7 +142,7 @@ FE-LXR-16489 Lexar CFexpress B Diamond 128GB: 13049 -> 13049 (stok 5) | tek sat�
 FE-LXR-16490 Lexar CFexpress 4.0 B Diamond 1TB: 43661 -> 43661 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-LXR-16491 Lexar CFexpress B Gold 1TB: 40279 -> 40279 (stok 5) | tek satıcı (Nova) | Nova 37999
 FE-LXR-16492 Lexar Silver Plus SD 1TB: 17505 -> 17505 (stok 5) | tek satıcı (Fotografium) | Fotografium 16514
-FE-LXR-16493 Lexar CFexpress B Diamond 256GB: 21961 -> 21961 (stok 5) | taban: en ucuz (Fotografium) + %6 | Fotografium 20717, Nova 21784
+FE-LXR-16493 Lexar CFexpress B Diamond 256GB: 21961 -> 21995 (stok 5) | 2. satıcı (Nova) - 1 TL | Fotografium 20717, Nova 21996
 FE-LXR-16494 Lexar CFexpress 4.0 B Gold 512GB: 24020 -> 24020 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 22660
 FE-LXR-16495 Lexar CFexpress B Diamond 512GB: 32082 -> 32082 (stok 5) | tek satıcı (Fotografium) | Fotografium 30266
 FE-LXR-16496 Lexar LRW450UB Okuyucu: 1782 -> 1782 (stok 5) | tek satıcı (Fotografium) | Fotografium 1681
@@ -161,13 +161,13 @@ FE-NKN-16508 Nikon MC-CF660G CFexpress B 660GB: 65900 -> 65900 (stok 5) | tek sa
 FE-PGY-16509 PGYTECH CreateMate A/SD Yeşil: 6278 -> 6278 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-PGY-16510 PGYTECH CreateMate Mini Okuyucu Kutu Beyaz: 2588 -> 2588 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-PGY-16511 PGYTECH CreateMate Mini Okuyucu Kutu Siyah: 2588 -> 2588 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
-FE-PGD-16512 ProGrade SD Iridium V90 128GB: 11628 -> 11628 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 10970, Fotografium 11122
-FE-PGD-16513 ProGrade Iridium CFexpress 4.0 A 480GB: 26859 -> 26859 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 25338, Fotografium 25691
-FE-PGD-16514 ProGrade CFast 2.0 Iridium 640GB: 31608 -> 31608 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 29818, Fotografium 30234
-FE-PGD-16515 ProGrade Iridium CFexpress 4.0 A 960GB: 50933 -> 50933 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 48050, Fotografium 48719
-FE-PGD-16516 ProGrade CFexpress A USB4 Mobil Okuyucu: 4859 -> 4859 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 4584, Fotografium 4648
-FE-PGD-16517 ProGrade CFexpress A + SD USB4 Okuyucu: 14139 -> 14139 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 13338, Fotografium 13524
-FE-PGD-16518 ProGrade CFexpress B USB4 Tek Slot Okuyucu: 9117 -> 9117 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 8601, Fotografium 8721
+FE-PGD-16512 ProGrade SD Iridium V90 128GB: 11628 -> 11741 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 11076, Fotografium 11122
+FE-PGD-16513 ProGrade Iridium CFexpress 4.0 A 480GB: 26859 -> 27120 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 25584, Fotografium 25691
+FE-PGD-16514 ProGrade CFast 2.0 Iridium 640GB: 31608 -> 31915 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 30108, Fotografium 30234
+FE-PGD-16515 ProGrade Iridium CFexpress 4.0 A 960GB: 50933 -> 51427 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 48516, Fotografium 48719
+FE-PGD-16516 ProGrade CFexpress A USB4 Mobil Okuyucu: 4859 -> 4906 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 4628, Fotografium 4648
+FE-PGD-16517 ProGrade CFexpress A + SD USB4 Okuyucu: 14139 -> 14276 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 13468, Fotografium 13524
+FE-PGD-16518 ProGrade CFexpress B USB4 Tek Slot Okuyucu: 9117 -> 9206 (stok 5) | taban: en ucuz (Nova) + %6 | Nova 8684, Fotografium 8721
 FE-PGD-16519 ProGrade CFexpress B + SD USB4 Okuyucu: 14139 -> 14139 (stok 0) | hiçbir satıcıda stok yok | - | Nova stokta yok; Fotografium stokta yok
 FE-PGD-16520 ProGrade Pro Mini SSD 2TB: 42953 -> 42953 (stok 5) | tek satıcı (Fotografium) | Fotografium 40521
 FE-PGD-16521 ProGrade Pro Mini SSD 4TB: 66034 -> 66034 (stok 5) | tek satıcı (Fotografium) | Fotografium 62296
@@ -181,17 +181,17 @@ FE-SDK-16528 SanDisk Creator Desk Drive SSD 4TB: 52387 -> 52387 (stok 0) | hiçb
 FE-SDK-16529 SanDisk Creator Desk Drive SSD 8TB: 110288 -> 110288 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-SDK-16530 SanDisk Creator Phone SSD MagSafe 1TB: 27676 -> 27676 (stok 5) | tek satıcı (Fotografium) | Fotografium 26109
 FE-SDK-16531 SanDisk Creator Pro Portable SSD 1TB: 38192 -> 38192 (stok 5) | tek satıcı (Fotografium) | Fotografium 36030
-FE-SDK-16532 SanDisk Dash Cam microSD 128GB: 2621 -> 2621 (stok 5) | tek satıcı (Nova) | Nova 2472
-FE-SDK-16533 SanDisk Dash Cam microSD 256GB: 5405 -> 5405 (stok 5) | tek satıcı (Nova) | Nova 5098
-FE-SDK-16534 SanDisk Dash Cam microSD 64GB: 2020 -> 2020 (stok 5) | tek satıcı (Nova) | Nova 1906
+FE-SDK-16532 SanDisk Dash Cam microSD 128GB: 2621 -> 2646 (stok 5) | tek satıcı (Nova) | Nova 2496
+FE-SDK-16533 SanDisk Dash Cam microSD 256GB: 5405 -> 5457 (stok 5) | tek satıcı (Nova) | Nova 5148
+FE-SDK-16534 SanDisk Dash Cam microSD 64GB: 2020 -> 2040 (stok 5) | tek satıcı (Nova) | Nova 1924
 FE-SDK-16535 SanDisk Desk Drive SSD 4TB: 69190 -> 69190 (stok 5) | tek satıcı (Fotografium) | Fotografium 65273
 FE-SDK-16536 SanDisk Extreme Portable SSD V2 2TB: 31550 -> 31550 (stok 5) | tek satıcı (Fotografium) | Fotografium 29764
 FE-SDK-16537 SanDisk Extreme GO microSD 128GB: 2321 -> 2321 (stok 5) | tek satıcı (Nova) | Nova 2189
-FE-SDK-16538 SanDisk Extreme GO microSD 64GB: 1911 -> 1911 (stok 5) | tek satıcı (Nova) | Nova 1802
+FE-SDK-16538 SanDisk Extreme GO microSD 64GB: 1911 -> 1930 (stok 5) | tek satıcı (Nova) | Nova 1820
 FE-SDK-16539 SanDisk Extreme PRO Portable SSD V2 2TB: 30444 -> 30444 (stok 5) | tek satıcı (Fotografium) | Fotografium 28720
 FE-SDK-16540 SanDisk SSD Transfer Kiti: 3598 -> 3598 (stok 5) | tek satıcı (Fotografium) | Fotografium 3394
-FE-SDK-16541 SanDisk Security Cam microSD 128GB: 2675 -> 2675 (stok 5) | tek satıcı (Nova) | Nova 2524
-FE-SDK-16542 SanDisk Security Cam microSD 256GB: 5350 -> 5350 (stok 5) | tek satıcı (Nova) | Nova 5047
+FE-SDK-16541 SanDisk Security Cam microSD 128GB: 2675 -> 2701 (stok 5) | tek satıcı (Nova) | Nova 2548
+FE-SDK-16542 SanDisk Security Cam microSD 256GB: 5350 -> 5402 (stok 5) | tek satıcı (Nova) | Nova 5096
 FE-SDK-16543 SanDisk Ultra microSD 32GB: 1082 -> 1082 (stok 0) | hiçbir satıcıda stok yok | - | Fotografium stokta yok
 FE-SNY-16548 Sony CFexpress A TOUGH 320GB: 46957 -> 46957 (stok 5) | tek satıcı (Fotografium) | Fotografium 44299
 FE-SNY-16549 Sony SD 64GB Backup Kartı: 1695 -> 1695 (stok 5) | tek satıcı (Ak Elektronik) | Ak Elektronik 1599
