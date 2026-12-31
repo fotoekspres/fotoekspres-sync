@@ -1,4 +1,4 @@
-2026-12-31 17:39 UTC
+2026-12-31 20:35 UTC
 FE-ATM-17278 Atomos Shinobi II 5.2" 4K HDMI HDR Monitör: 27484 -> 27484 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 25928, Ak Elektronik 25999, Nova 26264
 FE-ATM-17279 Atomos Shinobi 7" 4K HDMI/SDI HDR Monitör: 43893 -> 43893 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 41408, Ak Elektronik 41599, Nova 41944
 FE-ATM-17280 Atomos Shinobi GO HDMI Kamera Üstü Monitör: 24144 -> 24144 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 22777, Nova 23072
@@ -13,16 +13,16 @@ FE-ATM-17288 Atomos UltraSync ONE Timecode Senkronizasyon Cihazı: 19530 -> 1953
 FE-VLT-17289 Viltrox DC-X3 6" HDMI/SDI 2000 nit Dokunmatik Kamera Üstü Monitör: 21835 -> 21835 (stok 5) | en ucuz (Nova) + %6 | Nova 20599, Ak Elektronik 21999, Fotografium 21999
 FE-LLP-17290 Lilliput A11 10.1" 4K HDMI/3G-SDI Monitör: 42614 -> 42614 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 40201, Nova 40977, Klas 49324
 FE-LLP-17291 Lilliput HT7S 7" Dokunmatik Kamera Üstü Monitör: 34313 -> 34313 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 32370, Nova 33384
-FE-LLP-17292 Lilliput HT10S 10.1" Dokunmatik Yönetmen Monitörü: 52020 -> 52834 (stok 5) | tek firma (Klas) + %6 | Klas 49843
-FE-FTG-17293 Fortinge PRO173 UHD 17.3" Prodüksiyon Monitörü: 71528 -> 72647 (stok 5) | en ucuz (Klas) + %6 | Klas 68534, Nova 74880
-FE-FTG-17294 Fortinge PRO173 17.3" Prodüksiyon Monitörü: 104961 -> 106604 (stok 5) | en ucuz (Klas) + %6 | Klas 100569, Nova 102960
+FE-LLP-17292 Lilliput HT10S 10.1" Dokunmatik Yönetmen Monitörü: 52834 -> 52834 (stok 5) | tek firma (Klas) + %6 | Klas 49843
+FE-FTG-17293 Fortinge PRO173 UHD 17.3" Prodüksiyon Monitörü: 72647 -> 72647 (stok 5) | en ucuz (Klas) + %6 | Klas 68534, Nova 74880
+FE-FTG-17294 Fortinge PRO173 17.3" Prodüksiyon Monitörü: 106604 -> 106604 (stok 5) | en ucuz (Klas) + %6 | Klas 100569, Nova 102960
 FE-FTG-17295 Fortinge PROT156 15.6" Hepsi Bir Arada Dokunmatik Ekran: 165360 -> 165360 (stok 5) | tek firma (Nova) + %6 | Nova 156000
 FE-PKY-17296 Portkeys HD7T 7" Dokunmatik Kamera Üstü Monitör: 10599 -> 10599 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 9999
 FE-PKY-17297 Portkeys LS7P 7" SDI Kablosuz Kamera Kontrollü Monitör: 34979 -> 34979 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 32999
-FE-PKY-17298 Portkeys BM7 II DS 7" Yüksek Parlaklıklı Kablosuz Kontrollü Monitör: 81281 -> 82553 (stok 5) | tek firma (Klas) + %6 | Klas 77880
+FE-PKY-17298 Portkeys BM7 II DS 7" Yüksek Parlaklıklı Kablosuz Kontrollü Monitör: 82553 -> 82553 (stok 5) | tek firma (Klas) + %6 | Klas 77880
 FE-NWR-17299 Neewer F100 7" 4K HDMI Kamera Üstü Monitör: 11567 -> 11567 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 10912
 FE-SHB-17300 Shimbol Memory 7 Pro 7" 4K HDMI/3G-SDI Kayıtçı Monitör: 31799 -> 31799 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 29999
-FE-APT-17301 Aputure VS-2 FineHD 7" Kamera Üstü Monitör: 18966 -> 19263 (stok 5) | tek firma (Klas) + %6 | Klas 18172
+FE-APT-17301 Aputure VS-2 FineHD 7" Kamera Üstü Monitör: 19263 -> 19263 (stok 5) | tek firma (Klas) + %6 | Klas 18172
 FE-YLV-17302 YoloLiv YoloBox Pro Canlı Yayın Sistemi: 65719 -> 65719 (stok 5) | tek firma (Klas) + %6 | Klas 61999
 FE-YLV-17303 YoloLiv YoloBox Ultra Canlı Yayın Cihazı: 97414 -> 97414 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 91900
 FE-YLV-17304 YoloLiv YoloBox Extreme + Profesyonel Kafes (Stand) Seti: 152534 -> 152534 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 143900

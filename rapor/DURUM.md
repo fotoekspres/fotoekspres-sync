@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **31.12.2026 20:43** (Türkiye saati)
+Son çalışma: **31.12.2026 23:38** (Türkiye saati)
 
 ## 🔴 Dikkat: 1 grup sorunlu
 
@@ -14,37 +14,37 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 
 | Grup | Durum |
 |---|---|
-| KLAS NİKON | kaynakta 141 ürün, bizde 141, eşleşen 135, değişen 17, stoğu sıfırlanan 0 |
+| KLAS NİKON | kaynakta 141 ürün, bizde 141, eşleşen 135, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 8 ürün, bizde 10, eşleşen 7, değişen 1, stoğu sıfırlanan 1 |
-| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 1, stoğu sıfırlanan 0 |
+| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
-| FOTOGRAFIUM SARAMONİC | kaynakta 38 ürün, bizde 35, eşleşen 30, değişen 3, stoğu sıfırlanan 0 |
+| FOTOGRAFIUM SARAMONİC | kaynakta 38 ürün, bizde 35, eşleşen 30, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu sıfırlanan 0 |
-| FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 59, değişen 44, stoğu sıfırlanan 0 |
-| KLAS SES | kaynakta 168 ürün, bizde 26, eşleşen 26, değişen 1, stoğu sıfırlanan 0 |
+| FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0 |
+| KLAS SES | kaynakta 168 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 338 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
-| GDX | kaynakta 414 ürün, bizde 401, eşleşen 396, değişen 1, stoğu sıfırlanan 0 |
+| GDX | kaynakta 414 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
 | KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 0, stoğu sıfırlanan 0 |
 | HOBİFOTO INSTAX | kaynakta 155 ürün, bizde 147, eşleşen 147, değişen 0, stoğu sıfırlanan 0 |
-| KLAS KART | kaynakta 121 ürün, bizde 127, eşleşen 106, değişen 91, stoğu sıfırlanan 11 |
+| KLAS KART | kaynakta 121 ürün, bizde 127, eşleşen 106, değişen 69, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 184 ürün, bizde 159, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
-| KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 151, değişen 7, stoğu sıfırlanan 0 |
-| KLAS DJI | kaynakta 77 ürün, bizde 75, eşleşen 65, değişen 5, stoğu sıfırlanan 1 |
+| KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
+| KLAS DJI | kaynakta 77 ürün, bizde 75, eşleşen 65, değişen 1, stoğu sıfırlanan 1 |
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 1, stoğu sıfırlanan 0 |
+| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
-| RAKİBE GÖRE FİYAT | 205 ürün, değişen 107 |
-| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 56 |
+| RAKİBE GÖRE FİYAT | 205 ürün, değişen 69 |
+| ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 1 |
+| ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 5 |
+| ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
 | ÇOK KAYNAKLI FİYAT (Drone) | 3 ürün, değişen 0, okunamayan firma: Klas |
 | ÇOK KAYNAKLI FİYAT (Gimbal) | 8 ürün, değişen 2 |

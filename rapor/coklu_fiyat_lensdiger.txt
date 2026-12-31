@@ -1,4 +1,4 @@
-2026-12-31 17:38 UTC
+2026-12-31 20:34 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
@@ -42,7 +42,7 @@ FE-SRU-17141 Sirui 75mm F1.8 1.33x APS-C Anamorfik Lens (E Mount): 41452 -> 4145
 FE-SRU-17142 Sirui 75mm F1.8 1.33x APS-C Anamorfik Lens (MFT Mount): 46289 -> 46289 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 43493, Fotografium 43668
 FE-SRU-17143 Sirui 75mm F1.8 1.33x APS-C Anamorfik Lens (X Mount): 38574 -> 38574 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 36244, Fotografium 36390
 FE-SRU-17144 Sirui VENUS 75mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
-FE-SRU-17145 Sirui AURORA 85mm F1.4 AF Lens (E Mount Black): 29830 -> 30270 (stok 5) | 2. ucuz (Klas) + %6 | Fotografium 28141, Klas 28556, Nova 34258
+FE-SRU-17145 Sirui AURORA 85mm F1.4 AF Lens (E Mount Black): 30270 -> 30270 (stok 5) | 2. ucuz (Klas) + %6 | Fotografium 28141, Klas 28556, Nova 34258
 FE-SRU-17146 Sirui AURORA 85mm F1.4 AF Lens (L Mount Black): 36325 -> 36325 (stok 5) | 2. ucuz (Nova) + %6 | Klas 28037, Nova 34268, Fotografium 34406
 FE-SRU-17147 Sirui AURORA 85mm F1.4 AF Lens (X Mount, Black): 36325 -> 36325 (stok 5) | 2. ucuz (Nova) + %6 | Klas 25099, Nova 34268
 FE-SRU-17148 Sirui AURORA 85mm F1.4 AF Lens (Z Mount Black): 36314 -> 36314 (stok 5) | 2. ucuz (Nova) + %6 | Klas 28037, Nova 34258, Fotografium 34395
