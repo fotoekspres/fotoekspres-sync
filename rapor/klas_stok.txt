@@ -1,16 +1,20 @@
-2027-01-01 07:41 UTC
+2027-01-01 17:45 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 6 ürün
-
-Klas fiyatı esas alınanlar (XML eski kalmış):
-FE-DJI-12986 DJI Dock 3 Drone: XML 812757 < Klas 825476 -> Klas fiyatı esas alındı
-FE-DJI-12992 DJI Mic Mini 2 (2 TX + 1 RX + Charging Case): XML 5579 < Klas 5800 -> Klas fiyatı esas alındı
-FE-DJI-13165 DJI Mavic 2 Enterprise Zoom Fly More Combo: XML 181476 < Klas 184316 -> Klas fiyatı esas alındı
-FE-DJI-13171 DJI Mavic 2 Enterprise Zoom Drone: XML 135468 < Klas 137588 -> Klas fiyatı esas alındı
-FE-SNY-13122 Sony DC-C1 DC Bağlantı Parçası: XML 8699 < Klas 9499 -> Klas fiyatı esas alındı
-FE-DJI-13201 DJI Osmo Pocket 4P Vlog Combo Gimbal: XML 43999 < Klas 45999 -> Klas fiyatı esas alındı
+Dünden bu yana değişen: 10 ürün
+Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
+
+Değişenler:
+FE-DJI-12985 DJI Matrice 4D Drone ( RC Plus 2 Enterprise ): fiyat 562895 -> 558839, stok 5 -> 5
+FE-DJI-12987 DJI Osmo Pocket 4P Standard Combo Gimbal: fiyat 43993 -> 41694, stok 5 -> 5
+FE-DJI-12990 DJI Mic Mini 2 (1 TX + 1 Mobile RX + Charging Case: fiyat 4388 -> 4388, stok 5 -> 0
+FE-SNY-13069 Sony DVF-EL1 Elektronik Vizör: fiyat 44094 -> 43776, stok 5 -> 5
+FE-SNY-13108 Sony PXW Z200 Profesyonel Video Kamera: fiyat 249479 -> 247682, stok 5 -> 5
+FE-SNY-13122 Sony DC-C1 DC Bağlantı Parçası: fiyat 9926 -> 9926, stok 0 -> 5
+FE-SNY-13327 Sony FX6 Full-Frame Cinema Camera (Body): fiyat 406071 -> 403145, stok 5 -> 5
+FE-SNY-13372 Sony FE 600mm f/4 GM OSS Lens: fiyat 867375 -> 861126, stok 5 -> 5
+FE-SNY-13389 Sony FE 400mm f/2.8 GM OSS Lens: fiyat 783248 -> 777605, stok 5 -> 5
+FE-SNY-13448 Sony NP-FV70A Batarya: fiyat 6672 -> 6624, stok 5 -> 5
