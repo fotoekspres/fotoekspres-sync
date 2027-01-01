@@ -1,11 +1,7 @@
-Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 67
+Erdijital'de olup sitede olmayan, stoğu kapalı ürünler: 63
 Stoğa girenler bir sonraki çalışmada otomatik olarak feed/er_yeni.xml'e geçer.
 
-TA-T108-BB	TİLTA	Tilta TA-T108-B-B Sony FX5 Uyumlu V-Mount Batarya Plakalı Profesyonel Kamera Kafesi Power Kit (Siyah)
-TA-T108-C-B	TİLTA	Tilta TA-T108-C-B Sony FX5 Uyumlu Profesyonel Kamera Kafesi Pro Kit (Siyah)
-TA-T108-EEK-B	TİLTA	Tilta TA-T108-EEK-B Sony FX5 Uyumlu Elektronik Vizör (EVF) Uzatma ve Montaj Kiti (Siyah)
 TA-T108-A-B	TİLTA	Tilta TA-T108-A-B Sony FX5 Uyumlu Üst ve Yan Tutma Kollu Kamera Kafesi Başlangıç Kiti (Siyah)
-TA-T108-FCC-B	TİLTA	Tilta TA-T108-FCC-B Sony FX5 Uyumlu Tam Kamera Kafesi (Siyah)
 6971120983426	OEM	Comica MS1-L (Siyah) 1.8 kg Taşıma Kapasiteli Ayarlanabilir Masa Tipi Mikrofon Boom Kolu(Kopya)
 6971120983419	OEM	Comica MS1-S (Siyah) 1.8 kg Taşıma Kapasiteli Ayarlanabilir Masa Tipi Mikrofon Boom Kolu
 6973754270996	COMİCA	Comica UC-LN USB-C to Lightning Mikrofon ve Ses Kartı Bağlantı Kablosu

@@ -1,4 +1,4 @@
-2027-01-01 20:35 UTC
+2027-01-01 23:36 UTC
 FE-ATM-17278 Atomos Shinobi II 5.2" 4K HDMI HDR Monitör: 27484 -> 27484 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 25928, Ak Elektronik 25999, Nova 26264
 FE-ATM-17279 Atomos Shinobi 7" 4K HDMI/SDI HDR Monitör: 43893 -> 43893 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 41408, Ak Elektronik 41599, Nova 41944
 FE-ATM-17280 Atomos Shinobi GO HDMI Kamera Üstü Monitör: 24144 -> 24144 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 22777, Nova 23072
@@ -10,7 +10,7 @@ FE-ATM-17285 Atomos Shogun Ultra 7" 8K ProRes RAW Kayıtçı Monitör: 83995 -> 
 FE-ATM-17286 Atomos Zato Connect 5.2" Kablosuz Kayıtçı Monitör: 19927 -> 19927 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 18799, Ak Elektronik 24254
 FE-ATM-17287 Atomos CONNECT Kablosuz ve SDI Genişletme Modülü: 18944 -> 18944 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 17871
 FE-ATM-17288 Atomos UltraSync ONE Timecode Senkronizasyon Cihazı: 19530 -> 19530 (stok 5) | tek firma (Nova) + %6 | Nova 18424
-FE-VLT-17289 Viltrox DC-X3 6" HDMI/SDI 2000 nit Dokunmatik Kamera Üstü Monitör: 21835 -> 21835 (stok 5) | en ucuz (Nova) + %6 | Nova 20599, Ak Elektronik 21999, Fotografium 21999
+FE-VLT-17289 Viltrox DC-X3 6" HDMI/SDI 2000 nit Dokunmatik Kamera Üstü Monitör: 21835 -> 23319 (stok 5) | en ucuz (Ak Elektronik) + %6 | Ak Elektronik 21999, Fotografium 21999
 FE-LLP-17290 Lilliput A11 10.1" 4K HDMI/3G-SDI Monitör: 42614 -> 42614 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 40201, Nova 40977, Klas 49324
 FE-LLP-17291 Lilliput HT7S 7" Dokunmatik Kamera Üstü Monitör: 34313 -> 34313 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 32370, Nova 33384
 FE-LLP-17292 Lilliput HT10S 10.1" Dokunmatik Yönetmen Monitörü: 52834 -> 52834 (stok 5) | tek firma (Klas) + %6 | Klas 49843
