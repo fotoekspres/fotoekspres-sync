@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **01.01.2027 14:39** (Türkiye saati)
+Son çalışma: **01.01.2027 17:40** (Türkiye saati)
 
 ## 🔴 Dikkat: 2 grup sorunlu
 
@@ -17,7 +17,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 |---|---|
 | KLAS NİKON | kaynakta 141 ürün, bizde 141, eşleşen 135, değişen 0, stoğu sıfırlanan 0 |
 | NOVA GİMBAL | kaynakta 8 ürün, bizde 10, eşleşen 7, değişen 1, stoğu sıfırlanan 1 |
-| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 1, stoğu sıfırlanan 0 |
+| FOTOKOLİK TELESİN | kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 38 ürün, bizde 35, eşleşen 30, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
