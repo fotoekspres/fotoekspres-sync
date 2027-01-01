@@ -1,9 +1,9 @@
-2027-01-01 17:39 UTC
+2027-01-01 20:39 UTC
 KLAS NİKON: kaynakta 141 ürün, bizde 141, eşleşen 135, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-NKN-13496, FE-NKN-13534, FE-NKN-13574, FE-NKN-13584, FE-NKN-13592, FE-NKN-16577
 NOVA GİMBAL: kaynakta 8 ürün, bizde 10, eşleşen 7, değişen 1, stoğu sıfırlanan 1
   stokta olmayan/bulunamayan: FE-DJI-13481, FE-ZHY-13482, FE-ZHY-13483
-FOTOKOLİK TELESİN: kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 2, stoğu sıfırlanan 0
+FOTOKOLİK TELESİN: kaynakta 298 ürün, bizde 250, eşleşen 229, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-TLS-13661, FE-TLS-13687, FE-TLS-13705, FE-TLS-13715, FE-TLS-13719, FE-TLS-13725, FE-TLS-13760, FE-TLS-13764, FE-TLS-13790, FE-TLS-13807, FE-TLS-13812, FE-TLS-13821, FE-TLS-13830, FE-TLS-13834, FE-TLS-13836, FE-TLS-16718, FE-TLS-16720, FE-TLS-16723, FE-TLS-16734, FE-TLS-16745, FE-TLS-16754, FE-TLS-16757, FE-TLS-16760, FE-TLS-17447, FE-TLS-17448, FE-TLS-17453, FE-TLS-17457, FE-TLS-17459, FE-TLS-17460, FE-TLS-17461
 FOTOKOLİK RODE: kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0
   stokta olmayan/bulunamayan: FE-RDE-13851, FE-RDE-13867, FE-RDE-13868, FE-RDE-13908, FE-RDE-13927, FE-RDE-13929, FE-RDE-13934
