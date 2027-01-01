@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **01.01.2027 08:39** (Türkiye saati)
+Son çalışma: **01.01.2027 10:39** (Türkiye saati)
 
 ## 🔴 Dikkat: 2 grup sorunlu
 
@@ -21,7 +21,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | FOTOKOLİK RODE | kaynakta 259 ürün, bizde 89, eşleşen 89, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SARAMONİC | kaynakta 38 ürün, bizde 35, eşleşen 30, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK SARAMONİC | kaynakta 18 ürün, bizde 5, eşleşen 5, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK SES | kaynakta 551 ürün, bizde 87, eşleşen 87, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK SES | kaynakta 550 ürün, bizde 87, eşleşen 86, değişen 0, stoğu sıfırlanan 0 |
 | FOTOGRAFIUM SES | kaynakta 442 ürün, bizde 69, eşleşen 59, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SES | kaynakta 168 ürün, bizde 26, eşleşen 26, değişen 0, stoğu sıfırlanan 0 |
 | NOVA SES | kaynakta 338 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
