@@ -1,8 +1,16 @@
-2027-01-02 07:09 UTC
+2027-01-02 16:37 UTC
 Excel hazır: feed/klas_stok.xls — 383 ürün (350 stokta, 33 stok 0)
 Marjlar: DJI %4.5, CNN %4.5, SNY %4.5
-Dünden bu yana değişen: 0 ürün
-Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 0 ürün
+Dünden bu yana değişen: 2 ürün
+Klas sitesi: 979 ürün okundu; XML'i Klas'tan düşük olduğu için Klas fiyatı esas alınan: 2 ürün
+
+Klas fiyatı esas alınanlar (XML eski kalmış):
+FE-CNN-13191 Canon EOS R50 RF 18-150mm IS STM Lens: XML 55999 < Klas 57199 -> Klas fiyatı esas alındı
+FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: XML 16499 < Klas 18999 -> Klas fiyatı esas alındı
 
 Dört firmadan takip edilenler:
 FE-DJI-13005 DJI Osmo Mobile 8 Smartphone Gimbal: 7941 -> 7941 (stok 5) | 2. ucuz (Fotografium) + %4.5 | Ak Elektronik 7599, Fotografium 7599, Nova 7999
+
+Değişenler:
+FE-CNN-13191 Canon EOS R50 RF 18-150mm IS STM Lens: fiyat 58519 -> 59773, stok 5 -> 5
+FE-CNN-13406 Canon PIXMA G640 Fotoğraf Yazıcısı: fiyat 17241 -> 19854, stok 5 -> 5
