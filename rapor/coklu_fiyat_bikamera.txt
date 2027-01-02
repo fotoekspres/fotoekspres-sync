@@ -1,4 +1,4 @@
-2027-01-02 07:41 UTC
+2027-01-02 11:39 UTC
 FE-ULZ-17471 Ulanzi JJ05 GlideGo Karbon Fiber Seyahat Tripodu T140: 22990 -> 22990 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 22000
 FE-ULZ-17472 Ulanzi TT35 Karbon Fiber Yürüyüş Çubuğu Tripod Seti T068: 12540 -> 12540 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 12000
 FE-ULZ-17473 Ulanzi MT-59 Çok Fonksiyonlu Alüminyum Tripod Monopod 3114: 10346 -> 10346 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 9900
@@ -37,7 +37,7 @@ FE-ULZ-17505 Ulanzi U190 Pro Mini Hidrolik Video Kafası E009: 6270 -> 6270 (sto
 FE-ULZ-17506 Ulanzi BH01 Mini Top Kafa Tripod Başlığı: 314 -> 314 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 300
 FE-ULZ-17507 Ulanzi Zero Y F38 Hızlı Bağlantılı Tripod Kafası 3150: 4076 -> 4076 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 3900
 FE-ULZ-17508 Ulanzi U-80L Arca Plakalı Soğuk Kızaklı Top Kafa 2235: 1672 -> 1672 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 1600
-FE-ULZ-17509 Ulanzi U-60 Vlog Metal Top Kafa Soğuk Kızaklı 2046: 1045 -> 1045 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 1000
+FE-ULZ-17509 Ulanzi U-60 Vlog Metal Top Kafa Soğuk Kızaklı 2046: 1045 -> 1045 (stok 0) | hiçbir firmada stok yok | -
 FE-ULZ-17510 Ulanzi UKA12 Uka Pro Arca Uyumlu Hızlı Bağlantı Kiti C106: 1881 -> 1881 (stok 0) | hiçbir firmada stok yok | -
 FE-ULZ-17511 Ulanzi UKA09 Dönmeyi Önleyen Uka ve Arca Kamera Plakası C080: 627 -> 627 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 600
 FE-ULZ-17512 Ulanzi C061 Uka DJI RS Serisi Gimbal Hızlı Bağlantı Kiti C066: 1725 -> 1725 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 1650
@@ -321,7 +321,7 @@ FE-JYG-17701 JieYang JY100A Mikrofon Boom Sopası 3 Metre Alüminyum: 3449 -> 34
 FE-SNG-17702 Sanger SM-709 Stüdyo Mikrofonu Shock Mount: 523 -> 523 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 500
 FE-BOY-17703 Boya BY-HP2 Kulak Üstü Stüdyo Monitör Kulaklığı: 3919 -> 3919 (stok 0) | hiçbir firmada stok yok | -
 FE-FLC-17704 Falcam Zero F38 Tripod Orta Kolon Uzatma Çubuğu 3148: 2613 -> 2613 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 2500
-FE-ULZ-17705 Ulanzi ZJ02 Kollu Masaüstü Kamera ve Işık Standı T085: 3658 -> 3658 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 3500
+FE-ULZ-17705 Ulanzi ZJ02 Kollu Masaüstü Kamera ve Işık Standı T085: 3658 -> 3658 (stok 0) | hiçbir firmada stok yok | -
 FE-ULZ-17706 Ulanzi VIJIM LT-01 Laptop Tablet ve Projektör Standı 2683: 2090 -> 2090 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 2000
 FE-ULZ-17707 Ulanzi UKA03 Hızlı Bağlantı Tabanı Uka F38 Arca Uyumlu C018: 1045 -> 1045 (stok 0) | hiçbir firmada stok yok | -
 FE-ULZ-17708 Ulanzi TT52 1.5 Metre Aksiyon Kamera Tripodu T090: 1934 -> 1934 (stok 5) | tek firma (Bikamera) + %4.5 | Bikamera 1850

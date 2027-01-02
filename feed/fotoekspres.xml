@@ -359,7 +359,7 @@
   <barcode><![CDATA[6931747312856]]></barcode>
   <price><![CDATA[24727]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA GİMBAL]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -530,7 +530,7 @@
   <barcode><![CDATA[6931747312863]]></barcode>
   <price><![CDATA[30303]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA GİMBAL]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -7935,7 +7935,7 @@
   <barcode><![CDATA[176370799612]]></barcode>
   <price><![CDATA[2542]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[9]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -8298,7 +8298,7 @@
   <barcode><![CDATA[176370800011]]></barcode>
   <price><![CDATA[1431]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[9]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9018,7 +9018,7 @@
   <barcode><![CDATA[6974944463631]]></barcode>
   <price><![CDATA[803]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[9]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -9933,7 +9933,7 @@
   <barcode><![CDATA[763759818325]]></barcode>
   <price><![CDATA[830]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[9]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -10796,7 +10796,7 @@
   <barcode><![CDATA[FE-TLS-13732-F1]]></barcode>
   <price><![CDATA[1246]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[9]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -11040,7 +11040,7 @@
   <barcode><![CDATA[FE-TLS-13742-F1]]></barcode>
   <price><![CDATA[1431]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[10]]></stock>
+  <stock><![CDATA[9]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -13336,7 +13336,7 @@
   <barcode><![CDATA[FE-TLS-13808-F1]]></barcode>
   <price><![CDATA[6629]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[8]]></stock>
+  <stock><![CDATA[7]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK TELESİN]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -14577,7 +14577,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13848]]></sku>
   <barcode><![CDATA[190839840332]]></barcode>
-  <price><![CDATA[23786]]></price>
+  <price><![CDATA[23875]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -14641,7 +14641,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13849]]></sku>
   <barcode><![CDATA[698813010523]]></barcode>
-  <price><![CDATA[23786]]></price>
+  <price><![CDATA[23875]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -14706,7 +14706,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13850]]></sku>
   <barcode><![CDATA[192223115736]]></barcode>
-  <price><![CDATA[26818]]></price>
+  <price><![CDATA[26918]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -14825,7 +14825,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13852]]></sku>
   <barcode><![CDATA[698813014644]]></barcode>
-  <price><![CDATA[12686]]></price>
+  <price><![CDATA[12733]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -14889,7 +14889,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13853]]></sku>
   <barcode><![CDATA[698813010721]]></barcode>
-  <price><![CDATA[8570]]></price>
+  <price><![CDATA[8602]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -14947,7 +14947,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13854]]></sku>
   <barcode><![CDATA[698813009879]]></barcode>
-  <price><![CDATA[7696]]></price>
+  <price><![CDATA[7724]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15018,7 +15018,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13855]]></sku>
   <barcode><![CDATA[698813005543]]></barcode>
-  <price><![CDATA[49847]]></price>
+  <price><![CDATA[50033]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15081,7 +15081,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13856]]></sku>
   <barcode><![CDATA[692758741702]]></barcode>
-  <price><![CDATA[10494]]></price>
+  <price><![CDATA[10533]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15144,7 +15144,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13857]]></sku>
   <barcode><![CDATA[0698813009442]]></barcode>
-  <price><![CDATA[22562]]></price>
+  <price><![CDATA[22646]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15206,7 +15206,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13858]]></sku>
   <barcode><![CDATA[698813001293]]></barcode>
-  <price><![CDATA[4839]]></price>
+  <price><![CDATA[4857]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15254,7 +15254,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13859]]></sku>
   <barcode><![CDATA[698813001286]]></barcode>
-  <price><![CDATA[4839]]></price>
+  <price><![CDATA[4857]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15302,7 +15302,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13860]]></sku>
   <barcode><![CDATA[698813004621]]></barcode>
-  <price><![CDATA[5189]]></price>
+  <price><![CDATA[5208]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15351,7 +15351,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13861]]></sku>
   <barcode><![CDATA[698813004645]]></barcode>
-  <price><![CDATA[7229]]></price>
+  <price><![CDATA[7256]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15402,7 +15402,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13862]]></sku>
   <barcode><![CDATA[698813002153]]></barcode>
-  <price><![CDATA[1283]]></price>
+  <price><![CDATA[1287]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15450,7 +15450,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13863]]></sku>
   <barcode><![CDATA[968813001983]]></barcode>
-  <price><![CDATA[1574]]></price>
+  <price><![CDATA[1580]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15498,7 +15498,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13864]]></sku>
   <barcode><![CDATA[698813000456]]></barcode>
-  <price><![CDATA[20580]]></price>
+  <price><![CDATA[20657]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15553,7 +15553,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13865]]></sku>
   <barcode><![CDATA[698813006571]]></barcode>
-  <price><![CDATA[48797]]></price>
+  <price><![CDATA[48979]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15610,7 +15610,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13866]]></sku>
   <barcode><![CDATA[870181801235]]></barcode>
-  <price><![CDATA[4489]]></price>
+  <price><![CDATA[4506]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15753,7 +15753,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13869]]></sku>
   <barcode/>
-  <price><![CDATA[1516]]></price>
+  <price><![CDATA[1521]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15802,7 +15802,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13870]]></sku>
   <barcode><![CDATA[698813004195]]></barcode>
-  <price><![CDATA[20463]]></price>
+  <price><![CDATA[20540]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15855,7 +15855,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13871]]></sku>
   <barcode><![CDATA[689830259095]]></barcode>
-  <price><![CDATA[4489]]></price>
+  <price><![CDATA[4506]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15909,7 +15909,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13872]]></sku>
   <barcode><![CDATA[698813004799]]></barcode>
-  <price><![CDATA[2449]]></price>
+  <price><![CDATA[2458]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -15957,7 +15957,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13873]]></sku>
   <barcode><![CDATA[698813000500]]></barcode>
-  <price><![CDATA[1516]]></price>
+  <price><![CDATA[1521]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16004,7 +16004,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13874]]></sku>
   <barcode><![CDATA[698813006922]]></barcode>
-  <price><![CDATA[2105]]></price>
+  <price><![CDATA[2113]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16054,7 +16054,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13875]]></sku>
   <barcode><![CDATA[698813007806]]></barcode>
-  <price><![CDATA[3239]]></price>
+  <price><![CDATA[3251]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16100,7 +16100,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13876]]></sku>
   <barcode><![CDATA[698813010424]]></barcode>
-  <price><![CDATA[17373]]></price>
+  <price><![CDATA[17438]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16162,7 +16162,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13877]]></sku>
   <barcode><![CDATA[698813007912]]></barcode>
-  <price><![CDATA[14633]]></price>
+  <price><![CDATA[14688]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16215,7 +16215,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13878]]></sku>
   <barcode><![CDATA[698813002276]]></barcode>
-  <price><![CDATA[20288]]></price>
+  <price><![CDATA[20364]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16266,7 +16266,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13879]]></sku>
   <barcode><![CDATA[698813000975]]></barcode>
-  <price><![CDATA[4489]]></price>
+  <price><![CDATA[4506]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16312,7 +16312,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13880]]></sku>
   <barcode><![CDATA[698813000357]]></barcode>
-  <price><![CDATA[38128]]></price>
+  <price><![CDATA[38271]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16367,7 +16367,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13881]]></sku>
   <barcode><![CDATA[698813000166]]></barcode>
-  <price><![CDATA[64480]]></price>
+  <price><![CDATA[64721]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16421,7 +16421,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13882]]></sku>
   <barcode><![CDATA[698813006403]]></barcode>
-  <price><![CDATA[6296]]></price>
+  <price><![CDATA[6320]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16477,7 +16477,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13883]]></sku>
   <barcode><![CDATA[698813000845]]></barcode>
-  <price><![CDATA[8570]]></price>
+  <price><![CDATA[8602]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16529,7 +16529,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13884]]></sku>
   <barcode><![CDATA[698813001729]]></barcode>
-  <price><![CDATA[9969]]></price>
+  <price><![CDATA[10007]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16581,7 +16581,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13885]]></sku>
   <barcode><![CDATA[698813001095]]></barcode>
-  <price><![CDATA[9153]]></price>
+  <price><![CDATA[9187]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16633,7 +16633,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13886]]></sku>
   <barcode><![CDATA[698813006687]]></barcode>
-  <price><![CDATA[10494]]></price>
+  <price><![CDATA[10533]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16692,7 +16692,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13887]]></sku>
   <barcode><![CDATA[698813000029]]></barcode>
-  <price><![CDATA[47340]]></price>
+  <price><![CDATA[47517]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16750,7 +16750,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13888]]></sku>
   <barcode><![CDATA[698813000036]]></barcode>
-  <price><![CDATA[21338]]></price>
+  <price><![CDATA[21418]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16804,7 +16804,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13889]]></sku>
   <barcode><![CDATA[698813000043]]></barcode>
-  <price><![CDATA[47456]]></price>
+  <price><![CDATA[47634]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16858,7 +16858,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13890]]></sku>
   <barcode><![CDATA[698813001071]]></barcode>
-  <price><![CDATA[63547]]></price>
+  <price><![CDATA[63785]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16911,7 +16911,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13891]]></sku>
   <barcode><![CDATA[698813000470]]></barcode>
-  <price><![CDATA[22679]]></price>
+  <price><![CDATA[22763]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -16966,7 +16966,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13892]]></sku>
   <barcode><![CDATA[698813004140]]></barcode>
-  <price><![CDATA[23670]]></price>
+  <price><![CDATA[23758]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17021,7 +17021,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13893]]></sku>
   <barcode><![CDATA[192223163638]]></barcode>
-  <price><![CDATA[25594]]></price>
+  <price><![CDATA[25689]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17078,7 +17078,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13894]]></sku>
   <barcode><![CDATA[698813001057]]></barcode>
-  <price><![CDATA[9736]]></price>
+  <price><![CDATA[9772]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17135,7 +17135,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13895]]></sku>
   <barcode><![CDATA[0069881300142]]></barcode>
-  <price><![CDATA[33814]]></price>
+  <price><![CDATA[33940]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17196,7 +17196,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13896]]></sku>
   <barcode><![CDATA[698813002870]]></barcode>
-  <price><![CDATA[6471]]></price>
+  <price><![CDATA[6495]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17249,7 +17249,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13897]]></sku>
   <barcode><![CDATA[698813007257]]></barcode>
-  <price><![CDATA[14342]]></price>
+  <price><![CDATA[14395]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17311,7 +17311,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13898]]></sku>
   <barcode><![CDATA[698813003280]]></barcode>
-  <price><![CDATA[1633]]></price>
+  <price><![CDATA[1639]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17362,7 +17362,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13899]]></sku>
   <barcode><![CDATA[698813006960]]></barcode>
-  <price><![CDATA[1516]]></price>
+  <price><![CDATA[1521]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17410,7 +17410,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13900]]></sku>
   <barcode><![CDATA[0698813003198]]></barcode>
-  <price><![CDATA[1166]]></price>
+  <price><![CDATA[1170]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17462,7 +17462,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13901]]></sku>
   <barcode><![CDATA[698813003228]]></barcode>
-  <price><![CDATA[1166]]></price>
+  <price><![CDATA[1170]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17511,7 +17511,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13902]]></sku>
   <barcode><![CDATA[772286484347]]></barcode>
-  <price><![CDATA[1166]]></price>
+  <price><![CDATA[1170]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17560,7 +17560,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13903]]></sku>
   <barcode><![CDATA[5060459538269]]></barcode>
-  <price><![CDATA[3440]]></price>
+  <price><![CDATA[3453]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17607,7 +17607,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13904]]></sku>
   <barcode><![CDATA[818230837668]]></barcode>
-  <price><![CDATA[4781]]></price>
+  <price><![CDATA[4798]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17660,7 +17660,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13905]]></sku>
   <barcode><![CDATA[691205275500]]></barcode>
-  <price><![CDATA[9561]]></price>
+  <price><![CDATA[9597]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17711,7 +17711,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13906]]></sku>
   <barcode><![CDATA[696231710995]]></barcode>
-  <price><![CDATA[9328]]></price>
+  <price><![CDATA[9363]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17760,7 +17760,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13907]]></sku>
   <barcode><![CDATA[698813004355]]></barcode>
-  <price><![CDATA[20288]]></price>
+  <price><![CDATA[20364]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17861,7 +17861,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13909]]></sku>
   <barcode><![CDATA[997966258814]]></barcode>
-  <price><![CDATA[17274]]></price>
+  <price><![CDATA[17339]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17920,7 +17920,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13910]]></sku>
   <barcode><![CDATA[698813004478]]></barcode>
-  <price><![CDATA[5072]]></price>
+  <price><![CDATA[5091]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -17974,7 +17974,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13911]]></sku>
   <barcode><![CDATA[698813002160]]></barcode>
-  <price><![CDATA[3731]]></price>
+  <price><![CDATA[3745]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18021,7 +18021,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13912]]></sku>
   <barcode><![CDATA[698813005130]]></barcode>
-  <price><![CDATA[8745]]></price>
+  <price><![CDATA[8778]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18075,7 +18075,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13913]]></sku>
   <barcode/>
-  <price><![CDATA[10086]]></price>
+  <price><![CDATA[10124]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18131,7 +18131,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13914]]></sku>
   <barcode><![CDATA[698813005192]]></barcode>
-  <price><![CDATA[7462]]></price>
+  <price><![CDATA[7490]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18188,7 +18188,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13915]]></sku>
   <barcode><![CDATA[712392914352]]></barcode>
-  <price><![CDATA[13292]]></price>
+  <price><![CDATA[13342]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18243,7 +18243,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13916]]></sku>
   <barcode><![CDATA[698813000999]]></barcode>
-  <price><![CDATA[29675]]></price>
+  <price><![CDATA[29786]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18293,7 +18293,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13917]]></sku>
   <barcode><![CDATA[698813002801]]></barcode>
-  <price><![CDATA[14575]]></price>
+  <price><![CDATA[14629]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18347,7 +18347,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13918]]></sku>
   <barcode><![CDATA[192223001787]]></barcode>
-  <price><![CDATA[27634]]></price>
+  <price><![CDATA[27737]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18404,7 +18404,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13919]]></sku>
   <barcode><![CDATA[698813004706]]></barcode>
-  <price><![CDATA[22620]]></price>
+  <price><![CDATA[22705]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18455,7 +18455,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13920]]></sku>
   <barcode><![CDATA[698813004096]]></barcode>
-  <price><![CDATA[54161]]></price>
+  <price><![CDATA[54363]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18508,7 +18508,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13921]]></sku>
   <barcode><![CDATA[698813007271]]></barcode>
-  <price><![CDATA[14342]]></price>
+  <price><![CDATA[14395]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18566,7 +18566,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13922]]></sku>
   <barcode><![CDATA[698813010707]]></barcode>
-  <price><![CDATA[20783]]></price>
+  <price><![CDATA[20861]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18626,7 +18626,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13923]]></sku>
   <barcode><![CDATA[698813006755]]></barcode>
-  <price><![CDATA[3381]]></price>
+  <price><![CDATA[3394]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18676,7 +18676,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13924]]></sku>
   <barcode><![CDATA[698813013982]]></barcode>
-  <price><![CDATA[15683]]></price>
+  <price><![CDATA[15741]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18736,7 +18736,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13925]]></sku>
   <barcode><![CDATA[698813009916]]></barcode>
-  <price><![CDATA[6705]]></price>
+  <price><![CDATA[6730]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18793,7 +18793,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13926]]></sku>
   <barcode><![CDATA[0698813014101]]></barcode>
-  <price><![CDATA[20114]]></price>
+  <price><![CDATA[20189]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -18908,7 +18908,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13928]]></sku>
   <barcode/>
-  <price><![CDATA[20783]]></price>
+  <price><![CDATA[20861]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -19024,7 +19024,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13930]]></sku>
   <barcode><![CDATA[698813014828]]></barcode>
-  <price><![CDATA[10796]]></price>
+  <price><![CDATA[10837]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -19082,7 +19082,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13931]]></sku>
   <barcode><![CDATA[698813010462]]></barcode>
-  <price><![CDATA[17024]]></price>
+  <price><![CDATA[17087]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -19144,7 +19144,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13932]]></sku>
   <barcode/>
-  <price><![CDATA[4314]]></price>
+  <price><![CDATA[4330]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -19193,7 +19193,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13933]]></sku>
   <barcode><![CDATA[175092989110]]></barcode>
-  <price><![CDATA[4314]]></price>
+  <price><![CDATA[4330]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -19291,7 +19291,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13935]]></sku>
   <barcode><![CDATA[175092989210]]></barcode>
-  <price><![CDATA[2429]]></price>
+  <price><![CDATA[2438]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -19341,7 +19341,7 @@
   <brand><![CDATA[Rode]]></brand>
   <sku><![CDATA[FE-RDE-13936]]></sku>
   <barcode/>
-  <price><![CDATA[2429]]></price>
+  <price><![CDATA[2438]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21767,7 +21767,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13977]]></sku>
   <barcode><![CDATA[043774034376]]></barcode>
-  <price><![CDATA[2698]]></price>
+  <price><![CDATA[2688]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -21811,7 +21811,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13978]]></sku>
   <barcode/>
-  <price><![CDATA[4935]]></price>
+  <price><![CDATA[4917]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22014,7 +22014,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13982]]></sku>
   <barcode/>
-  <price><![CDATA[44966]]></price>
+  <price><![CDATA[44802]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22061,7 +22061,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13983]]></sku>
   <barcode><![CDATA[043774030675]]></barcode>
-  <price><![CDATA[53642]]></price>
+  <price><![CDATA[53447]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22104,7 +22104,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13984]]></sku>
   <barcode><![CDATA[043774032716]]></barcode>
-  <price><![CDATA[15659]]></price>
+  <price><![CDATA[15603]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22156,7 +22156,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13985]]></sku>
   <barcode><![CDATA[043774031283]]></barcode>
-  <price><![CDATA[12238]]></price>
+  <price><![CDATA[12194]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22245,7 +22245,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13987]]></sku>
   <barcode><![CDATA[818242648733]]></barcode>
-  <price><![CDATA[13883]]></price>
+  <price><![CDATA[13833]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22291,7 +22291,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13988]]></sku>
   <barcode><![CDATA[043774031139]]></barcode>
-  <price><![CDATA[22239]]></price>
+  <price><![CDATA[22158]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22338,7 +22338,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13989]]></sku>
   <barcode/>
-  <price><![CDATA[32569]]></price>
+  <price><![CDATA[32451]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22426,7 +22426,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13991]]></sku>
   <barcode/>
-  <price><![CDATA[39657]]></price>
+  <price><![CDATA[39513]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22560,7 +22560,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13994]]></sku>
   <barcode/>
-  <price><![CDATA[85584]]></price>
+  <price><![CDATA[85274]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22704,7 +22704,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13997]]></sku>
   <barcode/>
-  <price><![CDATA[38754]]></price>
+  <price><![CDATA[38613]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22747,7 +22747,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13998]]></sku>
   <barcode/>
-  <price><![CDATA[4354]]></price>
+  <price><![CDATA[4339]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22788,7 +22788,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-13999]]></sku>
   <barcode/>
-  <price><![CDATA[6897]]></price>
+  <price><![CDATA[6872]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22833,7 +22833,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14000]]></sku>
   <barcode><![CDATA[043774034963]]></barcode>
-  <price><![CDATA[14107]]></price>
+  <price><![CDATA[14056]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22873,7 +22873,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14001]]></sku>
   <barcode><![CDATA[043774034970]]></barcode>
-  <price><![CDATA[6356]]></price>
+  <price><![CDATA[6333]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22956,7 +22956,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14003]]></sku>
   <barcode><![CDATA[043774034949]]></barcode>
-  <price><![CDATA[7289]]></price>
+  <price><![CDATA[7262]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -22997,7 +22997,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14004]]></sku>
   <barcode><![CDATA[043774031634]]></barcode>
-  <price><![CDATA[6739]]></price>
+  <price><![CDATA[6715]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23081,7 +23081,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14006]]></sku>
   <barcode><![CDATA[043774033119]]></barcode>
-  <price><![CDATA[13296]]></price>
+  <price><![CDATA[13248]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23122,7 +23122,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14007]]></sku>
   <barcode><![CDATA[998361142890]]></barcode>
-  <price><![CDATA[2177]]></price>
+  <price><![CDATA[2169]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23210,7 +23210,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14009]]></sku>
   <barcode><![CDATA[783079145444]]></barcode>
-  <price><![CDATA[8046]]></price>
+  <price><![CDATA[8017]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23256,7 +23256,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14010]]></sku>
   <barcode><![CDATA[043774034673]]></barcode>
-  <price><![CDATA[11410]]></price>
+  <price><![CDATA[11369]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23302,7 +23302,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14011]]></sku>
   <barcode><![CDATA[043774034680]]></barcode>
-  <price><![CDATA[16823]]></price>
+  <price><![CDATA[16762]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23347,7 +23347,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14012]]></sku>
   <barcode/>
-  <price><![CDATA[118776]]></price>
+  <price><![CDATA[118345]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23388,7 +23388,7 @@
   <brand><![CDATA[Tascam]]></brand>
   <sku><![CDATA[FE-TSC-14013]]></sku>
   <barcode/>
-  <price><![CDATA[5329]]></price>
+  <price><![CDATA[5310]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23560,7 +23560,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14017]]></sku>
   <barcode><![CDATA[110141520044]]></barcode>
-  <price><![CDATA[9175]]></price>
+  <price><![CDATA[9210]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23800,7 +23800,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14022]]></sku>
   <barcode><![CDATA[884354020804]]></barcode>
-  <price><![CDATA[46153]]></price>
+  <price><![CDATA[46325]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -23956,7 +23956,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14025]]></sku>
   <barcode><![CDATA[110121520033]]></barcode>
-  <price><![CDATA[8070]]></price>
+  <price><![CDATA[8100]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24109,7 +24109,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14028]]></sku>
   <barcode><![CDATA[884354013196]]></barcode>
-  <price><![CDATA[25978]]></price>
+  <price><![CDATA[26075]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24211,7 +24211,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14030]]></sku>
   <barcode><![CDATA[818221220417]]></barcode>
-  <price><![CDATA[30400]]></price>
+  <price><![CDATA[30514]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24310,7 +24310,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14032]]></sku>
   <barcode><![CDATA[884354027629]]></barcode>
-  <price><![CDATA[13708]]></price>
+  <price><![CDATA[13759]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24355,7 +24355,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14033]]></sku>
   <barcode><![CDATA[884354027711]]></barcode>
-  <price><![CDATA[23767]]></price>
+  <price><![CDATA[23856]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24403,7 +24403,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14034]]></sku>
   <barcode><![CDATA[884354013172]]></barcode>
-  <price><![CDATA[1382]]></price>
+  <price><![CDATA[1387]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24656,7 +24656,7 @@
   <brand><![CDATA[Zoom]]></brand>
   <sku><![CDATA[FE-ZOM-14040]]></sku>
   <barcode/>
-  <price><![CDATA[4532]]></price>
+  <price><![CDATA[4549]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24701,7 +24701,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14041]]></sku>
   <barcode><![CDATA[6971297391222]]></barcode>
-  <price><![CDATA[5408]]></price>
+  <price><![CDATA[5429]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24749,7 +24749,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14042]]></sku>
   <barcode><![CDATA[6971297391215]]></barcode>
-  <price><![CDATA[5408]]></price>
+  <price><![CDATA[5429]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24797,7 +24797,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14044]]></sku>
   <barcode><![CDATA[6971297390461]]></barcode>
-  <price><![CDATA[12235]]></price>
+  <price><![CDATA[12280]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24845,7 +24845,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14045]]></sku>
   <barcode><![CDATA[6971297390478]]></barcode>
-  <price><![CDATA[16330]]></price>
+  <price><![CDATA[16391]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24893,7 +24893,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14046]]></sku>
   <barcode><![CDATA[6971297390485]]></barcode>
-  <price><![CDATA[12235]]></price>
+  <price><![CDATA[12280]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24941,7 +24941,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14047]]></sku>
   <barcode><![CDATA[6971297390492]]></barcode>
-  <price><![CDATA[16330]]></price>
+  <price><![CDATA[16391]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -24989,7 +24989,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14048]]></sku>
   <barcode><![CDATA[6971297390447]]></barcode>
-  <price><![CDATA[12235]]></price>
+  <price><![CDATA[12280]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25039,7 +25039,7 @@
   <barcode><![CDATA[6971297390454]]></barcode>
   <price><![CDATA[17304]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[NOVA SES]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -25085,7 +25085,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14050]]></sku>
   <barcode><![CDATA[6971297390705]]></barcode>
-  <price><![CDATA[5671]]></price>
+  <price><![CDATA[5692]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25132,7 +25132,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14051]]></sku>
   <barcode><![CDATA[6971297390706]]></barcode>
-  <price><![CDATA[5671]]></price>
+  <price><![CDATA[5692]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25227,7 +25227,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14053]]></sku>
   <barcode><![CDATA[6971297390218]]></barcode>
-  <price><![CDATA[13022]]></price>
+  <price><![CDATA[13071]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25274,7 +25274,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14054]]></sku>
   <barcode><![CDATA[6971297390225]]></barcode>
-  <price><![CDATA[16855]]></price>
+  <price><![CDATA[16918]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25321,7 +25321,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14055]]></sku>
   <barcode><![CDATA[6971297390232]]></barcode>
-  <price><![CDATA[13495]]></price>
+  <price><![CDATA[13545]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25370,7 +25370,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14056]]></sku>
   <barcode><![CDATA[6971297390249]]></barcode>
-  <price><![CDATA[22421]]></price>
+  <price><![CDATA[22505]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25419,7 +25419,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14057]]></sku>
   <barcode><![CDATA[6971297391338]]></barcode>
-  <price><![CDATA[5408]]></price>
+  <price><![CDATA[5429]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25465,7 +25465,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14058]]></sku>
   <barcode><![CDATA[6971297392717]]></barcode>
-  <price><![CDATA[1523]]></price>
+  <price><![CDATA[1528]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -25511,7 +25511,7 @@
   <brand><![CDATA[Lensgo]]></brand>
   <sku><![CDATA[FE-LNG-14059]]></sku>
   <barcode><![CDATA[697129792716]]></barcode>
-  <price><![CDATA[1103]]></price>
+  <price><![CDATA[1107]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -29069,7 +29069,7 @@
   <brand><![CDATA[Accsoon]]></brand>
   <sku><![CDATA[FE-ACS-14139]]></sku>
   <barcode><![CDATA[6973347000723]]></barcode>
-  <price><![CDATA[87697]]></price>
+  <price><![CDATA[88025]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -29116,7 +29116,7 @@
   <brand><![CDATA[Accsoon]]></brand>
   <sku><![CDATA[FE-ACS-14140]]></sku>
   <barcode><![CDATA[6972971860228]]></barcode>
-  <price><![CDATA[106656]]></price>
+  <price><![CDATA[107054]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -29163,7 +29163,7 @@
   <brand><![CDATA[Accsoon]]></brand>
   <sku><![CDATA[FE-ACS-14141]]></sku>
   <barcode/>
-  <price><![CDATA[102323]]></price>
+  <price><![CDATA[102705]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -29210,7 +29210,7 @@
   <brand><![CDATA[Accsoon]]></brand>
   <sku><![CDATA[FE-ACS-14142]]></sku>
   <barcode/>
-  <price><![CDATA[128323]]></price>
+  <price><![CDATA[128803]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34084,7 +34084,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14251]]></sku>
   <barcode><![CDATA[6973347000730]]></barcode>
-  <price><![CDATA[2929]]></price>
+  <price><![CDATA[2940]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34227,7 +34227,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14254]]></sku>
   <barcode><![CDATA[6978683660436]]></barcode>
-  <price><![CDATA[7241]]></price>
+  <price><![CDATA[7268]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34276,7 +34276,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14255]]></sku>
   <barcode><![CDATA[6978683660429]]></barcode>
-  <price><![CDATA[9120]]></price>
+  <price><![CDATA[9154]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34423,7 +34423,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14258]]></sku>
   <barcode/>
-  <price><![CDATA[4624]]></price>
+  <price><![CDATA[4642]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34605,7 +34605,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14262]]></sku>
   <barcode><![CDATA[Hollyland Lark C1]]></barcode>
-  <price><![CDATA[6356]]></price>
+  <price><![CDATA[6380]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34654,7 +34654,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14263]]></sku>
   <barcode><![CDATA[6970758749497]]></barcode>
-  <price><![CDATA[6442]]></price>
+  <price><![CDATA[6466]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -34941,7 +34941,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14269]]></sku>
   <barcode><![CDATA[6976068117926]]></barcode>
-  <price><![CDATA[10447]]></price>
+  <price><![CDATA[10486]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -35267,7 +35267,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14277]]></sku>
   <barcode><![CDATA[6973347000693]]></barcode>
-  <price><![CDATA[353305]]></price>
+  <price><![CDATA[354625]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -35482,7 +35482,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14281]]></sku>
   <barcode/>
-  <price><![CDATA[50865]]></price>
+  <price><![CDATA[51055]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -35532,7 +35532,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14282]]></sku>
   <barcode/>
-  <price><![CDATA[76324]]></price>
+  <price><![CDATA[76610]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -35636,7 +35636,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14284]]></sku>
   <barcode><![CDATA[6970758749251]]></barcode>
-  <price><![CDATA[62296]]></price>
+  <price><![CDATA[62529]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -35792,7 +35792,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14287]]></sku>
   <barcode><![CDATA[6970758749039]]></barcode>
-  <price><![CDATA[2754]]></price>
+  <price><![CDATA[2764]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -35935,7 +35935,7 @@
   <brand><![CDATA[Hollyland]]></brand>
   <sku><![CDATA[FE-HLL-14291]]></sku>
   <barcode><![CDATA[6970758749046]]></barcode>
-  <price><![CDATA[2754]]></price>
+  <price><![CDATA[2764]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -75371,7 +75371,7 @@
   <barcode/>
   <price><![CDATA[500]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[EKİNCİ]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -188516,7 +188516,7 @@
   <barcode><![CDATA[6942052584357]]></barcode>
   <price><![CDATA[1339]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[9]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -190425,7 +190425,7 @@
   <barcode><![CDATA[6942052581875]]></barcode>
   <price><![CDATA[1427]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[9]]></stock>
+  <stock><![CDATA[10]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[FOTOKOLİK K&F]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -215733,7 +215733,7 @@
   <brand><![CDATA[TTArtisan]]></brand>
   <sku><![CDATA[FE-TTA-17233]]></sku>
   <barcode><![CDATA[FE-TTA-17233-F1]]></barcode>
-  <price><![CDATA[6224]]></price>
+  <price><![CDATA[6284]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -245490,7 +245490,7 @@
   <brand><![CDATA[Canon]]></brand>
   <sku><![CDATA[FE-CNN-13191]]></sku>
   <barcode><![CDATA[8714574684475]]></barcode>
-  <price><![CDATA[58519]]></price>
+  <price><![CDATA[59773]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -255740,7 +255740,7 @@
   <brand><![CDATA[Canon]]></brand>
   <sku><![CDATA[FE-CNN-13406]]></sku>
   <barcode/>
-  <price><![CDATA[17241]]></price>
+  <price><![CDATA[19854]]></price>
   <currency><![CDATA[TRY]]></currency>
   <stock><![CDATA[5]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
@@ -256102,7 +256102,7 @@
   <barcode/>
   <price><![CDATA[85689]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS CANON]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -258346,7 +258346,7 @@
   <barcode><![CDATA[4549292137736]]></barcode>
   <price><![CDATA[78374]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[KLAS CANON]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -261557,7 +261557,7 @@
   <barcode><![CDATA[FE-ULZ-17509-F1]]></barcode>
   <price><![CDATA[1045]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ TRİPOD KAFASI]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
@@ -274499,7 +274499,7 @@
   <barcode><![CDATA[FE-ULZ-17705-F1]]></barcode>
   <price><![CDATA[3658]]></price>
   <currency><![CDATA[TRY]]></currency>
-  <stock><![CDATA[5]]></stock>
+  <stock><![CDATA[0]]></stock>
   <availability><![CDATA[https://schema.org/InStock]]></availability>
   <category><![CDATA[YENİ TRİPOD VE STAND 2]]></category>
   <description><![CDATA[<div style="text-align:center;color:#000000;font-family:helvetica, arial, sans-serif;font-size:14pt;">
