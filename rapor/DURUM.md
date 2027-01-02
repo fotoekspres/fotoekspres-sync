@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **02.01.2027 02:41** (Türkiye saati)
+Son çalışma: **02.01.2027 05:39** (Türkiye saati)
 
 ## 🔴 Dikkat: 2 grup sorunlu
 
@@ -44,8 +44,8 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 1 |
-| ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 2, okunamayan firma: Klas |
+| ÇOK KAYNAKLI FİYAT (Monitor) | 27 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Aksiyon) | 18 ürün, değişen 0, okunamayan firma: Klas |
 | ÇOK KAYNAKLI FİYAT (Drone) | 3 ürün, değişen 0, okunamayan firma: Klas |
 | ÇOK KAYNAKLI FİYAT (Gimbal) | 8 ürün, değişen 2 |
 | ÇOK KAYNAKLI FİYAT (Yazici) | 23 ürün, değişen 0 |

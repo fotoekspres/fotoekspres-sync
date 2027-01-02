@@ -1,4 +1,4 @@
-2027-01-01 23:37 UTC
+2027-01-02 02:35 UTC
 FE-GPR-17305 GoPro HERO13 Black Aksiyon Kamerası: 33389 -> 33389 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 31499
 FE-GPR-17306 GoPro HERO13 Black Aksesuar Bundle: 34089 -> 34089 (stok 5) | en ucuz (Ak Elektronik) + %6 | Ak Elektronik 32159, Fotografium 32499, Nova 39490
 FE-GPR-17307 GoPro MISSION 1 PRO Aksiyon Kamerası: 44647 -> 44647 (stok 5) | en ucuz (Fotografium) + %6 | Fotografium 42119, Ak Elektronik 42269, Nova 52999
@@ -15,5 +15,5 @@ FE-SJC-17317 SJCAM SJ30 8K Çift Lensli Aksiyon Kamerası Combo: 12401 -> 12401 
 FE-SJC-17318 SJCAM SJ10 Pro Çift Ekranlı 4K Aksiyon Kamerası: 10599 -> 10599 (stok 5) | en ucuz (Nova) + %6 | Nova 9999, Fotografium 9999
 FE-SJC-17319 SJCAM C100+ 4K Mini Aksiyon Kamerası: 4981 -> 4981 (stok 0) | hiçbir firmada stok yok | -
 FE-SJC-17320 SJCAM SJ4000 WiFi 4K Aksiyon Kamerası: 4451 -> 4451 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 4199
-FE-PTN-17321 Patona Platinum Action Cam Life SL5 Aksiyon Kamerası: 8109 -> 9009 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 8499
-FE-PTN-17322 Patona Platinum Action Cam Life SL4 Aksiyon Kamerası: 5247 -> 5829 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 5499
+FE-PTN-17321 Patona Platinum Action Cam Life SL5 Aksiyon Kamerası: 9009 -> 9009 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 8499
+FE-PTN-17322 Patona Platinum Action Cam Life SL4 Aksiyon Kamerası: 5829 -> 5829 (stok 5) | tek firma (Fotografium) + %6 | Fotografium 5499
