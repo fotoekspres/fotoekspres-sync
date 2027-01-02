@@ -1,5 +1,5 @@
-feed/pazaryeri_telesin.xml: 478 ürün (eski XML 306, yeni XML 500)
+feed/pazaryeri_telesin.xml: 478 ürün (eski XML 306, yeni XML 498)
   EKLENMEDİ: 33
-  GÜNCELLENDİ: 296
-  STOK 0 (yeni XML'de yok): 10
+  GÜNCELLENDİ: 294
+  STOK 0 (yeni XML'de yok): 12
   YENİ ÜRÜN: 172

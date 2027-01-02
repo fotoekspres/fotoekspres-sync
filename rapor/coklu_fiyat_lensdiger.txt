@@ -1,4 +1,4 @@
-2027-01-02 11:35 UTC
+2027-01-02 14:35 UTC
 FE-SRU-17102 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (E Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
 FE-SRU-17103 Sirui VENUS 100mm T2.9 1.6x Full-Frame Anamorfik Lens (RF Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
 FE-SRU-17104 Sirui VENUS 135mm T2.9 1.8x Full-Frame Anamorfik Lens (E Mount): 75541 -> 75541 (stok 5) | 2. ucuz (Fotografium) + %6 | Nova 70980, Fotografium 71265
@@ -130,7 +130,7 @@ FE-TTA-17229 TTArtisan APS-C 50mm F1.2 Lens (Nikon Z, Siyah): 8268 -> 8268 (stok
 FE-TTA-17230 TTArtisan 50mm F1.4 Multi Mount Lens (Sony E, Siyah): 18521 -> 18521 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 17304, Nova 17472
 FE-TTA-17231 TTArtisan 50mm F1.4 Multi Mount Lens (Canon RF, Siyah): 18521 -> 18521 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 17304, Nova 17472
 FE-TTA-17232 TTArtisan Tilt 50mm F1.4 Lens (Canon RF Mount): 16377 -> 16377 (stok 5) | tek firma (Ak Elektronik) + %6 | Ak Elektronik 15450
-FE-TTA-17233 TTArtisan 50mm F2 Lens (Sony E-Mount): 6224 -> 6284 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 5871, Nova 5928
+FE-TTA-17233 TTArtisan 50mm F2 Lens (Sony E-Mount): 6284 -> 6284 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 5871, Nova 5928
 FE-TTA-17234 TTArtisan AF 56mm F1.8 Lens (Sony E-Mount): 10918 -> 10918 (stok 5) | 2. ucuz (Ak Elektronik) + %6 | Nova 9360, Ak Elektronik 10300
 FE-TTA-17235 TTArtisan AF 75mm F2 Lens (Sony E, Siyah): 14883 -> 14883 (stok 5) | 2. ucuz (Nova) + %6 | Ak Elektronik 13905, Nova 14040
 FE-TKN-17236 Tokina FiRIN 100mm f/2.8 FE Macro Lens (Sony E): 41929 -> 41929 (stok 5) | 2. ucuz (Nova) + %6 | Klas 34786, Nova 39555
