@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **02.01.2027 08:41** (Türkiye saati)
+Son çalışma: **02.01.2027 10:41** (Türkiye saati)
 
 ## 🔴 Dikkat: 2 grup sorunlu
 
@@ -27,7 +27,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | NOVA SES | kaynakta 338 ürün, bizde 22, eşleşen 21, değişen 0, stoğu sıfırlanan 0 |
 | GDX | kaynakta 414 ürün, bizde 401, eşleşen 396, değişen 0, stoğu sıfırlanan 0 |
 | EKİNCİ | kaynakta 1194 ürün, bizde 734, eşleşen 734, değişen 0, stoğu sıfırlanan 0 |
-| KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 0, stoğu sıfırlanan 0 |
+| KAMER | kaynakta 1116 ürün, bizde 716, eşleşen 715, değişen 1, stoğu sıfırlanan 1 |
 | KLAS KART | kaynakta 121 ürün, bizde 127, eşleşen 106, değişen 68, stoğu sıfırlanan 11 |
 | KLAS CANON | kaynakta 184 ürün, bizde 159, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
 | KLAS SONY | kaynakta 154 ürün, bizde 167, eşleşen 151, değişen 0, stoğu sıfırlanan 0 |
@@ -35,12 +35,12 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 1, stoğu sıfırlanan 0 |
+| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 0, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 69 |
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Batarya) | 48 ürün, değişen 0 |
-| ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 0 |
+| ÇOK KAYNAKLI FİYAT (Lens) | 101 ürün, değişen 1 |
 | ÇOK KAYNAKLI FİYAT (LensCSN) | 12 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (LensDiger) | 166 ürün, değişen 0 |
 | ÇOK KAYNAKLI FİYAT (Video) | 10 ürün, değişen 0 |
