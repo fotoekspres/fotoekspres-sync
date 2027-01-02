@@ -1,6 +1,6 @@
 # Sistem durumu
 
-Son çalışma: **02.01.2027 05:39** (Türkiye saati)
+Son çalışma: **02.01.2027 08:41** (Türkiye saati)
 
 ## 🔴 Dikkat: 2 grup sorunlu
 
@@ -35,7 +35,7 @@ Bu gruplar bu çalışmada güncellenmedi ya da eksik güncellendi.
 | FOTOGRAFIUM MAKİNE | kaynakta 4 ürün, bizde 4, eşleşen 4, değişen 0, stoğu sıfırlanan 0 |
 | AK DSLR | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
 | AK AYNASIZ | kaynakta 1 ürün, bizde 1, eşleşen 1, değişen 0, stoğu sıfırlanan 0 |
-| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 0, stoğu sıfırlanan 0 |
+| FOTOKOLİK K&F | kaynakta 158 ürün, bizde 132, eşleşen 128, değişen 1, stoğu sıfırlanan 0 |
 | FOTOKOLİK PULUZ | kaynakta 45 ürün, bizde 45, eşleşen 45, değişen 0, stoğu sıfırlanan 0 |
 | RAKİBE GÖRE FİYAT | 205 ürün, değişen 69 |
 | ÇOK KAYNAKLI FİYAT (Sigma) | 112 ürün, değişen 0 |
